@@ -132,7 +132,7 @@ const ROICalculator = () => {
                   Every ticket costs $13.50. AI resolves it for $1.84.
                 </p>
               </div>
-              <span className="text-[#ccff00] font-mono text-lg">
+              <span className="text-[#ccff00] font-heading text-lg">
                 {tickets.toLocaleString()}
               </span>
             </div>
@@ -158,7 +158,7 @@ const ROICalculator = () => {
                   62% of unanswered leads call your competitor next.
                 </p>
               </div>
-              <span className="text-[#ccff00] font-mono text-lg">
+              <span className="text-[#ccff00] font-heading text-lg">
                 {leads.toLocaleString()}
               </span>
             </div>
@@ -184,7 +184,7 @@ const ROICalculator = () => {
                   Your engineers cost $125/hr. Keep them focused on product.
                 </p>
               </div>
-              <span className="text-[#ccff00] font-mono text-lg">
+              <span className="text-[#ccff00] font-heading text-lg">
                 {engHours}h
               </span>
             </div>
@@ -205,13 +205,13 @@ const ROICalculator = () => {
           <div className="space-y-6">
             <div className="flex justify-between items-center border-b border-[#2a2a2a] pb-4">
               <span className="text-zinc-400">Cost of Inaction (1yr)</span>
-              <span className="text-red-400 font-mono text-xl">
+              <span className="text-red-400 font-heading text-xl">
                 ${Math.round(costOfInaction).toLocaleString()}
               </span>
             </div>
             <div className="flex justify-between items-center border-b border-[#2a2a2a] pb-4">
               <span className="text-zinc-400">Cost with Scale with Alap</span>
-              <span className="text-zinc-300 font-mono text-xl">
+              <span className="text-zinc-300 font-heading text-xl">
                 ${Math.round(costWithAlap).toLocaleString()}
               </span>
             </div>
@@ -219,7 +219,7 @@ const ROICalculator = () => {
               <span className="text-zinc-400 text-sm block mb-2">
                 Your Annual Savings
               </span>
-              <div className="text-4xl md:text-5xl font-bold text-[#ccff00] font-mono tracking-tight">
+              <div className="text-4xl md:text-5xl font-bold text-[#ccff00] font-heading tracking-tight">
                 ${Math.round(savings).toLocaleString()}
               </div>
             </div>

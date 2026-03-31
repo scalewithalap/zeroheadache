@@ -288,7 +288,7 @@ export const Services = () => {
                             <div className="text-sm text-zinc-500 font-medium mb-1">
                               Setup
                             </div>
-                            <div className="text-2xl font-mono text-white font-bold tracking-tight">
+                            <div className="text-2xl font-heading text-white font-bold tracking-tight">
                               {service.setup}
                             </div>
                           </div>
@@ -296,7 +296,7 @@ export const Services = () => {
                             <div className="text-sm text-zinc-500 font-medium mb-1">
                               Retainer
                             </div>
-                            <div className="text-lg font-mono text-white tracking-tight">
+                            <div className="text-lg font-heading text-white tracking-tight">
                               {service.retainer}
                             </div>
                           </div>

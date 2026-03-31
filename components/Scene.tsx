@@ -8,10 +8,10 @@ import * as THREE from 'three';
 function AnimatedSphere() {
   const sphereRef = useRef<THREE.Mesh>(null);
 
-  useFrame((state) => {
+  useFrame((_state, delta) => {
     if (sphereRef.current) {
-      sphereRef.current.rotation.x = state.clock.getElapsedTime() * 0.2;
-      sphereRef.current.rotation.y = state.clock.getElapsedTime() * 0.3;
+      sphereRef.current.rotation.x += delta * 0.2;
+      sphereRef.current.rotation.y += delta * 0.3;
     }
   });
 
