@@ -18,7 +18,9 @@ export const Footer = () => (
             </div>
           </Link>
           <p className="text-zinc-400 text-sm leading-relaxed mb-6 max-w-sm">
-            We are a technical agency building production-grade AI systems, automated workflows, and high-performance infrastructure for companies that value ROI over slide decks.
+            We are a technical agency building production-grade AI systems,
+            automated workflows, and high-performance infrastructure for
+            companies that value ROI over slide decks.
           </p>
           <div className="flex items-center gap-4">
             <Link
@@ -49,30 +51,47 @@ export const Footer = () => (
         </div>
 
         <div>
-          <h4 className="text-white font-bold mb-6 tracking-wide text-sm uppercase">Services</h4>
+          <h4 className="text-white font-bold mb-6 tracking-wide text-sm uppercase">
+            Services
+          </h4>
           <ul className="space-y-4">
             <li>
-              <Link href="#services" className="text-zinc-400 hover:text-[#ccff00] text-sm transition-colors">
+              <Link
+                href="#services"
+                className="text-zinc-400 hover:text-[#ccff00] text-sm transition-colors"
+              >
                 AI Support Agents
               </Link>
             </li>
             <li>
-              <Link href="#services" className="text-zinc-400 hover:text-[#ccff00] text-sm transition-colors">
+              <Link
+                href="#services"
+                className="text-zinc-400 hover:text-[#ccff00] text-sm transition-colors"
+              >
                 AI Receptionists
               </Link>
             </li>
             <li>
-              <Link href="#services" className="text-zinc-400 hover:text-[#ccff00] text-sm transition-colors">
+              <Link
+                href="#services"
+                className="text-zinc-400 hover:text-[#ccff00] text-sm transition-colors"
+              >
                 Outbound SDR Systems
               </Link>
             </li>
             <li>
-              <Link href="#services" className="text-zinc-400 hover:text-[#ccff00] text-sm transition-colors">
+              <Link
+                href="#services"
+                className="text-zinc-400 hover:text-[#ccff00] text-sm transition-colors"
+              >
                 Workflow Automation
               </Link>
             </li>
             <li>
-              <Link href="#services" className="text-zinc-400 hover:text-[#ccff00] text-sm transition-colors">
+              <Link
+                href="#services"
+                className="text-zinc-400 hover:text-[#ccff00] text-sm transition-colors"
+              >
                 Full-Stack Web Dev
               </Link>
             </li>
@@ -80,25 +99,42 @@ export const Footer = () => (
         </div>
 
         <div>
-          <h4 className="text-white font-bold mb-6 tracking-wide text-sm uppercase">Company</h4>
+          <h4 className="text-white font-bold mb-6 tracking-wide text-sm uppercase">
+            Company
+          </h4>
           <ul className="space-y-4">
             <li>
-              <Link href="#about" className="text-zinc-400 hover:text-[#ccff00] text-sm transition-colors">
+              <Link
+                href="#about"
+                className="text-zinc-400 hover:text-[#ccff00] text-sm transition-colors"
+              >
                 About Us
               </Link>
             </li>
             <li>
-              <Link href="#proof" className="text-zinc-400 hover:text-[#ccff00] text-sm transition-colors">
+              <Link
+                href="#proof"
+                className="text-zinc-400 hover:text-[#ccff00] text-sm transition-colors"
+              >
                 Client Results
               </Link>
             </li>
             <li>
-              <Link href="https://scalewithalap.com/agentnative" className="text-zinc-400 hover:text-[#ccff00] text-sm transition-colors flex items-center gap-2">
-                AgentNative <Badge className="bg-[#ccff00]/10 text-[#ccff00] hover:bg-[#ccff00]/20 text-[10px] px-1.5 py-0">SaaS</Badge>
+              <Link
+                href="https://vibe44.com"
+                className="text-zinc-400 hover:text-[#ccff00] text-sm transition-colors flex items-center gap-2"
+              >
+                Vibe44{" "}
+                <Badge className="bg-[#ccff00]/10 text-[#ccff00] hover:bg-[#ccff00]/20 text-[10px] px-1.5 py-0">
+                  SaaS
+                </Badge>
               </Link>
             </li>
             <li>
-              <Link href="#contact" className="text-zinc-400 hover:text-[#ccff00] text-sm transition-colors">
+              <Link
+                href="#contact"
+                className="text-zinc-400 hover:text-[#ccff00] text-sm transition-colors"
+              >
                 Contact
               </Link>
             </li>
@@ -106,15 +142,23 @@ export const Footer = () => (
         </div>
 
         <div>
-          <h4 className="text-white font-bold mb-6 tracking-wide text-sm uppercase">Legal</h4>
+          <h4 className="text-white font-bold mb-6 tracking-wide text-sm uppercase">
+            Legal
+          </h4>
           <ul className="space-y-4">
             <li>
-              <Link href="#" className="text-zinc-400 hover:text-[#ccff00] text-sm transition-colors">
+              <Link
+                href="#"
+                className="text-zinc-400 hover:text-[#ccff00] text-sm transition-colors"
+              >
                 Privacy Policy
               </Link>
             </li>
             <li>
-              <Link href="#" className="text-zinc-400 hover:text-[#ccff00] text-sm transition-colors">
+              <Link
+                href="#"
+                className="text-zinc-400 hover:text-[#ccff00] text-sm transition-colors"
+              >
                 Terms of Service
               </Link>
             </li>
@@ -127,7 +171,10 @@ export const Footer = () => (
           © {new Date().getFullYear()} Scale with Alap. All rights reserved.
         </p>
         <div className="flex items-center gap-2 text-sm text-zinc-500">
-          Operated by <span className="text-zinc-300 font-medium whitespace-nowrap">Alap</span>
+          Operated by{" "}
+          <span className="text-zinc-300 font-medium whitespace-nowrap">
+            Alap
+          </span>
         </div>
       </div>
     </div>

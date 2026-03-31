@@ -3,7 +3,7 @@ import { Hero } from "@/components/landing/hero";
 import { Problems } from "@/components/landing/problems";
 import { Services } from "@/components/landing/services";
 import { HowItWorks } from "@/components/landing/how-it-works";
-import { AgentNative } from "@/components/landing/agent-native";
+import { Vibe44 } from "@/components/landing/vibe44-section";
 import { Testimonials } from "@/components/landing/testimonials";
 import { About } from "@/components/landing/about";
 import { CTA } from "@/components/landing/cta";
@@ -19,7 +19,7 @@ export default function LandingPage() {
       <Services />
       <About />
       <HowItWorks />
-      <AgentNative />
+      <Vibe44 />
       <Testimonials />
       <CTA />
       <Footer />

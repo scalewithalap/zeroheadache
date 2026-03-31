@@ -4,7 +4,7 @@ import { Badge } from "@/components/ui/badge";
 import { CheckCircle2, Terminal, ArrowRight } from "lucide-react";
 import { FadeIn } from "@/components/landing/animations";
 
-export const AgentNative = () => (
+export const Vibe44 = () => (
   <section className="py-24 bg-[#050505] relative overflow-hidden">
     <div className="absolute right-0 top-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-blue-500/5 rounded-full blur-[100px] pointer-events-none" />
 
@@ -19,7 +19,7 @@ export const AgentNative = () => (
             <span className="text-[#ccff00]">Start shipping product.</span>
           </h2>
           <p className="text-xl text-zinc-300 leading-relaxed mx-auto">
-            Every application we deploy for clients runs on AgentNative — 8,800+
+            Every application we deploy for clients runs on Vibe44 — 8,800+
             lines of production Next.js infrastructure you'd otherwise spend 6
             weeks and $50K building from scratch. Auth, payments, AI chat, RAG
             pipelines, multi-tenancy — done. Starting at only $247.
@@ -43,9 +43,8 @@ export const AgentNative = () => (
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
               <Button size="lg" asChild>
-                <Link href="https://scalewithalap.com/agentnative">
-                  Get AgentNative — From $247{" "}
-                  <ArrowRight className="ml-2 w-4 h-4" />
+                <Link href="https://vibe44.com">
+                  Get Vibe44 — From $247 <ArrowRight className="ml-2 w-4 h-4" />
                 </Link>
               </Button>
             </div>
@@ -64,7 +63,7 @@ export const AgentNative = () => (
               <div className="flex items-center gap-2 px-4 py-3 border-b border-[#1a1a1a] bg-[#050505]">
                 <Terminal className="w-4 h-4 text-zinc-500" />
                 <span className="text-xs text-zinc-500 font-sans">
-                  agentnative.config.ts
+                  vibe44.config.ts
                 </span>
               </div>
               <div className="p-6 font-sans text-sm text-zinc-300 leading-relaxed overflow-x-auto">

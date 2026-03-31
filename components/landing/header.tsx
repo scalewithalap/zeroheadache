@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, ExternalLink } from "lucide-react";
 
 export const Navbar = () => (
   <header className="fixed top-0 left-0 right-0 z-50 border-b border-[#1a1a1a] bg-[#050505]/80 backdrop-blur-md">
@@ -17,12 +17,6 @@ export const Navbar = () => (
         <Link href="#services" className="hover:text-white transition-colors">
           Services
         </Link>
-        <Link
-          href="https://scalewithalap.com/agentnative"
-          className="hover:text-white transition-colors"
-        >
-          AgentNative
-        </Link>
         <Link href="#proof" className="hover:text-white transition-colors">
           Case Studies
         </Link>
@@ -34,6 +28,12 @@ export const Navbar = () => (
           className="hover:text-white transition-colors"
         >
           Book a Call
+        </Link>
+        <Link
+          href="https://vibe44.com"
+          className="hover:text-white transition-colors flex items-center gap-2"
+        >
+          Vibe44 <ExternalLink className="w-4 h-4" />
         </Link>
       </nav>
       <div className="flex items-center gap-4">
