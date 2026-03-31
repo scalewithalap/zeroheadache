@@ -9,11 +9,11 @@ export const Navbar = () => (
         <div className="w-8 h-8 bg-[#ccff00] rounded-sm flex items-center justify-center text-black font-bold">
           S
         </div>
-        <span className="font-semibold text-white tracking-tight">
+        <span className="font-heading font-semibold text-white tracking-tight">
           Scale with Alap
         </span>
       </div>
-      <nav className="hidden md:flex items-center gap-6 text-sm text-zinc-400">
+      <nav className="hidden md:flex items-center gap-6 text-sm font-heading text-zinc-400">
         <Link href="#services" className="hover:text-white transition-colors">
           Services
         </Link>

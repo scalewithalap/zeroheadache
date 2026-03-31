@@ -210,7 +210,7 @@ export const About = () => (
                   <Globe className="w-3 h-3" /> MULTI-REGION
                 </div>
               </div>
-              <h3 className="text-xl lg:text-2xl font-bold text-white mb-2 tracking-tight">
+              <h3 className="text-xl lg:text-2xl font-bold text-white mb-2 tracking-tight font-heading">
                 Uptime SLA
               </h3>
               <p className="text-sm text-zinc-400 leading-relaxed">
@@ -240,7 +240,7 @@ export const About = () => (
                   <Cpu className="w-3 h-3" /> EDGE INFERENCE
                 </div>
               </div>
-              <h3 className="text-xl lg:text-2xl font-bold text-white mb-2 tracking-tight">
+              <h3 className="text-xl lg:text-2xl font-bold text-white mb-2 tracking-tight font-heading">
                 Speed That Converts
               </h3>
               <p className="text-sm text-zinc-400 leading-relaxed">
@@ -272,7 +272,7 @@ export const About = () => (
                   <Database className="w-3 h-3" /> PRODUCTION READY
                 </div>
               </div>
-              <h3 className="text-xl lg:text-2xl font-bold text-white mb-2 tracking-tight">
+              <h3 className="text-xl lg:text-2xl font-bold text-white mb-2 tracking-tight font-heading">
                 The Stack That Ships Revenue
               </h3>
               <p className="text-sm text-zinc-400 leading-relaxed max-w-md">
@@ -329,7 +329,7 @@ export const About = () => (
                   <Lock className="w-3 h-3" /> Enterprise Ready
                 </div>
               </div>
-              <h3 className="text-xl lg:text-2xl font-bold text-white mb-2 tracking-tight">
+              <h3 className="text-xl lg:text-2xl font-bold text-white mb-2 tracking-tight font-heading">
                 Your Data. Your Models. Your IP.
               </h3>
               <p className="text-sm text-zinc-400 leading-relaxed mb-6 max-w-md">

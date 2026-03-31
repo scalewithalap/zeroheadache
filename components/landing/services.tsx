@@ -206,7 +206,7 @@ export const Services = () => {
               <button
                 key={category}
                 onClick={() => setActiveTab(category)}
-                className={`px-6 py-3 rounded-full text-sm font-semibold transition-all duration-300 border ${
+                className={`px-6 py-3 rounded-full text-sm font-heading font-semibold transition-all duration-300 border ${
                   activeTab === category
                     ? "bg-[#ccff00] text-black border-[#ccff00] shadow-[0_0_20px_rgba(204,255,0,0.3)]"
                     : "bg-[#111] text-zinc-400 border-[#2a2a2a] hover:border-[#444] hover:text-white"
@@ -265,7 +265,7 @@ export const Services = () => {
                         </p>
 
                         <div className="bg-[#050505] rounded-xl p-5 border border-[#1a1a1a] space-y-4 mb-8">
-                          <div className="text-xs font-bold text-zinc-500 uppercase tracking-wider mb-3">
+                          <div className="text-xs font-heading font-bold text-zinc-500 uppercase tracking-wider mb-3">
                             Deliverables
                           </div>
                           {service.deliverables.map((item, i) => (
@@ -302,7 +302,7 @@ export const Services = () => {
                           </div>
                         </div>
 
-                        <div className="flex items-center gap-2 text-sm text-zinc-400 font-medium pb-2">
+                        <div className="flex items-center gap-2 text-sm text-zinc-400 font-heading font-medium pb-2">
                           <Clock className="w-4 h-4 text-zinc-500" /> Time to
                           Value:{" "}
                           <span className="text-white">{service.ttv}</span>

@@ -100,10 +100,10 @@ export const Testimonials = () => {
                       {testimonials[currentIndex].author.charAt(0)}
                     </div>
                     <div className="flex flex-col gap-1">
-                      <div className="font-bold text-[#ccff00] text-base md:text-lg">
+                      <div className="font-bold text-[#ccff00] text-base md:text-lg font-heading">
                         {testimonials[currentIndex].author}
                       </div>
-                      <div className="text-xs md:text-sm text-white capitalize font-semibold tracking-[0.15em] leading-relaxed">
+                      <div className="text-xs md:text-sm text-white capitalize font-semibold tracking-[0.15em] leading-relaxed font-heading">
                         {testimonials[currentIndex].tags}
                       </div>
                     </div>
@@ -150,7 +150,7 @@ export const Testimonials = () => {
                 <div className="text-2xl font-bold text-white mb-1">
                   <AnimatedCounter value={6} />
                 </div>
-                <div className="text-xs text-zinc-500">Active Services</div>
+                <div className="text-xs text-zinc-500 font-heading">Active Services</div>
               </div>
               <div>
                 <div className="text-2xl font-bold text-white mb-1">

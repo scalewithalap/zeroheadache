@@ -32,7 +32,7 @@ export const Vibe44 = () => (
             <div className="bg-[#0a0a0a] border border-[#1a1a1a] rounded-xl p-6 mb-8">
               <div className="text-3xl font-bold text-white mb-2">
                 8,800+{" "}
-                <span className="text-lg text-zinc-500 font-normal">
+                <span className="text-lg text-zinc-500 font-heading font-normal">
                   lines of production infrastructure.
                 </span>
               </div>
@@ -51,7 +51,7 @@ export const Vibe44 = () => (
             <p className="mt-4 text-sm text-zinc-500 text-center lg:text-left">
               Starter $247 · Growth $667 · Agency $1,087
             </p>
-            <p className="text-xs text-zinc-600 font-semibold uppercase tracking-wider mt-2 text-center lg:text-left">
+            <p className="text-xs text-zinc-600 font-heading font-semibold uppercase tracking-wider mt-2 text-center lg:text-left">
               ONE-TIME PAYMENT · NO SUBSCRIPTIONS · UNLIMITED PROJECTS
             </p>
           </FadeIn>
@@ -62,11 +62,11 @@ export const Vibe44 = () => (
             <div className="rounded-xl overflow-hidden border border-[#1a1a1a] bg-[#0a0a0a] shadow-2xl">
               <div className="flex items-center gap-2 px-4 py-3 border-b border-[#1a1a1a] bg-[#050505]">
                 <Terminal className="w-4 h-4 text-zinc-500" />
-                <span className="text-xs text-zinc-500 font-sans">
+                <span className="text-xs text-zinc-500 font-heading">
                   vibe44.config.ts
                 </span>
               </div>
-              <div className="p-6 font-sans text-sm text-zinc-300 leading-relaxed overflow-x-auto">
+              <div className="p-6 font-heading text-sm text-zinc-300 leading-relaxed overflow-x-auto">
                 <div className="flex items-start gap-2 mb-4">
                   <CheckCircle2 className="w-4 h-4 text-[#ccff00] shrink-0 mt-0.5" />
                   <div>

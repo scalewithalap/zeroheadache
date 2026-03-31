@@ -125,7 +125,7 @@ const ROICalculator = () => {
           <div className="space-y-4">
             <div className="flex justify-between items-end">
               <div>
-                <label className="text-sm font-semibold text-white">
+                <label className="text-sm font-heading font-semibold text-white">
                   Monthly Support Tickets
                 </label>
                 <p className="text-xs text-zinc-500 mt-1">
@@ -151,7 +151,7 @@ const ROICalculator = () => {
           <div className="space-y-4">
             <div className="flex justify-between items-end">
               <div>
-                <label className="text-sm font-semibold text-white">
+                <label className="text-sm font-heading font-semibold text-white">
                   Monthly Sales Calls / Leads
                 </label>
                 <p className="text-xs text-zinc-500 mt-1">
@@ -177,7 +177,7 @@ const ROICalculator = () => {
           <div className="space-y-4">
             <div className="flex justify-between items-end">
               <div>
-                <label className="text-sm font-semibold text-white">
+                <label className="text-sm font-heading font-semibold text-white">
                   Engineering Hrs (Non-Product)
                 </label>
                 <p className="text-xs text-zinc-500 mt-1">
@@ -204,19 +204,19 @@ const ROICalculator = () => {
         <div className="lg:col-span-2 bg-[#111] rounded-2xl p-6 md:p-8 border border-[#2a2a2a] flex flex-col justify-center relative z-10">
           <div className="space-y-6">
             <div className="flex justify-between items-center border-b border-[#2a2a2a] pb-4">
-              <span className="text-zinc-400">Cost of Inaction (1yr)</span>
+              <span className="text-zinc-400 font-heading">Cost of Inaction (1yr)</span>
               <span className="text-red-400 font-heading text-xl">
                 ${Math.round(costOfInaction).toLocaleString()}
               </span>
             </div>
             <div className="flex justify-between items-center border-b border-[#2a2a2a] pb-4">
-              <span className="text-zinc-400">Cost with Scale with Alap</span>
+              <span className="text-zinc-400 font-heading">Cost with Scale with Alap</span>
               <span className="text-zinc-300 font-heading text-xl">
                 ${Math.round(costWithAlap).toLocaleString()}
               </span>
             </div>
             <div className="pt-2">
-              <span className="text-zinc-400 text-sm block mb-2">
+              <span className="text-zinc-400 font-heading text-sm block mb-2">
                 Your Annual Savings
               </span>
               <div className="text-4xl md:text-5xl font-bold text-[#ccff00] font-heading tracking-tight">
@@ -233,7 +233,7 @@ const ROICalculator = () => {
           <div className="flex items-start gap-3 p-4 rounded-xl bg-[#111] border border-[#2a2a2a]">
             <Zap className="w-5 h-5 text-[#ccff00] shrink-0 mt-0.5" />
             <div>
-              <div className="text-sm font-semibold text-white block">
+              <div className="text-sm font-heading font-semibold text-white block">
                 5-Day Deployment
               </div>
               <div className="text-xs text-zinc-500 mt-1 block">
@@ -244,7 +244,7 @@ const ROICalculator = () => {
           <div className="flex items-start gap-3 p-4 rounded-xl bg-[#111] border border-[#2a2a2a]">
             <ShieldCheck className="w-5 h-5 text-[#ccff00] shrink-0 mt-0.5" />
             <div>
-              <div className="text-sm font-semibold text-white block">
+              <div className="text-sm font-heading font-semibold text-white block">
                 You Own Everything
               </div>
               <div className="text-xs text-zinc-500 mt-1 block">
@@ -255,7 +255,7 @@ const ROICalculator = () => {
           <div className="flex items-start gap-3 p-4 rounded-xl bg-[#111] border border-[#2a2a2a]">
             <Lock className="w-5 h-5 text-[#ccff00] shrink-0 mt-0.5" />
             <div>
-              <div className="text-sm font-semibold text-white block">
+              <div className="text-sm font-heading font-semibold text-white block">
                 Fixed Price & Scope
               </div>
               <div className="text-xs text-zinc-500 mt-1 block">
@@ -333,7 +333,7 @@ export const Problems = () => (
                       <AnimatedCounter value={162} prefix="$" suffix="K/yr" />
                     </div>
                   </SimpleTooltip>
-                  <div className="text-xs text-zinc-500 uppercase tracking-wider font-semibold mt-1">
+                  <div className="text-xs text-zinc-500 font-heading uppercase tracking-wider font-semibold mt-1">
                     Recoverable cost on 1k tickets/mo
                   </div>
                 </div>
@@ -376,7 +376,7 @@ export const Problems = () => (
                       <AnimatedCounter value={24} prefix="$" suffix="K/yr" />
                     </div>
                   </SimpleTooltip>
-                  <div className="text-xs text-zinc-500 uppercase tracking-wider font-semibold mt-1">
+                  <div className="text-xs text-zinc-500 font-heading uppercase tracking-wider font-semibold mt-1">
                     Revenue lost to 5 missed calls/wk
                   </div>
                 </div>

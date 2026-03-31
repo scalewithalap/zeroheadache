@@ -64,7 +64,7 @@ export const HowItWorks = () => (
                     </CardContent>
                   </Card>
                 </div>
-                <div className="hidden md:flex w-12 h-12 rounded-full bg-[#0a0a0a] border border-[#ccff00]/30 items-center justify-center z-10 text-[#ccff00] font-bold shadow-[0_0_15px_rgba(204,255,0,0.2)]">
+                <div className="hidden md:flex w-12 h-12 rounded-full bg-[#0a0a0a] border border-[#ccff00]/30 items-center justify-center z-10 text-[#ccff00] font-bold font-heading shadow-[0_0_15px_rgba(204,255,0,0.2)]">
                   {idx + 1}
                 </div>
                 <div className="flex-1 hidden md:block" />

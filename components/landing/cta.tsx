@@ -37,15 +37,15 @@ export const CTA = () => (
                 <div className="space-y-4 mb-8">
                   <div className="flex items-center gap-3 text-zinc-300">
                     <CheckCircleIcon className="w-5 h-5 text-[#ccff00]" />
-                    <span>Fixed upfront pricing. No surprises.</span>
+                    <span className="font-heading">Fixed upfront pricing. No surprises.</span>
                   </div>
                   <div className="flex items-center gap-3 text-zinc-300">
                     <CheckCircleIcon className="w-5 h-5 text-[#ccff00]" />
-                    <span>Live in your stack within days.</span>
+                    <span className="font-heading">Live in your stack within days.</span>
                   </div>
                   <div className="flex items-center gap-3 text-zinc-300">
                     <CheckCircleIcon className="w-5 h-5 text-[#ccff00]" />
-                    <span>Full IP and source code ownership.</span>
+                    <span className="font-heading">Full IP and source code ownership.</span>
                   </div>
                 </div>
               </FadeIn>
@@ -69,7 +69,7 @@ export const CTA = () => (
                       <div className="w-full border-t border-[#333]"></div>
                     </div>
                     <div className="relative flex justify-center text-xs uppercase">
-                      <span className="bg-[#111] px-2 text-zinc-500 font-semibold tracking-wider">
+                      <span className="bg-[#111] px-2 text-zinc-500 font-heading font-semibold tracking-wider">
                         Or book a technical session
                       </span>
                     </div>
@@ -87,7 +87,7 @@ export const CTA = () => (
                     </Link>
                   </Button>
 
-                  <p className="text-center text-xs text-zinc-500 mt-4 leading-relaxed">
+                  <p className="text-center text-xs text-zinc-500 mt-4 leading-relaxed font-heading">
                     This is a technical discussion. You will speak with
                     engineering leadership, not a sales rep.
                   </p>

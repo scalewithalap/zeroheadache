@@ -24,10 +24,12 @@
     "motion": "^12.23.24",
     "next": "^16.2.1",
     "postcss": "^8.5.6",
+    "radix-ui": "^1.4.3",
     "react": "^19.2.1",
     "react-dom": "^19.2.1",
-    "tailwind-merge": "^3.3.1",
-    "three": "^0.174.0"
+    "shadcn": "^4.1.2",
+    "tailwind-merge": "^3.5.0",
+    "three": "^0.167.1"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "4.1.11",

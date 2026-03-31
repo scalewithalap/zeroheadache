@@ -51,7 +51,7 @@ export const Footer = () => (
         </div>
 
         <div>
-          <h4 className="text-white font-bold mb-6 tracking-wide text-sm uppercase">
+          <h4 className="text-white font-heading font-bold mb-6 tracking-wide text-sm uppercase">
             Services
           </h4>
           <ul className="space-y-4">
@@ -99,7 +99,7 @@ export const Footer = () => (
         </div>
 
         <div>
-          <h4 className="text-white font-bold mb-6 tracking-wide text-sm uppercase">
+          <h4 className="text-white font-heading font-bold mb-6 tracking-wide text-sm uppercase">
             Company
           </h4>
           <ul className="space-y-4">
@@ -142,7 +142,7 @@ export const Footer = () => (
         </div>
 
         <div>
-          <h4 className="text-white font-bold mb-6 tracking-wide text-sm uppercase">
+          <h4 className="text-white font-heading font-bold mb-6 tracking-wide text-sm uppercase">
             Legal
           </h4>
           <ul className="space-y-4">
