@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { DM_Sans, Host_Grotesk } from "next/font/google";
 import "./globals.css";
 import { cn } from "@/lib/utils";
+import { SiteFooter } from "@/components/marketing/site-footer";
+import { SiteHeader } from "@/components/marketing/site-header";
 
 const dmSans = DM_Sans({ subsets: ["latin"], variable: "--font-sans" });
 
@@ -11,9 +13,9 @@ const hostGrotesk = Host_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: "Scale with Alap",
+  title: "Scale with Alap | Premium AI Implementation Systems",
   description:
-    "A stunning, modern, and high-converting landing page for an AI automation agency.",
+    "Fixed-scope, API-native AI systems for revenue capture, support automation, operations, outbound, and retention.",
 };
 
 export default function RootLayout({
@@ -27,7 +29,11 @@ export default function RootLayout({
       className={cn(hostGrotesk.variable, "font-sans", dmSans.variable)}
     >
       <body className="font-sans antialiased" suppressHydrationWarning>
-        {children}
+        <div className="min-h-screen bg-[color:var(--background)] text-[color:var(--foreground)]">
+          <SiteHeader />
+          {children}
+          <SiteFooter />
+        </div>
       </body>
     </html>
   );

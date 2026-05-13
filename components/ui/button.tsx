@@ -5,20 +5,20 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "@/lib/utils";
 
 const buttonVariants = cva(
-  "inline-flex cursor-pointer items-center justify-center whitespace-nowrap rounded-full text-sm font-heading font-semibold tracking-wide ring-offset-background transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#ccff00] focus-visible:ring-offset-2 focus-visible:ring-offset-[#050505] disabled:pointer-events-none disabled:opacity-50 active:scale-[0.98]",
+  "inline-flex cursor-pointer items-center justify-center whitespace-nowrap rounded-full text-sm font-heading font-semibold tracking-wide ring-offset-background transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[color:var(--primary)] focus-visible:ring-offset-2 focus-visible:ring-offset-[color:var(--background)] disabled:pointer-events-none disabled:opacity-50 active:scale-[0.98]",
   {
     variants: {
       variant: {
         default:
-          "bg-[#ccff00] text-black hover:bg-[#d4ff33] shadow-[0_0_20px_rgba(204,255,0,0.15)] hover:shadow-[0_0_30px_rgba(204,255,0,0.3)]",
+          "bg-[color:var(--primary)] text-[color:var(--primary-foreground)] hover:brightness-95 shadow-[0_0_20px_rgba(215,255,69,0.12)] hover:shadow-[0_0_28px_rgba(215,255,69,0.24)]",
         destructive:
           "bg-red-500/10 text-red-500 hover:bg-red-500/20 border border-red-500/20",
         outline:
-          "border border-[#2a2a2a] bg-white/5 backdrop-blur-md hover:bg-white/10 hover:border-[#ccff00]/50 text-zinc-200 hover:text-white shadow-sm",
+          "border border-[color:var(--border)] bg-white/5 backdrop-blur-md hover:bg-white/10 hover:border-[color:var(--primary)]/50 text-zinc-200 hover:text-white shadow-sm",
         secondary:
-          "bg-[#1a1a1a] text-zinc-200 hover:bg-[#2a2a2a] hover:text-white border border-transparent hover:border-[#333]",
+          "bg-[color:var(--surface-muted)] text-zinc-200 hover:bg-white/10 hover:text-white border border-transparent hover:border-white/10",
         ghost: "hover:bg-white/5 hover:text-white text-zinc-400",
-        link: "text-[#ccff00] underline-offset-4 hover:underline",
+        link: "text-[color:var(--primary)] underline-offset-4 hover:underline",
       },
       size: {
         default: "h-10 px-4 py-2",

@@ -24,7 +24,7 @@ export const Navbar = () => (
           About
         </Link>
         <Link
-          href="https://scalewithalap.com/call"
+          href="https://cal.com/scalewithalap/discovery"
           className="hover:text-white transition-colors"
         >
           Book a Call
@@ -38,8 +38,8 @@ export const Navbar = () => (
       </nav>
       <div className="flex items-center gap-4">
         <Button variant="default" size="sm" asChild>
-          <Link href="#services">
-            Get Started <ArrowRight className="ml-2 w-4 h-4" />
+          <Link href="https://cal.com/scalewithalap/discovery">
+            Book Call <ArrowRight className="ml-2 w-4 h-4" />
           </Link>
         </Button>
       </div>

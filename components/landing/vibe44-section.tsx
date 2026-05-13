@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import { CheckCircle2, Terminal, ArrowRight } from "lucide-react";
+import { CheckCircle2, Terminal, ArrowRight, ExternalLink } from "lucide-react";
 import { FadeIn } from "@/components/landing/animations";
 
 export const Vibe44 = () => (
@@ -12,17 +12,17 @@ export const Vibe44 = () => (
       <div className="max-w-6xl mx-auto text-center mb-16 lg:mb-24">
         <FadeIn>
           <Badge variant="neon" className="mb-6">
-            OUR PRODUCTION STACK. NOW YOURS.
+            DELIVERY STANDARD
           </Badge>
           <h2 className="font-heading text-4xl md:text-5xl lg:text-6xl font-bold text-white tracking-tight mb-6">
-            Stop building boilerplate. <br className="hidden md:block" />
-            <span className="text-[#ccff00]">Start shipping product.</span>
+            Built on production patterns,{" "}
+            <span className="text-[#ccff00]">not demos.</span>
           </h2>
-          <p className="text-xl text-zinc-300 leading-relaxed mx-auto">
-            Every application we deploy for clients runs on Vibe44 — 8,800+
-            lines of production Next.js infrastructure you'd otherwise spend 6
-            weeks and $50K building from scratch. Auth, payments, AI chat, RAG
-            pipelines, multi-tenancy — done. Starting at only $247.
+          <p className="text-xl text-zinc-300 leading-relaxed mx-auto max-w-5xl">
+            The same standards behind Vibe44 and Scale with Alap delivery apply
+            here: reusable architecture, documented handoff, clean
+            configuration, observability, and systems clients can actually
+            operate after launch.
           </p>
         </FadeIn>
       </div>
@@ -31,28 +31,31 @@ export const Vibe44 = () => (
           <FadeIn>
             <div className="bg-[#0a0a0a] border border-[#1a1a1a] rounded-xl p-6 mb-8">
               <div className="text-3xl font-bold text-white mb-2">
-                8,800+{" "}
+                Production-grade habits.{" "}
                 <span className="text-lg text-zinc-500 font-heading font-normal">
-                  lines of production infrastructure.
+                  Reused across agency delivery.
                 </span>
               </div>
               <div className="text-xl text-[#ccff00]">
-                One-time payment from $247.
+                Scope, config, logs, QA, handoff.
               </div>
             </div>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
               <Button size="lg" asChild>
+                <Link href="https://cal.com/scalewithalap/discovery">
+                  Scope Your AI System <ArrowRight className="ml-2 w-4 h-4" />
+                </Link>
+              </Button>
+              <Button size="lg" variant="outline" asChild>
                 <Link href="https://vibe44.com">
-                  Get Vibe44 — From $247 <ArrowRight className="ml-2 w-4 h-4" />
+                  View Vibe44 <ExternalLink className="ml-2 w-4 h-4" />
                 </Link>
               </Button>
             </div>
             <p className="mt-4 text-sm text-zinc-500 text-center lg:text-left">
-              Starter $247 · Growth $667 · Agency $1,087
-            </p>
-            <p className="text-xs text-zinc-600 font-heading font-semibold uppercase tracking-wider mt-2 text-center lg:text-left">
-              ONE-TIME PAYMENT · NO SUBSCRIPTIONS · UNLIMITED PROJECTS
+              Vibe44 remains a supporting proof point, not the primary agency
+              conversion path.
             </p>
           </FadeIn>
         </div>
@@ -63,95 +66,41 @@ export const Vibe44 = () => (
               <div className="flex items-center gap-2 px-4 py-3 border-b border-[#1a1a1a] bg-[#050505]">
                 <Terminal className="w-4 h-4 text-zinc-500" />
                 <span className="text-xs text-zinc-500 font-heading">
-                  vibe44.config.ts
+                  delivery-standard.yaml
                 </span>
               </div>
               <div className="p-6 font-heading text-sm text-zinc-300 leading-relaxed overflow-x-auto">
-                <div className="flex items-start gap-2 mb-4">
-                  <CheckCircle2 className="w-4 h-4 text-[#ccff00] shrink-0 mt-0.5" />
-                  <div>
-                    <span className="text-white">
-                      Universal Payment Adapter
-                    </span>
-                    <br />
-                    <span className="text-zinc-500">
-                      5 providers (Stripe, Polar, Lemon Squeezy, Dodo, Creem) —
-                      swap with 1 env var
-                    </span>
+                {[
+                  {
+                    title: "Scope lock before build",
+                    desc: "Service, provider stack, fields, credentials, success criteria, and exclusions are confirmed in writing.",
+                  },
+                  {
+                    title: "Configuration-first delivery",
+                    desc: "Client-specific providers, prompts, thresholds, routing rules, and owner lists stay explicit.",
+                  },
+                  {
+                    title: "Real-data QA",
+                    desc: "Every system is tested against live-like data, missing fields, bad inputs, retries, and fallback paths.",
+                  },
+                  {
+                    title: "Human review gates",
+                    desc: "Outbound, document exceptions, escalations, and high-stakes agent actions keep approval where needed.",
+                  },
+                  {
+                    title: "Operational handoff",
+                    desc: "Runbook, dashboard or logs, escalation path, usage costs, and monitoring route are delivered at go-live.",
+                  },
+                ].map((item) => (
+                  <div key={item.title} className="flex items-start gap-2 mb-4">
+                    <CheckCircle2 className="w-4 h-4 text-[#ccff00] shrink-0 mt-0.5" />
+                    <div>
+                      <span className="text-white">{item.title}</span>
+                      <br />
+                      <span className="text-zinc-500">{item.desc}</span>
+                    </div>
                   </div>
-                </div>
-                <div className="flex items-start gap-2 mb-4">
-                  <CheckCircle2 className="w-4 h-4 text-[#ccff00] shrink-0 mt-0.5" />
-                  <div>
-                    <span className="text-white">
-                      Gemini AI chat + pgvector RAG pipeline
-                    </span>
-                    <br />
-                    <span className="text-zinc-500">
-                      Full LLM chat, 3072-dim embeddings, credit deduction,
-                      guest access
-                    </span>
-                  </div>
-                </div>
-                <div className="flex items-start gap-2 mb-4">
-                  <CheckCircle2 className="w-4 h-4 text-[#ccff00] shrink-0 mt-0.5" />
-                  <div>
-                    <span className="text-white">ElevenLabs TTS/STT voice</span>
-                    <br />
-                    <span className="text-zinc-500">
-                      29+ languages, streaming audio
-                    </span>
-                  </div>
-                </div>
-                <div className="flex items-start gap-2 mb-4">
-                  <CheckCircle2 className="w-4 h-4 text-[#ccff00] shrink-0 mt-0.5" />
-                  <div>
-                    <span className="text-white">.agent/ architecture</span>
-                    <br />
-                    <span className="text-zinc-500">
-                      3 SKILL.md + 14 workflow playbooks. Token surface ~800.
-                      Near-zero AI coding errors.
-                    </span>
-                  </div>
-                </div>
-                <div className="flex items-start gap-2 mb-4">
-                  <CheckCircle2 className="w-4 h-4 text-[#ccff00] shrink-0 mt-0.5" />
-                  <div>
-                    <span className="text-white">Multi-tenancy RBAC</span>
-                    <br />
-                    <span className="text-zinc-500">
-                      30 tables, all row-level security enforced
-                    </span>
-                  </div>
-                </div>
-                <div className="flex items-start gap-2 mb-4">
-                  <CheckCircle2 className="w-4 h-4 text-[#ccff00] shrink-0 mt-0.5" />
-                  <div>
-                    <span className="text-white">
-                      OWASP Top 10 (2025) compliance
-                    </span>
-                    <br />
-                    <span className="text-zinc-500">
-                      published audit PDF, zero critical vulnerabilities
-                    </span>
-                  </div>
-                </div>
-                <div className="flex items-start gap-2 mb-4">
-                  <CheckCircle2 className="w-4 h-4 text-[#ccff00] shrink-0 mt-0.5" />
-                  <div>
-                    <span className="text-zinc-500">
-                      514 unit tests + 9 end-to-end Playwright suites
-                    </span>
-                  </div>
-                </div>
-                <div className="flex items-start gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-[#ccff00] shrink-0 mt-0.5" />
-                  <div>
-                    <span className="text-zinc-500">
-                      White-label in 5 minutes via lib/config.ts
-                    </span>
-                  </div>
-                </div>
+                ))}
               </div>
             </div>
           </FadeIn>

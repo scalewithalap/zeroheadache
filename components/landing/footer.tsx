@@ -18,9 +18,9 @@ export const Footer = () => (
             </div>
           </Link>
           <p className="text-zinc-400 text-sm leading-relaxed mb-6 max-w-sm">
-            We are a technical agency building production-grade AI systems,
-            automated workflows, and high-performance infrastructure for
-            companies that value ROI over slide decks.
+            Fixed-scope, API-native AI systems for revenue capture, support,
+            operations, outbound, and retention. Built for businesses that value
+            ROI over slide decks.
           </p>
           <div className="flex items-center gap-4">
             <Link
@@ -52,49 +52,25 @@ export const Footer = () => (
 
         <div>
           <h4 className="text-white font-heading font-bold mb-6 tracking-wide text-sm uppercase">
-            Services
+            Systems
           </h4>
           <ul className="space-y-4">
-            <li>
-              <Link
-                href="#services"
-                className="text-zinc-400 hover:text-[#ccff00] text-sm transition-colors"
-              >
-                AI Support Agents
-              </Link>
-            </li>
-            <li>
-              <Link
-                href="#services"
-                className="text-zinc-400 hover:text-[#ccff00] text-sm transition-colors"
-              >
-                AI Receptionists
-              </Link>
-            </li>
-            <li>
-              <Link
-                href="#services"
-                className="text-zinc-400 hover:text-[#ccff00] text-sm transition-colors"
-              >
-                Outbound SDR Systems
-              </Link>
-            </li>
-            <li>
-              <Link
-                href="#services"
-                className="text-zinc-400 hover:text-[#ccff00] text-sm transition-colors"
-              >
-                Workflow Automation
-              </Link>
-            </li>
-            <li>
-              <Link
-                href="#services"
-                className="text-zinc-400 hover:text-[#ccff00] text-sm transition-colors"
-              >
-                Full-Stack Web Dev
-              </Link>
-            </li>
+            {[
+              "Speed to Lead",
+              "Database Reactivation",
+              "Global Support AI Desk",
+              "AI Front Desk",
+              "Revenue Retention OS",
+            ].map((item) => (
+              <li key={item}>
+                <Link
+                  href="#services"
+                  className="text-zinc-400 hover:text-[#ccff00] text-sm transition-colors"
+                >
+                  {item}
+                </Link>
+              </li>
+            ))}
           </ul>
         </div>
 
@@ -108,7 +84,7 @@ export const Footer = () => (
                 href="#about"
                 className="text-zinc-400 hover:text-[#ccff00] text-sm transition-colors"
               >
-                About Us
+                About
               </Link>
             </li>
             <li>
@@ -116,7 +92,7 @@ export const Footer = () => (
                 href="#proof"
                 className="text-zinc-400 hover:text-[#ccff00] text-sm transition-colors"
               >
-                Client Results
+                ROI Models
               </Link>
             </li>
             <li>
@@ -126,7 +102,7 @@ export const Footer = () => (
               >
                 Vibe44{" "}
                 <Badge className="bg-[#ccff00]/10 text-[#ccff00] hover:bg-[#ccff00]/20 text-[10px] px-1.5 py-0">
-                  SaaS
+                  Proof
                 </Badge>
               </Link>
             </li>
@@ -143,23 +119,23 @@ export const Footer = () => (
 
         <div>
           <h4 className="text-white font-heading font-bold mb-6 tracking-wide text-sm uppercase">
-            Legal
+            Contact
           </h4>
           <ul className="space-y-4">
             <li>
               <Link
-                href="#"
+                href="https://cal.com/scalewithalap/discovery"
                 className="text-zinc-400 hover:text-[#ccff00] text-sm transition-colors"
               >
-                Privacy Policy
+                Book Discovery
               </Link>
             </li>
             <li>
               <Link
-                href="#"
+                href="mailto:alap@scalewithalap.com"
                 className="text-zinc-400 hover:text-[#ccff00] text-sm transition-colors"
               >
-                Terms of Service
+                Email Alap
               </Link>
             </li>
           </ul>
@@ -168,7 +144,7 @@ export const Footer = () => (
 
       <div className="border-t border-[#1a1a1a] pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
         <p className="text-zinc-500 text-sm">
-          © {new Date().getFullYear()} Scale with Alap. All rights reserved.
+          Copyright {new Date().getFullYear()} Scale with Alap. All rights reserved.
         </p>
         <div className="flex items-center gap-2 text-sm text-zinc-500">
           Operated by{" "}
