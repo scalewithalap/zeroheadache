@@ -1,11 +1,11 @@
-# Graph Report - scalewithalap  (2026-05-13)
+# Graph Report - scalewithalap  (2026-05-15)
 
 ## Corpus Check
-- 37 files · ~21,374 words
+- 42 files · ~25,393 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 65 nodes · 29 edges · 1 communities detected
+- 75 nodes · 34 edges · 1 communities detected
 - Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 1 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
