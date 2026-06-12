@@ -14,9 +14,8 @@ const hostGrotesk = Host_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: "Scale with Alap | Premium AI Implementation Systems",
-  description:
-    "Fixed-scope, API-native AI systems for revenue capture, support automation, operations, outbound, and retention.",
+  title: "AI Receptionist for Local Services — Hear It Book a Job | Scale with Alap",
+  description: "Watch the AI answer, qualify, and book a real job in seconds — then get 25 booked appointments in your first 14 days, guaranteed, or your setup fee back.",
 };
 
 export default function RootLayout({
@@ -32,25 +31,19 @@ export default function RootLayout({
       className={cn(hostGrotesk.variable, "font-sans", dmSans.variable)}
     >
       <body
-        className="font-sans antialiased selection:bg-primary selection:text-[color:var(--primary-foreground)]"
+        className="bg-[#05031b] font-sans antialiased text-white min-h-screen flex flex-col selection:bg-white/20 selection:text-white"
         suppressHydrationWarning
       >
         {isMaintenanceMode ? (
           <Maintenance />
         ) : (
-          <div className="site-shell text-foreground">
-          <a
-            href="#main-content"
-            className="fixed left-4 top-4 z-[100] -translate-y-16 rounded-full bg-primary px-4 py-2 text-sm font-semibold text-[color:var(--primary-foreground)] transition-transform duration-[var(--motion-duration-fast)] ease-[var(--motion-ease-out)] focus:translate-y-0"
-          >
-            Skip to content
-          </a>
-          <SiteHeader />
-          <div id="main-content" className="relative z-0">
-            {children}
+          <div className="site-shell flex flex-col flex-1">
+            <SiteHeader />
+            <main id="main-content" className="relative z-0 flex-1 flex flex-col">
+              {children}
+            </main>
+            <SiteFooter />
           </div>
-          <SiteFooter />
-        </div>
         )}
       </body>
     </html>

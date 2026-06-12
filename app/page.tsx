@@ -1,616 +1,256 @@
-import Image from "next/image";
-import Link from "next/link";
-import {
-  ArrowRight,
-  BarChart3,
-  Bot,
-  Check,
-  DatabaseZap,
-  Gauge,
-  Headphones,
-  LineChart,
-  MessageCircle,
-  PhoneCall,
-  ShieldCheck,
-  Sparkles,
-  Workflow,
-} from "lucide-react";
-import {
-  AutomationHealthChart,
-  BusinessLiftPanel,
-  HeroSignalChart,
-  MonthlyLiftChart,
-} from "@/components/marketing/performance-charts";
-import { Reveal } from "@/components/marketing/reveal";
-import { WorkTabs } from "@/components/marketing/work-tabs";
-import { Button } from "@/components/ui/button";
-import { MagneticButton } from "@/components/ui/magnetic-button";
-import { services, tiers } from "@/lib/scale-data";
+'use client'
 
-const logos = ["hubspot", "stripe", "shopify", "intercom", "notion", "zendesk"];
+import Link from 'next/link'
+import { motion } from 'motion/react'
+import { ArrowRight, CheckCircle2 } from 'lucide-react'
+import { DemoVideoPlaceholder } from '@/components/ui/Placeholders'
+import { MissedCallCalculator } from '@/components/ui/MissedCallCalculator'
 
-const heroOperatorImage =
-  "https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=1100&q=84";
-
-const systemWorkspaceImage =
-  "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=1200&q=84";
-
-const ctaOperatorImage =
-  "https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=1200&q=84";
-
-const serviceDetails: Record<string, string> = {
-  "speed-to-lead-system":
-    "Connects forms, inboxes, calendars, CRM ownership, and first-touch SMS/email so high-intent prospects get routed before buying intent cools.",
-  "database-reactivation-engine":
-    "Segments dormant contacts, writes context-aware outreach, classifies replies, and moves interested buyers back into a clean pipeline motion.",
-  "follow-up-nurture-sequences":
-    "Builds the missing middle between first interest and sales readiness with behavior-aware touchpoints, opt-outs, and CRM stage movement.",
-  "global-support-ai-desk":
-    "Deflects repetitive tickets with approved knowledge, multilingual responses, escalation rules, and reporting your human support team can trust.",
-  "ai-front-desk-booking-agent":
-    "Answers calls, qualifies intent, handles common questions, books appointments, and logs structured summaries when the front desk is busy.",
-  "document-processing-automation":
-    "Turns one repeat document flow into structured data with extraction, validation, exceptions, audit trails, and output into the system of record.",
-};
-
-const serviceIcons = [
-  Gauge,
-  DatabaseZap,
-  MessageCircle,
-  Headphones,
-  PhoneCall,
-  Workflow,
-];
-
-const values = [
-  [
-    "01",
-    "Commercial clarity",
-    "Every build is tied to response time, recovered revenue, retained accounts, or hours removed.",
-  ],
-  [
-    "02",
-    "Scope discipline",
-    "Fixed boundaries protect quality and stop AI work from becoming vague platform theatre.",
-  ],
-  [
-    "03",
-    "API-native craft",
-    "Python-first systems with real integrations, logs, retries, handoff notes, and operational controls.",
-  ],
-  [
-    "04",
-    "Measured launch",
-    "Each engagement ships with QA, reporting baselines, and a monthly optimization path.",
-  ],
-];
-
-function SectionTitle({
-  title,
-  description,
-}: {
-  title: string;
-  description?: string;
-}) {
+function FadeIn({ children, delay = 0 }: { children: React.ReactNode, delay?: number }) {
   return (
-    <div className="mx-auto max-w-3xl text-center">
-      <h2 className="font-heading text-3xl font-semibold tracking-[-0.03em] text-foreground sm:text-4xl">
-        {title}
-      </h2>
-      {description ? (
-        <p className="mt-4 text-sm leading-6 text--muted sm:text-base">
-          {description}
-        </p>
-      ) : null}
-    </div>
-  );
+    <motion.div
+      initial={{ opacity: 0, y: 30 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, margin: "-100px" }}
+      transition={{ duration: 0.6, delay }}
+    >
+      {children}
+    </motion.div>
+  )
 }
 
-export default function LandingPage() {
-  const featuredServices = services.slice(0, 6);
-
+export default function Home() {
   return (
-    <main className="overflow-hidden text-foreground">
-      <section className="relative overflow-hidden px-4 pb-16 pt-8 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-7xl">
-          <Reveal className="mx-auto text-center">
-            <div className="mx-auto mb-5 inline-flex items-center gap-2 rounded-full border border-border bg-white/80 px-4 py-2 text-xs font-semibold text-primary shadow-sm">
-              <Sparkles className="size-4" />
-              Premium AI implementation systems
-            </div>
-            <h1 className="mx-auto text-balance font-heading text-[2.9rem] font-semibold leading-[0.95] tracking-[-0.045em] text-[#070720] text-4xl md:text-6xl lg:text-8xl">
-              Grow your business with AI systems that sell, support, and scale.
-            </h1>
-            <p className="mx-auto mt-6 text-balance text-base leading-7 text--muted max-w-7xl sm:text-lg">
-              Scale with Alap installs fixed-scope, API-native automation for
-              revenue capture, support, operations, outbound, and retention.
-            </p>
-            <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
-              <MagneticButton>
-                <Button
-                  size="lg"
-                  className="group relative overflow-hidden bg-[#070720] transition-all duration-300 hover:scale-105 hover:shadow-xl hover:shadow-black/10 active:scale-95"
-                  asChild
-                >
-                  <Link href="https://cal.com/scalewithalap/discovery">
-                    <div className="absolute inset-0 bg-linear-to-r from-transparent via-white/10 to-transparent translate-x-[-150%] group-hover:translate-x-[150%] transition-transform duration-1000 ease-in-out" />
-                    <span className="relative flex items-center">
-                      Book a strategy call{" "}
-                      <ArrowRight className="ml-2 size-4" />
-                    </span>
-                  </Link>
-                </Button>
-              </MagneticButton>
-              <MagneticButton>
-                <Button
-                  size="lg"
-                  variant="outline"
-                  className="group relative overflow-hidden border-border bg-white text-foreground transition-all duration-300 hover:scale-105 hover:bg-[color:var(--surface-muted)] hover:shadow-xl hover:shadow-black/5 active:scale-95"
-                  asChild
-                >
-                  <Link href="/recommendation">
-                    <div className="absolute inset-0 bg-linear-to-r from-transparent via-black/[0.03] to-transparent translate-x-[-150%] group-hover:translate-x-[150%] transition-transform duration-1000 ease-in-out" />
-                    <span className="relative">Get Recommendation</span>
-                  </Link>
-                </Button>
-              </MagneticButton>
-            </div>
-          </Reveal>
-
-          <Reveal
-            delay={0.08}
-            className="relative mx-auto mt-12 w-full max-w-[calc(100vw-2rem)] rounded-[2.5rem] lg:max-w-7xl"
-          >
-            <div className="grid min-h-[430px] min-w-0 gap-4 overflow-hidden rounded-[2.5rem] border border-white/80 bg-white/72 p-4 shadow-[0_28px_90px_rgba(52,47,103,.16)] backdrop-blur-xl md:grid-cols-[1fr_1.15fr_.72fr]">
-              <div className="relative min-w-0 overflow-hidden rounded-[1.8rem] bg-white p-5 shadow-sm sm:flex sm:flex-col sm:justify-between">
-                <div className="pointer-events-none absolute -right-14 top-24 size-32 rounded-full border border-dashed border-primary/28" />
-                <div>
-                  <div className="text-xs font-semibold text--muted">
-                    Most expensive leak
-                  </div>
-                  <h2 className="mt-3 max-w-[12rem] font-heading text-2xl font-semibold tracking-[-0.04em]">
-                    Leads, calls, tickets, and CRM value left idle.
-                  </h2>
-                </div>
-                <div className="relative mt-8">
-                  <div className="rounded-2xl bg-[color:var(--surface-muted)] p-3">
-                    <div className="mb-3 flex items-center justify-between text-[11px] font-semibold uppercase tracking-[0.14em] text--muted">
-                      Leak route
-                      <LineChart className="size-3.5 text-primary" />
-                    </div>
-                    {["New lead", "No owner", "No follow-up"].map((item) => (
-                      <div
-                        key={item}
-                        className="mb-2 flex items-center justify-between rounded-full bg-white px-3 py-2 text-xs font-semibold last:mb-0"
-                      >
-                        {item}
-                        <span className="size-2 rounded-full bg-primary" />
-                      </div>
-                    ))}
-                  </div>
-                  <div className="mt-4 flex -space-x-2">
-                    {["A", "S", "R", "K"].map((name) => (
-                      <span
-                        key={name}
-                        className="flex size-9 items-center justify-center rounded-full border-2 border-white bg-secondary text-xs font-bold text-primary"
-                      >
-                        {name}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-              </div>
-
-              <div className="relative min-h-[330px] min-w-0 overflow-hidden rounded-[1.8rem] bg-gradient-to-br from-[#9177ff] via-[#c57cff] to-[#f2d9ff] sm:min-h-[420px]">
-                <Image
-                  src={heroOperatorImage}
-                  alt="Consulting team reviewing an AI implementation workflow"
-                  fill
-                  priority
-                  sizes="(min-width: 1024px) 34vw, 100vw"
-                  className="pointer-events-none object-cover"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#070720]/28 via-transparent to-white/8" />
-                <div className="absolute left-5 top-5 rounded-2xl bg-white/88 px-4 py-3 shadow-[0_16px_40px_rgba(52,47,103,.14)]">
-                  <div className="text-xs font-semibold text--muted">
-                    Response velocity
-                  </div>
-                  <div className="mt-1 font-heading text-2xl font-semibold">
-                    60 sec
-                  </div>
-                </div>
-                <div className="absolute bottom-5 right-4 w-[min(13rem,calc(100%-2rem))] rounded-2xl bg-white/92 p-4 shadow-[0_16px_40px_rgba(52,47,103,.14)] sm:right-5 sm:w-52">
-                  <div className="mb-3 flex items-center justify-between text-xs font-semibold text--muted">
-                    Pipeline signal{" "}
-                    <LineChart className="size-4 text-primary" />
-                  </div>
-                  <HeroSignalChart />
-                </div>
-              </div>
-
-              <div className="grid min-w-0 gap-4">
-                <div className="overflow-hidden rounded-[1.8rem] bg-[#fff47d] p-5">
-                  <div className="text-xs font-semibold text-[#5b5700]">
-                    Protected upside
-                  </div>
-                  <div className="mt-4 font-heading text-4xl font-semibold tracking-[-0.05em]">
-                    12K+
-                  </div>
-                  <p className="mt-3 text-sm leading-5 text-[#615b05]">
-                    contacts, tickets, calls, or workflows brought back into
-                    motion.
-                  </p>
-                </div>
-                <div className="overflow-hidden rounded-[1.8rem] bg-[#070720] p-5 text-white">
-                  <div className="text-xs font-semibold text-white/58">
-                    System stack
-                  </div>
-                  <div className="mt-5 grid grid-cols-2 gap-2 text-xs">
-                    {["CRM", "Voice", "Support", "Ops"].map((item) => (
-                      <span
-                        key={item}
-                        className="rounded-full bg-white/10 px-3 py-2 text-center"
-                      >
-                        {item}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-              </div>
-            </div>
-          </Reveal>
-
-          <div className="mx-auto mt-12 flex max-w-5xl flex-wrap items-center justify-center gap-x-10 gap-y-5 opacity-60">
-            {logos.map((logo) => (
-              <Image
-                key={logo}
-                src={`/logos/${logo}.svg`}
-                alt={`${logo} logo`}
-                width={92}
-                height={28}
-                className="h-6 w-auto grayscale"
-              />
-            ))}
+    <div className="flex flex-col items-center">
+      {/* Hero Section */}
+      <section className="w-full max-w-7xl px-4 pt-24 pb-20 sm:pt-32 sm:pb-24 lg:pt-40 lg:pb-32 text-center">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5 }}
+        >
+          <p className="text-sm font-bold tracking-widest text-white/50 uppercase mb-8">
+            24/7 AI Front Desk for Local Service Businesses
+          </p>
+          <h1 className="text-5xl sm:text-6xl lg:text-8xl font-heading font-bold tracking-tight text-white mb-8">
+            Hear it book a real job <br className="hidden sm:block" />
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-white to-white/50">in 47 seconds.</span>
+          </h1>
+          <p className="max-w-3xl mx-auto text-lg sm:text-xl leading-relaxed text-white/70 mb-10">
+            Then let it do the same for your business — <strong className="text-white">guaranteed: 25 booked appointments in your first 14 days, or your setup fee back.</strong> Scale with Alap answers every call, text, and message in under a second, 24/7, in 75+ languages — qualifies the lead, and books it straight into your calendar.
+          </p>
+          
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16">
+            <Link href="/get-started" className="w-full sm:w-auto px-8 py-4 rounded-full bg-white text-black font-bold text-lg hover:bg-neutral-200 transition-colors flex items-center justify-center">
+              Get Started <ArrowRight className="ml-2 w-5 h-5" />
+            </Link>
+            <Link href="/contact" className="w-full sm:w-auto px-8 py-4 rounded-full border border-white/20 text-white font-bold text-lg hover:bg-white/10 transition-colors">
+              Book a Call
+            </Link>
           </div>
-        </div>
+          <p className="text-sm text-white/50 mb-16 italic">Start today, or book a free 30-minute discovery call.</p>
+
+          <div className="max-w-5xl mx-auto mb-16">
+            <DemoVideoPlaceholder />
+          </div>
+
+          <div className="flex flex-wrap justify-center gap-6 sm:gap-12 text-sm font-medium text-white/60">
+            <span className="flex items-center gap-2"><CheckCircle2 className="w-4 h-4 text-white" /> Answers in under a second</span>
+            <span className="flex items-center gap-2"><CheckCircle2 className="w-4 h-4 text-white" /> 75+ languages</span>
+            <span className="flex items-center gap-2"><CheckCircle2 className="w-4 h-4 text-white" /> 100+ calls at once</span>
+            <span className="flex items-center gap-2"><CheckCircle2 className="w-4 h-4 text-white" /> 99.9% uptime</span>
+          </div>
+        </motion.div>
       </section>
 
-      <section className="px-4 py-16 sm:px-6 lg:px-8">
-        <div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-[.9fr_1.1fr] lg:items-center">
-          <Reveal>
-            <div className="mb-4 text-xs font-semibold uppercase tracking-[0.18em] text-primary">
-              Data-driven implementation
+      {/* The Transcript */}
+      <section className="w-full bg-[#0a0726] py-24 px-4 border-t border-white/5">
+        <div className="max-w-4xl mx-auto">
+          <FadeIn>
+            <h2 className="text-3xl font-heading font-bold mb-12 text-center">The transcript <span className="text-white/50 font-normal">(for the non-watchers)</span></h2>
+            
+            <div className="bg-white/5 border border-white/10 rounded-2xl p-6 sm:p-10 space-y-6 mb-12 shadow-2xl relative overflow-hidden">
+              <div className="absolute top-0 left-0 w-1 h-full bg-blue-500"></div>
+              <p className="text-sm text-white/40 mb-6 italic border-b border-white/10 pb-4">Sample interaction:</p>
+              
+              <div className="space-y-6 text-lg">
+                <div className="flex gap-4">
+                  <span className="font-bold min-w-[100px] text-white/50">Caller:</span>
+                  <p className="text-white">"Hi — my AC just died and it's 95 out."</p>
+                </div>
+                <div className="flex gap-4">
+                  <span className="font-bold min-w-[100px] text-blue-400">Front desk:</span>
+                  <p className="text-blue-50">"Sorry to hear that — let's get someone out fast. Is it cooling poorly, or fully stopped? And is this the address ending in Maple Street?"</p>
+                </div>
+                <div className="flex gap-4">
+                  <span className="font-bold min-w-[100px] text-white/50">Caller:</span>
+                  <p className="text-white">"Fully dead. Yes, Maple."</p>
+                </div>
+                <div className="flex gap-4">
+                  <span className="font-bold min-w-[100px] text-blue-400">Front desk:</span>
+                  <p className="text-blue-50">"We've got a tech window tomorrow 8–10 AM, or Thursday 1–3 PM. Which works?"</p>
+                </div>
+              </div>
             </div>
-            <h2 className="max-w-xl font-heading text-4xl font-semibold tracking-[-0.045em] text-[#070720] sm:text-5xl">
-              We blend operational clarity and AI-native engineering to create
-              measurable results.
-            </h2>
-            <p className="mt-5 max-w-xl text-base leading-7 text--muted">
-              No vague consulting decks. No generic chatbot layer. Each system
-              starts from a business bottleneck, then ships with integrations,
-              QA, reporting, and monthly tuning.
+
+            <p className="text-xl text-center leading-relaxed text-white/80">
+              <strong className="text-white">Booked. Confirmed by text. Reminder scheduled.</strong> If the call had turned complex, it would have handed off to your team — with the whole conversation summarized.
             </p>
-            <div className="mt-7 flex flex-wrap gap-3 text-sm font-medium">
+          </FadeIn>
+        </div>
+      </section>
+
+      {/* The Receipt / Missed Calls Calculator */}
+      <section className="w-full py-24 px-4">
+        <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+          <FadeIn>
+            <h2 className="text-4xl font-heading font-bold mb-6">The receipt: what missed calls cost you</h2>
+            <p className="text-xl text-white/70 leading-relaxed mb-8">
+              You didn't see the money leave. It left through the calls nobody answered.
+            </p>
+            
+            <div className="space-y-6 text-white/70 mb-8">
+              <p>Every line is defensible: local businesses miss ~27% of calls on average — HVAC up to 38% (Boltcall, 2026).</p>
+              <p>Most voicemail callers never call back (62–85%; Boltcall 2026, Numa 2021).</p>
+              <p>Respond within five minutes and you're <strong className="text-white">21× more likely to qualify the lead</strong> (Harvard Business Review, 2011).</p>
+            </div>
+            
+            <Link href="/how-it-works" className="inline-flex items-center text-white font-bold hover:underline">
+              See the full machinery <ArrowRight className="ml-2 w-4 h-4" />
+            </Link>
+          </FadeIn>
+          
+          <FadeIn delay={0.2}>
+            <MissedCallCalculator />
+          </FadeIn>
+        </div>
+      </section>
+
+      {/* What it does */}
+      <section className="w-full bg-[#0a0726] py-24 px-4 border-t border-white/5 border-b">
+        <div className="max-w-7xl mx-auto">
+          <FadeIn>
+            <h2 className="text-4xl font-heading font-bold mb-16 text-center">What it does</h2>
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
               {[
-                "Scope locked",
-                "API-native",
-                "Python-first",
-                "Measured launch",
-              ].map((item) => (
-                <span
-                  key={item}
-                  className="rounded-full bg-white px-4 py-2 shadow-sm"
-                >
-                  {item}
-                </span>
-              ))}
-            </div>
-          </Reveal>
-
-          <Reveal delay={0.08}>
-            <div className="relative min-h-[380px] rounded-[2rem] bg-[#c8c2ff] p-4 shadow-[0_26px_80px_rgba(52,47,103,.14)]">
-              <div className="grid h-full min-h-[350px] gap-4 rounded-[1.5rem] bg-white p-5 sm:grid-cols-[1fr_.9fr]">
-                <div className="flex flex-col justify-between">
-                  <div>
-                    <div className="flex size-12 items-center justify-center rounded-2xl bg-secondary text-primary">
-                      <Bot className="size-6" />
-                    </div>
-                    <h3 className="mt-6 font-heading text-3xl font-semibold tracking-[-0.04em]">
-                      System recommendation mapped to your bottleneck.
-                    </h3>
-                  </div>
-                  <div className="grid gap-3 text-sm">
-                    {[
-                      "Revenue leak identified",
-                      "Provider stack mapped",
-                      "First system selected",
-                    ].map((item) => (
-                      <div
-                        key={item}
-                        className="flex items-center gap-2 rounded-full bg-[color:var(--surface-muted)] px-4 py-3"
-                      >
-                        <Check className="size-4 text-primary" />
-                        {item}
-                      </div>
-                    ))}
-                  </div>
-                </div>
-                <div className="relative overflow-hidden rounded-[1.4rem] bg-gradient-to-br from-[#f7f3ff] to-[#eef6f6] p-4">
-                  <Image
-                    src={systemWorkspaceImage}
-                    alt="Team using dashboards to monitor operating performance"
-                    fill
-                    sizes="(min-width: 1024px) 30vw, 100vw"
-                    className="pointer-events-none object-cover opacity-20"
-                  />
-                  <div className="relative rounded-2xl bg-white/92 p-4 shadow-sm backdrop-blur-md">
-                    <div className="mb-3 flex items-center justify-between text-sm font-semibold">
-                      Monthly impact{" "}
-                      <BarChart3 className="size-4 text-primary" />
-                    </div>
-                    <MonthlyLiftChart />
-                  </div>
-                  <div className="absolute bottom-4 left-4 right-4 rounded-2xl bg-[#070720] p-4 text-white">
-                    <div className="text-xs text-white/56">
-                      Projected first KPI
-                    </div>
-                    <div className="mt-2 font-heading text-2xl font-semibold">
-                      30-40% lift
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </Reveal>
-        </div>
-      </section>
-
-      <section className="px-4 py-10 sm:px-6 lg:px-8">
-        <div className="mx-auto grid max-w-7xl gap-4 sm:grid-cols-3">
-          {[
-            ["39,000+", "contacts, calls, and tickets that can be routed"],
-            ["180M+", "potential ARR and pipeline surfaces protected"],
-            ["5.00", "critical workflows mapped before code starts"],
-          ].map(([value, label], index) => (
-            <Reveal key={value} delay={index * 0.04}>
-              <div className="interactive-lift rounded-[1.4rem] border border-border bg-white p-5 shadow-sm">
-                <div className="font-heading text-3xl font-semibold tracking-[-0.05em]">
-                  {value}
-                </div>
-                <p className="mt-3 text-sm text--muted">{label}</p>
-              </div>
-            </Reveal>
-          ))}
-        </div>
-      </section>
-
-      <section className="px-4 py-20 sm:px-6 lg:px-8">
-        <SectionTitle
-          title="We deliver powerful systems, tailored for excellence every time."
-          description="Start with the bottleneck your buyer can understand in one meeting. Expand only after the first system is live, stable, and measured."
-        />
-        <div className="mx-auto mt-12 grid max-w-7xl gap-4 md:grid-cols-2 lg:grid-cols-3">
-          {featuredServices.map((service, index) => {
-            const Icon = serviceIcons[index] ?? Sparkles;
-
-            return (
-              <Reveal key={service.slug} delay={index * 0.035}>
-                <Link
-                  href={`/services/${service.slug}`}
-                  className="interactive-lift group block h-full rounded-[1.45rem] border border-border bg-white p-5 shadow-sm hover:border-primary/40"
-                >
-                  <div className="mb-6 flex items-center justify-between">
-                    <span className="flex size-10 items-center justify-center rounded-full bg-secondary text-primary">
-                      <Icon className="size-5" />
-                    </span>
-                    <span className="rounded-full bg-[color:var(--surface-muted)] px-3 py-1 text-xs font-semibold text--muted">
-                      {service.tier}
-                    </span>
-                  </div>
-                  <h3 className="font-heading text-xl font-semibold tracking-[-0.035em]">
-                    {service.shortName}
+                { title: 'Captures every lead', desc: 'Phone, SMS, web chat, WhatsApp, Instagram & Facebook DMs, email, Google Business, Yelp/Thumbtack/Angi.' },
+                { title: 'Qualifies instantly', desc: 'Your questions, your rules, urgency flagged.' },
+                { title: 'Books automatically', desc: 'Real calendar, transactional holds, zero double-bookings.' },
+                { title: 'Recovers & reminds', desc: 'Instant missed-call text-back, reminders, reschedules, waitlist fill.' },
+                { title: 'Escalates like a pro', desc: 'Complex or sensitive calls go to your team with a full summary.' },
+              ].map((feature, i) => (
+                <div key={i} className="bg-white/5 border border-white/10 rounded-2xl p-8 hover:bg-white/10 transition-colors">
+                  <h3 className="text-xl font-bold mb-4 flex items-center gap-3">
+                    <CheckCircle2 className="w-5 h-5 text-blue-400" /> {feature.title}
                   </h3>
-                  <p className="mt-3 text-sm font-medium leading-6 text--muted">
-                    {service.promise}
-                  </p>
-                  <p className="mt-3 min-h-[96px] text-sm leading-6 text--muted">
-                    {serviceDetails[service.slug] ?? service.summary}
-                  </p>
-                  <div className="mt-4 flex flex-wrap gap-2">
-                    {service.kpis.slice(0, 2).map((kpi) => (
-                      <span
-                        key={kpi}
-                        className="rounded-full bg-[color:var(--surface-muted)] px-3 py-1 text-[11px] font-semibold text--muted"
-                      >
-                        {kpi}
-                      </span>
-                    ))}
-                  </div>
-                  <div className="mt-6 flex items-center justify-between border-t border-border pt-4 text-sm font-semibold text-primary">
-                    Learn more{" "}
-                    <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" />
-                  </div>
-                </Link>
-              </Reveal>
-            );
-          })}
-        </div>
-      </section>
-
-      <section className="px-4 py-16 sm:px-6 lg:px-8">
-        <SectionTitle
-          title="Choose the right plan for your business"
-          description="Transparent enough to buy. Scoped enough to protect delivery quality."
-        />
-        <div className="mx-auto mt-12 grid max-w-6xl gap-5 lg:grid-cols-3">
-          {tiers.map((tier, index) => (
-            <Reveal key={tier.name} delay={index * 0.05}>
-              <div
-                className={
-                  index === 1
-                    ? "interactive-lift conversion-zone h-full rounded-[1.6rem] p-6 text-white"
-                    : "interactive-lift h-full rounded-[1.6rem] border border-border bg-white p-6 shadow-sm"
-                }
-              >
-                <div className={index === 1 ? "text-white/72" : "text--muted"}>
-                  {tier.name}
-                </div>
-                <h3 className="mt-3 font-heading text-3xl font-semibold tracking-[-0.045em]">
-                  {tier.range}
-                </h3>
-                <p
-                  className={
-                    index === 1
-                      ? "mt-4 text-sm leading-6 text-white/76"
-                      : "mt-4 text-sm leading-6 text--muted"
-                  }
-                >
-                  {tier.description}
-                </p>
-                <Button
-                  className={
-                    index === 1
-                      ? "mt-6 w-full bg-white text-primary hover:bg-white"
-                      : "mt-6 w-full bg-primary"
-                  }
-                  asChild
-                >
-                  <Link href="/recommendation">Start here</Link>
-                </Button>
-                <div className="mt-6 grid gap-3 text-sm">
-                  {[
-                    "Fixed setup",
-                    tier.time,
-                    "Monthly optimization",
-                    "Launch QA",
-                  ].map((item) => (
-                    <div key={item} className="flex items-center gap-2">
-                      <Check className="size-4" />
-                      {item}
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </Reveal>
-          ))}
-        </div>
-      </section>
-
-      <section className="px-4 py-20 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-7xl">
-          <SectionTitle title="The work we do and the people we help." />
-          <WorkTabs />
-        </div>
-      </section>
-
-      <section className="px-4 py-16 sm:px-6 lg:px-8">
-        <div className="mx-auto grid max-w-7xl gap-8 overflow-hidden rounded-[2rem] border border-white/80 bg-gradient-to-br from-white via-[#f4f0ff] to-[#dfe9ff] p-6 shadow-[0_22px_70px_rgba(52,47,103,.12)] lg:grid-cols-[.78fr_1.22fr] lg:p-10">
-          <div className="flex flex-col justify-between rounded-[1.5rem] bg-white/66 p-6">
-            <div>
-              <div className="mb-4 text-xs font-semibold uppercase tracking-[0.18em] text-primary">
-                Operating cockpit
-              </div>
-              <h2 className="font-heading text-4xl font-semibold tracking-[-0.045em]">
-                Manage and grow your business with one implemented system at a
-                time.
-              </h2>
-              <p className="mt-5 text-base leading-7 text--muted">
-                Every implementation ships with a baseline, live health checks,
-                and the KPI movement needed for monthly tuning decisions.
-              </p>
-            </div>
-            <div className="mt-8 grid gap-3 text-sm sm:grid-cols-2">
-              {[
-                "CRM + inbox routing",
-                "Support deflection",
-                "Call booking",
-                "Workflow automation",
-                "Revenue recovery",
-                "Retention signals",
-              ].map((item) => (
-                <div key={item} className="flex items-center gap-2">
-                  <Check className="size-4 text-primary" />
-                  {item}
+                  <p className="text-white/70 leading-relaxed">{feature.desc}</p>
                 </div>
               ))}
             </div>
-          </div>
-          <div className="grid gap-4 sm:grid-cols-[.78fr_1fr]">
-            <AutomationHealthChart />
-            <BusinessLiftPanel />
-          </div>
+          </FadeIn>
         </div>
       </section>
 
-      <section className="px-4 py-20 sm:px-6 lg:px-8">
-        <SectionTitle title="Our core values" />
-        <div className="mx-auto mt-10 grid max-w-7xl gap-4 md:grid-cols-2 lg:grid-cols-4">
-          {values.map(([number, title, description]) => (
-            <div
-              key={title}
-              className="interactive-lift rounded-[1.4rem] bg-white p-5 shadow-sm"
-            >
-              <div className="flex items-center justify-between text-xs font-semibold text--muted">
-                {number}
-                <ShieldCheck className="size-4 text-primary" />
-              </div>
-              <h3 className="mt-8 font-heading text-lg font-semibold">
-                {title}
-              </h3>
-              <p className="mt-3 text-sm leading-6 text--muted">
-                {description}
+      {/* One AI, one memory */}
+      <section className="w-full py-24 px-4">
+        <div className="max-w-4xl mx-auto text-center">
+          <FadeIn>
+            <h2 className="text-4xl font-heading font-bold mb-8">One AI, one memory — on every channel</h2>
+            <p className="text-xl text-white/70 leading-relaxed">
+              A customer who calls, then texts, then DMs is <strong className="text-white">one continuous conversation</strong>, never a cold start. And because nearly 1 in 5 U.S. residents — about 68 million people — speak a language other than English at home, it answers in <strong className="text-white">75+ languages</strong>, switching automatically mid-conversation.
+            </p>
+          </FadeIn>
+        </div>
+      </section>
+
+      {/* The Guarantee */}
+      <section className="w-full bg-[#0a0726] py-24 px-4 border-y border-white/5">
+        <div className="max-w-5xl mx-auto">
+          <FadeIn>
+            <div className="text-center mb-16">
+              <h2 className="text-4xl font-heading font-bold mb-6">The guarantee, in full</h2>
+              <p className="text-xl text-white/70">
+                <strong className="text-white">This is not a free trial.</strong> The system is live and booking real jobs from day one.
               </p>
             </div>
-          ))}
+
+            <div className="grid md:grid-cols-3 gap-6 mb-12">
+              {[
+                { name: 'Launch', price: '$997/mo + $1,500 setup', appts: '25' },
+                { name: 'Growth', price: '$1,997/mo + $3,000 setup', appts: '50' },
+                { name: 'Scale', price: '$3,997/mo + $5,000 setup', appts: '100' },
+              ].map((tier, i) => (
+                <div key={i} className="bg-[#05031b] border border-white/20 rounded-2xl p-8 text-center relative overflow-hidden">
+                  <h3 className="text-2xl font-bold mb-2">{tier.name}</h3>
+                  <p className="text-sm text-white/50 mb-8">{tier.price}</p>
+                  <div className="bg-white/5 rounded-xl p-4">
+                    <p className="text-sm text-white/50 mb-1">Guaranteed bookings (14 days)</p>
+                    <p className="text-4xl font-black text-white">{tier.appts}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+
+            <p className="text-lg text-white/70 text-center max-w-3xl mx-auto leading-relaxed">
+              Hit the inbound lead volume we agree on up front, and if we miss your number, <strong className="text-white">the setup fee is refunded — all of it.</strong> Fine print, in plain English: net-new, system-created bookings count; we can't book calls that never come.
+            </p>
+          </FadeIn>
         </div>
       </section>
 
-      <section className="px-4 pb-20 sm:px-6 lg:px-8">
-        <div className="conversion-zone mx-auto grid max-w-7xl rounded-[2rem] p-8 text-white lg:grid-cols-[1fr_.82fr] lg:p-12">
-          <div className="relative z-10 flex flex-col justify-center">
-            <h2 className="max-w-lg font-heading text-4xl font-semibold leading-[0.96] tracking-[-0.05em] sm:text-5xl">
-              Ready to run your business better with us?
-            </h2>
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <MagneticButton>
-                <Button
-                  className="group relative overflow-hidden bg-white text-primary transition-all duration-300 hover:scale-105 hover:bg-white active:scale-95"
-                  asChild
-                >
-                  <Link href="https://cal.com/scalewithalap/discovery">
-                    <div className="absolute inset-0 bg-linear-to-r from-transparent via-primary/10 to-transparent translate-x-[-150%] group-hover:translate-x-[150%] transition-transform duration-1000 ease-in-out" />
-                    <span className="relative flex items-center">
-                      Book a call <ArrowRight className="ml-2 size-4" />
-                    </span>
-                  </Link>
-                </Button>
-              </MagneticButton>
-              <MagneticButton>
-                <Button
-                  variant="outline"
-                  className="group relative overflow-hidden border-white/35 bg-white/10 text-white transition-all duration-300 hover:scale-105 hover:bg-white/15 active:scale-95"
-                  asChild
-                >
-                  <Link href="/recommendation">
-                    <div className="absolute inset-0 bg-linear-to-r from-transparent via-white/10 to-transparent translate-x-[-150%] group-hover:translate-x-[150%] transition-transform duration-1000 ease-in-out" />
-                    <span className="relative">Get Recommendation</span>
-                  </Link>
-                </Button>
-              </MagneticButton>
-            </div>
-          </div>
-          <div className="relative -mb-16 hidden min-h-[360px] overflow-hidden rounded-t-[7rem] lg:block">
-            <Image
-              src={ctaOperatorImage}
-              alt="Executive team planning an AI implementation rollout"
-              fill
-              sizes="34vw"
-              className="pointer-events-none object-cover"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#070720]/20 to-transparent" />
-          </div>
+      {/* Hiring Math & Not For */}
+      <section className="w-full py-24 px-4">
+        <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-16">
+          <FadeIn>
+            <h2 className="text-3xl font-heading font-bold mb-6">The hiring math</h2>
+            <p className="text-white/70 leading-relaxed mb-6">
+              You've tried to hire this person. There were no applicants — the posting would read: <em>answer in under a second, work 168 hours a week, speak 75 languages, handle 100 calls at once, never call in sick.</em>
+            </p>
+            <p className="text-white/70 leading-relaxed">
+              A full-time receptionist runs roughly $35,000+ a year before benefits — and covers <strong>40</strong> of the week's 168 hours. The Launch plan is $997/mo — about <strong>$33 a day</strong> — and covers <strong>all 168</strong>. It's not a replacement for your people. It's the shift no person can work.
+            </p>
+          </FadeIn>
+          <FadeIn delay={0.2}>
+            <h2 className="text-3xl font-heading font-bold mb-6">Who this is NOT for</h2>
+            <ul className="space-y-4 text-white/70">
+              <li className="flex items-start gap-3">
+                <span className="text-red-400 mt-1">✕</span>
+                <span><strong>Your phone barely rings.</strong> Your bottleneck is demand — and we don't do marketing, ads, SEO, or lead generation. Ever.</span>
+              </li>
+              <li className="flex items-start gap-3">
+                <span className="text-red-400 mt-1">✕</span>
+                <span><strong>Your average booking is worth less than $100.</strong> The math gets thin.</span>
+              </li>
+              <li className="flex items-start gap-3">
+                <span className="text-red-400 mt-1">✕</span>
+                <span><strong>You already answer every call in seconds, 24/7, in every language.</strong> Rare — but then you don't need us.</span>
+              </li>
+            </ul>
+            <p className="mt-8 font-bold text-white">Everyone else: you're exactly who this was built for.</p>
+          </FadeIn>
         </div>
       </section>
-    </main>
-  );
+
+      {/* Final CTA */}
+      <section className="w-full bg-gradient-to-b from-[#0a0726] to-[#05031b] py-32 px-4 border-t border-white/5 text-center">
+        <FadeIn>
+          <h2 className="text-5xl sm:text-7xl font-heading font-bold mb-8 tracking-tight">
+            47 seconds to see it. <br className="hidden sm:block" />
+            <span className="text-white/50">14 days to prove it.</span>
+          </h2>
+          <p className="text-xl text-white/70 mb-12">
+            Get started in minutes, or book a free 30-minute call and watch it book a job live.
+          </p>
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+            <Link href="/get-started" className="w-full sm:w-auto px-10 py-5 rounded-full bg-white text-black font-bold text-lg hover:bg-neutral-200 transition-colors flex items-center justify-center">
+              Get Started <ArrowRight className="ml-2 w-5 h-5" />
+            </Link>
+            <Link href="/contact" className="w-full sm:w-auto px-10 py-5 rounded-full border border-white/20 text-white font-bold text-lg hover:bg-white/10 transition-colors">
+              Book a Call
+            </Link>
+          </div>
+        </FadeIn>
+      </section>
+    </div>
+  )
 }

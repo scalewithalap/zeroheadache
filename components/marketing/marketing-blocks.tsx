@@ -1,18 +1,13 @@
 import Link from "next/link";
 import {
   ArrowRight,
-  Brain,
+  Archive,
   CheckCircle2,
-  Clock,
-  Database,
   FileText,
-  Headphones,
-  PhoneCall,
-  Radar,
-  Route,
+  Phone,
   Sparkles,
-  TrendingUp,
   Workflow,
+  Zap,
   type LucideIcon,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -32,17 +27,12 @@ import {
 import { Reveal } from "@/components/marketing/reveal";
 
 const iconMap: Record<string, LucideIcon> = {
-  "speed-to-lead-system": Clock,
-  "database-reactivation-engine": Database,
-  "follow-up-nurture-sequences": Route,
-  "global-support-ai-desk": Headphones,
-  "ai-front-desk-booking-agent": PhoneCall,
-  "document-processing-automation": FileText,
-  "signal-based-ai-sdr-engine": Radar,
-  "internal-ai-ops-copilot": Brain,
-  "agentic-ops-system": Workflow,
-  "revenue-retention-os": TrendingUp,
-} satisfies Record<string, typeof Clock>;
+  "revenue-capture-system": Zap,
+  "reception-booking-system": Phone,
+  "retention-growth-system": Archive,
+  "admin-document-automation": FileText,
+  "complete-ai-business-system": Workflow,
+};
 
 export function SectionHeading({
   label,
@@ -425,12 +415,12 @@ export function CtaBand({
           </div>
           <div className="flex flex-col gap-3 sm:flex-row lg:flex-col">
             <Button size="lg" asChild>
-              <Link href="https://cal.com/scalewithalap/discovery">
+              <Link href="/book-a-call">
                 Book a strategy call <ArrowRight className="ml-2 size-4" />
               </Link>
             </Button>
             <Button variant="outline" size="lg" asChild>
-              <Link href="/recommendation">Get a system recommendation</Link>
+              <Link href="/book-a-call">Get a system recommendation</Link>
             </Button>
           </div>
         </div>

@@ -37,47 +37,27 @@ export const industryImages: Record<string, string> = {
 };
 
 export const serviceImages: Record<string, string> = {
-  "speed-to-lead-system":
+  "revenue-capture-system":
     "https://images.unsplash.com/photo-1556761175-4b46a572b786?auto=format&fit=crop&w=1200&q=84",
-  "database-reactivation-engine":
-    "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&q=84",
-  "follow-up-nurture-sequences":
-    "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&q=84",
-  "global-support-ai-desk":
-    "https://images.unsplash.com/photo-1549923746-c502d488b3ea?auto=format&fit=crop&w=1200&q=84",
-  "ai-front-desk-booking-agent":
+  "reception-booking-system":
     "https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1200&q=84",
-  "document-processing-automation":
+  "retention-growth-system":
+    "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&q=84",
+  "admin-document-automation":
     "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1200&q=84",
-  "signal-based-ai-sdr-engine":
-    "https://images.unsplash.com/photo-1556155092-490a1ba16284?auto=format&fit=crop&w=1200&q=84",
-  "internal-ai-ops-copilot":
-    "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1200&q=84",
-  "agentic-ops-system":
+  "complete-ai-business-system":
     "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=84",
-  "revenue-retention-os":
-    "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=84",
 };
 
 export const serviceAccent: Record<string, string> = {
-  "Speed to Lead System":
+  "Revenue Capture System":
     "linear-gradient(135deg, #7c63ff 0%, #a170ff 52%, #78d7ff 100%)",
-  "Database Reactivation Engine":
-    "linear-gradient(135deg, #c978ff 0%, #7c63ff 52%, #78d7ff 100%)",
-  "Follow-Up & Nurture Sequences":
-    "linear-gradient(135deg, #7c63ff 0%, #c978ff 52%, #f8d76f 100%)",
-  "Global Support AI Desk":
-    "linear-gradient(135deg, #78d7ff 0%, #7c63ff 52%, #c978ff 100%)",
-  "AI Front Desk & Booking Agent":
+  "24/7 Reception & Booking System":
     "linear-gradient(135deg, #f8d76f 0%, #c978ff 52%, #7c63ff 100%)",
-  "Document Processing Automation":
+  "Retention & Growth System":
+    "linear-gradient(135deg, #c978ff 0%, #7c63ff 52%, #78d7ff 100%)",
+  "Admin & Document Automation System":
     "linear-gradient(135deg, #78d7ff 0%, #eef6f6 48%, #a170ff 100%)",
-  "Signal-Based AI SDR Engine":
-    "linear-gradient(135deg, #070720 0%, #7c63ff 52%, #78d7ff 100%)",
-  "Internal AI Ops Copilot":
-    "linear-gradient(135deg, #7c63ff 0%, #070720 52%, #c978ff 100%)",
-  "Agentic Ops System":
+  "Complete AI Business System":
     "linear-gradient(135deg, #070720 0%, #5a45d8 52%, #c978ff 100%)",
-  "Revenue Retention OS":
-    "linear-gradient(135deg, #c978ff 0%, #7c63ff 52%, #f8d76f 100%)",
 };

@@ -100,7 +100,7 @@ const ROICalculator = () => {
   const missedLeadLeak = missedLeads * 0.62 * 250 * 12;
   const manualOpsLeak = manualHours * 85 * 52;
   const annualLeak = supportLeak + missedLeadLeak + manualOpsLeak;
-  const likelySystemCost = 6500 + 1500 * 12;
+  const likelySystemCost = 5000 + 1000 * 12; // Individual system starting point
   const recoverableDelta = annualLeak - likelySystemCost;
 
   return (
@@ -110,8 +110,8 @@ const ROICalculator = () => {
           Estimate the annual revenue leak
         </h3>
         <p className="text-zinc-400">
-          This is a planning model, not a guarantee. It turns delays into a
-          business case so the right fixed-scope system is easier to justify.
+          This is a planning model that turns operational delays into a
+          business case so the right AI system is easier to justify.
         </p>
       </div>
 
@@ -124,11 +124,10 @@ const ROICalculator = () => {
             <div className="flex justify-between items-end gap-4">
               <div>
                 <label className="text-sm font-heading font-semibold text-white">
-                  Monthly Support Tickets
+                  Monthly Customer/Lead Inquiries
                 </label>
                 <p className="text-xs text-zinc-500 mt-1">
-                  Human-handled repeat tickets cost far more than AI-assisted
-                  resolution.
+                  Manual handling of repeat questions and inquiries burns staff time.
                 </p>
               </div>
               <span className="text-[#ccff00] font-heading text-lg">
@@ -150,11 +149,10 @@ const ROICalculator = () => {
             <div className="flex justify-between items-end gap-4">
               <div>
                 <label className="text-sm font-heading font-semibold text-white">
-                  Monthly Missed or Slow-Handled Leads
+                  Monthly Missed Calls or Slow Leads
                 </label>
                 <p className="text-xs text-zinc-500 mt-1">
-                  The model assumes 62% of unanswered callers continue to a
-                  competitor.
+                  The model assumes 62% of unanswered prospects go to a competitor.
                 </p>
               </div>
               <span className="text-[#ccff00] font-heading text-lg">
@@ -176,11 +174,10 @@ const ROICalculator = () => {
             <div className="flex justify-between items-end gap-4">
               <div>
                 <label className="text-sm font-heading font-semibold text-white">
-                  Weekly Manual Ops Hours
+                  Weekly Manual Admin Hours
                 </label>
                 <p className="text-xs text-zinc-500 mt-1">
-                  Document work, routing, reporting, follow-up, research, and
-                  repetitive admin.
+                  Document work, manual data entry, and repetitive admin tasks.
                 </p>
               </div>
               <span className="text-[#ccff00] font-heading text-lg">
@@ -211,7 +208,7 @@ const ROICalculator = () => {
             </div>
             <div className="flex justify-between items-center gap-4 border-b border-[#2a2a2a] pb-4">
               <span className="text-zinc-400 font-heading">
-                Example Year-1 System Cost
+                System Setup + Retainer (Year 1)
               </span>
               <span className="text-zinc-300 font-heading text-xl">
                 ${likelySystemCost.toLocaleString()}
@@ -219,7 +216,7 @@ const ROICalculator = () => {
             </div>
             <div className="pt-2">
               <span className="text-zinc-400 font-heading text-sm block mb-2">
-                Potential Gap to Recover
+                Potential Recovered Revenue
               </span>
               <div className="text-4xl md:text-5xl font-bold text-[#ccff00] font-heading tracking-tight">
                 ${Math.max(0, Math.round(recoverableDelta)).toLocaleString()}
@@ -234,18 +231,18 @@ const ROICalculator = () => {
           {[
             {
               icon: Clock,
-              title: "60-Second Lead Response",
-              desc: "Built for high-intent windows.",
+              title: "Instant Lead Response",
+              desc: "Every lead handled in under 60 seconds.",
             },
             {
               icon: FileSearch,
-              title: "Real Data QA",
-              desc: "Test the failure paths, not just the happy path.",
+              title: "Fixed-Price Setup",
+              desc: "No open-ended consulting or surprise bills.",
             },
             {
               icon: TrendingUp,
-              title: "KPI-Based Retainers",
-              desc: "Monthly tuning tied to visible business metrics.",
+              title: "Outcome-Based ROI",
+              desc: "Monthly optimization tied to your revenue goals.",
             },
           ].map((item) => (
             <div
@@ -271,7 +268,7 @@ const ROICalculator = () => {
           asChild
         >
           <Link href="https://cal.com/scalewithalap/discovery">
-            Scope Your Revenue Leak <ArrowRight className="ml-2 w-4 h-4" />
+            Scope Your AI System <ArrowRight className="ml-2 w-4 h-4" />
           </Link>
         </Button>
       </div>
@@ -285,15 +282,16 @@ export const Problems = () => (
       <div className="max-w-6xl mx-auto text-center mb-16 lg:mb-24">
         <FadeIn>
           <Badge variant="neon" className="mb-6">
-            PROBLEM
+            THE REVENUE LEAK
           </Badge>
           <h2 className="font-heading text-4xl md:text-5xl lg:text-6xl font-bold text-white tracking-tight mb-6">
-            The leak is not AI adoption.{" "}
+            The problem is not AI adoption.{" "}
             <span className="text-[#ccff00]">It is operational delay.</span>
           </h2>
           <p className="text-xl text-zinc-300 leading-relaxed mx-auto max-w-4xl">
-            Businesses do not need another brainstorm about AI. They need the
-            exact workflow, data path, handoff, and KPI that stops the leak.
+            Businesses do not need another chatbot or brainstorm. They need practical, 
+            done-for-you systems that respond to leads, answer calls, and handle 
+            paperwork instantly.
           </p>
         </FadeIn>
       </div>
@@ -307,26 +305,26 @@ export const Problems = () => (
                   <PhoneMissed className="w-6 h-6 text-orange-500 animate-float" />
                 </div>
                 <CardTitle className="text-xl">
-                  Inbound leads go cold before your team replies.
+                  Inbound leads go cold while your team is busy.
                 </CardTitle>
               </CardHeader>
               <CardContent>
                 <p className="text-zinc-400 text-sm mb-6">
-                  Leads contacted within 5 minutes are dramatically more likely
-                  to convert. Most teams still respond in hours, days, or not at
-                  all.
+                  Leads contacted within 5 minutes are 10x more likely to convert. 
+                  Most local businesses still respond in hours or days, losing 
+                  revenue to faster competitors.
                 </p>
                 <div className="p-4 rounded-lg bg-[#1a1a1a]/50 border border-[#2a2a2a]">
                   <SimpleTooltip
                     align="left"
-                    content="Speed to Lead systems are designed around one target: first response in under 60 seconds."
+                    content="Revenue Capture systems are designed to respond and qualify every lead in under 60 seconds."
                   >
                     <div className="text-2xl font-bold text-orange-400 mb-1 border-b border-dashed border-orange-400/50 inline-block">
                       Under <AnimatedCounter value={60} /> sec
                     </div>
                   </SimpleTooltip>
                   <div className="text-xs text-zinc-500 font-heading uppercase tracking-wider font-semibold mt-1">
-                    Target first response
+                    Target Lead Response
                   </div>
                 </div>
               </CardContent>
@@ -342,25 +340,25 @@ export const Problems = () => (
                   <Archive className="w-6 h-6 text-[#ccff00] animate-float" />
                 </div>
                 <CardTitle className="text-xl">
-                  Your CRM is full of revenue you already paid to acquire.
+                  Calls go unanswered and appointments are lost.
                 </CardTitle>
               </CardHeader>
               <CardContent>
                 <p className="text-zinc-400 text-sm mb-6">
-                  Cold leads, churned customers, stalled trials, and lost deals
-                  sit untouched while new acquisition costs keep rising.
+                  62% of calls to small businesses go unanswered. Every missed 
+                  call is a high-intent customer who will likely call the next 
+                  listing on Google.
                 </p>
                 <div className="p-4 rounded-lg bg-[#1a1a1a]/50 border border-[#2a2a2a]">
                   <SimpleTooltip
-                    content="The Database Reactivation Engine works existing CRM assets before adding more top-of-funnel spend."
+                    content="The 24/7 Reception & Booking System ensures every call is answered and every appointment is captured."
                   >
                     <div className="text-2xl font-bold text-[#ccff00] mb-1 border-b border-dashed border-[#ccff00]/50 inline-block">
-                      <AnimatedCounter value={8} />-<AnimatedCounter value={14} />
-                      %
+                      <AnimatedCounter value={100} />%
                     </div>
                   </SimpleTooltip>
                   <div className="text-xs text-zinc-500 font-heading uppercase tracking-wider font-semibold mt-1">
-                    Reactivation model range
+                    Call Answer Rate
                   </div>
                 </div>
               </CardContent>
@@ -376,25 +374,26 @@ export const Problems = () => (
                   <FileSearch className="w-6 h-6 text-blue-500 animate-float" />
                 </div>
                 <CardTitle className="text-xl">
-                  Your team is doing machine work by hand.
+                  Skilled staff is doing machine work by hand.
                 </CardTitle>
               </CardHeader>
               <CardContent>
                 <p className="text-zinc-400 text-sm mb-6">
-                  Support replies, document extraction, follow-up, routing,
-                  research, and reporting drain margin every week.
+                  Onboarding, document extraction, and manual data entry burn 
+                  high-value capacity. Most teams waste 60% of their time on 
+                  tasks AI can handle.
                 </p>
                 <div className="p-4 rounded-lg bg-[#1a1a1a]/50 border border-[#2a2a2a]">
                   <SimpleTooltip
                     align="right"
-                    content="Document and operations systems are scoped around one defined workflow, not a whole-business transformation."
+                    content="Admin Automation systems remove the manual drag of paperwork and data entry from your delivery team."
                   >
                     <div className="text-2xl font-bold text-blue-400 mb-1 border-b border-dashed border-blue-400/50 inline-block">
-                      1 workflow
+                      <AnimatedCounter value={80} />%
                     </div>
                   </SimpleTooltip>
                   <div className="text-xs text-zinc-500 uppercase tracking-wider font-semibold mt-1">
-                    Fixed-scope starting point
+                    Manual Task Reduction
                   </div>
                 </div>
               </CardContent>
