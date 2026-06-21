@@ -1,51 +1,33 @@
-import type { Metadata } from "next";
-import { DM_Sans, Host_Grotesk } from "next/font/google";
-import "./globals.css";
-import { cn } from "@/lib/utils";
-import { SiteFooter } from "@/components/marketing/site-footer";
-import { SiteHeader } from "@/components/marketing/site-header";
-import { Maintenance } from "@/components/marketing/maintenance";
+import type {Metadata} from 'next';
+import { Bricolage_Grotesque, Instrument_Serif } from 'next/font/google';
+import './globals.css';
+import { LayoutWrapper } from '@/components/LayoutWrapper';
 
-const dmSans = DM_Sans({ subsets: ["latin"], variable: "--font-sans" });
+const bricolageGrotesque = Bricolage_Grotesque({
+  subsets: ['latin'],
+  variable: '--font-sans',
+});
 
-const hostGrotesk = Host_Grotesk({
-  subsets: ["latin"],
-  variable: "--font-heading",
+const instrumentSerif = Instrument_Serif({
+  subsets: ['latin'],
+  weight: ['400'],
+  style: ['normal', 'italic'],
+  variable: '--font-serif',
 });
 
 export const metadata: Metadata = {
-  title: "AI Receptionist for Local Services — Hear It Book a Job | Scale with Alap",
-  description: "Watch the AI answer, qualify, and book a real job in seconds — then get 25 booked appointments in your first 14 days, guaranteed, or your setup fee back.",
+  title: 'Scale with Alap',
+  description: 'AI Front Desk for Local Service Businesses',
 };
 
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
-  const isMaintenanceMode = process.env.MAINTENANCE_MODE === "true";
-
+export default function RootLayout({children}: {children: React.ReactNode}) {
   return (
-    <html
-      lang="en"
-      className={cn(hostGrotesk.variable, "font-sans", dmSans.variable)}
-    >
-      <body
-        className="bg-[#05031b] font-sans antialiased text-white min-h-screen flex flex-col selection:bg-white/20 selection:text-white"
-        suppressHydrationWarning
-      >
-        {isMaintenanceMode ? (
-          <Maintenance />
-        ) : (
-          <div className="site-shell flex flex-col flex-1">
-            <SiteHeader />
-            <main id="main-content" className="relative z-0 flex-1 flex flex-col">
-              {children}
-            </main>
-            <SiteFooter />
-          </div>
-        )}
-      </body>
+    <html lang="en" className={`${bricolageGrotesque.variable} ${instrumentSerif.variable}`}>
+       <body className="font-sans antialiased text-[#000000] bg-gradient-to-b from-[#FAFAFA] to-[#F0F4F8] min-h-screen overflow-x-hidden" suppressHydrationWarning>
+         <LayoutWrapper>
+           {children}
+         </LayoutWrapper>
+       </body>
     </html>
   );
 }

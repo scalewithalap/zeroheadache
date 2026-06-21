@@ -1,5 +1,6 @@
 {
-  "name": "Scale with Alap",
-  "description": "A premium, ROI-led landing page for fixed-scope AI implementation systems.",
-  "requestFramePermissions": []
+  "name": "Aethera",
+  "description": "Cinematic Hero Section with Looping Video Background",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
