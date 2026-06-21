@@ -2,6 +2,7 @@
 
 import { motion } from 'motion/react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { ArrowRight, Mail, MessageSquare, Calendar } from 'lucide-react';
 
 export default function ContactPage() {
@@ -19,9 +20,18 @@ export default function ContactPage() {
           <h1 className="font-serif text-[4rem] md:text-[6rem] lg:text-[7rem] text-[#111] tracking-tight leading-[0.9] mb-8 text-balance">
             Watch it book a job. Live.
           </h1>
-          <p className="text-[19px] md:text-[21px] text-[#555] leading-relaxed font-light max-w-3xl mx-auto">
+          <p className="text-[19px] md:text-[21px] text-[#555] leading-relaxed font-light max-w-3xl mx-auto mb-16">
             The fastest way to judge an AI front desk is to <strong className="font-medium text-[#111]">hear it work</strong>. On a free 30-minute discovery call, we&apos;ll play a live demo, run your missed-call math with you, and tell you honestly whether we&apos;re your fix.
           </p>
+
+          <div className="relative w-full max-w-4xl mx-auto h-80 rounded-[3rem] overflow-hidden border border-black/[0.04] shadow-lg">
+            <Image 
+              src="https://images.pexels.com/photos/4226140/pexels-photo-4226140.jpeg?auto=compress&cs=tinysrgb&w=1200"
+              alt="Person on video call"
+              fill
+              className="object-cover"
+            />
+          </div>
         </motion.div>
 
         <div className="grid lg:grid-cols-2 gap-16 lg:gap-24 mb-40 max-w-6xl mx-auto items-start">
@@ -63,7 +73,7 @@ export default function ContactPage() {
               </li>
             </ul>
 
-            <div className="mt-16 bg-[#111] text-white rounded-[2rem] p-10 md:p-14 shadow-[0_20px_40px_rgba(0,0,0,0.1)]">
+            <div className="mt-16 bg-[#111] text-white rounded-[2rem] p-10 md:p-14 shadow-[0_20px_40px_rgba(0,0,0,0.1)] border border-white/10">
               <h3 className="font-serif text-[28px] mb-4 tracking-tight">Already convinced?</h3>
               <p className="text-[#A1A1AA] mb-8 font-light leading-relaxed">Skip the call. Pick a plan, check out, and your build starts today — <strong className="text-white font-medium">guaranteed: booked appointments in your first 14 days or your setup fee back.</strong></p>
               <Link href="/get-started" className="inline-block w-full sm:w-auto">
@@ -71,7 +81,7 @@ export default function ContactPage() {
                   whileHover={{ scale: 1.02 }}
                   whileTap={{ scale: 0.98 }}
                   onClick={() => window.navigator.vibrate?.(10)}
-                  className="group rounded-full px-10 py-4 text-[15px] bg-white text-[#111] font-medium transition-all w-full min-h-[56px] shadow-[inset_0_1px_1px_rgba(255,255,255,1),0_4px_14px_rgba(255,255,255,0.15)] hover:shadow-[inset_0_1px_1px_rgba(255,255,255,1),0_8px_24px_rgba(255,255,255,0.25)] flex items-center justify-center"
+                  className="group rounded-full px-10 py-4 text-[15px] font-semibold btn-accent transition-all w-full min-h-[56px] shadow-[0_0_20px_rgba(114,28,36,0.3)] flex items-center justify-center cursor-pointer"
                 >
                   Get Started Now <ArrowRight className="ml-2 w-4 h-4 transition-transform group-hover:translate-x-1"/>
                 </motion.button>
@@ -152,7 +162,7 @@ export default function ContactPage() {
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
                 onClick={() => window.navigator.vibrate?.(10)}
-                className="w-full bg-[#111] text-white rounded-[1rem] py-5 font-medium text-[17px] hover:bg-black/90 transition-all shadow-[0_8px_20px_rgba(0,0,0,0.1)] min-h-[60px]"
+                className="w-full btn-accent text-white rounded-[1rem] py-5 font-semibold text-[17px] transition-all shadow-[0_8px_20px_rgba(114,28,36,0.25)] min-h-[60px] cursor-pointer"
                 type="button"
               >
                 Send Message

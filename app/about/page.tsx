@@ -26,6 +26,15 @@ export default function AboutPage() {
           <div className="inline-flex items-center text-[15px] font-medium pt-10 border-t border-black/[0.04] text-[#888] uppercase tracking-widest text-center px-4">
             A company only makes that offer when it does one thing and knows it works. That&apos;s us.
           </div>
+
+          <div className="relative w-full max-w-4xl mx-auto mt-16 h-80 rounded-[3rem] overflow-hidden border border-black/[0.04] shadow-lg">
+            <Image 
+              src="https://images.pexels.com/photos/1181406/pexels-photo-1181406.jpeg?auto=compress&cs=tinysrgb&w=1200"
+              alt="Modern office workspace"
+              fill
+              className="object-cover"
+            />
+          </div>
         </motion.div>
 
         <div className="grid md:grid-cols-2 gap-16 lg:gap-24 mb-40 max-w-6xl mx-auto items-start">
@@ -44,6 +53,15 @@ export default function AboutPage() {
                 The lead didn&apos;t vanish because the business wasn&apos;t good. It vanished because the caller moved on — most voicemail callers never call back (62–85%), and the business that responds within five minutes is <strong className="font-medium text-[#111]">21× more likely to qualify the lead</strong> (Harvard Business Review, 2011).
               </p>
               <p className="text-[#111] font-serif text-[28px] pt-8 border-t border-black/[0.04] mt-8 leading-tight tracking-tight">We close that gap, permanently.</p>
+            </div>
+            
+            <div className="relative w-full h-56 rounded-[2rem] overflow-hidden border border-black/[0.04] mt-8 shadow-sm">
+              <Image 
+                src="https://images.pexels.com/photos/5699475/pexels-photo-5699475.jpeg?auto=compress&cs=tinysrgb&w=800"
+                alt="Missed call on phone screen"
+                fill
+                className="object-cover filter brightness-95"
+              />
             </div>
           </motion.div>
 
@@ -90,8 +108,12 @@ export default function AboutPage() {
           className="max-w-4xl mx-auto bg-white/80 backdrop-blur-xl border border-black/[0.04] shadow-[0_8px_40px_rgba(0,0,0,0.03)] rounded-[3rem] p-10 md:p-16 mb-40 flex flex-col md:flex-row gap-12 md:gap-16 items-center"
         >
           <div className="w-48 h-48 md:w-64 md:h-64 shrink-0 rounded-[2rem] overflow-hidden bg-[#FAFAFA] border border-black/[0.04] relative shadow-[inset_0_2px_10px_rgba(0,0,0,0.02)] transform -rotate-2">
-             {/* Replace with actual founder image */}
-             <div className="absolute inset-0 flex items-center justify-center text-[#888] font-serif text-[4rem] tracking-tighter">AP</div>
+             <Image 
+               src="/founder.webp" 
+               alt="Alap Putatunda" 
+               fill
+               className="object-cover"
+             />
           </div>
           <div className="text-center md:text-left flex-grow">
             <h2 className="font-serif text-[2.5rem] tracking-tight mb-2 text-[#111]">Alap Putatunda</h2>
@@ -124,7 +146,7 @@ export default function AboutPage() {
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
                 onClick={() => window.navigator.vibrate?.(10)}
-                className="group rounded-full px-12 py-5 text-[17px] tracking-tight font-medium bg-[#111] text-white shadow-[inset_0_1px_1px_rgba(255,255,255,0.2),0_8px_20px_rgba(0,0,0,0.1)] hover:shadow-[inset_0_1px_1px_rgba(255,255,255,0.2),0_12px_24px_rgba(0,0,0,0.15)] flex items-center justify-center w-full min-h-[64px] transition-all whitespace-nowrap ring-1 ring-[#111]"
+                className="group rounded-full px-12 py-5 text-[17px] tracking-tight font-semibold btn-accent shadow-[0_8px_20px_rgba(114,28,36,0.2)] flex items-center justify-center w-full min-h-[64px] transition-all whitespace-nowrap cursor-pointer"
               >
                 Get Started
                 <ArrowRight className="ml-3 w-5 h-5 transition-transform group-hover:translate-x-1" />
@@ -135,7 +157,7 @@ export default function AboutPage() {
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
                 onClick={() => window.navigator.vibrate?.(10)}
-                className="rounded-full px-12 py-5 text-[17px] tracking-tight font-medium bg-white/80 text-[#111] border border-black/[0.08] hover:bg-white hover:border-black/[0.15] hover:shadow-[0_4px_20px_rgba(0,0,0,0.06)] transition-all shadow-[0_2px_10px_rgba(0,0,0,0.02)] backdrop-blur-sm w-full min-h-[64px] whitespace-nowrap"
+                className="rounded-full px-12 py-5 text-[17px] tracking-tight font-medium bg-white/80 text-[#111] border border-black/[0.08] hover:bg-white hover:border-black/[0.15] hover:shadow-[0_4px_20px_rgba(0,0,0,0.06)] transition-all shadow-[0_2px_10px_rgba(0,0,0,0.02)] backdrop-blur-sm w-full min-h-[64px] whitespace-nowrap cursor-pointer"
               >
                 Book a Call
               </motion.button>

@@ -2,7 +2,7 @@
 
 import { motion, AnimatePresence } from 'motion/react';
 import Link from 'next/link';
-import { ArrowRight, ChevronDown } from 'lucide-react';
+import { ArrowRight, Plus, Minus } from 'lucide-react';
 import { useState } from 'react';
 
 export default function FaqPage() {
@@ -80,7 +80,7 @@ export default function FaqPage() {
   ];
 
   return (
-    <main className="relative w-full text-black pt-32 pb-24">
+    <main className="relative w-full text-black pt-40 pb-32">
       <div className="w-full max-w-4xl mx-auto px-6">
         
         <motion.div 
@@ -90,15 +90,15 @@ export default function FaqPage() {
           className="text-center mb-24"
         >
           <span className="text-xs tracking-widest font-semibold uppercase text-[#6F6F6F] mb-4 block">Mini-FAQ Extended</span>
-          <h1 className="font-serif text-5xl md:text-7xl lg:text-[6rem] text-black tracking-tight leading-[0.95] mb-8">
+          <h1 className="font-serif text-[4rem] md:text-[6rem] lg:text-[7rem] text-black tracking-tight leading-[0.95] mb-8">
             Honest Answers
           </h1>
-          <p className="text-lg md:text-xl text-[#6F6F6F] leading-relaxed font-light mb-12">
+          <p className="text-[19px] md:text-[21px] text-[#6F6F6F] leading-relaxed font-light mb-12">
             Straight answers on the AI, setup, pricing, the guarantee, data, and scope.
           </p>
         </motion.div>
 
-        <div className="space-y-16">
+        <div className="space-y-20">
           {faqGroups.map((group, groupIdx) => (
              <motion.div 
                 key={groupIdx}
@@ -107,16 +107,26 @@ export default function FaqPage() {
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ duration: 0.7, ease: "easeOut" }}
              >
-                <h2 className="font-serif text-3xl mb-6">{group.title}</h2>
+                <h2 className="font-serif text-[2rem] md:text-[2.5rem] tracking-tight text-[#111] mb-8 border-b border-black/[0.04] pb-4">{group.title}</h2>
                 <div className="space-y-4">
                   {group.faqs.map((faq) => (
-                    <div key={faq.id} className={`bg-white border ${openFaq === faq.id ? 'border-black shadow-md' : 'border-[#E5E5E5]'} rounded-2xl overflow-hidden transition-all duration-300`}>
+                    <div key={faq.id} className={`bg-white/80 backdrop-blur-xl border ${openFaq === faq.id ? 'border-black/[0.1] border-l-4 border-l-[#721C24] shadow-[0_8px_30px_rgba(0,0,0,0.06)]' : 'border-black/[0.04] shadow-[0_2px_10px_rgba(0,0,0,0.02)] hover:border-black/[0.08]'} rounded-[1.5rem] overflow-hidden transition-all duration-300`}>
                       <button 
                         onClick={() => toggleFaq(faq.id)}
-                        className="w-full px-6 py-5 flex items-center justify-between text-left focus:outline-none"
+                        className="w-full text-left px-8 py-7 flex justify-between items-center focus:outline-none min-h-[48px] cursor-pointer"
                       >
-                        <span className={`font-semibold text-lg ${openFaq === faq.id ? 'text-black' : 'text-[#6F6F6F]'}`}>{faq.q}</span>
-                        <ChevronDown className={`w-5 h-5 transition-transform duration-300 shrink-0 ml-4 ${openFaq === faq.id ? 'text-black rotate-180' : 'text-[#A1A1AA]'}`} />
+                        <span className="font-medium text-[17px] md:text-[19px] text-[#111] tracking-tight">{faq.q}</span>
+                        <motion.div
+                          animate={{ rotate: openFaq === faq.id ? 180 : 0, backgroundColor: openFaq === faq.id ? '#111' : '#F5F5F5' }}
+                          transition={{ duration: 0.3 }}
+                          className="w-10 h-10 shrink-0 rounded-full border border-black/[0.04] flex items-center justify-center ml-4 shadow-sm"
+                        >
+                          {openFaq === faq.id ? (
+                            <Minus className="w-5 h-5 text-white" />
+                          ) : (
+                            <Plus className="w-5 h-5 text-[#111] opacity-70" />
+                          )}
+                        </motion.div>
                       </button>
                       <AnimatePresence>
                         {openFaq === faq.id && (
@@ -126,7 +136,7 @@ export default function FaqPage() {
                             exit={{ height: 0, opacity: 0 }}
                             transition={{ duration: 0.3, ease: "easeInOut" }}
                           >
-                            <div className="px-6 pb-6 pt-2 text-[#6F6F6F] leading-relaxed border-t border-[#E5E5E5] mt-2">
+                            <div className="px-8 pb-8 pt-2 text-[#555] font-light leading-relaxed border-t border-black/[0.04] text-[16px] md:text-[17px]">
                               {faq.a}
                             </div>
                           </motion.div>
@@ -145,26 +155,26 @@ export default function FaqPage() {
           whileInView={{ y: 0, opacity: 1 }}
           viewport={{ once: true, margin: "-100px" }}
           transition={{ duration: 0.7, ease: "easeOut" }}
-          className="text-center mt-32 pt-24 border-t border-[#E5E5E5]"
+          className="text-center mt-32 pt-24 border-t border-black/[0.04]"
         >
-          <h2 className="font-serif text-5xl mb-6">Still deciding?</h2>
+          <h2 className="font-serif text-[3.5rem] md:text-[5rem] tracking-tight leading-[1] text-[#111] mb-8">Still deciding?</h2>
           
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mt-12">
-            <Link href="/get-started" className="w-full sm:w-auto">
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-5 mt-12">
+            <Link href="/get-started" className="w-[80%] sm:w-auto">
               <motion.button 
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
-                className="rounded-full px-12 py-5 text-lg bg-black text-white shadow-xl flex items-center justify-center w-full min-h-[48px] transition-colors hover:bg-black/90"
+                className="btn-accent rounded-full px-12 py-5 text-[17px] tracking-tight font-semibold flex items-center justify-center w-full min-h-[64px] transition-all whitespace-nowrap border-0 group cursor-pointer"
               >
                 Get Started
-                <ArrowRight className="ml-2 w-5 h-5" />
+                <ArrowRight className="ml-3 w-5 h-5 transition-transform group-hover:translate-x-1" />
               </motion.button>
             </Link>
-            <Link href="/contact" className="w-full sm:w-auto">
+            <Link href="/contact" className="w-[80%] sm:w-auto">
               <motion.button 
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
-                className="rounded-full px-12 py-5 text-lg bg-white text-black border border-[#E5E5E5] hover:border-black hover:bg-[#FAFAFA] transition-colors w-full font-medium min-h-[48px]"
+                className="rounded-full px-12 py-5 text-[17px] tracking-tight font-medium bg-white/80 text-[#111] border border-black/[0.08] hover:bg-white hover:border-black/[0.15] hover:shadow-[0_4px_20px_rgba(0,0,0,0.06)] transition-all shadow-[0_2px_10px_rgba(0,0,0,0.02)] backdrop-blur-sm w-full min-h-[64px] whitespace-nowrap cursor-pointer"
               >
                 Book a Call
               </motion.button>

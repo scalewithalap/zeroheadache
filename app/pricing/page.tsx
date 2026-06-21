@@ -2,6 +2,7 @@
 
 import { motion } from 'motion/react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { ArrowRight, CheckCircle2, ShieldCheck } from 'lucide-react';
 
 export default function PricingPage() {
@@ -106,11 +107,11 @@ export default function PricingPage() {
               initial={{ y: 40, opacity: 0 }}
               animate={{ y: 0, opacity: 1 }}
               transition={{ duration: 0.7, delay: i * 0.1, ease: "easeOut" }}
-              className={`relative bg-white/80 backdrop-blur-xl rounded-[2.5rem] p-10 xl:p-12 border transition-transform duration-500 hover:-translate-y-2 group ${plan.recommended ? 'border-black/[0.15] shadow-[0_24px_60px_rgba(0,0,0,0.08)] ring-1 ring-black/5' : 'border-black/[0.04] hover:border-black/[0.1] shadow-[0_8px_30px_rgba(0,0,0,0.02)] hover:shadow-[0_20px_40px_rgba(0,0,0,0.04)]'} flex flex-col h-full overflow-hidden`}
+              className={`relative bg-white/80 backdrop-blur-xl rounded-[2.5rem] p-10 xl:p-12 border transition-all duration-500 hover:-translate-y-2 group ${plan.recommended ? 'border-accent shadow-[0_20px_50px_rgba(114,28,36,0.15)] ring-2 ring-accent/20 scale-[1.03] z-10' : 'border-black/[0.04] hover:border-black/[0.1] shadow-[0_8px_30px_rgba(0,0,0,0.02)] hover:shadow-[0_20px_40px_rgba(0,0,0,0.04)]'} flex flex-col h-full`}
             >
-              {plan.recommended && <div className="absolute inset-0 bg-gradient-to-b from-indigo-50/50 to-transparent pointer-events-none"></div>}
+              {plan.recommended && <div className="absolute inset-0 bg-gradient-to-b from-indigo-50/50 to-transparent pointer-events-none rounded-[2.5rem]"></div>}
               {plan.recommended && (
-                <div className="absolute top-0 right-10 -translate-y-1/2 bg-[#111] text-white text-[11px] font-medium px-4 py-2 rounded-full uppercase tracking-widest shadow-[0_4px_14px_rgba(0,0,0,0.15)] z-10">
+                <div className="absolute top-0 right-10 -translate-y-1/2 bg-[#721C24] text-white text-[11px] font-bold px-4 py-2 rounded-full uppercase tracking-widest shadow-md z-10">
                   ★ Recommended
                 </div>
               )}
@@ -144,7 +145,7 @@ export default function PricingPage() {
                   <motion.button 
                     whileHover={{ scale: 1.02 }}
                     whileTap={{ scale: 0.98 }}
-                    className={`rounded-full px-6 py-4 text-[15px] w-full font-medium transition-colors ${plan.recommended ? 'bg-[#111] text-white hover:bg-black shadow-[0_4px_14px_rgba(0,0,0,0.1)] hover:shadow-[0_6px_20px_rgba(0,0,0,0.15)] ring-1 ring-[#111]' : 'bg-[#F9F9F9] text-[#111] border border-black/[0.06] hover:border-black/[0.15] shadow-sm hover:bg-white'}`}
+                    className={`rounded-full px-6 py-4 text-[15px] w-full font-semibold transition-colors cursor-pointer ${plan.recommended ? 'btn-accent' : 'bg-[#F9F9F9] text-[#111] border border-black/[0.06] hover:border-black/[0.15] shadow-sm hover:bg-white'}`}
                   >
                     Get Started
                   </motion.button>
@@ -180,9 +181,13 @@ export default function PricingPage() {
                 <span className="text-[#555] font-light text-[17px]">Custom voice clone</span>
                 <strong className="font-medium text-[#111] text-[17px]">$1,497 <span className="text-[13px] font-normal text-[#888]">one-time</span></strong>
               </li>
+              <li className="flex justify-between items-center py-4 border-b border-black/[0.04]">
+                <span className="text-[#555] font-light text-[17px]">CRM integration</span>
+                <strong className="font-medium text-[#111] text-[17px]">$497/mo <span className="text-[13px] font-normal text-[#888]">ServiceTitan, Jobber</span></strong>
+              </li>
               <li className="flex justify-between items-center mt-6 bg-[#FAFAFA] -mx-6 px-6 py-4 rounded-2xl border border-black/[0.04]">
                 <span className="font-medium text-[#111] text-[17px]">Annual prepay</span>
-                <strong className="font-medium uppercase tracking-widest text-[11px] bg-[#111] text-white px-3 py-1.5 rounded-full shadow-sm">1 Month Free</strong>
+                <strong className="uppercase tracking-widest text-[11px] bg-[#111] text-white px-3 py-1.5 rounded-full shadow-sm font-semibold">1 Month Free</strong>
               </li>
             </ul>
           </motion.div>
@@ -195,6 +200,16 @@ export default function PricingPage() {
              className="flex flex-col justify-center h-full space-y-10"
           >
             <h3 className="font-serif text-[2.5rem] mb-2 text-[#111] tracking-tight text-balance">If you grow past your plan</h3>
+            
+            <div className="relative w-full h-48 rounded-[2rem] overflow-hidden border border-black/[0.04] shadow-sm">
+              <Image 
+                src="https://images.pexels.com/photos/7413915/pexels-photo-7413915.jpeg?auto=compress&cs=tinysrgb&w=800"
+                alt="Business growth chart"
+                fill
+                className="object-cover"
+              />
+            </div>
+
             <p className="text-[#555] font-light leading-relaxed text-[17px]">
               Nothing breaks, nothing&apos;s hidden: <strong className="font-medium text-[#111]">$15</strong> per booked appointment and <strong className="font-medium text-[#111]">$3</strong> per inbound interaction above your cap. Consistently over? We&apos;ll proactively move you to the plan that saves you money. We win when you win.
             </p>

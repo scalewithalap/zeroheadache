@@ -2,6 +2,7 @@
 
 import { motion } from 'motion/react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { ArrowRight, PhoneCall, AlertCircle, CalendarCheck, Megaphone, UserPlus } from 'lucide-react';
 
 export default function HowItWorksPage() {
@@ -116,21 +117,41 @@ export default function HowItWorksPage() {
         </div>
 
         {/* Human Handoff */}
-        <motion.div 
-          initial={{ y: 40, opacity: 0 }}
-          whileInView={{ y: 0, opacity: 1 }}
-          viewport={{ once: true, margin: "-100px" }}
-          transition={{ duration: 0.7, ease: "easeOut" }}
-          className="max-w-4xl mx-auto text-center mb-40"
-        >
-          <div className="w-24 h-24 bg-[#111] text-white shadow-[0_12px_30px_rgba(0,0,0,0.15)] rounded-[2rem] flex items-center justify-center mx-auto mb-12 transform -rotate-3">
-            <UserPlus className="w-10 h-10"/>
-          </div>
-          <h2 className="font-serif text-[3rem] md:text-[4.5rem] tracking-tight leading-[1] mb-8">A human steps in the moment it matters.</h2>
-          <p className="text-[19px] text-[#555] font-light leading-relaxed max-w-3xl mx-auto">
-            The AI handles the routine <strong className="font-medium text-[#111]">95%+</strong>. When a caller is upset, the job is complex, or it&apos;s a high-value judgment call, it escalates to your team instantly — <strong className="font-medium text-[#111]">with the full conversation summarized</strong>, so whoever picks up starts informed. Nobody repeats themselves.
-          </p>
-        </motion.div>
+        <div className="grid lg:grid-cols-2 gap-16 md:gap-24 mb-40 items-center">
+          <motion.div 
+            initial={{ y: 40, opacity: 0 }}
+            whileInView={{ y: 0, opacity: 1 }}
+            viewport={{ once: true, margin: "-100px" }}
+            transition={{ duration: 0.7, ease: "easeOut" }}
+            className="flex flex-col justify-center text-left"
+          >
+            <div className="w-20 h-20 bg-[#111] text-white shadow-[0_12px_30px_rgba(0,0,0,0.15)] rounded-[1.5rem] flex items-center justify-center mb-8 transform -rotate-3">
+              <UserPlus className="w-8 h-8"/>
+            </div>
+            <h2 className="font-serif text-[3rem] md:text-[4.5rem] tracking-tight leading-[1] mb-8">A human steps in the moment it matters.</h2>
+            <p className="text-[19px] text-[#555] font-light leading-relaxed">
+              The AI handles the routine <strong className="font-medium text-[#111]">95%+</strong>. When a caller is upset, the job is complex, or it&apos;s a high-value judgment call, it escalates to your team instantly — <strong className="font-medium text-[#111]">with the full conversation summarized</strong>, so whoever picks up starts informed. Nobody repeats themselves.
+            </p>
+          </motion.div>
+          <motion.div
+            initial={{ y: 40, opacity: 0 }}
+            whileInView={{ y: 0, opacity: 1 }}
+            viewport={{ once: true, margin: "-100px" }}
+            transition={{ duration: 0.7, ease: "easeOut", delay: 0.1 }}
+            className="relative w-full h-[450px] rounded-[2.5rem] overflow-hidden border border-black/[0.04] shadow-[0_20px_50px_rgba(0,0,0,0.08)]"
+          >
+            <Image 
+              src="https://images.pexels.com/photos/3756681/pexels-photo-3756681.jpeg?auto=compress&cs=tinysrgb&w=800"
+              alt="Customer service representative escalates call to team"
+              fill
+              className="object-cover"
+            />
+            <div className="absolute bottom-6 left-6 right-6 bg-white/90 backdrop-blur-md rounded-2xl p-4 border border-black/[0.04] shadow-lg flex items-center gap-3">
+              <div className="w-3 h-3 rounded-full bg-emerald-500 animate-pulse shrink-0"></div>
+              <span className="text-[13px] font-semibold tracking-tight text-[#111]">Call escalated to human desk • Conversation auto-summarized</span>
+            </div>
+          </motion.div>
+        </div>
 
         {/* Integration */}
         <div className="grid md:grid-cols-2 gap-16 mb-40 p-12 md:p-24 bg-white/40 backdrop-blur-2xl rounded-[3rem] border border-black/[0.04] shadow-[0_8px_40px_rgba(0,0,0,0.02)]">
@@ -142,11 +163,44 @@ export default function HowItWorksPage() {
           >
             <h2 className="font-serif text-[2.5rem] md:text-[3rem] tracking-tight leading-[1] mb-8">It plugs into what you already run.</h2>
             <p className="text-[#555] font-light text-[19px] mb-12">No rip-and-replace. Bookings land where your business already lives.</p>
-            <ul className="space-y-6 text-[#111] font-light text-[17px]">
-              <li className="flex items-start"><ArrowRight className="w-5 h-5 mr-4 text-[#888] shrink-0 mt-0.5"/> <span><strong className="font-medium text-[#111]">Calendars:</strong> Google Calendar, Outlook, Cal.com</span></li>
-              <li className="flex items-start"><ArrowRight className="w-5 h-5 mr-4 text-[#888] shrink-0 mt-0.5"/> <span><strong className="font-medium text-[#111]">CRM / field-service:</strong> ServiceTitan, Jobber, Mindbody</span></li>
-              <li className="flex items-start"><ArrowRight className="w-5 h-5 mr-4 text-[#888] shrink-0 mt-0.5"/> <span><strong className="font-medium text-[#111]">Every lead channel:</strong> phone, SMS, web chat, WhatsApp, Instagram & Facebook DMs, email, Google Business, Yelp/Thumbtack/Angi</span></li>
-            </ul>
+            
+            <div className="space-y-8">
+              <div>
+                <div className="text-[12px] font-semibold text-[#888] uppercase tracking-widest mb-3">Calendars</div>
+                <div className="flex flex-wrap gap-2.5">
+                  {["Google Calendar", "Outlook", "Cal.com"].map((cal) => (
+                    <span key={cal} className="bg-white border border-black/[0.04] text-[14px] font-medium text-[#111] px-4 py-2 rounded-full shadow-[0_2px_8px_rgba(0,0,0,0.01)] hover:border-black/[0.1] transition-all flex items-center gap-1.5">
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#721C24]"></span>
+                      {cal}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
+              <div>
+                <div className="text-[12px] font-semibold text-[#888] uppercase tracking-widest mb-3">CRM & Field-Service</div>
+                <div className="flex flex-wrap gap-2.5">
+                  {["ServiceTitan", "Jobber", "Mindbody"].map((crm) => (
+                    <span key={crm} className="bg-white border border-black/[0.04] text-[14px] font-semibold text-[#111] px-4 py-2 rounded-full shadow-[0_2px_8px_rgba(0,0,0,0.01)] hover:border-black/[0.1] transition-all flex items-center gap-1.5">
+                      <span className="w-1.5 h-1.5 rounded-full bg-indigo-500"></span>
+                      {crm}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
+              <div>
+                <div className="text-[12px] font-semibold text-[#888] uppercase tracking-widest mb-3">Every Lead Channel</div>
+                <div className="flex flex-wrap gap-2.5">
+                  {["Phone Call", "SMS", "Web Chat", "WhatsApp", "Instagram DM", "Facebook DM", "Email", "Google Business", "Yelp", "Thumbtack", "Angi"].map((ch) => (
+                    <span key={ch} className="bg-white border border-[#721C24]/20 text-[14px] text-[#111] px-4 py-2 rounded-full shadow-[0_2px_8px_rgba(114,28,36,0.02)] hover:border-[#721C24]/40 transition-all flex items-center gap-1.5">
+                      <span className="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+                      {ch}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            </div>
           </motion.div>
           <motion.div
             initial={{ y: 40, opacity: 0 }}
@@ -181,7 +235,7 @@ export default function HowItWorksPage() {
               <motion.button 
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
-                className="group rounded-full px-12 py-5 text-[17px] tracking-tight font-medium bg-[#111] text-white shadow-[inset_0_1px_1px_rgba(255,255,255,0.2),0_8px_20px_rgba(0,0,0,0.1)] hover:shadow-[inset_0_1px_1px_rgba(255,255,255,0.2),0_12px_24px_rgba(0,0,0,0.15)] flex items-center justify-center w-full min-h-[64px] transition-all whitespace-nowrap ring-1 ring-[#111]"
+                className="btn-accent rounded-full px-12 py-5 text-[17px] tracking-tight font-semibold flex items-center justify-center w-full min-h-[64px] transition-all whitespace-nowrap border-0 group cursor-pointer"
               >
                 Get Started
                 <ArrowRight className="ml-3 w-5 h-5 transition-transform group-hover:translate-x-1" />
@@ -191,7 +245,7 @@ export default function HowItWorksPage() {
               <motion.button 
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
-                className="rounded-full px-12 py-5 text-[17px] tracking-tight font-medium bg-white/80 text-[#111] border border-black/[0.08] hover:bg-white hover:border-black/[0.15] hover:shadow-[0_4px_20px_rgba(0,0,0,0.06)] transition-all shadow-[0_2px_10px_rgba(0,0,0,0.02)] backdrop-blur-sm w-full min-h-[64px] whitespace-nowrap"
+                className="rounded-full px-12 py-5 text-[17px] tracking-tight font-medium bg-white/80 text-[#111] border border-black/[0.08] hover:bg-white hover:border-black/[0.15] hover:shadow-[0_4px_20px_rgba(0,0,0,0.06)] transition-all shadow-[0_2px_10px_rgba(0,0,0,0.02)] backdrop-blur-sm w-full min-h-[64px] whitespace-nowrap cursor-pointer"
               >
                 Book a Call
               </motion.button>

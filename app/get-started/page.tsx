@@ -2,8 +2,9 @@
 
 import { motion } from 'motion/react';
 import Link from 'next/link';
-import { ArrowRight, ShieldCheck, CheckCircle2 } from 'lucide-react';
-import { useState } from 'react';
+import Image from 'next/image';
+import { ArrowRight, ShieldCheck, CheckCircle2, Lock } from 'lucide-react';
+import { useState, useEffect } from 'react';
 
 export default function GetStartedPage() {
   const [selectedPlan, setSelectedPlan] = useState('GROWTH');
@@ -13,6 +14,16 @@ export default function GetStartedPage() {
     extraLocation: 0,
     customVoice: false
   });
+
+  useEffect(() => {
+    if (typeof window !== 'undefined') {
+      const params = new URLSearchParams(window.location.search);
+      const tier = params.get('tier');
+      if (tier && ['launch', 'growth', 'scale'].includes(tier.toLowerCase())) {
+        setSelectedPlan(tier.toUpperCase());
+      }
+    }
+  }, []);
 
   const plans = {
     LAUNCH: { monthly: 997, setup: 1500, guarantee: 25 },
@@ -68,16 +79,44 @@ export default function GetStartedPage() {
                         setSelectedPlan(plan);
                     }}
                     key={plan}
-                    className={`cursor-pointer rounded-[2rem] p-8 transition-all duration-300 relative overflow-hidden ${selectedPlan === plan ? 'bg-white border-black/20 shadow-[0_16px_40px_rgba(0,0,0,0.08)] scale-[1.02] ring-1 ring-black/5' : 'bg-white/40 border border-black/[0.04] hover:bg-white hover:border-black/[0.1] hover:shadow-[0_8px_30px_rgba(0,0,0,0.04)] hover:-translate-y-1'}`}
+                    className={`cursor-pointer rounded-[2rem] p-8 transition-all duration-300 relative overflow-hidden ${selectedPlan === plan ? 'bg-white border-accent shadow-[0_16px_40px_rgba(114,28,36,0.15)] scale-[1.02] ring-2 ring-accent/30' : 'bg-white/40 border border-black/[0.04] hover:bg-white hover:border-black/[0.1] hover:shadow-[0_8px_30px_rgba(0,0,0,0.04)] hover:-translate-y-1'}`}
                   >
                     {selectedPlan === plan && <div className="absolute inset-0 bg-gradient-to-br from-indigo-50/50 to-transparent opacity-50 pointer-events-none"></div>}
                     <div className="relative z-10 text-[11px] tracking-[0.1em] font-semibold uppercase mb-4 text-[#888]">
-                       {plan} {plan === 'GROWTH' && <span className="text-[#111] font-medium ml-1.5 bg-[#F5F5F5] px-2 py-0.5 rounded shadow-sm border border-black/[0.04]">★ Rec.</span>}
+                       {plan} {plan === 'GROWTH' && <span className="text-white font-semibold ml-1.5 bg-[#721C24] px-2 py-0.5 rounded shadow-sm border border-black/[0.04]">★ Rec.</span>}
                     </div>
                     <div className="relative z-10 font-serif text-[2.5rem] tracking-tight mb-2 text-[#111] leading-none">${plans[plan].monthly}</div>
                     <div className="relative z-10 text-[13px] text-[#888] font-light">/mo + ${plans[plan].setup} setup</div>
                   </motion.div>
                 ))}
+              </div>
+            </motion.div>
+
+            {/* Happy Business Owner Stock Photo */}
+            <motion.div
+              initial={{ y: 40, opacity: 0 }}
+              whileInView={{ y: 0, opacity: 1 }}
+              viewport={{ once: true, margin: "-100px" }}
+              transition={{ duration: 0.7, ease: "easeOut" }}
+              className="relative w-full h-[320px] rounded-[2.5rem] overflow-hidden border border-black/[0.04] shadow-md"
+            >
+              <Image 
+                src="https://images.pexels.com/photos/3756679/pexels-photo-3756679.jpeg?auto=compress&cs=tinysrgb&w=800"
+                alt="Happy local business owner who successfully scaled with Alap"
+                fill
+                className="object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+              <div className="absolute bottom-6 left-8 right-8 text-white">
+                <div className="flex gap-1 mb-2">
+                  {[...Array(5)].map((_, i) => (
+                    <span key={i} className="text-[#721C24] text-sm">★</span>
+                  ))}
+                </div>
+                <p className="text-[17px] font-serif italic text-white/90 leading-relaxed mb-1">
+                  &quot;Adding Alap was a complete game-changer. We haven't missed a single customer inquiry since going live.&quot;
+                </p>
+                <span className="text-[12px] font-sans font-semibold tracking-wider uppercase text-accent">Join 250+ service businesses scaling with Alap</span>
               </div>
             </motion.div>
 
@@ -98,9 +137,9 @@ export default function GetStartedPage() {
                     <div className="text-[15px] font-light text-[#888]">+ $247/mo</div>
                   </div>
                   <div className="flex items-center gap-4">
-                    <motion.button whileTap={{ scale: 0.9 }} onClick={() => { window.navigator.vibrate?.(5); setAddons({...addons, extraSource: Math.max(0, addons.extraSource - 1)}); }} className="w-10 h-10 rounded-full border border-black/[0.08] flex items-center justify-center text-[#111] hover:bg-[#111] hover:text-white transition-colors">-</motion.button>
+                    <motion.button whileTap={{ scale: 0.9 }} onClick={() => { window.navigator.vibrate?.(5); setAddons({...addons, extraSource: Math.max(0, addons.extraSource - 1)}); }} className="w-10 h-10 rounded-full border border-black/[0.08] flex items-center justify-center text-[#111] hover:bg-[#111] hover:text-white transition-colors cursor-pointer">-</motion.button>
                     <span className="w-6 text-center text-[17px] font-medium text-[#111]">{addons.extraSource}</span>
-                    <motion.button whileTap={{ scale: 0.9 }} onClick={() => { window.navigator.vibrate?.(10); setAddons({...addons, extraSource: addons.extraSource + 1}); }} className="w-10 h-10 rounded-full border border-black/[0.08] flex items-center justify-center text-[#111] hover:bg-[#111] hover:text-white transition-colors">+</motion.button>
+                    <motion.button whileTap={{ scale: 0.9 }} onClick={() => { window.navigator.vibrate?.(10); setAddons({...addons, extraSource: addons.extraSource + 1}); }} className="w-10 h-10 rounded-full border border-black/[0.08] flex items-center justify-center text-[#111] hover:bg-[#111] hover:text-white transition-colors cursor-pointer">+</motion.button>
                   </div>
                 </div>
 
@@ -110,9 +149,9 @@ export default function GetStartedPage() {
                     <div className="text-[15px] font-light text-[#888]">+ $497/mo</div>
                   </div>
                   <div className="flex items-center gap-4">
-                    <motion.button whileTap={{ scale: 0.9 }} onClick={() => { window.navigator.vibrate?.(5); setAddons({...addons, extraLocation: Math.max(0, addons.extraLocation - 1)}); }} className="w-10 h-10 rounded-full border border-black/[0.08] flex items-center justify-center text-[#111] hover:bg-[#111] hover:text-white transition-colors">-</motion.button>
+                    <motion.button whileTap={{ scale: 0.9 }} onClick={() => { window.navigator.vibrate?.(5); setAddons({...addons, extraLocation: Math.max(0, addons.extraLocation - 1)}); }} className="w-10 h-10 rounded-full border border-black/[0.08] flex items-center justify-center text-[#111] hover:bg-[#111] hover:text-white transition-colors cursor-pointer">-</motion.button>
                     <span className="w-6 text-center text-[17px] font-medium text-[#111]">{addons.extraLocation}</span>
-                    <motion.button whileTap={{ scale: 0.9 }} onClick={() => { window.navigator.vibrate?.(10); setAddons({...addons, extraLocation: addons.extraLocation + 1}); }} className="w-10 h-10 rounded-full border border-black/[0.08] flex items-center justify-center text-[#111] hover:bg-[#111] hover:text-white transition-colors">+</motion.button>
+                    <motion.button whileTap={{ scale: 0.9 }} onClick={() => { window.navigator.vibrate?.(10); setAddons({...addons, extraLocation: addons.extraLocation + 1}); }} className="w-10 h-10 rounded-full border border-black/[0.08] flex items-center justify-center text-[#111] hover:bg-[#111] hover:text-white transition-colors cursor-pointer">+</motion.button>
                   </div>
                 </div>
 
@@ -124,21 +163,21 @@ export default function GetStartedPage() {
                     </div>
                     <input 
                       type="checkbox" 
-                      className="w-6 h-6 rounded-md border-black/[0.1] text-[#111] focus:ring-[#111] accent-[#111]" 
+                      className="w-6 h-6 rounded-md border-black/[0.1] text-[#111] focus:ring-[#111] accent-[#721C24]" 
                       checked={addons.customVoice}
                       onChange={(e) => { window.navigator.vibrate?.(10); setAddons({...addons, customVoice: e.target.checked}); }}
                     />
                   </motion.label>
                 )}
 
-                <motion.label whileTap={{ scale: 0.98 }} className="flex items-center justify-between p-6 xl:p-8 border-black border rounded-[1.5rem] bg-[#FAFAFA] cursor-pointer shadow-[0_4px_20px_rgba(0,0,0,0.02)] transition-all">
+                <motion.label whileTap={{ scale: 0.98 }} className="flex items-center justify-between p-6 xl:p-8 border border-[#721C24] rounded-[1.5rem] bg-[#FAFAFA] cursor-pointer shadow-[0_4px_20px_rgba(114,28,36,0.02)] transition-all">
                   <div>
-                    <div className="font-medium text-[#111] text-[17px] flex items-center mb-1">Pay annually <span className="ml-3 text-[10px] uppercase font-bold tracking-[0.1em] bg-[#111] text-white px-3 py-1 rounded-full shadow-sm">1 Month Free</span></div>
+                    <div className="font-medium text-[#111] text-[17px] flex items-center mb-1">Pay annually <span className="ml-3 text-[10px] uppercase font-bold tracking-[0.1em] bg-black text-white px-3 py-1 rounded-full shadow-sm">1 Month Free</span></div>
                     <div className="text-[15px] font-light text-[#888]">Billed yearly</div>
                   </div>
                   <input 
                     type="checkbox" 
-                    className="w-6 h-6 rounded-md border-black/[0.1] text-[#111] focus:ring-[#111] accent-[#111]" 
+                    className="w-6 h-6 rounded-md border-black/[0.1] text-[#111] focus:ring-[#111] accent-[#721C24]" 
                     checked={isAnnual}
                     onChange={(e) => { window.navigator.vibrate?.(10); setIsAnnual(e.target.checked); }}
                   />
@@ -157,6 +196,11 @@ export default function GetStartedPage() {
             <div className="bg-white/90 backdrop-blur-xl rounded-[2.5rem] p-10 xl:p-12 border border-black/[0.08] shadow-[0_20px_80px_rgba(0,0,0,0.06)] relative overflow-hidden">
               <div className="absolute top-0 right-0 w-32 h-32 bg-green-500/[0.03] rounded-full blur-2xl pointer-events-none" />
               
+              <div className="flex items-center gap-2 mb-6 bg-emerald-50 border border-emerald-500/10 text-emerald-800 px-4 py-2 rounded-full w-fit">
+                <Lock className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
+                <span className="text-[11px] font-semibold tracking-wide uppercase">Secure SSL Checkout</span>
+              </div>
+
               <h3 className="font-serif text-[28px] mb-8 text-[#111] tracking-tight">Order Summary</h3>
               
               <div className="space-y-5 mb-8 text-[15px] font-light border-b border-black/[0.04] pb-8 text-[#555]">
@@ -200,8 +244,9 @@ export default function GetStartedPage() {
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
                 onClick={() => { window.navigator.vibrate?.(10); alert('Proceeding to checkout via backend...'); }}
-                className="w-full bg-[#111] text-white rounded-full py-5 font-medium text-[17px] mb-6 shadow-[inset_0_1px_1px_rgba(255,255,255,0.2),0_8px_20px_rgba(0,0,0,0.1)] hover:shadow-[inset_0_1px_1px_rgba(255,255,255,0.2),0_12px_24px_rgba(0,0,0,0.15)] ring-1 ring-[#111] transition-all flex items-center justify-center min-h-[60px]"
+                className="w-full btn-accent rounded-full py-5 font-semibold text-[17px] mb-6 transition-all flex items-center justify-center min-h-[60px] cursor-pointer border-0 shadow-[0_8px_24px_rgba(114,28,36,0.3)] hover:shadow-[0_12px_32px_rgba(114,28,36,0.5)]"
               >
+                <Lock className="w-4 h-4 mr-2.5" />
                 Proceed to Checkout
               </motion.button>
               
