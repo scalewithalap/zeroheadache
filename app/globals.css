@@ -1,53 +1,26 @@
 @import "tailwindcss";
-@import "tw-animate-css";
 
-@theme {
-  --font-sans: var(--font-sans), ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
-  --font-serif: var(--font-serif), ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
-  --color-accent: #721C24;
-  --color-accent-hover: #581419;
-  --color-accent-glow: rgba(114, 28, 36, 0.15);
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
 }
 
-@layer utilities {
-  .animate-fade-rise {
-    animation: fade-rise 0.8s ease-out forwards;
-  }
-  .animate-fade-rise-delay {
-    animation: fade-rise 0.8s ease-out 0.2s forwards;
-    opacity: 0;
-  }
-  .animate-fade-rise-delay-2 {
-    animation: fade-rise 0.8s ease-out 0.4s forwards;
-    opacity: 0;
-  }
-  
-  .btn-accent {
-    background-color: #721C24;
-    color: #ffffff;
-    font-weight: 600;
-    box-shadow: 0 4px 14px rgba(114, 28, 36, 0.25), inset 0 1px 0px rgba(255,255,255,0.3);
-    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-  }
-  
-  .btn-accent:hover {
-    background-color: #581419;
-    box-shadow: 0 8px 24px rgba(114, 28, 36, 0.4), inset 0 1px 0px rgba(255,255,255,0.3);
-    transform: translateY(-1px);
-  }
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
 
-  .btn-accent:active {
-    transform: translateY(0);
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
   }
 }
 
-@keyframes fade-rise {
-  0% {
-    opacity: 0;
-    transform: translateY(20px);
-  }
-  100% {
-    opacity: 1;
-    transform: translateY(0);
-  }
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
 }

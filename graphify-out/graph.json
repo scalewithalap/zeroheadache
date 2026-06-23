@@ -9,17 +9,8 @@
       "source_file": "eslint.config.mjs",
       "source_location": "L1",
       "id": "eslint_config_mjs",
-      "community": 7,
+      "community": 1,
       "norm_label": "eslint.config.mjs"
-    },
-    {
-      "label": "next-env.d.ts",
-      "file_type": "code",
-      "source_file": "next-env.d.ts",
-      "source_location": "L1",
-      "id": "next_env_d_ts",
-      "community": 8,
-      "norm_label": "next-env.d.ts"
     },
     {
       "label": "next.config.ts",
@@ -27,7 +18,7 @@
       "source_file": "next.config.ts",
       "source_location": "L1",
       "id": "next_config_ts",
-      "community": 9,
+      "community": 2,
       "norm_label": "next.config.ts"
     },
     {
@@ -36,7 +27,7 @@
       "source_file": "postcss.config.mjs",
       "source_location": "L1",
       "id": "postcss_config_mjs",
-      "community": 10,
+      "community": 3,
       "norm_label": "postcss.config.mjs"
     },
     {
@@ -45,8 +36,17 @@
       "source_file": "app\\layout.tsx",
       "source_location": "L1",
       "id": "app_layout_tsx",
-      "community": 11,
+      "community": 0,
       "norm_label": "layout.tsx"
+    },
+    {
+      "label": "RootLayout()",
+      "file_type": "code",
+      "source_file": "app\\layout.tsx",
+      "source_location": "L20",
+      "id": "app_layout_rootlayout",
+      "community": 0,
+      "norm_label": "rootlayout()"
     },
     {
       "label": "page.tsx",
@@ -54,267 +54,21 @@
       "source_file": "app\\page.tsx",
       "source_location": "L1",
       "id": "app_page_tsx",
-      "community": 0,
-      "norm_label": "page.tsx"
-    },
-    {
-      "label": "nextTestimonial()",
-      "file_type": "code",
-      "source_file": "app\\page.tsx",
-      "source_location": "L54",
-      "id": "app_page_nexttestimonial",
-      "community": 0,
-      "norm_label": "nexttestimonial()"
-    },
-    {
-      "label": "prevTestimonial()",
-      "file_type": "code",
-      "source_file": "app\\page.tsx",
-      "source_location": "L55",
-      "id": "app_page_prevtestimonial",
-      "community": 0,
-      "norm_label": "prevtestimonial()"
-    },
-    {
-      "label": "page.tsx",
-      "file_type": "code",
-      "source_file": "app\\about\\page.tsx",
-      "source_location": "L1",
-      "id": "app_about_page_tsx",
-      "community": 1,
-      "norm_label": "page.tsx"
-    },
-    {
-      "label": "AboutPage()",
-      "file_type": "code",
-      "source_file": "app\\about\\page.tsx",
-      "source_location": "L8",
-      "id": "about_page_aboutpage",
-      "community": 1,
-      "norm_label": "aboutpage()"
-    },
-    {
-      "label": "page.tsx",
-      "file_type": "code",
-      "source_file": "app\\contact\\page.tsx",
-      "source_location": "L1",
-      "id": "app_contact_page_tsx",
-      "community": 12,
-      "norm_label": "page.tsx"
-    },
-    {
-      "label": "page.tsx",
-      "file_type": "code",
-      "source_file": "app\\faq\\page.tsx",
-      "source_location": "L1",
-      "id": "app_faq_page_tsx",
-      "community": 2,
-      "norm_label": "page.tsx"
-    },
-    {
-      "label": "toggleFaq()",
-      "file_type": "code",
-      "source_file": "app\\faq\\page.tsx",
-      "source_location": "L11",
-      "id": "faq_page_togglefaq",
-      "community": 2,
-      "norm_label": "togglefaq()"
-    },
-    {
-      "label": "page.tsx",
-      "file_type": "code",
-      "source_file": "app\\get-started\\page.tsx",
-      "source_location": "L1",
-      "id": "app_get_started_page_tsx",
-      "community": 13,
-      "norm_label": "page.tsx"
-    },
-    {
-      "label": "page.tsx",
-      "file_type": "code",
-      "source_file": "app\\how-it-works\\page.tsx",
-      "source_location": "L1",
-      "id": "app_how_it_works_page_tsx",
-      "community": 14,
-      "norm_label": "page.tsx"
-    },
-    {
-      "label": "page.tsx",
-      "file_type": "code",
-      "source_file": "app\\pricing\\page.tsx",
-      "source_location": "L1",
-      "id": "app_pricing_page_tsx",
-      "community": 15,
-      "norm_label": "page.tsx"
-    },
-    {
-      "label": "CountUp.tsx",
-      "file_type": "code",
-      "source_file": "components\\CountUp.tsx",
-      "source_location": "L1",
-      "id": "components_countup_tsx",
-      "community": 3,
-      "norm_label": "countup.tsx"
-    },
-    {
-      "label": "CountUp()",
-      "file_type": "code",
-      "source_file": "components\\CountUp.tsx",
-      "source_location": "L7",
-      "id": "components_countup_countup",
-      "community": 3,
-      "norm_label": "countup()"
-    },
-    {
-      "label": "LayoutWrapper.tsx",
-      "file_type": "code",
-      "source_file": "components\\LayoutWrapper.tsx",
-      "source_location": "L1",
-      "id": "components_layoutwrapper_tsx",
       "community": 4,
-      "norm_label": "layoutwrapper.tsx"
-    },
-    {
-      "label": "handleScroll()",
-      "file_type": "code",
-      "source_file": "components\\LayoutWrapper.tsx",
-      "source_location": "L13",
-      "id": "components_layoutwrapper_handlescroll",
-      "community": 4,
-      "norm_label": "handlescroll()"
-    },
-    {
-      "label": "use-mobile.ts",
-      "file_type": "code",
-      "source_file": "hooks\\use-mobile.ts",
-      "source_location": "L1",
-      "id": "hooks_use_mobile_ts",
-      "community": 5,
-      "norm_label": "use-mobile.ts"
-    },
-    {
-      "label": "useIsMobile()",
-      "file_type": "code",
-      "source_file": "hooks\\use-mobile.ts",
-      "source_location": "L5",
-      "id": "hooks_use_mobile_useismobile",
-      "community": 5,
-      "norm_label": "useismobile()"
-    },
-    {
-      "label": "utils.ts",
-      "file_type": "code",
-      "source_file": "lib\\utils.ts",
-      "source_location": "L1",
-      "id": "lib_utils_ts",
-      "community": 6,
-      "norm_label": "utils.ts"
-    },
-    {
-      "label": "cn()",
-      "file_type": "code",
-      "source_file": "lib\\utils.ts",
-      "source_location": "L4",
-      "id": "lib_utils_cn",
-      "community": 6,
-      "norm_label": "cn()"
+      "norm_label": "page.tsx"
     }
   ],
   "links": [
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "app\\page.tsx",
-      "source_location": "L54",
+      "source_file": "app\\layout.tsx",
+      "source_location": "L20",
       "weight": 1.0,
-      "_src": "app_page_tsx",
-      "_tgt": "app_page_nexttestimonial",
-      "source": "app_page_tsx",
-      "target": "app_page_nexttestimonial",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app\\page.tsx",
-      "source_location": "L55",
-      "weight": 1.0,
-      "_src": "app_page_tsx",
-      "_tgt": "app_page_prevtestimonial",
-      "source": "app_page_tsx",
-      "target": "app_page_prevtestimonial",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app\\about\\page.tsx",
-      "source_location": "L8",
-      "weight": 1.0,
-      "_src": "app_about_page_tsx",
-      "_tgt": "about_page_aboutpage",
-      "source": "app_about_page_tsx",
-      "target": "about_page_aboutpage",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app\\faq\\page.tsx",
-      "source_location": "L11",
-      "weight": 1.0,
-      "_src": "app_faq_page_tsx",
-      "_tgt": "faq_page_togglefaq",
-      "source": "app_faq_page_tsx",
-      "target": "faq_page_togglefaq",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "components\\CountUp.tsx",
-      "source_location": "L7",
-      "weight": 1.0,
-      "_src": "components_countup_tsx",
-      "_tgt": "components_countup_countup",
-      "source": "components_countup_tsx",
-      "target": "components_countup_countup",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "components\\LayoutWrapper.tsx",
-      "source_location": "L13",
-      "weight": 1.0,
-      "_src": "components_layoutwrapper_tsx",
-      "_tgt": "components_layoutwrapper_handlescroll",
-      "source": "components_layoutwrapper_tsx",
-      "target": "components_layoutwrapper_handlescroll",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "hooks\\use-mobile.ts",
-      "source_location": "L5",
-      "weight": 1.0,
-      "_src": "hooks_use_mobile_ts",
-      "_tgt": "hooks_use_mobile_useismobile",
-      "source": "hooks_use_mobile_ts",
-      "target": "hooks_use_mobile_useismobile",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "lib\\utils.ts",
-      "source_location": "L4",
-      "weight": 1.0,
-      "_src": "lib_utils_ts",
-      "_tgt": "lib_utils_cn",
-      "source": "lib_utils_ts",
-      "target": "lib_utils_cn",
+      "_src": "app_layout_tsx",
+      "_tgt": "app_layout_rootlayout",
+      "source": "app_layout_tsx",
+      "target": "app_layout_rootlayout",
       "confidence_score": 1.0
     }
   ],
