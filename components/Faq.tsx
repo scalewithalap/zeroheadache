@@ -86,24 +86,25 @@ export default function Faq() {
       className="py-24 bg-surface dark:bg-bg border-y border-border-color"
       id="faq"
     >
-      <div className="mx-auto max-w-4xl px-4 md:px-8 w-full">
+      <div className="mx-auto max-w-5xl px-2 w-full">
         {/* Header */}
-        <div className="text-center mb-16">
-          <div className="text-xs font-sans uppercase tracking-widest text-brand mb-4">
-            QUESTIONS & ANSWERS
+        <div className="text-center mb-8">
+          <div className="text-sm font-sans uppercase tracking-widest text-brand mb-2.5">
+            FREQUENTLY ASKED QUESTIONS
           </div>
-          <h2 className="text-4xl md:text-5xl font-serif text-text-main mb-6 leading-tight">
-            Frequently asked{" "}
-            <span className="italic text-brand">questions</span>
+          <h2 className="text-4xl md:text-5xl font-serif text-text-main mb-2 leading-tight">
+            No Secrets Kept.{" "}
+            <span className="italic text-brand">Crystal Clear Answers</span>.
           </h2>
-          <p className="text-base text-text-muted leading-relaxed font-light max-w-2xl mx-auto">
-            Everything you need to know about setting up, integrating, and
-            launching Scale with Alap.
+          <p className="text-base md:text-lg text-text-muted leading-normal font-medium max-w-3xl mx-auto">
+            Everything you need to know about setting up, launching, and
+            managing your 24/7 AI-native lead capture, qualification, and
+            CRM-synced booking system.
           </p>
 
           {/* Search bar */}
-          <div className="relative mt-8 max-w-md mx-auto">
-            <div className="absolute inset-y-0 left-4 flex items-center pointer-events-none text-text-muted">
+          <div className="relative mt-6 max-w-md mx-auto">
+            <div className="absolute inset-y-0 left-5 flex items-center pointer-events-none text-text-muted">
               <Search className="w-4 h-4" />
             </div>
             <input
@@ -131,7 +132,7 @@ export default function Faq() {
                     className="w-full flex justify-between items-center p-6 text-left cursor-pointer group"
                     aria-expanded={isOpen}
                   >
-                    <span className="text-base font-semibold text-text-main group-hover:text-brand transition-colors duration-200">
+                    <span className="text-lg font-semibold text-text-main group-hover:text-brand transition-colors duration-200">
                       {faq.question}
                     </span>
                     <div className="p-1 rounded-full bg-surface-2 dark:bg-bg border border-border-color ml-4 shrink-0 text-text-main">
@@ -151,7 +152,7 @@ export default function Faq() {
                         exit={{ height: 0 }}
                         transition={{ duration: 0.25, ease: "easeInOut" }}
                       >
-                        <div className="px-6 pb-6 text-sm text-text-muted leading-relaxed font-light border-t border-border-color/60 pt-4">
+                        <div className="px-6 pb-6 text-md text-text-muted leading-relaxed font-medium border-t border-border-color/60 pt-4">
                           {faq.answer}
                         </div>
                       </motion.div>
@@ -165,7 +166,7 @@ export default function Faq() {
           <div className="text-center py-12 border border-dashed border-border-color rounded-2xl">
             <HelpCircle className="w-8 h-8 text-text-muted mx-auto mb-3" />
             <p className="text-sm text-text-muted">
-              No questions found matching "{searchQuery}".
+              Nothing found for "{searchQuery}"!
             </p>
           </div>
         )}

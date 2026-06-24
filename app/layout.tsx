@@ -18,11 +18,11 @@ const bricolageGrotesque = Bricolage_Grotesque({
 
 export const metadata: Metadata = {
   title: "Scale with Alap | 24/7 AI-Native Lead Capture, Qualify & Book",
-  description: "You didn't build your business to babysit a phone. Scale with Alap answers, qualifies, and books every lead across 9 channels — 24/7/365 — and syncs each booking to your CRM.",
+  description: "You didn't build your business to babysit a phone. Scale with Alap answers, qualifies, and books every lead across 10 channels — 24/7/365 — and syncs each booking to your CRM.",
   metadataBase: new URL("https://scalewithalap.com"),
   openGraph: {
     title: "Scale with Alap | 24/7 AI-Native Lead Capture, Qualify & Book",
-    description: "Stop losing leads to voicemail. Scale with Alap captures, qualifies, and books leads 24/7/365 across 9 channels.",
+    description: "Stop losing leads to voicemail. Scale with Alap captures, qualifies, and books leads 24/7/365 across 10 channels.",
     url: "https://scalewithalap.com",
     siteName: "Scale with Alap",
     images: [
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Scale with Alap | 24/7 AI-Native Lead Capture, Qualify & Book",
-    description: "Stop losing leads to voicemail. Scale with Alap captures, qualifies, and books leads 24/7/365 across 9 channels.",
+    description: "Stop losing leads to voicemail. Scale with Alap captures, qualifies, and books leads 24/7/365 across 10 channels.",
     images: ["/og-image.jpg"],
   },
 };

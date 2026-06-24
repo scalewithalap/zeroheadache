@@ -2,11 +2,12 @@
 
 import React from "react";
 import Image from "next/image";
+import { TrendingUp, Zap } from "lucide-react";
 
 export default function FounderNote() {
   return (
     <section
-      className="py-24 bg-bg text-text-main relative overflow-hidden"
+      className="py-24 bg-transparent text-text-main relative"
       id="founder-note"
     >
       {/* Background decoration */}
@@ -14,15 +15,15 @@ export default function FounderNote() {
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] rounded-full bg-accent-2/15 dark:bg-accent-2/5 filter blur-3xl animate-pulse" />
       </div>
 
-      <div className="mx-auto max-w-5xl px-4 md:px-8 w-full relative z-10">
-        <div className="bg-surface dark:bg-surface-2 border border-border-color rounded-[32px] overflow-hidden grid grid-cols-1 md:grid-cols-12 items-center">
+      <div className="mx-auto max-w-5xl px-2 w-full relative z-10">
+        <div className="bg-surface dark:bg-surface-2 border border-border-color rounded-4xl shadow-xl overflow-hidden grid grid-cols-1 md:grid-cols-12 items-center">
           {/* Text Half */}
           <div className="p-8 md:p-12 lg:p-16 md:col-span-7 flex flex-col justify-center text-left">
-            <span className="text-[10px] font-sans uppercase tracking-widest text-brand mb-6 bg-brand/10 dark:bg-brand/20 px-2.5 py-1 rounded-md w-fit">
+            <span className="text-xs font-sans uppercase tracking-widest text-brand mb-6 bg-brand/10 dark:bg-brand/20 px-2.5 py-1 rounded-md w-fit">
               A Message From The Founder
             </span>
 
-            <blockquote className="text-2xl md:text-3xl font-serif text-text-main leading-relaxed mb-8 italic">
+            <blockquote className="text-2xl md:text-3xl font-serif text-text-main leading-normal mb-6 italic">
               "I'm Alap. Before this I ran an operating business for six years
               and exited it — so I know exactly what a missed call costs. We
               design, build, and run the whole system, sync it to your CRM, and
@@ -33,7 +34,7 @@ export default function FounderNote() {
               <div className="font-semibold text-text-main text-base">
                 Alap Putatunda
               </div>
-              <div className="text-xs text-text-muted mt-1 font-sans">
+              <div className="text-sm text-text-muted mt-1 font-sans">
                 Founder, Scale with Alap
               </div>
             </div>
@@ -52,6 +53,23 @@ export default function FounderNote() {
             {/* Border frame effects */}
             <div className="absolute inset-0 border-l border-border-color hidden md:block" />
           </div>
+        </div>
+      </div>
+
+      {/* Stat Callouts Row */}
+      <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mt-8 max-w-5xl mx-auto px-2">
+        <div className="flex items-center gap-2 bg-success-green/5 border border-success-green/15 text-success-green px-4 py-2 rounded-xl">
+          <TrendingUp className="w-4 h-4 shrink-0" />
+          <span className="text-sm font-semibold font-sans">
+            AI front-desk agents have recovered $42,000+ annually for businesses
+            like yours.
+          </span>
+        </div>
+        <div className="flex items-center gap-2 bg-accent-ember/5 border border-accent-ember/15 text-accent-ember px-4 py-2 rounded-xl">
+          <Zap className="w-4 h-4 shrink-0" />
+          <span className="text-sm font-semibold font-sans">
+            Under 60-second response guaranteed (SLA).
+          </span>
         </div>
       </div>
     </section>

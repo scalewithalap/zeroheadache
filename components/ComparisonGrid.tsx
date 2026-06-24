@@ -27,8 +27,8 @@ export default function ComparisonGrid() {
       agency: "No (Delay of hours/days)",
     },
     {
-      feature: "All 9 Channels Covered",
-      alap: "Yes (Phone, SMS, Web, DMs, Yelp)",
+      feature: "All 10 Channels Covered",
+      alap: "Yes (Phone, SMS, Email, Forms, Social DMs)",
       voicemail: false,
       receptionist: false,
       diyBot: "No (Web chat only)",
@@ -97,7 +97,7 @@ export default function ComparisonGrid() {
 
     return (
       <div
-        className={`text-xs ${highlight ? "text-white opacity-95 font-medium" : "text-text-muted font-light"} leading-normal`}
+        className={`text-sm ${highlight ? "text-white opacity-95 font-medium" : "text-text-muted font-medium"} leading-normal`}
       >
         {val}
       </div>
@@ -116,17 +116,17 @@ export default function ComparisonGrid() {
       className="py-24 bg-bg text-text-main relative overflow-hidden"
       id="comparison"
     >
-      <div className="mx-auto max-w-7xl px-4 md:px-8 w-full">
+      <div className="mx-auto max-w-7xl px-2 w-full">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <div className="text-xs font-sans uppercase tracking-widest text-brand mb-4">
+          <div className="text-sm font-sans uppercase tracking-widest text-brand mb-4">
             COMPETITIVE MATRIX
           </div>
           <h2 className="text-4xl md:text-5xl font-serif text-text-main mb-6 leading-tight">
             How we compare to{" "}
             <span className="italic text-accent-ember">the alternatives</span>
           </h2>
-          <p className="text-base md:text-lg text-text-muted leading-relaxed font-light">
+          <p className="text-base md:text-lg text-text-muted leading-relaxed font-medium">
             Other solutions charge you for hours worked, minutes logged, or
             clicks received. Scale with Alap is outcome-driven. You pay when a
             qualified booking drops into your schedule.
@@ -138,24 +138,24 @@ export default function ComparisonGrid() {
           <table className="w-full border-collapse text-center">
             <thead>
               <tr className="border-b border-border-color bg-surface-2/40 dark:bg-bg/40">
-                <th className="p-6 text-left text-xs font-sans uppercase tracking-wider text-text-muted w-1/4">
+                <th className="p-6 text-left text-sm font-sans uppercase tracking-wider text-text-muted w-1/4">
                   Comparison Criteria
                 </th>
-                <th className="p-6 text-xs font-sans uppercase tracking-wider text-white bg-brand w-1/5 relative">
+                <th className="p-6 text-sm font-sans uppercase tracking-wider text-white bg-brand w-1/5 relative">
                   <span className="flex items-center justify-center gap-1">
                     <Sparkles className="w-3.5 h-3.5" /> Scale with Alap
                   </span>
                 </th>
-                <th className="p-6 text-xs font-sans uppercase tracking-wider text-text-muted w-1/5 border-l border-border-color/60">
+                <th className="p-6 text-sm font-sans uppercase tracking-wider text-text-muted w-1/5 border-l border-border-color/60">
                   Voicemail
                 </th>
-                <th className="p-6 text-xs font-sans uppercase tracking-wider text-text-muted w-1/5 border-l border-border-color/60">
+                <th className="p-6 text-sm font-sans uppercase tracking-wider text-text-muted w-1/5 border-l border-border-color/60">
                   Receptionist
                 </th>
-                <th className="p-6 text-xs font-sans uppercase tracking-wider text-text-muted w-1/5 border-l border-border-color/60">
+                <th className="p-6 text-sm font-sans uppercase tracking-wider text-text-muted w-1/5 border-l border-border-color/60">
                   DIY Chatbot
                 </th>
-                <th className="p-6 text-xs font-sans uppercase tracking-wider text-text-muted w-1/5 border-l border-border-color/60">
+                <th className="p-6 text-sm font-sans uppercase tracking-wider text-text-muted w-1/5 border-l border-border-color/60">
                   Lead-Gen Agency
                 </th>
               </tr>
@@ -166,7 +166,7 @@ export default function ComparisonGrid() {
                   key={idx}
                   className="border-b border-border-color last:border-0 hover:bg-surface-2/10"
                 >
-                  <td className="p-5 text-left text-xs font-semibold text-text-main border-r border-border-color/60">
+                  <td className="p-5 text-left text-sm font-semibold text-text-main border-r border-border-color/60">
                     {row.feature}
                   </td>
                   <td className="p-5 bg-brand text-white font-medium">
@@ -202,7 +202,7 @@ export default function ComparisonGrid() {
                     key as "voicemail" | "receptionist" | "diyBot" | "agency",
                   )
                 }
-                className={`px-4 py-2 rounded-full text-xs font-semibold border cursor-pointer transition-all duration-200 ${
+                className={`px-4 py-2 rounded-full text-sm font-semibold border cursor-pointer transition-all duration-200 ${
                   selectedCompetitor === key
                     ? "bg-brand text-white border-brand"
                     : "bg-surface dark:bg-surface-2 text-text-muted border-border-color hover:text-text-main"
@@ -220,7 +220,7 @@ export default function ComparisonGrid() {
 
           {/* Comparison Cards list */}
           <div className="bg-surface dark:bg-surface-2 border border-border-color rounded-2xl overflow-hidden shadow-xs divide-y divide-border-color">
-            <div className="p-5 bg-surface-2/40 dark:bg-bg/40 grid grid-cols-2 text-center text-xs font-sans uppercase tracking-wider text-text-muted">
+            <div className="p-5 bg-surface-2/40 dark:bg-bg/40 grid grid-cols-2 text-center text-sm font-sans uppercase tracking-wider text-text-muted">
               <div>Scale with Alap</div>
               <div>{competitorNames[selectedCompetitor]}</div>
             </div>
@@ -229,7 +229,7 @@ export default function ComparisonGrid() {
               const compVal = row[selectedCompetitor as keyof CompareRow];
               return (
                 <div key={idx} className="p-5 space-y-3">
-                  <div className="text-xs font-semibold text-text-main text-center bg-surface-2 dark:bg-bg py-1 px-3 rounded-md border border-border-color/50">
+                  <div className="text-sm font-semibold text-text-main text-center bg-surface-2 dark:bg-bg py-1 px-3 rounded-md border border-border-color/50">
                     {row.feature}
                   </div>
                   <div className="grid grid-cols-2 gap-4 text-center items-center">

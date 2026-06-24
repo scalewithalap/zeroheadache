@@ -19,7 +19,7 @@ export default function Footer() {
           logo: "https://scalewithalap.com/alap.webp",
         },
         description:
-          "AI-native managed service that answers, qualifies, and books every inbound lead across 9 channels 24/7/365, then syncs each booking to your CRM.",
+          "AI-native managed service that answers, qualifies, and books every inbound lead across 10 channels 24/7/365, then syncs each booking to your CRM.",
         offers: {
           "@type": "AggregateOffer",
           priceCurrency: "USD",
@@ -112,7 +112,7 @@ export default function Footer() {
         </div>
 
         <div className="mx-auto max-w-4xl px-4 md:px-8 relative z-10">
-          <span className="inline-flex items-center gap-1.5 bg-white/15 px-3.5 py-1 rounded-full text-xs font-sans uppercase tracking-widest text-accent-2 mb-6">
+          <span className="inline-flex items-center gap-1.5 bg-white/15 px-3.5 py-1 rounded-full text-sm font-sans uppercase tracking-widest text-accent-2 mb-6">
             Get Started Today
           </span>
 
@@ -122,7 +122,7 @@ export default function Footer() {
             <span className="italic text-accent-2">Don't add headcount.</span>
           </h2>
 
-          <p className="text-base md:text-lg opacity-85 leading-relaxed font-light max-w-xl mx-auto mb-10">
+          <p className="text-base md:text-lg opacity-85 leading-relaxed font-medium max-w-xl mx-auto mb-10">
             Secure your lead pipeline 24/7/365. Stop sending callers to
             voicemail. Start locking in high-value bookings automatically.
           </p>
@@ -146,7 +146,7 @@ export default function Footer() {
           </div>
 
           {/* Trust points footer */}
-          <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-xs text-accent-3/80 font-sans mt-8 border-t border-white/10 pt-6">
+          <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-sm text-accent-3/80 font-sans mt-8 border-t border-white/10 pt-6">
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-4 h-4 text-accent-2" /> 60s Answer SLA
             </span>
@@ -176,12 +176,12 @@ export default function Footer() {
                   Alap
                 </span>
               </a>
-              <p className="text-xs text-text-muted leading-relaxed font-light max-w-sm">
+              <p className="text-sm text-text-muted leading-relaxed font-medium max-w-sm">
                 24/7 AI-native managed service answering, qualifying, and
-                booking every inbound lead across 9 channels, synced directly to
-                your CRM.
+                booking every inbound lead across 10 channels, synced directly
+                to your CRM.
               </p>
-              <div className="text-[11px] text-text-muted/80 bg-surface-2 dark:bg-surface border border-border-color rounded-lg p-3 italic leading-normal">
+              <div className="text-xs text-text-muted/80 bg-surface-2 dark:bg-surface border border-border-color rounded-lg p-3 italic leading-normal">
                 "We are not a marketing, ads, SEO, or lead-generation service."
               </div>
             </div>
@@ -189,10 +189,10 @@ export default function Footer() {
             {/* Column 2: Nav links */}
             <div className="md:col-span-4 grid grid-cols-2 gap-4">
               <div>
-                <div className="text-xs font-sans uppercase tracking-wider text-text-muted mb-4">
+                <div className="text-sm font-sans uppercase tracking-wider text-text-muted mb-4">
                   Product
                 </div>
-                <ul className="space-y-2 text-xs font-medium text-text-muted">
+                <ul className="space-y-2 text-sm font-medium text-text-muted">
                   <li>
                     <a
                       href="#how-it-works"
@@ -228,10 +228,10 @@ export default function Footer() {
                 </ul>
               </div>
               <div>
-                <div className="text-xs font-sans uppercase tracking-wider text-text-muted mb-4">
+                <div className="text-sm font-sans uppercase tracking-wider text-text-muted mb-4">
                   Trust
                 </div>
-                <ul className="space-y-2 text-xs font-medium text-text-muted">
+                <ul className="space-y-2 text-sm font-medium text-text-muted">
                   <li>
                     <a
                       href="#faq"
@@ -262,10 +262,10 @@ export default function Footer() {
 
             {/* Column 3: Contact & DMs */}
             <div className="md:col-span-3 space-y-4">
-              <div className="text-xs font-sans uppercase tracking-wider text-text-muted mb-4">
+              <div className="text-sm font-sans uppercase tracking-wider text-text-muted mb-4">
                 Connect
               </div>
-              <ul className="space-y-3 text-xs font-medium text-text-muted">
+              <ul className="space-y-3 text-sm font-medium text-text-muted">
                 <li className="flex items-center gap-2">
                   <Mail className="w-4 h-4 text-brand" />
                   <a
@@ -291,7 +291,7 @@ export default function Footer() {
           </div>
 
           {/* Bottom copyright and legal */}
-          <div className="border-t border-border-color pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-text-muted font-light">
+          <div className="border-t border-border-color pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-text-muted font-medium">
             <div>
               © {new Date().getFullYear()} Scale with Alap. All rights reserved.
             </div>

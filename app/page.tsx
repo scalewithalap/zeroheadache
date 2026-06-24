@@ -1,17 +1,17 @@
 import React from "react";
-import SmoothScroll from "./components/SmoothScroll";
-import Navbar from "./components/Navbar";
-import Hero from "./components/Hero";
-import ChannelsGrid from "./components/ChannelsGrid";
-import ProblemTimeline from "./components/ProblemTimeline";
-import HowItWorks from "./components/HowItWorks";
-import RoiCalculator from "./components/RoiCalculator";
-import IndustryCarousel from "./components/IndustryCarousel";
-import ComparisonGrid from "./components/ComparisonGrid";
-import Pricing from "./components/Pricing";
-import FounderNote from "./components/FounderNote";
-import Faq from "./components/Faq";
-import Footer from "./components/Footer";
+import SmoothScroll from "../components/SmoothScroll";
+import Navbar from "../components/Navbar";
+import Hero from "../components/Hero";
+import ChannelsGrid from "../components/ChannelsGrid";
+import ProblemTimeline from "../components/ProblemTimeline";
+import HowItWorks from "../components/HowItWorks";
+import RoiCalculator from "../components/RoiCalculator";
+import IndustryCarousel from "../components/IndustryCarousel";
+import ComparisonGrid from "../components/ComparisonGrid";
+import Pricing from "../components/Pricing";
+import FounderNote from "../components/FounderNote";
+import Faq from "../components/Faq";
+import Footer from "../components/Footer";
 
 export default function Home() {
   return (

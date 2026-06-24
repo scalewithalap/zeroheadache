@@ -72,17 +72,17 @@ export default function RoiCalculator() {
         <div className="absolute bottom-[20%] right-[10%] w-[400px] h-[400px] rounded-full bg-accent-lilac/20 dark:bg-accent-lilac/5 filter blur-3xl" />
       </div>
 
-      <div className="mx-auto max-w-7xl px-4 md:px-8 w-full relative z-10">
+      <div className="mx-auto max-w-7xl px-2 w-full relative z-10">
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <div className="text-xs font-sans uppercase tracking-widest text-brand mb-4">
+          <div className="text-sm font-sans uppercase tracking-widest text-brand mb-4">
             ROI PROJECTION MODEL
           </div>
           <h2 className="text-4xl md:text-5xl font-serif text-text-main mb-6 leading-tight">
             Calculate what unanswered leads{" "}
             <span className="italic text-accent-ember">are costing you</span>
           </h2>
-          <p className="text-base md:text-lg text-text-muted leading-relaxed font-light">
+          <p className="text-base md:text-lg text-text-muted leading-relaxed font-medium">
             Adjust the sliders below based on your current business metrics.
             Watch how fast missed phone calls and unread messages compound into
             lost revenue, and see what you recover.
@@ -257,39 +257,39 @@ export default function RoiCalculator() {
             <div className="relative z-10">
               <div className="flex items-center gap-2 mb-6">
                 <TrendingUp className="w-5 h-5 text-accent-2" />
-                <span className="text-xs font-sans uppercase tracking-widest text-accent-2 font-semibold">
+                <span className="text-sm font-sans uppercase tracking-widest text-accent-2 font-semibold">
                   Recovery Projections
                 </span>
               </div>
 
               {/* Losses */}
               <div className="mb-6">
-                <div className="text-xs opacity-75 font-light">
+                <div className="text-sm opacity-75 font-medium">
                   You are losing approximately
                 </div>
                 <div className="text-3xl font-serif text-accent-ember font-bold mt-1">
                   {formatCurrency(losingRevenue)}{" "}
-                  <span className="text-xs font-sans opacity-70 font-normal">
+                  <span className="text-sm font-sans opacity-70 font-normal">
                     / month
                   </span>
                 </div>
-                <div className="text-[11px] opacity-60 mt-1">
+                <div className="text-xs opacity-60 mt-1">
                   From ~{missedLeads} unanswered leads hitting voicemail.
                 </div>
               </div>
 
               {/* Recovered */}
               <div className="mb-8 p-6 bg-white/10 rounded-2xl border border-white/15">
-                <div className="flex items-center gap-1.5 text-xs text-accent-2 font-semibold mb-2">
+                <div className="flex items-center gap-1.5 text-sm text-accent-2 font-semibold mb-2">
                   <Sparkles className="w-3.5 h-3.5" /> Scale with Alap Recovers
                 </div>
                 <div className="text-4xl font-serif text-white font-bold">
                   {formatCurrency(recoveredRevenue)}{" "}
-                  <span className="text-xs font-sans opacity-80 font-normal">
+                  <span className="text-sm font-sans opacity-80 font-normal">
                     / month
                   </span>
                 </div>
-                <div className="text-[11px] opacity-80 mt-1">
+                <div className="text-xs opacity-80 mt-1">
                   Rescuing{" "}
                   <span className="font-semibold text-white">
                     {recoveredBookings} booked appointments
@@ -300,7 +300,7 @@ export default function RoiCalculator() {
 
               {/* Recommended Plan */}
               <div className="border-t border-white/20 pt-6 mb-8">
-                <div className="flex justify-between items-center text-xs opacity-75 mb-2">
+                <div className="flex justify-between items-center text-sm opacity-75 mb-2">
                   <span>Recommended Plan:</span>
                   <span className="font-sans bg-white/15 px-2 py-0.5 rounded font-semibold text-white">
                     {recommendedPlan.name} Plan
@@ -309,11 +309,11 @@ export default function RoiCalculator() {
                 <div className="flex justify-between items-baseline">
                   <span className="text-2xl font-serif font-bold">
                     {formatCurrency(recommendedPlan.price)}{" "}
-                    <span className="text-xs font-sans opacity-75 font-normal">
+                    <span className="text-sm font-sans opacity-75 font-normal">
                       / month
                     </span>
                   </span>
-                  <span className="text-xs font-sans text-accent-2 font-bold bg-white/10 px-2.5 py-1 rounded-full">
+                  <span className="text-sm font-sans text-accent-2 font-bold bg-white/10 px-2.5 py-1 rounded-full">
                     {roiMultiple}x Est. ROI
                   </span>
                 </div>

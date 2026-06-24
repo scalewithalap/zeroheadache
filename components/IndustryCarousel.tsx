@@ -131,10 +131,10 @@ export default function IndustryCarousel() {
       className="py-24 bg-surface dark:bg-bg border-y border-border-color"
       id="industries"
     >
-      <div className="mx-auto max-w-7xl px-4 md:px-8 w-full">
+      <div className="mx-auto max-w-7xl px-2 w-full">
         {/* Header */}
         <div className="max-w-3xl mb-16">
-          <div className="text-xs font-sans uppercase tracking-widest text-brand mb-4">
+          <div className="text-sm font-sans uppercase tracking-widest text-brand mb-4">
             BUILT FOR LOCAL SERVICE LEADERS
           </div>
           <h2 className="text-4xl md:text-5xl font-serif text-text-main mb-6 leading-tight">
@@ -143,7 +143,7 @@ export default function IndustryCarousel() {
               for your specific industry
             </span>
           </h2>
-          <p className="text-base md:text-lg text-text-muted leading-relaxed font-light">
+          <p className="text-base md:text-lg text-text-muted leading-relaxed font-medium">
             We configure specialized agent scripts mapping to your operating
             vertical. If you run a local-service business with a{" "}
             <span className="font-semibold text-text-main">
@@ -204,26 +204,26 @@ export default function IndustryCarousel() {
                 {/* Detail half */}
                 <div className="p-8 flex flex-col justify-between">
                   <div>
-                    <span className="text-[10px] font-sans uppercase tracking-widest text-brand bg-brand/10 dark:bg-brand/20 px-2.5 py-1 rounded-md">
+                    <span className="text-xs font-sans uppercase tracking-widest text-brand bg-brand/10 dark:bg-brand/20 px-2.5 py-1 rounded-md">
                       Industry Playbook
                     </span>
                     <h3 className="text-3xl font-serif text-text-main mt-4 mb-2">
                       {industries[activeIdx].name}
                     </h3>
-                    <p className="text-xs text-text-muted leading-relaxed font-light mb-6">
+                    <p className="text-sm text-text-muted leading-relaxed font-medium mb-6">
                       {industries[activeIdx].tagline}
                     </p>
 
                     {/* Checklists */}
                     <div className="space-y-3 mb-6">
-                      <div className="text-[10px] font-sans uppercase tracking-wider text-text-muted">
+                      <div className="text-xs font-sans uppercase tracking-wider text-text-muted">
                         Approved Qualification Checks
                       </div>
                       <div className="space-y-2">
                         {industries[activeIdx].questions.map((q, qidx) => (
                           <div
                             key={qidx}
-                            className="flex items-start gap-2 text-xs font-light text-text-main leading-relaxed"
+                            className="flex items-start gap-2 text-sm font-medium text-text-main leading-relaxed"
                           >
                             <Check className="w-4 h-4 text-success-green shrink-0 mt-0.5" />
                             <span>{q}</span>
@@ -235,13 +235,13 @@ export default function IndustryCarousel() {
 
                   {/* Actions & Integration footer */}
                   <div className="border-t border-border-color/80 pt-6">
-                    <div className="flex justify-between items-center text-[10px] font-sans text-text-muted mb-2">
+                    <div className="flex justify-between items-center text-xs font-sans text-text-muted mb-2">
                       <span>Preferred Integration:</span>
                       <span className="text-brand font-semibold">
                         {industries[activeIdx].integration}
                       </span>
                     </div>
-                    <p className="text-xs text-text-muted leading-relaxed font-light">
+                    <p className="text-sm text-text-muted leading-relaxed font-medium">
                       <span className="font-semibold text-text-main">
                         Outcome:
                       </span>{" "}

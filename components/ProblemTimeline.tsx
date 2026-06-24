@@ -51,11 +51,11 @@ export default function ProblemTimeline() {
       className="py-24 bg-bg text-text-main relative overflow-hidden"
       id="problem"
     >
-      <div className="mx-auto max-w-7xl px-4 md:px-8 w-full">
+      <div className="mx-auto max-w-7xl px-2 w-full">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
           {/* Left Column: Sticky Problem copy */}
           <div className="lg:col-span-5 lg:sticky lg:top-32 flex flex-col justify-start">
-            <div className="text-xs font-sans uppercase tracking-widest text-brand mb-4">
+            <div className="text-sm font-sans uppercase tracking-widest text-brand mb-4">
               THE HARD TRUTH
             </div>
             <h2 className="text-4xl md:text-5xl font-serif leading-tight text-text-main mb-6">
@@ -64,12 +64,12 @@ export default function ProblemTimeline() {
                 and it's the phone.
               </span>
             </h2>
-            <p className="text-base md:text-lg text-text-muted leading-relaxed font-light mb-6">
+            <p className="text-base md:text-lg text-text-muted leading-relaxed font-medium mb-6">
               You can't be on the job and on the phone at once; you can't answer
               a 9pm DM during dinner; and staffing a front desk around the clock
               is expensive, fragile, and prone to human error.
             </p>
-            <p className="text-base md:text-lg text-text-muted leading-relaxed font-light mb-8">
+            <p className="text-base md:text-lg text-text-muted leading-relaxed font-medium mb-8">
               Most callers who hit voicemail never leave one — they just dial
               the next name on Google. You already paid to make that phone ring;
               then the lead walked, and you never knew.
@@ -80,7 +80,7 @@ export default function ProblemTimeline() {
               <div className="text-sm font-semibold text-text-main mb-2">
                 Did you know?
               </div>
-              <p className="text-xs text-text-muted leading-relaxed">
+              <p className="text-sm text-text-muted leading-relaxed">
                 Over 62% of calls to small businesses go unanswered. Out of
                 those missed calls, 85% of callers will not call back or leave a
                 message. They choose a competitor immediately.
@@ -104,11 +104,11 @@ export default function ProblemTimeline() {
                     <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
                       <div className="flex items-center gap-2">
                         <Clock className="w-4 h-4 text-text-muted" />
-                        <span className="text-xs font-sans font-semibold text-text-muted">
+                        <span className="text-sm font-sans font-semibold text-text-muted">
                           {evt.time}
                         </span>
-                        <span className="text-xs text-text-muted">•</span>
-                        <span className="text-xs font-medium text-text-muted">
+                        <span className="text-sm text-text-muted">•</span>
+                        <span className="text-sm font-medium text-text-muted">
                           {evt.activity}
                         </span>
                       </div>
@@ -121,7 +121,7 @@ export default function ProblemTimeline() {
                     <h3 className="text-base font-semibold text-text-main mb-2">
                       {evt.title}
                     </h3>
-                    <p className="text-xs text-text-muted leading-relaxed font-light">
+                    <p className="text-sm text-text-muted leading-relaxed font-medium">
                       {evt.desc}
                     </p>
                   </div>
@@ -143,7 +143,7 @@ export default function ProblemTimeline() {
                   <span className="italic text-accent-2">unanswered-leads</span>{" "}
                   problem.
                 </h3>
-                <p className="text-sm font-light leading-relaxed opacity-90 mb-8 max-w-2xl">
+                <p className="text-sm font-medium leading-relaxed opacity-90 mb-8 max-w-2xl">
                   We are <span className="font-semibold underline">not</span> a
                   marketing, ads, SEO, or lead-gen agency. We make sure the
                   leads{" "}
@@ -158,10 +158,10 @@ export default function ProblemTimeline() {
                       <Check className="w-3.5 h-3.5" />
                     </div>
                     <div>
-                      <div className="text-xs font-semibold text-white">
+                      <div className="text-sm font-semibold text-white">
                         We Maximize Existing spend
                       </div>
-                      <div className="text-[11px] opacity-75 mt-0.5">
+                      <div className="text-xs opacity-75 mt-0.5">
                         Capture value you already paid to generate with
                         ad/marketing clicks.
                       </div>
@@ -172,10 +172,10 @@ export default function ProblemTimeline() {
                       <Check className="w-3.5 h-3.5" />
                     </div>
                     <div>
-                      <div className="text-xs font-semibold text-white">
+                      <div className="text-sm font-semibold text-white">
                         Outcome-Based Guarantee
                       </div>
-                      <div className="text-[11px] opacity-75 mt-0.5">
+                      <div className="text-xs opacity-75 mt-0.5">
                         Never pay for minutes or AI runtime. Only pay for booked
                         appts.
                       </div>

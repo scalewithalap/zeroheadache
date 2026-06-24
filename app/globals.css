@@ -18,30 +18,30 @@
 }
 
 :root {
-  --bg: #FBF8F3;   /* warm paper */
-  --surface: #FFFFFF;
-  --surface-2: #F1EBE1;
-  --text: #14141E;
-  --text-mut: #5A5A66;
-  --brand: #2E4BFF;   /* cobalt */
-  --accent: #FF6A3D;  /* ember */
-  --accent-2: #B7A8FF; /* lilac */
-  --accent-3: #BFE3FF; /* mist */
-  --success: #15B87A;
-  --border: rgba(20, 20, 30, 0.10);
+  --bg: #fbf8f3; /* warm paper */
+  --surface: #ffffff;
+  --surface-2: #f1ebe1;
+  --text: #0f0f10;
+  --text-mut: #35353a;
+  --brand: #0300b5; /* cobalt */
+  --accent: #ff5623; /* ember */
+  --accent-2: #b7a8ff; /* lilac */
+  --accent-3: #bfe3ff; /* mist */
+  --success: #0faf00;
+  --border: rgba(20, 20, 30, 0.1);
 }
 
 .dark {
-  --bg: #0B0B12;   /* ink */
-  --surface: #14141E;
-  --surface-2: #1B1B26;
-  --text: #F4F1EC;
+  --bg: #0b0b12; /* ink */
+  --surface: #14141e;
+  --surface-2: #1b1b26;
+  --text: #f4f1ec;
   --text-mut: rgba(244, 241, 236, 0.62);
-  --brand: #6E84FF;   /* lightened cobalt */
-  --accent: #FF7E57;  /* lightened ember */
-  --accent-2: #C7BBFF;
-  --accent-3: #BFE3FF;
-  --success: #2ED99A;
+  --brand: #6e84ff; /* lightened cobalt */
+  --accent: #ff7e57; /* lightened ember */
+  --accent-2: #c7bbff;
+  --accent-3: #bfe3ff;
+  --success: #2ed99a;
   --border: rgba(244, 241, 236, 0.12);
 }
 
@@ -49,11 +49,14 @@ html {
   scroll-behavior: initial;
 }
 
-html, body {
+html,
+body {
   background-color: var(--bg);
   color: var(--text);
   font-family: var(--font-bricolage-grotesque), sans-serif;
-  transition: background-color 0.3s ease, color 0.3s ease;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
 }
 
 /* Custom scrollbar */
@@ -95,7 +98,7 @@ html.lenis {
 /* Custom design classes */
 .bg-grid-pattern {
   background-size: 40px 40px;
-  background-image: 
+  background-image:
     linear-gradient(to right, var(--border) 1px, transparent 1px),
     linear-gradient(to bottom, var(--border) 1px, transparent 1px);
 }
@@ -129,7 +132,12 @@ html.lenis {
 }
 
 /* Type styling helpers */
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-family: var(--font-instrument-serif), serif;
   font-weight: 400;
 }

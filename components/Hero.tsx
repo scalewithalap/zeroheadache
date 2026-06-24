@@ -9,9 +9,15 @@ import {
   Calendar,
   ArrowUpRight,
   Zap,
-  ShieldCheck,
 } from "lucide-react";
 import { motion, AnimatePresence } from "motion/react";
+import {
+  OpenAI,
+  Anthropic,
+  Gemini,
+  DeepSeek,
+  ElevenLabs,
+} from "@lobehub/icons";
 
 interface ChatMessage {
   sender: "user" | "ai" | "system";
@@ -173,10 +179,10 @@ export default function Hero() {
         <div className="absolute inset-0 bg-grid-pattern opacity-[0.03] dark:opacity-[0.07]" />
       </div>
 
-      <div className="mx-auto max-w-7xl px-4 md:px-8 w-full z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+      <div className="mx-auto max-w-7xl px-2 w-full z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
         {/* Left Column: Typography & Conversion Copy */}
         <div className="lg:col-span-7 flex flex-col items-start text-left">
-          <div className="inline-flex items-center gap-2 border border-border-color bg-surface/60 dark:bg-surface-2/60 backdrop-blur-md px-4 py-1.5 rounded-full text-xs font-semibold text-text-muted mb-6 shadow-xs">
+          <div className="inline-flex items-center gap-2 border border-border-color bg-surface/60 dark:bg-surface-2/60 backdrop-blur-md px-4 py-1.5 rounded-full text-sm font-semibold text-text-muted mb-6 shadow-xs">
             <span className="w-2 h-2 rounded-full bg-success-green animate-pulse" />
             24/7 AI-Native Lead Capture · Qualify · Book
           </div>
@@ -188,10 +194,10 @@ export default function Hero() {
             </span>
           </h1>
 
-          <p className="text-lg md:text-xl text-text-muted leading-relaxed max-w-xl mb-8 font-light">
+          <p className="text-lg md:text-xl text-text-muted leading-relaxed max-w-xl mb-8 font-medium">
             Every missed call, unread DM, and after-hours inquiry is a job your
             competitor just booked. Scale with Alap answers, qualifies, and
-            books every lead across 9 channels — 24/7/365 — then drops it
+            books every lead across 10 channels — 24/7/365 — then drops it
             straight into your CRM.
           </p>
 
@@ -213,16 +219,48 @@ export default function Hero() {
             </a>
           </div>
 
-          {/* SLA Reassurance */}
-          <div className="flex items-start gap-3 max-w-xl border-t border-border-color/80 pt-6 mt-2 w-full">
-            <ShieldCheck className="w-5 h-5 text-success-green shrink-0 mt-0.5" />
-            <p className="text-xs text-text-muted leading-relaxed">
-              <span className="font-semibold text-text-main">
-                SLA-backed Guarantee:
-              </span>{" "}
-              Every lead answered in under 60 seconds, or your next month is
-              free. You pay for booked appointments, never minutes.
-            </p>
+          {/* Trust Strip: SLA + Testimonial + AI Logos */}
+          <div className="w-full border-t border-border-color/80 pt-6 mt-2 space-y-4">
+            {/* Row 1: SLA Badge + Testimonial Card */}
+            <div className="flex flex-col sm:flex-row items-start sm:items-center gap-3">
+              {/* SLA Badge */}
+              <div className="inline-flex items-center gap-1.5 bg-success-green/10 border border-success-green/20 text-success-green px-3 py-1.5 rounded-full text-sm font-semibold shrink-0">
+                <Zap className="w-3.5 h-3.5" />
+                60s SLA · or next month free
+              </div>
+
+              {/* Testimonial Mini-Card */}
+              <div className="flex items-center gap-3 bg-surface dark:bg-surface-2 border border-border-color rounded-xl px-4 py-2.5">
+                <p className="text-sm text-text-main leading-snug font-medium italic">
+                  "We recovered $18K in our first 60 days."
+                </p>
+                <div className="flex flex-col items-end shrink-0">
+                  <span className="text-xs text-text-muted">
+                    — Mike R., HVAC Owner
+                  </span>
+                  <div className="flex items-center gap-1.5 mt-0.5">
+                    <span className="text-xs text-yellow-500">★★★★★</span>
+                    <span className="text-xs font-bold text-success-green bg-success-green/10 px-1.5 py-0.5 rounded">
+                      $18K recovered
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Row 2: AI Logos Bar */}
+            <div className="flex items-center gap-3 text-text-muted">
+              <span className="text-xs uppercase tracking-wider font-sans font-semibold shrink-0">
+                Powered by
+              </span>
+              <div className="flex items-center gap-4 opacity-50 grayscale hover:grayscale-0 transition-all duration-300">
+                <OpenAI className="h-5 w-auto" />
+                <Anthropic className="h-5 w-auto" />
+                <Gemini className="h-5 w-auto" />
+                <DeepSeek className="h-5 w-auto" />
+                <ElevenLabs className="h-5 w-auto" />
+              </div>
+            </div>
           </div>
         </div>
 
@@ -236,7 +274,7 @@ export default function Hero() {
                 <div className="w-3 h-3 rounded-full bg-yellow-400" />
                 <div className="w-3 h-3 rounded-full bg-green-400" />
               </div>
-              <div className="text-[11px] font-sans text-text-muted bg-surface-2 dark:bg-bg px-2.5 py-0.5 rounded-full flex items-center gap-1.5 border border-border-color">
+              <div className="text-xs font-sans text-text-muted bg-surface-2 dark:bg-bg px-2.5 py-0.5 rounded-full flex items-center gap-1.5 border border-border-color">
                 <span className="w-1.5 h-1.5 rounded-full bg-success-green animate-ping" />
                 live-capture-agent.js
               </div>
@@ -249,15 +287,15 @@ export default function Hero() {
                   {scenarios[currentScenario].icon}
                 </div>
                 <div>
-                  <div className="text-xs font-semibold text-text-main">
+                  <div className="text-sm font-semibold text-text-main">
                     {scenarios[currentScenario].channel}
                   </div>
-                  <div className="text-[10px] text-text-muted">
+                  <div className="text-xs text-text-muted">
                     {scenarios[currentScenario].industry}
                   </div>
                 </div>
               </div>
-              <div className="text-xs font-semibold text-success-green bg-success-green/10 px-2.5 py-1 rounded-full">
+              <div className="text-sm font-semibold text-success-green bg-success-green/10 px-2.5 py-1 rounded-full">
                 {scenarios[currentScenario].value}
               </div>
             </div>
@@ -272,7 +310,7 @@ export default function Hero() {
                         key={i}
                         initial={{ opacity: 0, y: 10, scale: 0.95 }}
                         animate={{ opacity: 1, y: 0, scale: 1 }}
-                        className="self-end max-w-[85%] bg-surface-2 dark:bg-surface border border-border-color rounded-2xl rounded-tr-none px-4 py-2.5 text-xs text-text-main shadow-xs"
+                        className="self-end max-w-[85%] bg-surface-2 dark:bg-surface border border-border-color rounded-2xl rounded-tr-none px-4 py-2.5 text-sm text-text-main shadow-xs"
                       >
                         {msg.text}
                       </motion.div>
@@ -283,7 +321,7 @@ export default function Hero() {
                         key={i}
                         initial={{ opacity: 0, y: 10, scale: 0.95 }}
                         animate={{ opacity: 1, y: 0, scale: 1 }}
-                        className="self-start max-w-[85%] bg-brand text-white rounded-2xl rounded-tl-none px-4 py-2.5 text-xs font-light shadow-md"
+                        className="self-start max-w-[85%] bg-brand text-white rounded-2xl rounded-tl-none px-4 py-2.5 text-sm font-medium shadow-md"
                       >
                         {msg.text}
                       </motion.div>
@@ -294,7 +332,7 @@ export default function Hero() {
                         key={i}
                         initial={{ opacity: 0, scale: 0.9 }}
                         animate={{ opacity: 1, scale: 1 }}
-                        className="self-center w-full max-w-[90%] bg-success-green/10 border border-success-green/20 text-success-green rounded-xl py-2 px-3 text-[10px] font-sans flex items-center gap-2 mt-1"
+                        className="self-center w-full max-w-[90%] bg-success-green/10 border border-success-green/20 text-success-green rounded-xl py-2 px-3 text-xs font-sans flex items-center gap-2 mt-1"
                       >
                         <CheckCircle2 className="w-3.5 h-3.5 shrink-0" />
                         <span>{msg.text}</span>
