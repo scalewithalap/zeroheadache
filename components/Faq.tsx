@@ -81,30 +81,46 @@ export default function Faq() {
     setOpenIdx(openIdx === idx ? null : idx);
   };
 
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://scalewithalap.com/#faq-schema",
+    mainEntity: faqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: faq.answer,
+      },
+    })),
+  };
+
   return (
-    <section
-      className="py-24 bg-surface dark:bg-bg border-y border-border-color"
-      id="faq"
-    >
+    <section className="py-24 bg-surface border-y border-border" id="faq">
+      {/* Inject JSON-LD Schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
       <div className="mx-auto max-w-5xl px-2 w-full">
         {/* Header */}
         <div className="text-center mb-8">
           <div className="text-sm font-sans uppercase tracking-widest text-brand mb-2.5">
             FREQUENTLY ASKED QUESTIONS
           </div>
-          <h2 className="text-4xl md:text-5xl font-serif text-text-main mb-2 leading-tight">
+          <h2 className="text-4xl md:text-5xl font-serif text-main mb-2 leading-tight">
             No Secrets Kept.{" "}
-            <span className="italic text-brand">Crystal Clear Answers</span>.
+            <span className="italic text-brand">Crystal Clear Answers.</span>
           </h2>
-          <p className="text-base md:text-lg text-text-muted leading-normal font-medium max-w-3xl mx-auto">
-            Everything you need to know about setting up, launching, and
-            managing your 24/7 AI-native lead capture, qualification, and
-            CRM-synced booking system.
+          <p className="text-base md:text-lg text-muted leading-normal font-medium max-w-3xl mx-auto">
+            Everything you need to know about Scale with Alap - onboarding,
+            setup, and managing your 24/7 AI-native lead capture, qualification,
+            and CRM-synced booking system.
           </p>
 
           {/* Search bar */}
           <div className="relative mt-6 max-w-md mx-auto">
-            <div className="absolute inset-y-0 left-5 flex items-center pointer-events-none text-text-muted">
+            <div className="absolute inset-y-0 left-5 flex items-center pointer-events-none text-muted">
               <Search className="w-4 h-4" />
             </div>
             <input
@@ -112,7 +128,7 @@ export default function Faq() {
               placeholder="Search questions or keywords..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              className="w-full pl-11 pr-4 py-3 bg-surface-2/40 dark:bg-surface-2/20 border border-border-color rounded-full text-sm text-text-main placeholder-text-muted focus:outline-hidden focus:border-brand transition-colors duration-200"
+              className="w-full pl-11 pr-4 py-3 bg-surface-2/40 border border-border rounded-full text-sm text-main placeholder-muted focus:outline-hidden focus:border-brand transition-colors duration-200"
             />
           </div>
         </div>
@@ -125,17 +141,17 @@ export default function Faq() {
               return (
                 <div
                   key={idx}
-                  className="border border-border-color rounded-2xl bg-surface dark:bg-surface-2 overflow-hidden transition-all duration-200"
+                  className="border border-border rounded-2xl bg-surface overflow-hidden transition-all duration-200"
                 >
                   <button
                     onClick={() => toggleFaq(idx)}
                     className="w-full flex justify-between items-center p-6 text-left cursor-pointer group"
                     aria-expanded={isOpen}
                   >
-                    <span className="text-lg font-semibold text-text-main group-hover:text-brand transition-colors duration-200">
+                    <span className="text-lg font-semibold text-main group-hover:text-brand transition-colors duration-200">
                       {faq.question}
                     </span>
-                    <div className="p-1 rounded-full bg-surface-2 dark:bg-bg border border-border-color ml-4 shrink-0 text-text-main">
+                    <div className="p-1 rounded-full bg-surface-2 border border-border ml-4 shrink-0 text-main">
                       {isOpen ? (
                         <Minus className="w-4 h-4" />
                       ) : (
@@ -152,7 +168,7 @@ export default function Faq() {
                         exit={{ height: 0 }}
                         transition={{ duration: 0.25, ease: "easeInOut" }}
                       >
-                        <div className="px-6 pb-6 text-md text-text-muted leading-relaxed font-medium border-t border-border-color/60 pt-4">
+                        <div className="px-6 pb-6 text-md text-muted leading-relaxed font-medium border-t border-border/60 pt-4">
                           {faq.answer}
                         </div>
                       </motion.div>
@@ -163,10 +179,10 @@ export default function Faq() {
             })}
           </div>
         ) : (
-          <div className="text-center py-12 border border-dashed border-border-color rounded-2xl">
-            <HelpCircle className="w-8 h-8 text-text-muted mx-auto mb-3" />
-            <p className="text-sm text-text-muted">
-              Nothing found for "{searchQuery}"!
+          <div className="text-center py-12 border border-dashed border-border rounded-2xl">
+            <HelpCircle className="w-8 h-8 text-muted mx-auto mb-3" />
+            <p className="text-sm text-muted">
+              Nothing found for"{searchQuery}"!
             </p>
           </div>
         )}

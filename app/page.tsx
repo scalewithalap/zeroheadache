@@ -1,6 +1,6 @@
 import React from "react";
 import SmoothScroll from "../components/SmoothScroll";
-import Navbar from "../components/Navbar";
+import Navbar from "../components/Header";
 import Hero from "../components/Hero";
 import ChannelsGrid from "../components/ChannelsGrid";
 import ProblemTimeline from "../components/ProblemTimeline";
@@ -26,7 +26,7 @@ export default function Home() {
         {/* Chronological Day-Timeline of the Problem */}
         <ProblemTimeline />
 
-        {/* 9 Channels Coverage and Integrations Grid */}
+        {/* 10 Channels Coverage and Integrations Grid */}
         <ChannelsGrid />
 
         {/* 3 Step Integration Process */}

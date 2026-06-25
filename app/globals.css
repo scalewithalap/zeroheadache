@@ -7,42 +7,39 @@
   --color-bg: var(--bg);
   --color-surface: var(--surface);
   --color-surface-2: var(--surface-2);
-  --color-text-main: var(--text);
-  --color-text-muted: var(--text-mut);
+  --color-main: var(--text);
+  --color-muted: var(--text-muted);
   --color-brand: var(--brand);
-  --color-accent-ember: var(--accent);
-  --color-accent-lilac: var(--accent-2);
-  --color-accent-mist: var(--accent-3);
-  --color-success-green: var(--success);
-  --color-border-color: var(--border);
+  --color-accent: var(--accent);
+  --color-accent-2: var(--accent-2);
+  --color-accent-3: var(--accent-3);
+  --color-success: var(--success);
+  --color-border: var(--border);
+
+  --animate-shine: shine 3s linear infinite;
+
+  @keyframes shine {
+    from {
+      background-position: 100%;
+    }
+    to {
+      background-position: -100%;
+    }
+  }
 }
 
 :root {
-  --bg: #fbf8f3; /* warm paper */
+  --bg: #fbf8f3;
   --surface: #ffffff;
   --surface-2: #f1ebe1;
   --text: #0f0f10;
-  --text-mut: #35353a;
-  --brand: #0300b5; /* cobalt */
-  --accent: #ff5623; /* ember */
-  --accent-2: #b7a8ff; /* lilac */
-  --accent-3: #bfe3ff; /* mist */
+  --text-muted: #35353a;
+  --brand: #0400ff;
+  --accent: #ff5623;
+  --accent-2: #b7a8ff;
+  --accent-3: #bfe3ff;
   --success: #0faf00;
   --border: rgba(20, 20, 30, 0.1);
-}
-
-.dark {
-  --bg: #0b0b12; /* ink */
-  --surface: #14141e;
-  --surface-2: #1b1b26;
-  --text: #f4f1ec;
-  --text-mut: rgba(244, 241, 236, 0.62);
-  --brand: #6e84ff; /* lightened cobalt */
-  --accent: #ff7e57; /* lightened ember */
-  --accent-2: #c7bbff;
-  --accent-3: #bfe3ff;
-  --success: #2ed99a;
-  --border: rgba(244, 241, 236, 0.12);
 }
 
 html {
@@ -147,7 +144,14 @@ h6 {
   color: transparent;
 }
 
-.dark .text-stroke {
-  -webkit-text-stroke: 1px var(--text);
+.text-gradient {
+  background: linear-gradient(160deg, var(--brand) 0%, var(--accent) 100%);
+  -webkit-background-clip: text;
   color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+/* CTA section gradient — theme-aware */
+.cta-gradient {
+  background: linear-gradient(135deg, #fbf8f3 0%, #f5efe4 50%, #e4daff 100%);
 }

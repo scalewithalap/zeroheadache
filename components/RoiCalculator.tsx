@@ -63,13 +63,13 @@ export default function RoiCalculator() {
 
   return (
     <section
-      className="py-24 bg-bg text-text-main relative overflow-hidden"
+      className="py-24 bg-bg text-main relative overflow-hidden"
       id="roi-calculator"
     >
       {/* Background blobs */}
       <div className="absolute inset-0 z-0 pointer-events-none opacity-40">
-        <div className="absolute top-[20%] left-[10%] w-[350px] h-[350px] rounded-full bg-accent-3/30 dark:bg-accent-3/5 filter blur-3xl" />
-        <div className="absolute bottom-[20%] right-[10%] w-[400px] h-[400px] rounded-full bg-accent-lilac/20 dark:bg-accent-lilac/5 filter blur-3xl" />
+        <div className="absolute top-[20%] left-[10%] w-[350px] h-[350px] rounded-full bg-accent-3/30 filter blur-3xl" />
+        <div className="absolute bottom-[20%] right-[10%] w-[400px] h-[400px] rounded-full bg-accent-2/20 filter blur-3xl" />
       </div>
 
       <div className="mx-auto max-w-7xl px-2 w-full relative z-10">
@@ -78,11 +78,11 @@ export default function RoiCalculator() {
           <div className="text-sm font-sans uppercase tracking-widest text-brand mb-4">
             ROI PROJECTION MODEL
           </div>
-          <h2 className="text-4xl md:text-5xl font-serif text-text-main mb-6 leading-tight">
+          <h2 className="text-4xl md:text-5xl font-serif text-main mb-6 leading-tight">
             Calculate what unanswered leads{" "}
-            <span className="italic text-accent-ember">are costing you</span>
+            <span className="italic text-accent">are costing you</span>
           </h2>
-          <p className="text-base md:text-lg text-text-muted leading-relaxed font-medium">
+          <p className="text-base md:text-lg text-muted leading-relaxed font-medium">
             Adjust the sliders below based on your current business metrics.
             Watch how fast missed phone calls and unread messages compound into
             lost revenue, and see what you recover.
@@ -92,22 +92,22 @@ export default function RoiCalculator() {
         {/* Calculator Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-stretch">
           {/* Sliders (Left Column) */}
-          <div className="lg:col-span-7 bg-surface dark:bg-surface-2 border border-border-color rounded-3xl p-8 shadow-xs flex flex-col justify-between">
+          <div className="lg:col-span-7 bg-surface border border-border rounded-3xl p-8 shadow-xs flex flex-col justify-between">
             <div className="space-y-8">
               {/* Slider 1: Average Job Value */}
               <div>
                 <div className="flex justify-between items-center mb-3">
-                  <label className="text-sm font-semibold text-text-main flex items-center gap-1.5">
+                  <label className="text-sm font-semibold text-main flex items-center gap-1.5">
                     Average Job Value
-                    <span className="group relative cursor-pointer text-text-muted hover:text-text-main">
+                    <span className="group relative cursor-pointer text-muted hover:text-main">
                       <HelpCircle className="w-3.5 h-3.5" />
-                      <span className="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-48 p-2 bg-text-main text-bg text-[10px] rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-center font-normal">
+                      <span className="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-48 p-2 bg-main text-bg text-[10px] rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-center font-normal">
                         The average gross revenue generated from one completed
                         service booking.
                       </span>
                     </span>
                   </label>
-                  <span className="text-lg font-sans font-bold text-brand bg-brand/10 dark:bg-brand/20 px-3 py-1 rounded-lg">
+                  <span className="text-lg font-sans font-bold text-brand bg-brand/10 px-3 py-1 rounded-lg">
                     {formatCurrency(avgValue)}
                   </span>
                 </div>
@@ -118,9 +118,9 @@ export default function RoiCalculator() {
                   step="100"
                   value={avgValue}
                   onChange={(e) => setAvgValue(Number(e.target.value))}
-                  className="w-full h-1.5 bg-border-color rounded-lg appearance-none cursor-pointer accent-brand"
+                  className="w-full h-1.5 bg-border rounded-lg appearance-none cursor-pointer accent-brand"
                 />
-                <div className="flex justify-between text-[10px] text-text-muted mt-1 font-sans">
+                <div className="flex justify-between text-[10px] text-muted mt-1 font-sans">
                   <span>$100</span>
                   <span>$5,000</span>
                   <span>$10,000</span>
@@ -130,17 +130,17 @@ export default function RoiCalculator() {
               {/* Slider 2: Inbound Leads / Month */}
               <div>
                 <div className="flex justify-between items-center mb-3">
-                  <label className="text-sm font-semibold text-text-main flex items-center gap-1.5">
+                  <label className="text-sm font-semibold text-main flex items-center gap-1.5">
                     Inbound Leads / Month
-                    <span className="group relative cursor-pointer text-text-muted hover:text-text-main">
+                    <span className="group relative cursor-pointer text-muted hover:text-main">
                       <HelpCircle className="w-3.5 h-3.5" />
-                      <span className="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-48 p-2 bg-text-main text-bg text-[10px] rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-center font-normal">
+                      <span className="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-48 p-2 bg-main text-bg text-[10px] rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-center font-normal">
                         Total inquiries across phone, SMS, web chat, forms, and
                         DMs.
                       </span>
                     </span>
                   </label>
-                  <span className="text-lg font-sans font-bold text-brand bg-brand/10 dark:bg-brand/20 px-3 py-1 rounded-lg">
+                  <span className="text-lg font-sans font-bold text-brand bg-brand/10 px-3 py-1 rounded-lg">
                     {leadsPerMonth} leads
                   </span>
                 </div>
@@ -151,9 +151,9 @@ export default function RoiCalculator() {
                   step="5"
                   value={leadsPerMonth}
                   onChange={(e) => setLeadsPerMonth(Number(e.target.value))}
-                  className="w-full h-1.5 bg-border-color rounded-lg appearance-none cursor-pointer accent-brand"
+                  className="w-full h-1.5 bg-border rounded-lg appearance-none cursor-pointer accent-brand"
                 />
-                <div className="flex justify-between text-[10px] text-text-muted mt-1 font-sans">
+                <div className="flex justify-between text-[10px] text-muted mt-1 font-sans">
                   <span>10 leads</span>
                   <span>250 leads</span>
                   <span>500 leads</span>
@@ -163,17 +163,17 @@ export default function RoiCalculator() {
               {/* Slider 3: % Leads Missed */}
               <div>
                 <div className="flex justify-between items-center mb-3">
-                  <label className="text-sm font-semibold text-text-main flex items-center gap-1.5">
+                  <label className="text-sm font-semibold text-main flex items-center gap-1.5">
                     Leads Currently Missed (%)
-                    <span className="group relative cursor-pointer text-text-muted hover:text-text-main">
+                    <span className="group relative cursor-pointer text-muted hover:text-main">
                       <HelpCircle className="w-3.5 h-3.5" />
-                      <span className="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-48 p-2 bg-text-main text-bg text-[10px] rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-center font-normal">
+                      <span className="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-48 p-2 bg-main text-bg text-[10px] rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-center font-normal">
                         Percentage of leads missed due to busy line, off-hours,
                         or slow DMs.
                       </span>
                     </span>
                   </label>
-                  <span className="text-lg font-sans font-bold text-accent-ember bg-accent-ember/10 dark:bg-accent-ember/20 px-3 py-1 rounded-lg">
+                  <span className="text-lg font-sans font-bold text-accent bg-accent/10 px-3 py-1 rounded-lg">
                     {missedPercent}%
                   </span>
                 </div>
@@ -184,9 +184,9 @@ export default function RoiCalculator() {
                   step="1"
                   value={missedPercent}
                   onChange={(e) => setMissedPercent(Number(e.target.value))}
-                  className="w-full h-1.5 bg-border-color rounded-lg appearance-none cursor-pointer accent-accent-ember"
+                  className="w-full h-1.5 bg-border rounded-lg appearance-none cursor-pointer accent-accent"
                 />
-                <div className="flex justify-between text-[10px] text-text-muted mt-1 font-sans">
+                <div className="flex justify-between text-[10px] text-muted mt-1 font-sans">
                   <span>5%</span>
                   <span>42%</span>
                   <span>80%</span>
@@ -196,17 +196,17 @@ export default function RoiCalculator() {
               {/* Slider 4: Booking Rate (%) */}
               <div>
                 <div className="flex justify-between items-center mb-3">
-                  <label className="text-sm font-semibold text-text-main flex items-center gap-1.5">
+                  <label className="text-sm font-semibold text-main flex items-center gap-1.5">
                     Qualified Lead Booking Rate (%)
-                    <span className="group relative cursor-pointer text-text-muted hover:text-text-main">
+                    <span className="group relative cursor-pointer text-muted hover:text-main">
                       <HelpCircle className="w-3.5 h-3.5" />
-                      <span className="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-48 p-2 bg-text-main text-bg text-[10px] rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-center font-normal">
+                      <span className="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-48 p-2 bg-main text-bg text-[10px] rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-center font-normal">
                         The % of qualified inquiries that schedule an
                         appointment on your calendar.
                       </span>
                     </span>
                   </label>
-                  <span className="text-lg font-sans font-bold text-brand bg-brand/10 dark:bg-brand/20 px-3 py-1 rounded-lg">
+                  <span className="text-lg font-sans font-bold text-brand bg-brand/10 px-3 py-1 rounded-lg">
                     {bookingRate}%
                   </span>
                 </div>
@@ -217,9 +217,9 @@ export default function RoiCalculator() {
                   step="5"
                   value={bookingRate}
                   onChange={(e) => setBookingRate(Number(e.target.value))}
-                  className="w-full h-1.5 bg-border-color rounded-lg appearance-none cursor-pointer accent-brand"
+                  className="w-full h-1.5 bg-border rounded-lg appearance-none cursor-pointer accent-brand"
                 />
-                <div className="flex justify-between text-[10px] text-text-muted mt-1 font-sans">
+                <div className="flex justify-between text-[10px] text-muted mt-1 font-sans">
                   <span>10%</span>
                   <span>50%</span>
                   <span>90%</span>
@@ -228,21 +228,21 @@ export default function RoiCalculator() {
             </div>
 
             {/* Formula Callout */}
-            <div className="border-t border-border-color/80 pt-6 mt-8">
-              <div className="text-[10px] font-sans uppercase tracking-wider text-text-muted mb-2">
+            <div className="border-t border-border/80 pt-6 mt-8">
+              <div className="text-[10px] font-sans uppercase tracking-wider text-muted mb-2">
                 Mathematical SLA Model
               </div>
-              <div className="text-[11px] text-text-muted bg-surface-2 dark:bg-bg p-3 rounded-lg border border-border-color/50 font-sans">
+              <div className="text-[11px] text-muted bg-surface-2 p-3 rounded-lg border border-border/50 font-sans">
                 Formula:{" "}
-                <span className="text-text-main font-semibold">
+                <span className="text-main font-semibold">
                   missed ({missedLeads})
                 </span>{" "}
                 ×{" "}
-                <span className="text-text-main font-semibold">
+                <span className="text-main font-semibold">
                   booking rate ({bookingRate}%)
                 </span>{" "}
                 × <span className="text-brand font-semibold">0.9 SLA</span> ×{" "}
-                <span className="text-text-main font-semibold">
+                <span className="text-main font-semibold">
                   value ({formatCurrency(avgValue)})
                 </span>
               </div>
@@ -267,13 +267,13 @@ export default function RoiCalculator() {
                 <div className="text-sm opacity-75 font-medium">
                   You are losing approximately
                 </div>
-                <div className="text-3xl font-serif text-accent-ember font-bold mt-1">
+                <div className="text-3xl font-serif text-accent font-bold mt-1">
                   {formatCurrency(losingRevenue)}{" "}
                   <span className="text-sm font-sans opacity-70 font-normal">
                     / month
                   </span>
                 </div>
-                <div className="text-xs opacity-60 mt-1">
+                <div className="text-sm opacity-60 mt-1">
                   From ~{missedLeads} unanswered leads hitting voicemail.
                 </div>
               </div>
@@ -289,7 +289,7 @@ export default function RoiCalculator() {
                     / month
                   </span>
                 </div>
-                <div className="text-xs opacity-80 mt-1">
+                <div className="text-sm opacity-80 mt-1">
                   Rescuing{" "}
                   <span className="font-semibold text-white">
                     {recoveredBookings} booked appointments
@@ -323,16 +323,14 @@ export default function RoiCalculator() {
             {/* CTAs */}
             <div className="space-y-3 relative z-10">
               <a
-                href="#pricing"
+                href="/checkout"
                 className="w-full inline-flex items-center justify-center gap-2 bg-white text-brand font-semibold px-6 py-3.5 rounded-full hover:bg-opacity-95 transition-all duration-200 shadow-md group text-sm cursor-pointer"
               >
                 Start your plan
                 <ArrowRight className="w-4 h-4 text-brand transition-transform duration-200 group-hover:translate-x-1" />
               </a>
               <a
-                href="https://cal.com/scalewithalap/30-min-discovery-call"
-                target="_blank"
-                rel="noopener noreferrer"
+                href="/book-a-call"
                 className="w-full inline-flex items-center justify-center border border-white/20 bg-white/5 hover:bg-white/15 transition-all duration-200 text-white font-semibold px-6 py-3.5 rounded-full text-sm cursor-pointer"
               >
                 Book a 30-min call

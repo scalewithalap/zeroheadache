@@ -48,7 +48,7 @@ export default function ProblemTimeline() {
 
   return (
     <section
-      className="py-24 bg-bg text-text-main relative overflow-hidden"
+      className="py-24 bg-bg text-main relative overflow-hidden"
       id="problem"
     >
       <div className="mx-auto max-w-7xl px-2 w-full">
@@ -58,29 +58,29 @@ export default function ProblemTimeline() {
             <div className="text-sm font-sans uppercase tracking-widest text-brand mb-4">
               THE HARD TRUTH
             </div>
-            <h2 className="text-4xl md:text-5xl font-serif leading-tight text-text-main mb-6">
+            <h2 className="text-4xl md:text-5xl font-serif leading-tight text-main mb-6">
               Your growth has a ceiling,{" "}
-              <span className="italic text-accent-ember font-normal">
+              <span className="italic text-accent font-normal">
                 and it's the phone.
               </span>
             </h2>
-            <p className="text-base md:text-lg text-text-muted leading-relaxed font-medium mb-6">
+            <p className="text-base md:text-lg text-muted leading-relaxed font-medium mb-6">
               You can't be on the job and on the phone at once; you can't answer
               a 9pm DM during dinner; and staffing a front desk around the clock
               is expensive, fragile, and prone to human error.
             </p>
-            <p className="text-base md:text-lg text-text-muted leading-relaxed font-medium mb-8">
+            <p className="text-base md:text-lg text-muted leading-relaxed font-medium mb-8">
               Most callers who hit voicemail never leave one — they just dial
               the next name on Google. You already paid to make that phone ring;
               then the lead walked, and you never knew.
             </p>
 
             {/* Callout box */}
-            <div className="p-6 rounded-2xl bg-surface-2 dark:bg-surface border border-border-color">
-              <div className="text-sm font-semibold text-text-main mb-2">
+            <div className="p-6 rounded-2xl bg-surface-2 border border-border">
+              <div className="text-sm font-semibold text-main mb-2">
                 Did you know?
               </div>
-              <p className="text-sm text-text-muted leading-relaxed">
+              <p className="text-sm text-muted leading-relaxed">
                 Over 62% of calls to small businesses go unanswered. Out of
                 those missed calls, 85% of callers will not call back or leave a
                 message. They choose a competitor immediately.
@@ -91,24 +91,24 @@ export default function ProblemTimeline() {
           {/* Right Column: Timeline & Reframe */}
           <div className="lg:col-span-7 space-y-12">
             {/* Timeline Wrapper */}
-            <div className="relative border-l border-border-color pl-6 ml-4 space-y-12 py-2">
+            <div className="relative border-l border-border pl-6 ml-4 space-y-12 py-2">
               {events.map((evt, idx) => (
                 <div key={idx} className="relative group">
                   {/* Circle indicator */}
-                  <div className="absolute left-[-37px] top-1.5 p-1.5 rounded-full bg-surface dark:bg-surface-2 border border-border-color transition-colors duration-300 group-hover:border-brand shadow-xs">
+                  <div className="absolute left-[-37px] top-1.5 p-1.5 rounded-full bg-surface border border-border transition-colors duration-300 group-hover:border-brand shadow-xs">
                     {evt.icon}
                   </div>
 
                   {/* Event Detail */}
-                  <div className="bg-surface dark:bg-surface-2 border border-border-color rounded-2xl p-6 transition-all duration-300 hover:shadow-md hover:translate-x-1">
+                  <div className="bg-surface border border-border rounded-2xl p-6 transition-all duration-300 hover:shadow-md hover:translate-x-1">
                     <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
                       <div className="flex items-center gap-2">
-                        <Clock className="w-4 h-4 text-text-muted" />
-                        <span className="text-sm font-sans font-semibold text-text-muted">
+                        <Clock className="w-4 h-4 text-muted" />
+                        <span className="text-sm font-sans font-semibold text-muted">
                           {evt.time}
                         </span>
-                        <span className="text-sm text-text-muted">•</span>
-                        <span className="text-sm font-medium text-text-muted">
+                        <span className="text-sm text-muted">•</span>
+                        <span className="text-sm font-medium text-muted">
                           {evt.activity}
                         </span>
                       </div>
@@ -118,10 +118,10 @@ export default function ProblemTimeline() {
                         Opportunity Cost
                       </span>
                     </div>
-                    <h3 className="text-base font-semibold text-text-main mb-2">
+                    <h3 className="text-base font-semibold text-main mb-2">
                       {evt.title}
                     </h3>
-                    <p className="text-sm text-text-muted leading-relaxed font-medium">
+                    <p className="text-sm text-muted leading-relaxed font-medium">
                       {evt.desc}
                     </p>
                   </div>
@@ -161,7 +161,7 @@ export default function ProblemTimeline() {
                       <div className="text-sm font-semibold text-white">
                         We Maximize Existing spend
                       </div>
-                      <div className="text-xs opacity-75 mt-0.5">
+                      <div className="text-sm opacity-75 mt-0.5">
                         Capture value you already paid to generate with
                         ad/marketing clicks.
                       </div>
@@ -175,7 +175,7 @@ export default function ProblemTimeline() {
                       <div className="text-sm font-semibold text-white">
                         Outcome-Based Guarantee
                       </div>
-                      <div className="text-xs opacity-75 mt-0.5">
+                      <div className="text-sm opacity-75 mt-0.5">
                         Never pay for minutes or AI runtime. Only pay for booked
                         appts.
                       </div>

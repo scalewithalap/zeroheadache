@@ -128,7 +128,7 @@ export default function IndustryCarousel() {
 
   return (
     <section
-      className="py-24 bg-surface dark:bg-bg border-y border-border-color"
+      className="py-24 bg-surface border-y border-border"
       id="industries"
     >
       <div className="mx-auto max-w-7xl px-2 w-full">
@@ -137,16 +137,16 @@ export default function IndustryCarousel() {
           <div className="text-sm font-sans uppercase tracking-widest text-brand mb-4">
             BUILT FOR LOCAL SERVICE LEADERS
           </div>
-          <h2 className="text-4xl md:text-5xl font-serif text-text-main mb-6 leading-tight">
+          <h2 className="text-4xl md:text-5xl font-serif text-main mb-6 leading-tight">
             Tailored qualification rules{" "}
             <span className="italic text-brand">
               for your specific industry
             </span>
           </h2>
-          <p className="text-base md:text-lg text-text-muted leading-relaxed font-medium">
+          <p className="text-base md:text-lg text-muted leading-relaxed font-medium">
             We configure specialized agent scripts mapping to your operating
             vertical. If you run a local-service business with a{" "}
-            <span className="font-semibold text-text-main">
+            <span className="font-semibold text-main">
               $100+ average service value
             </span>
             , Scale with Alap is engineered for you.
@@ -156,7 +156,7 @@ export default function IndustryCarousel() {
         {/* Dynamic Selector & Detail Column Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
           {/* Left: Button list selector */}
-          <div className="lg:col-span-4 flex flex-col justify-start gap-2 border-r border-border-color/40 pr-0 lg:pr-8">
+          <div className="lg:col-span-4 flex flex-col justify-start gap-2 border-r border-border/40 pr-0 lg:pr-8">
             {industries.map((ind, idx) => (
               <button
                 key={ind.id}
@@ -164,7 +164,7 @@ export default function IndustryCarousel() {
                 className={`w-full text-left px-5 py-4 rounded-xl font-semibold transition-all duration-200 border cursor-pointer ${
                   activeIdx === idx
                     ? "bg-brand text-white border-brand shadow-sm"
-                    : "bg-transparent text-text-muted hover:text-text-main border-transparent hover:bg-surface-2 dark:hover:bg-surface-2/40"
+                    : "bg-transparent text-muted hover:text-main border-transparent hover:bg-surface-2"
                 }`}
               >
                 <div className="flex justify-between items-center">
@@ -186,7 +186,7 @@ export default function IndustryCarousel() {
                 animate={{ opacity: 1, x: 0 }}
                 exit={{ opacity: 0, x: -20 }}
                 transition={{ duration: 0.3 }}
-                className="bg-surface-2 dark:bg-surface border border-border-color rounded-3xl overflow-hidden grid grid-cols-1 md:grid-cols-2 h-full"
+                className="bg-surface-2 border border-border rounded-3xl overflow-hidden grid grid-cols-1 md:grid-cols-2 h-full"
               >
                 {/* Photo half */}
                 <div className="relative min-h-[300px] md:min-h-full w-full bg-surface-2">
@@ -204,28 +204,28 @@ export default function IndustryCarousel() {
                 {/* Detail half */}
                 <div className="p-8 flex flex-col justify-between">
                   <div>
-                    <span className="text-xs font-sans uppercase tracking-widest text-brand bg-brand/10 dark:bg-brand/20 px-2.5 py-1 rounded-md">
+                    <span className="text-sm font-sans uppercase tracking-widest text-brand bg-brand/10 px-2.5 py-1 rounded-md">
                       Industry Playbook
                     </span>
-                    <h3 className="text-3xl font-serif text-text-main mt-4 mb-2">
+                    <h3 className="text-3xl font-serif text-main mt-4 mb-2">
                       {industries[activeIdx].name}
                     </h3>
-                    <p className="text-sm text-text-muted leading-relaxed font-medium mb-6">
+                    <p className="text-sm text-muted leading-relaxed font-medium mb-6">
                       {industries[activeIdx].tagline}
                     </p>
 
                     {/* Checklists */}
                     <div className="space-y-3 mb-6">
-                      <div className="text-xs font-sans uppercase tracking-wider text-text-muted">
+                      <div className="text-sm font-sans uppercase tracking-wider text-muted">
                         Approved Qualification Checks
                       </div>
                       <div className="space-y-2">
                         {industries[activeIdx].questions.map((q, qidx) => (
                           <div
                             key={qidx}
-                            className="flex items-start gap-2 text-sm font-medium text-text-main leading-relaxed"
+                            className="flex items-start gap-2 text-sm font-medium text-main leading-relaxed"
                           >
-                            <Check className="w-4 h-4 text-success-green shrink-0 mt-0.5" />
+                            <Check className="w-4 h-4 text-success shrink-0 mt-0.5" />
                             <span>{q}</span>
                           </div>
                         ))}
@@ -234,17 +234,15 @@ export default function IndustryCarousel() {
                   </div>
 
                   {/* Actions & Integration footer */}
-                  <div className="border-t border-border-color/80 pt-6">
-                    <div className="flex justify-between items-center text-xs font-sans text-text-muted mb-2">
+                  <div className="border-t border-border/80 pt-6">
+                    <div className="flex justify-between items-center text-sm font-sans text-muted mb-2">
                       <span>Preferred Integration:</span>
                       <span className="text-brand font-semibold">
                         {industries[activeIdx].integration}
                       </span>
                     </div>
-                    <p className="text-sm text-text-muted leading-relaxed font-medium">
-                      <span className="font-semibold text-text-main">
-                        Outcome:
-                      </span>{" "}
+                    <p className="text-sm text-muted leading-relaxed font-medium">
+                      <span className="font-semibold text-main">Outcome:</span>{" "}
                       {industries[activeIdx].outcome}
                     </p>
                   </div>
