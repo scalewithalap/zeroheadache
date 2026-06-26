@@ -49,7 +49,7 @@ export default function RefundPolicyPage() {
         <div className="space-y-4 pt-4">
           <h2 className="text-2xl font-serif text-main">5. Billing disputes</h2>
           <p>
-            If you have a billing concern or want to dispute a charge, contact our support team at <code>hi@scalewithalap.com</code> before initiating a chargeback with your bank. We are committed to resolving billing issues quickly and fairly.
+            If you have a billing concern or want to dispute a charge, contact our support team at <code>legal@scalewithalap.com</code> before initiating a chargeback with your bank. We are committed to resolving billing issues quickly and fairly.
           </p>
         </div>
       </div>

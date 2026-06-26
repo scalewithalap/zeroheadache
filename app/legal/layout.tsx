@@ -21,17 +21,37 @@ import Navbar from "@/components/Header";
 import Footer from "@/components/Footer";
 
 const legalLinks = [
-  { name: "Privacy Policy", href: "/legal/privacy", icon: ShieldCheck },
-  { name: "Terms of Service", href: "/legal/terms", icon: Scale },
+  { name: "Privacy Policy", href: "/legal/privacy-policy", icon: ShieldCheck },
+  { name: "Terms of Service", href: "/legal/terms-of-service", icon: Scale },
   { name: "Data Processing Agreement", href: "/legal/dpa", icon: FileText },
   { name: "Sub-processor List", href: "/legal/subprocessors", icon: Database },
-  { name: "Cookie Policy", href: "/legal/cookies", icon: Cookie },
-  { name: "Acceptable Use Policy", href: "/legal/acceptable-use", icon: UserCheck },
-  { name: "AI Disclosure Statement", href: "/legal/ai-disclosure", icon: Brain },
-  { name: "Call Recording & Consent", href: "/legal/call-recording", icon: Video },
-  { name: "SMS / Messaging Terms", href: "/legal/sms-terms", icon: MessageSquare },
-  { name: "SLA / Guarantee Terms", href: "/legal/sla", icon: HelpCircle },
-  { name: "Refund & Billing Policy", href: "/legal/refunds", icon: Undo2 },
+  { name: "Cookie Policy", href: "/legal/cookie-policy", icon: Cookie },
+  {
+    name: "Acceptable Use Policy",
+    href: "/legal/acceptable-use",
+    icon: UserCheck,
+  },
+  {
+    name: "AI Disclosure Statement",
+    href: "/legal/ai-disclosure",
+    icon: Brain,
+  },
+  {
+    name: "Call Recording & Consent",
+    href: "/legal/call-recording",
+    icon: Video,
+  },
+  {
+    name: "SMS / Messaging Terms",
+    href: "/legal/sms-terms",
+    icon: MessageSquare,
+  },
+  { name: "SLA / Guarantee Terms", href: "/legal/sla-terms", icon: HelpCircle },
+  {
+    name: "Refund & Billing Policy",
+    href: "/legal/refund-policy",
+    icon: Undo2,
+  },
 ];
 
 export default function LegalLayout({
@@ -43,7 +63,8 @@ export default function LegalLayout({
   const router = useRouter();
   const [isDropdownOpen, setIsDropdownOpen] = useState(false);
 
-  const activeLink = legalLinks.find((link) => link.href === pathname) || legalLinks[0];
+  const activeLink =
+    legalLinks.find((link) => link.href === pathname) || legalLinks[0];
 
   const handleSelectPage = (href: string) => {
     router.push(href);
@@ -58,7 +79,6 @@ export default function LegalLayout({
         <div className="absolute inset-0 z-0 pointer-events-none bg-grid-pattern opacity-[0.15]" />
 
         <div className="mx-auto max-w-7xl px-4 py-12 w-full relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-          
           {/* MOBILE NAVIGATION DROPDOWN */}
           <div className="lg:hidden w-full relative">
             <button
@@ -69,7 +89,9 @@ export default function LegalLayout({
                 <activeLink.icon className="w-5 h-5 text-brand" />
                 {activeLink.name}
               </span>
-              <ChevronDown className={`w-5 h-5 text-muted transition-transform duration-200 ${isDropdownOpen ? "rotate-180" : ""}`} />
+              <ChevronDown
+                className={`w-5 h-5 text-muted transition-transform duration-200 ${isDropdownOpen ? "rotate-180" : ""}`}
+              />
             </button>
 
             {isDropdownOpen && (
@@ -84,7 +106,9 @@ export default function LegalLayout({
                         : "text-muted hover:bg-surface-2 hover:text-main"
                     }`}
                   >
-                    <link.icon className={`w-4 h-4 ${pathname === link.href ? "text-brand" : "text-muted"}`} />
+                    <link.icon
+                      className={`w-4 h-4 ${pathname === link.href ? "text-brand" : "text-muted"}`}
+                    />
                     {link.name}
                   </button>
                 ))}
@@ -108,7 +132,9 @@ export default function LegalLayout({
                       : "text-muted hover:bg-surface-2 hover:text-main"
                   }`}
                 >
-                  <link.icon className={`w-4 h-4 ${pathname === link.href ? "text-brand" : "text-muted"}`} />
+                  <link.icon
+                    className={`w-4 h-4 ${pathname === link.href ? "text-brand" : "text-muted"}`}
+                  />
                   {link.name}
                 </Link>
               ))}

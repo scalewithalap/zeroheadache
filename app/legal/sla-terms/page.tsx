@@ -115,7 +115,7 @@ export default function SlaPage() {
           <p>
             SLA credits are automatically calculated and applied upon confirming
             an SLA breach. If you believe your account qualifies for a credit,
-            please notify <code>hi@scalewithalap.com</code> within{" "}
+            please notify <code>legal@scalewithalap.com</code> within{" "}
             <strong>15 days</strong> of the month-end.
           </p>
         </div>

@@ -210,7 +210,7 @@ export default function TermsOfServicePage() {
 
         <div className="space-y-4 pt-4">
           <p>
-            Questions? Contact us at: <code>hi@scalewithalap.com</code>.
+            Questions? Contact us at: <code>legal@scalewithalap.com</code>.
           </p>
         </div>
       </div>

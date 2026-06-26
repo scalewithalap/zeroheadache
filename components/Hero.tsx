@@ -166,19 +166,19 @@ export default function Hero() {
   }, [currentScenario]);
 
   return (
-    <section className="relative min-h-screen flex items-center pt-24 pb-16 overflow-hidden bg-bg">
+    <section className="relative min-h-screen flex items-center pt-24 overflow-hidden bg-bg">
       {/* Background Gradients */}
       <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
-        <div className="absolute top-[-40%] left-[-20%] w-[80%] h-[80%] rounded-full bg-accent-3/40 filter blur-[120px] animate-glow-1" />
+        <div className="absolute top-[-40%] left-[-20%] w-[80%] h-[80%] rounded-full bg-accent-3/40 filter blur-[150px] animate-glow-1" />
         <div className="absolute top-[20%] right-[-30%] w-[85%] h-[85%] rounded-full bg-accent-2/30 filter blur-[150px] animate-glow-2" />
-        <div className="absolute bottom-[-20%] left-[10%] w-[60%] h-[60%] rounded-full bg-accent/20 filter blur-[100px] animate-glow-3" />
+        <div className="absolute bottom-[-20%] left-[0%] w-[60%] h-[60%] rounded-full bg-accent-3/20 filter blur-[150px] animate-glow-3" />
         <div className="absolute inset-0 bg-grid-pattern opacity-[0.03]" />
       </div>
 
       <div className="mx-auto max-w-7xl px-2 w-full z-10 flex flex-col items-center justify-center gap-16 py-12">
         {/* Left Column: Typography & Conversion Copy */}
         <div className="w-full flex flex-col items-center text-center max-w-6xl">
-          <div className="text-muted flex items-center animate-fade-in-up mb-10 max-w-fit mx-auto">
+          <div className="text-muted flex items-center animate-fade-in-up mb-14 max-w-fit mx-auto">
             <svg
               xmlns="http://www.w3.org/2000/svg"
               fill="none"
@@ -190,7 +190,7 @@ export default function Hero() {
                 d="M17.047 36.286c4.22 1.634 5.936.086 5.936-.891-1.495-.126-5.067-.331-5.936.891M11.69 34.95a5.485 5.485 0 0 0 7.083-.497c-1.44-.4-5.372-.874-7.083.497m7.139-3.176c-.16 2.033 1.922 3.176 4.17 3.341-.41-2.045-2.509-2.958-4.17-3.341M14.798 29.9c-.238.869.089 3.228 3.323 4.164-.139-1.593-.986-3.667-3.323-4.164m-6.413 2.365a5.005 5.005 0 0 0 6.385.571c-1.296-.668-4.408-1.57-6.385-.571m3.417-4.706c-.443.856-.537 3.295 2.326 4.763.166-1.57-.465-4.255-2.326-4.763m-7.083.948a4.4 4.4 0 0 0 2.657 2.217 4.24 4.24 0 0 0 3.39-.44c-1.805-1.697-4.685-2.348-6.047-1.777m4.28-4.547c-1.284 2.24.073 4.798 1.485 5.849.628-2.082.052-4.351-1.484-5.849zm-6.662-.097c-.155 3.479 3.478 3.29 5.184 3.313-.537-.731-3.522-3.381-5.184-3.313m4.48-3.25c-.675.743-1.688 3.599.555 5.929.703-1.685.857-4.272-.555-5.929M.433 19.071c-.116 2.81 2.249 4.232 4.53 4.21-.686-1.354-2.52-3.964-4.53-4.21m4.785-1.936c-1.512.89-1.34 3.764-.448 5.26 1.002-1.393 1.75-3.124.448-5.26M.333 14.502c-.748 2.559 1.45 4.29 2.769 4.438-.338-1.222-.781-3.387-2.77-4.438zm4.607-.851c-1.667.835-2.457 2.832-1.833 4.632 1.163-.937 2.564-2.919 1.833-4.632M.255 10.555c-1.03 3.113 1.335 4.13 2.215 4.38-.105-1.324-.947-3.963-2.215-4.38m4.619-.817c-.676.195-2.603 1.777-2.254 4.61 1.268-.714 2.808-2.074 2.254-4.61m-3.921-3.9c-1.152 3.826.77 5.397 1.401 5.71.1-1.21.222-4.037-1.401-5.71m4.264.096c-1.207.337-2.73 2.553-2.658 4.684 1.196-.548 2.985-2.827 2.658-4.684M4.857 0C2.055 2.896 1.662 5.18 2.481 7.996 3.75 6.854 4.763 3.427 4.857 0"
               />
             </svg>
-            <h3 className="text-sm leading-tight font-semibold md:text-2xl font-serif">
+            <h3 className="text-sm leading-tight font-semibold md:text-3xl font-serif">
               <span className="text-main">Turn Missed Leads into Revenue.</span>
               <br />
               <span className="text-gradient font-bold italic">
@@ -224,8 +224,6 @@ export default function Hero() {
             your CRM.
           </p>
 
-          <TechStack />
-
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4 w-full sm:w-auto mb-6 mx-auto">
             <a
               href="/book-a-call"
@@ -235,7 +233,7 @@ export default function Hero() {
               <ArrowRight className="w-5 h-5 transition-transform duration-200 group-hover:translate-x-1" />
             </a>
             <a
-              href="/checkout"
+              href="/pricing"
               className="inline-flex items-center justify-center border border-border bg-surface/40 hover:bg-surface-2/80 backdrop-blur-xs text-main font-semibold px-8 py-4 rounded-full transition-all duration-200 text-base text-center cursor-pointer"
             >
               Start your plan
@@ -396,6 +394,8 @@ export default function Hero() {
             </div>
           </div>
         </div>
+
+        <TechStack />
       </div>
     </section>
   );

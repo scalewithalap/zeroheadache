@@ -12,6 +12,7 @@ import Pricing from "../components/Pricing";
 import FounderNote from "../components/FounderNote";
 import Faq from "../components/Faq";
 import Footer from "../components/Footer";
+import CrmPartnersSection from "@/components/CrmPartnersSection";
 
 export default function Home() {
   return (
@@ -28,6 +29,8 @@ export default function Home() {
 
         {/* 10 Channels Coverage and Integrations Grid */}
         <ChannelsGrid />
+
+        <CrmPartnersSection />
 
         {/* 3 Step Integration Process */}
         <HowItWorks />

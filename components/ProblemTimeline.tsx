@@ -54,22 +54,23 @@ export default function ProblemTimeline() {
       <div className="mx-auto max-w-7xl px-2 w-full">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
           {/* Left Column: Sticky Problem copy */}
-          <div className="lg:col-span-5 lg:sticky lg:top-32 flex flex-col justify-start">
-            <div className="text-sm font-sans uppercase tracking-widest text-brand mb-4">
-              THE HARD TRUTH
+          <div className="lg:col-span-5 lg:sticky lg:top-32 flex flex-col justify-start text-left">
+            <div className="flex items-center gap-3 mb-4">
+              <div className="h-px w-8 bg-brand/30" />
+              <p className="text-sm font-sans font-medium uppercase tracking-widest text-brand">
+                The Hard Truth
+              </p>
+              <div className="h-px w-8 bg-brand/30" />
             </div>
-            <h2 className="text-4xl md:text-5xl font-serif leading-tight text-main mb-6">
-              Your growth has a ceiling,{" "}
-              <span className="italic text-accent font-normal">
-                and it's the phone.
-              </span>
+            <h2 className="italic text-4xl md:text-5xl font-serif text-main mb-6 leading-tight">
+              Your growth has a ceiling, <span className="text-gradient">and it&apos;s the phone.</span>
             </h2>
-            <p className="text-base md:text-lg text-muted leading-relaxed font-medium mb-6">
-              You can't be on the job and on the phone at once; you can't answer
+            <p className="text-base md:text-lg text-muted leading-normal font-medium mb-6">
+              You can&apos;t be on the job and on the phone at once; you can&apos;t answer
               a 9pm DM during dinner; and staffing a front desk around the clock
               is expensive, fragile, and prone to human error.
             </p>
-            <p className="text-base md:text-lg text-muted leading-relaxed font-medium mb-8">
+            <p className="text-base md:text-lg text-muted leading-normal font-medium mb-8">
               Most callers who hit voicemail never leave one — they just dial
               the next name on Google. You already paid to make that phone ring;
               then the lead walked, and you never knew.

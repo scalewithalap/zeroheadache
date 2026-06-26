@@ -9,7 +9,7 @@
       "source_file": "eslint.config.mjs",
       "source_location": "L1",
       "id": "eslint_config_mjs",
-      "community": 29,
+      "community": 30,
       "norm_label": "eslint.config.mjs"
     },
     {
@@ -18,7 +18,7 @@
       "source_file": "next.config.ts",
       "source_location": "L1",
       "id": "next_config_ts",
-      "community": 30,
+      "community": 31,
       "norm_label": "next.config.ts"
     },
     {
@@ -27,7 +27,7 @@
       "source_file": "postcss.config.mjs",
       "source_location": "L1",
       "id": "postcss_config_mjs",
-      "community": 31,
+      "community": 32,
       "norm_label": "postcss.config.mjs"
     },
     {
@@ -36,7 +36,7 @@
       "source_file": "app\\layout.tsx",
       "source_location": "L1",
       "id": "app_layout_tsx",
-      "community": 2,
+      "community": 3,
       "norm_label": "layout.tsx"
     },
     {
@@ -45,7 +45,7 @@
       "source_file": "app\\layout.tsx",
       "source_location": "L50",
       "id": "app_layout_rootlayout",
-      "community": 2,
+      "community": 3,
       "norm_label": "rootlayout()"
     },
     {
@@ -54,7 +54,7 @@
       "source_file": "app\\not-found.tsx",
       "source_location": "L1",
       "id": "app_not_found_tsx",
-      "community": 32,
+      "community": 33,
       "norm_label": "not-found.tsx"
     },
     {
@@ -63,16 +63,16 @@
       "source_file": "app\\page.tsx",
       "source_location": "L1",
       "id": "app_page_tsx",
-      "community": 3,
+      "community": 4,
       "norm_label": "page.tsx"
     },
     {
       "label": "Home()",
       "file_type": "code",
       "source_file": "app\\page.tsx",
-      "source_location": "L16",
+      "source_location": "L17",
       "id": "app_page_home",
-      "community": 3,
+      "community": 4,
       "norm_label": "home()"
     },
     {
@@ -81,7 +81,7 @@
       "source_file": "app\\sitemap.ts",
       "source_location": "L1",
       "id": "app_sitemap_ts",
-      "community": 4,
+      "community": 5,
       "norm_label": "sitemap.ts"
     },
     {
@@ -90,7 +90,7 @@
       "source_file": "app\\sitemap.ts",
       "source_location": "L3",
       "id": "app_sitemap_sitemap",
-      "community": 4,
+      "community": 5,
       "norm_label": "sitemap()"
     },
     {
@@ -99,7 +99,7 @@
       "source_file": "app\\about\\page.tsx",
       "source_location": "L1",
       "id": "app_about_page_tsx",
-      "community": 5,
+      "community": 6,
       "norm_label": "page.tsx"
     },
     {
@@ -108,7 +108,7 @@
       "source_file": "app\\about\\page.tsx",
       "source_location": "L13",
       "id": "about_page_aboutpage",
-      "community": 5,
+      "community": 6,
       "norm_label": "aboutpage()"
     },
     {
@@ -117,7 +117,7 @@
       "source_file": "app\\book-a-call\\page.tsx",
       "source_location": "L1",
       "id": "app_book_a_call_page_tsx",
-      "community": 6,
+      "community": 7,
       "norm_label": "page.tsx"
     },
     {
@@ -126,7 +126,7 @@
       "source_file": "app\\book-a-call\\page.tsx",
       "source_location": "L13",
       "id": "book_a_call_page_bookcallpage",
-      "community": 6,
+      "community": 7,
       "norm_label": "bookcallpage()"
     },
     {
@@ -135,26 +135,8 @@
       "source_file": "app\\case-studies\\page.tsx",
       "source_location": "L1",
       "id": "app_case_studies_page_tsx",
-      "community": 33,
+      "community": 34,
       "norm_label": "page.tsx"
-    },
-    {
-      "label": "page.tsx",
-      "file_type": "code",
-      "source_file": "app\\checkout\\page.tsx",
-      "source_location": "L1",
-      "id": "app_checkout_page_tsx",
-      "community": 7,
-      "norm_label": "page.tsx"
-    },
-    {
-      "label": "handleCheckout()",
-      "file_type": "code",
-      "source_file": "app\\checkout\\page.tsx",
-      "source_location": "L62",
-      "id": "checkout_page_handlecheckout",
-      "community": 7,
-      "norm_label": "handlecheckout()"
     },
     {
       "label": "page.tsx",
@@ -187,7 +169,7 @@
       "label": "handleSelectPage()",
       "file_type": "code",
       "source_file": "app\\legal\\layout.tsx",
-      "source_location": "L48",
+      "source_location": "L69",
       "id": "legal_layout_handleselectpage",
       "community": 9,
       "norm_label": "handleselectpage()"
@@ -249,18 +231,18 @@
     {
       "label": "page.tsx",
       "file_type": "code",
-      "source_file": "app\\legal\\cookies\\page.tsx",
+      "source_file": "app\\legal\\cookie-policy\\page.tsx",
       "source_location": "L1",
-      "id": "app_legal_cookies_page_tsx",
+      "id": "app_legal_cookie_policy_page_tsx",
       "community": 13,
       "norm_label": "page.tsx"
     },
     {
       "label": "CookiesPage()",
       "file_type": "code",
-      "source_file": "app\\legal\\cookies\\page.tsx",
+      "source_file": "app\\legal\\cookie-policy\\page.tsx",
       "source_location": "L8",
-      "id": "cookies_page_cookiespage",
+      "id": "cookie_policy_page_cookiespage",
       "community": 13,
       "norm_label": "cookiespage()"
     },
@@ -285,54 +267,54 @@
     {
       "label": "page.tsx",
       "file_type": "code",
-      "source_file": "app\\legal\\privacy\\page.tsx",
+      "source_file": "app\\legal\\privacy-policy\\page.tsx",
       "source_location": "L1",
-      "id": "app_legal_privacy_page_tsx",
+      "id": "app_legal_privacy_policy_page_tsx",
       "community": 15,
       "norm_label": "page.tsx"
     },
     {
       "label": "PrivacyPolicyPage()",
       "file_type": "code",
-      "source_file": "app\\legal\\privacy\\page.tsx",
+      "source_file": "app\\legal\\privacy-policy\\page.tsx",
       "source_location": "L9",
-      "id": "privacy_page_privacypolicypage",
+      "id": "privacy_policy_page_privacypolicypage",
       "community": 15,
       "norm_label": "privacypolicypage()"
     },
     {
       "label": "page.tsx",
       "file_type": "code",
-      "source_file": "app\\legal\\refunds\\page.tsx",
+      "source_file": "app\\legal\\refund-policy\\page.tsx",
       "source_location": "L1",
-      "id": "app_legal_refunds_page_tsx",
+      "id": "app_legal_refund_policy_page_tsx",
       "community": 16,
       "norm_label": "page.tsx"
     },
     {
       "label": "RefundPolicyPage()",
       "file_type": "code",
-      "source_file": "app\\legal\\refunds\\page.tsx",
+      "source_file": "app\\legal\\refund-policy\\page.tsx",
       "source_location": "L8",
-      "id": "refunds_page_refundpolicypage",
+      "id": "refund_policy_page_refundpolicypage",
       "community": 16,
       "norm_label": "refundpolicypage()"
     },
     {
       "label": "page.tsx",
       "file_type": "code",
-      "source_file": "app\\legal\\sla\\page.tsx",
+      "source_file": "app\\legal\\sla-terms\\page.tsx",
       "source_location": "L1",
-      "id": "app_legal_sla_page_tsx",
+      "id": "app_legal_sla_terms_page_tsx",
       "community": 17,
       "norm_label": "page.tsx"
     },
     {
       "label": "SlaPage()",
       "file_type": "code",
-      "source_file": "app\\legal\\sla\\page.tsx",
+      "source_file": "app\\legal\\sla-terms\\page.tsx",
       "source_location": "L9",
-      "id": "sla_page_slapage",
+      "id": "sla_terms_page_slapage",
       "community": 17,
       "norm_label": "slapage()"
     },
@@ -375,10 +357,10 @@
     {
       "label": "page.tsx",
       "file_type": "code",
-      "source_file": "app\\legal\\terms\\page.tsx",
+      "source_file": "app\\legal\\terms-of-service\\page.tsx",
       "source_location": "L1",
-      "id": "app_legal_terms_page_tsx",
-      "community": 34,
+      "id": "app_legal_terms_of_service_page_tsx",
+      "community": 35,
       "norm_label": "page.tsx"
     },
     {
@@ -387,8 +369,35 @@
       "source_file": "app\\me\\page.tsx",
       "source_location": "L1",
       "id": "app_me_page_tsx",
-      "community": 35,
+      "community": 36,
       "norm_label": "page.tsx"
+    },
+    {
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "app\\pricing\\page.tsx",
+      "source_location": "L1",
+      "id": "app_pricing_page_tsx",
+      "community": 2,
+      "norm_label": "page.tsx"
+    },
+    {
+      "label": "handleSelectPlan()",
+      "file_type": "code",
+      "source_file": "app\\pricing\\page.tsx",
+      "source_location": "L145",
+      "id": "pricing_page_handleselectplan",
+      "community": 2,
+      "norm_label": "handleselectplan()"
+    },
+    {
+      "label": "handleCheckout()",
+      "file_type": "code",
+      "source_file": "app\\pricing\\page.tsx",
+      "source_location": "L155",
+      "id": "pricing_page_handlecheckout",
+      "community": 2,
+      "norm_label": "handlecheckout()"
     },
     {
       "label": "page.tsx",
@@ -396,7 +405,7 @@
       "source_file": "app\\security\\page.tsx",
       "source_location": "L1",
       "id": "app_security_page_tsx",
-      "community": 36,
+      "community": 37,
       "norm_label": "page.tsx"
     },
     {
@@ -423,7 +432,7 @@
       "source_file": "components\\ChannelsGrid.tsx",
       "source_location": "L1",
       "id": "components_channelsgrid_tsx",
-      "community": 37,
+      "community": 38,
       "norm_label": "channelsgrid.tsx"
     },
     {
@@ -432,8 +441,17 @@
       "source_file": "components\\ComparisonGrid.tsx",
       "source_location": "L1",
       "id": "components_comparisongrid_tsx",
-      "community": 38,
+      "community": 39,
       "norm_label": "comparisongrid.tsx"
+    },
+    {
+      "label": "CrmPartnersSection.tsx",
+      "file_type": "code",
+      "source_file": "components\\CrmPartnersSection.tsx",
+      "source_location": "L1",
+      "id": "components_crmpartnerssection_tsx",
+      "community": 40,
+      "norm_label": "crmpartnerssection.tsx"
     },
     {
       "label": "Faq.tsx",
@@ -459,7 +477,7 @@
       "source_file": "components\\Footer.tsx",
       "source_location": "L1",
       "id": "components_footer_tsx",
-      "community": 39,
+      "community": 41,
       "norm_label": "footer.tsx"
     },
     {
@@ -522,7 +540,7 @@
       "source_file": "components\\HowItWorks.tsx",
       "source_location": "L1",
       "id": "components_howitworks_tsx",
-      "community": 40,
+      "community": 42,
       "norm_label": "howitworks.tsx"
     },
     {
@@ -531,7 +549,7 @@
       "source_file": "components\\IndustryCarousel.tsx",
       "source_location": "L1",
       "id": "components_industrycarousel_tsx",
-      "community": 41,
+      "community": 43,
       "norm_label": "industrycarousel.tsx"
     },
     {
@@ -540,7 +558,7 @@
       "source_file": "components\\Pricing.tsx",
       "source_location": "L1",
       "id": "components_pricing_tsx",
-      "community": 42,
+      "community": 44,
       "norm_label": "pricing.tsx"
     },
     {
@@ -549,7 +567,7 @@
       "source_file": "components\\ProblemTimeline.tsx",
       "source_location": "L1",
       "id": "components_problemtimeline_tsx",
-      "community": 43,
+      "community": 45,
       "norm_label": "problemtimeline.tsx"
     },
     {
@@ -688,15 +706,6 @@
       "norm_label": "enddrag()"
     },
     {
-      "label": "LogoWithTooltip.tsx",
-      "file_type": "code",
-      "source_file": "components\\ui\\LogoWithTooltip.tsx",
-      "source_location": "L1",
-      "id": "components_ui_logowithtooltip_tsx",
-      "community": 44,
-      "norm_label": "logowithtooltip.tsx"
-    },
-    {
       "label": "TechStack.tsx",
       "file_type": "code",
       "source_file": "components\\ui\\TechStack.tsx",
@@ -706,13 +715,31 @@
       "norm_label": "techstack.tsx"
     },
     {
-      "label": "TechStack()",
+      "label": "LogoSet()",
       "file_type": "code",
       "source_file": "components\\ui\\TechStack.tsx",
-      "source_location": "L33",
-      "id": "ui_techstack_techstack",
+      "source_location": "L73",
+      "id": "ui_techstack_logoset",
       "community": 28,
-      "norm_label": "techstack()"
+      "norm_label": "logoset()"
+    },
+    {
+      "label": "TestimonialMarquee.tsx",
+      "file_type": "code",
+      "source_file": "components\\ui\\TestimonialMarquee.tsx",
+      "source_location": "L1",
+      "id": "components_ui_testimonialmarquee_tsx",
+      "community": 29,
+      "norm_label": "testimonialmarquee.tsx"
+    },
+    {
+      "label": "VerifiedBadge()",
+      "file_type": "code",
+      "source_file": "components\\ui\\TestimonialMarquee.tsx",
+      "source_location": "L16",
+      "id": "ui_testimonialmarquee_verifiedbadge",
+      "community": 29,
+      "norm_label": "verifiedbadge()"
     }
   ],
   "links": [
@@ -732,7 +759,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app\\page.tsx",
-      "source_location": "L16",
+      "source_location": "L17",
       "weight": 1.0,
       "_src": "app_page_tsx",
       "_tgt": "app_page_home",
@@ -779,18 +806,6 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "app\\checkout\\page.tsx",
-      "source_location": "L62",
-      "weight": 1.0,
-      "_src": "app_checkout_page_tsx",
-      "_tgt": "checkout_page_handlecheckout",
-      "source": "app_checkout_page_tsx",
-      "target": "checkout_page_handlecheckout",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
       "source_file": "app\\contact\\page.tsx",
       "source_location": "L12",
       "weight": 1.0,
@@ -804,7 +819,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app\\legal\\layout.tsx",
-      "source_location": "L48",
+      "source_location": "L69",
       "weight": 1.0,
       "_src": "app_legal_layout_tsx",
       "_tgt": "legal_layout_handleselectpage",
@@ -851,13 +866,13 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "app\\legal\\cookies\\page.tsx",
+      "source_file": "app\\legal\\cookie-policy\\page.tsx",
       "source_location": "L8",
       "weight": 1.0,
-      "_src": "app_legal_cookies_page_tsx",
-      "_tgt": "cookies_page_cookiespage",
-      "source": "app_legal_cookies_page_tsx",
-      "target": "cookies_page_cookiespage",
+      "_src": "app_legal_cookie_policy_page_tsx",
+      "_tgt": "cookie_policy_page_cookiespage",
+      "source": "app_legal_cookie_policy_page_tsx",
+      "target": "cookie_policy_page_cookiespage",
       "confidence_score": 1.0
     },
     {
@@ -875,37 +890,37 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "app\\legal\\privacy\\page.tsx",
+      "source_file": "app\\legal\\privacy-policy\\page.tsx",
       "source_location": "L9",
       "weight": 1.0,
-      "_src": "app_legal_privacy_page_tsx",
-      "_tgt": "privacy_page_privacypolicypage",
-      "source": "app_legal_privacy_page_tsx",
-      "target": "privacy_page_privacypolicypage",
+      "_src": "app_legal_privacy_policy_page_tsx",
+      "_tgt": "privacy_policy_page_privacypolicypage",
+      "source": "app_legal_privacy_policy_page_tsx",
+      "target": "privacy_policy_page_privacypolicypage",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "app\\legal\\refunds\\page.tsx",
+      "source_file": "app\\legal\\refund-policy\\page.tsx",
       "source_location": "L8",
       "weight": 1.0,
-      "_src": "app_legal_refunds_page_tsx",
-      "_tgt": "refunds_page_refundpolicypage",
-      "source": "app_legal_refunds_page_tsx",
-      "target": "refunds_page_refundpolicypage",
+      "_src": "app_legal_refund_policy_page_tsx",
+      "_tgt": "refund_policy_page_refundpolicypage",
+      "source": "app_legal_refund_policy_page_tsx",
+      "target": "refund_policy_page_refundpolicypage",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "app\\legal\\sla\\page.tsx",
+      "source_file": "app\\legal\\sla-terms\\page.tsx",
       "source_location": "L9",
       "weight": 1.0,
-      "_src": "app_legal_sla_page_tsx",
-      "_tgt": "sla_page_slapage",
-      "source": "app_legal_sla_page_tsx",
-      "target": "sla_page_slapage",
+      "_src": "app_legal_sla_terms_page_tsx",
+      "_tgt": "sla_terms_page_slapage",
+      "source": "app_legal_sla_terms_page_tsx",
+      "target": "sla_terms_page_slapage",
       "confidence_score": 1.0
     },
     {
@@ -930,6 +945,30 @@
       "_tgt": "subprocessors_page_subprocessorspage",
       "source": "app_legal_subprocessors_page_tsx",
       "target": "subprocessors_page_subprocessorspage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\pricing\\page.tsx",
+      "source_location": "L145",
+      "weight": 1.0,
+      "_src": "app_pricing_page_tsx",
+      "_tgt": "pricing_page_handleselectplan",
+      "source": "app_pricing_page_tsx",
+      "target": "pricing_page_handleselectplan",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\pricing\\page.tsx",
+      "source_location": "L155",
+      "weight": 1.0,
+      "_src": "app_pricing_page_tsx",
+      "_tgt": "pricing_page_handlecheckout",
+      "source": "app_pricing_page_tsx",
+      "target": "pricing_page_handlecheckout",
       "confidence_score": 1.0
     },
     {
@@ -996,7 +1035,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "components\\RoiCalculator.tsx",
-      "source_location": "L311",
+      "source_location": "L312",
       "weight": 1.0,
       "_src": "components_roicalculator_tsx",
       "_tgt": "components_roicalculator_formatcurrency",
@@ -1128,12 +1167,24 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "components\\ui\\TechStack.tsx",
-      "source_location": "L33",
+      "source_location": "L73",
       "weight": 1.0,
       "_src": "components_ui_techstack_tsx",
-      "_tgt": "ui_techstack_techstack",
+      "_tgt": "ui_techstack_logoset",
       "source": "components_ui_techstack_tsx",
-      "target": "ui_techstack_techstack",
+      "target": "ui_techstack_logoset",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components\\ui\\TestimonialMarquee.tsx",
+      "source_location": "L16",
+      "weight": 1.0,
+      "_src": "components_ui_testimonialmarquee_tsx",
+      "_tgt": "ui_testimonialmarquee_verifiedbadge",
+      "source": "components_ui_testimonialmarquee_tsx",
+      "target": "ui_testimonialmarquee_verifiedbadge",
       "confidence_score": 1.0
     }
   ],

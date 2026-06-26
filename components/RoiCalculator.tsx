@@ -74,18 +74,19 @@ export default function RoiCalculator() {
 
       <div className="mx-auto max-w-7xl px-2 w-full relative z-10">
         {/* Header */}
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <div className="text-sm font-sans uppercase tracking-widest text-brand mb-4">
-            ROI PROJECTION MODEL
+        <div className="text-center max-w-4xl mx-auto mb-12">
+          <div className="flex items-center justify-center gap-3 mb-4">
+            <div className="h-px w-8 bg-brand/30" />
+            <p className="text-sm font-sans font-medium uppercase tracking-widest text-brand">
+              ROI Projection Model
+            </p>
+            <div className="h-px w-8 bg-brand/30" />
           </div>
-          <h2 className="text-4xl md:text-5xl font-serif text-main mb-6 leading-tight">
-            Calculate what unanswered leads{" "}
-            <span className="italic text-accent">are costing you</span>
+          <h2 className="italic text-4xl md:text-6xl font-serif text-main mb-2 leading-tight">
+            Calculate what unanswered leads <span className="text-gradient">are costing you</span>
           </h2>
-          <p className="text-base md:text-lg text-muted leading-relaxed font-medium">
-            Adjust the sliders below based on your current business metrics.
-            Watch how fast missed phone calls and unread messages compound into
-            lost revenue, and see what you recover.
+          <p className="text-base md:text-lg text-muted leading-normal font-medium mx-auto">
+            Adjust the sliders below based on your current business metrics. Watch how fast missed phone calls and unread messages compound into lost revenue, and see what you recover.
           </p>
         </div>
 
@@ -323,7 +324,7 @@ export default function RoiCalculator() {
             {/* CTAs */}
             <div className="space-y-3 relative z-10">
               <a
-                href="/checkout"
+                href="/pricing"
                 className="w-full inline-flex items-center justify-center gap-2 bg-white text-brand font-semibold px-6 py-3.5 rounded-full hover:bg-opacity-95 transition-all duration-200 shadow-md group text-sm cursor-pointer"
               >
                 Start your plan

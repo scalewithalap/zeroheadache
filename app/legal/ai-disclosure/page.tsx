@@ -60,7 +60,7 @@ export default function AiDisclosurePage() {
 
         <p className="border-t border-border pt-6 mt-6">
           If you have questions about how our AI agents process your requests,
-          contact us at: <code>hi@scalewithalap.com</code>.
+          contact us at: <code>legal@scalewithalap.com</code>.
         </p>
       </div>
     </div>

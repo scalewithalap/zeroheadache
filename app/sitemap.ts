@@ -13,11 +13,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: "/book-a-call", priority: 0.9, changeFrequency: "monthly" as const },
     { url: "/me", priority: 0.8, changeFrequency: "monthly" as const },
     {
-      url: "/legal/privacy",
+      url: "/legal/privacy-policy",
       priority: 0.3,
       changeFrequency: "yearly" as const,
     },
-    { url: "/legal/terms", priority: 0.3, changeFrequency: "yearly" as const },
+    {
+      url: "/legal/terms-of-service",
+      priority: 0.3,
+      changeFrequency: "yearly" as const,
+    },
     { url: "/legal/dpa", priority: 0.3, changeFrequency: "yearly" as const },
     {
       url: "/legal/subprocessors",
@@ -25,7 +29,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
     },
     {
-      url: "/legal/cookies",
+      url: "/legal/cookie-policy",
       priority: 0.3,
       changeFrequency: "yearly" as const,
     },
@@ -49,9 +53,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.3,
       changeFrequency: "yearly" as const,
     },
-    { url: "/legal/sla", priority: 0.3, changeFrequency: "yearly" as const },
     {
-      url: "/legal/refunds",
+      url: "/legal/sla-terms",
+      priority: 0.3,
+      changeFrequency: "yearly" as const,
+    },
+    {
+      url: "/legal/refund-policy",
       priority: 0.3,
       changeFrequency: "yearly" as const,
     },

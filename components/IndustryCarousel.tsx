@@ -133,23 +133,19 @@ export default function IndustryCarousel() {
     >
       <div className="mx-auto max-w-7xl px-2 w-full">
         {/* Header */}
-        <div className="max-w-3xl mb-16">
-          <div className="text-sm font-sans uppercase tracking-widest text-brand mb-4">
-            BUILT FOR LOCAL SERVICE LEADERS
+        <div className="text-center max-w-4xl mx-auto mb-12">
+          <div className="flex items-center justify-center gap-3 mb-4">
+            <div className="h-px w-8 bg-brand/30" />
+            <p className="text-sm font-sans font-medium uppercase tracking-widest text-brand">
+              Built For Local Service Leaders
+            </p>
+            <div className="h-px w-8 bg-brand/30" />
           </div>
-          <h2 className="text-4xl md:text-5xl font-serif text-main mb-6 leading-tight">
-            Tailored qualification rules{" "}
-            <span className="italic text-brand">
-              for your specific industry
-            </span>
+          <h2 className="italic text-4xl md:text-6xl font-serif text-main mb-2 leading-tight">
+            Tailored qualification rules <span className="text-gradient">for your specific industry</span>
           </h2>
-          <p className="text-base md:text-lg text-muted leading-relaxed font-medium">
-            We configure specialized agent scripts mapping to your operating
-            vertical. If you run a local-service business with a{" "}
-            <span className="font-semibold text-main">
-              $100+ average service value
-            </span>
-            , Scale with Alap is engineered for you.
+          <p className="text-base md:text-lg text-muted leading-normal font-medium mx-auto">
+            We configure specialized agent scripts mapping to your operating vertical. If you run a local-service business with a <span className="font-semibold text-main">$100+ average service value</span>, Scale with Alap is engineered for you.
           </p>
         </div>
 

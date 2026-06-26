@@ -102,20 +102,24 @@ export default function Faq() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
-      <div className="mx-auto max-w-5xl px-2 w-full">
+      <div className="mx-auto max-w-5xl w-full">
         {/* Header */}
-        <div className="text-center mb-8">
-          <div className="text-sm font-sans uppercase tracking-widest text-brand mb-2.5">
-            FREQUENTLY ASKED QUESTIONS
+        <div className="text-center max-w-4xl mx-auto mb-12">
+          <div className="flex items-center justify-center gap-3 mb-4">
+            <div className="h-px w-8 bg-brand/30" />
+            <p className="text-sm font-sans font-medium uppercase tracking-widest text-brand">
+              Frequently Asked Questions
+            </p>
+            <div className="h-px w-8 bg-brand/30" />
           </div>
-          <h2 className="text-4xl md:text-5xl font-serif text-main mb-2 leading-tight">
+          <h2 className="italic text-4xl md:text-6xl font-serif text-main mb-2 leading-tight">
             No Secrets Kept.{" "}
-            <span className="italic text-brand">Crystal Clear Answers.</span>
+            <span className="text-gradient">Crystal Clear Answers.</span>
           </h2>
-          <p className="text-base md:text-lg text-muted leading-normal font-medium max-w-3xl mx-auto">
+          <p className="text-base md:text-lg text-muted leading-normal font-medium mx-auto">
             Everything you need to know about Scale with Alap - onboarding,
-            setup, and managing your 24/7 AI-native lead capture, qualification,
-            and CRM-synced booking system.
+            setup, deploy and managing your 24/7 AI-native lead capture,
+            qualification, and CRM-synced booking system.
           </p>
 
           {/* Search bar */}

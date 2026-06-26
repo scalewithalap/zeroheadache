@@ -10,7 +10,6 @@ import {
   Calendar,
   CircleDollarSign,
 } from "lucide-react";
-import CircularText from "@/components/ui/CircularText";
 
 export default function Footer() {
   const schemaMarkup = {
@@ -91,23 +90,18 @@ export default function Footer() {
         </div>
 
         <div className="mx-auto max-w-5xl px-2 relative z-10">
-          <div className="absolute -top-10 -right-10 hidden lg:block scale-[0.8]">
-            <CircularText
-              text="100% SECURE • 100% AUTOMATED • "
-              spinDuration={25}
-              className="text-accent opacity-40"
-            />
-          </div>
           <span className="inline-flex items-center gap-1.5 bg-brand/5 px-3.5 py-1 rounded-full text-sm font-sans uppercase tracking-widest text-brand mb-6">
             <Zap className="w-3.5 h-3.5 fill-brand/20" />
             Scale On Autopilot
           </span>
 
-          <h2 className="text-5xl md:text-6xl lg:text-7xl font-serif mb-2 max-w-3xl mx-auto">
-            Fill your calendar.
-            <br />
-            <span className="italic text-accent">Don't add headcount.</span>
-          </h2>
+          <div className="relative max-w-3xl mx-auto mb-2">
+            <h2 className="text-5xl md:text-6xl lg:text-7xl font-serif">
+              Fill Your Calendar.
+              <br />
+              <span className="italic text-gradient">Don't Add Headcount.</span>
+            </h2>
+          </div>
 
           <p className="text-lg md:text-xl leading-relaxed font-medium max-w-2xl mx-auto mb-6 text-muted">
             Secure your lead pipeline 24/7/365. Stop sending callers to
@@ -123,7 +117,7 @@ export default function Footer() {
               Book a 30-min Call
             </a>
             <a
-              href="/checkout"
+              href="/pricing"
               className="w-full gap-1.5 sm:w-auto inline-flex items-center hover:scale-105 justify-center border border-border bg-surface/50 hover:bg-surface-2 text-main font-semibold px-8 py-4 rounded-full transition-all duration-200 cursor-pointer"
             >
               <Zap className="w-4 h-4" />
@@ -388,39 +382,46 @@ export default function Footer() {
             </div>
 
             {/* Column 3: Legal */}
-            <div className="md:col-span-4 space-y-4 pl-4">
-              <div className="underline underline-offset-2 text-md font-sans uppercase tracking-wider text-white/90 mb-4">
-                Legal
-              </div>
+            <div className="md:col-span-4 pl-4">
               <div className="grid grid-cols-2 gap-4">
-                <ul className="space-y-2 text-md font-medium text-white/70">
-                  <li className="hover:text-accent transition-colors">
-                    <a href="/legal/privacy">Privacy Policy</a>
-                  </li>
-                  <li className="hover:text-accent transition-colors">
-                    <a href="/legal/terms">Terms of Service</a>
-                  </li>
-                  <li className="hover:text-accent transition-colors">
-                    <a href="/legal/dpa">Data Processing (DPA)</a>
-                  </li>
-                  <li className="hover:text-accent transition-colors">
-                    <a href="/legal/subprocessors">Sub-processors</a>
-                  </li>
-                </ul>
-                <ul className="space-y-2 text-md font-medium text-white/70">
-                  <li className="hover:text-accent transition-colors">
-                    <a href="/legal/cookies">Cookie Policy</a>
-                  </li>
-                  <li className="hover:text-accent transition-colors">
-                    <a href="/legal/acceptable-use">Acceptable Use</a>
-                  </li>
-                  <li className="hover:text-accent transition-colors">
-                    <a href="/legal/ai-disclosure">AI Disclosure</a>
-                  </li>
-                  <li className="hover:text-accent transition-colors">
-                    <a href="/legal/sla">SLA Guarantee</a>
-                  </li>
-                </ul>
+                <div>
+                  <div className="underline underline-offset-2 text-md font-sans uppercase tracking-wider text-white/90 mb-4">
+                    Policies
+                  </div>
+                  <ul className="space-y-2 text-md font-medium text-white/70">
+                    <li className="hover:text-accent transition-colors">
+                      <a href="/legal/privacy-policy">Privacy Policy</a>
+                    </li>
+                    <li className="hover:text-accent transition-colors">
+                      <a href="/legal/terms-of-service">Terms of Service</a>
+                    </li>
+                    <li className="hover:text-accent transition-colors">
+                      <a href="/legal/refund-policy">Refund Policy</a>
+                    </li>
+                    <li className="hover:text-accent transition-colors">
+                      <a href="/legal/cookie-policy">Cookie Policy</a>
+                    </li>
+                  </ul>
+                </div>
+                <div>
+                  <div className="underline underline-offset-2 text-md font-sans uppercase tracking-wider text-white/90 mb-4">
+                    Legal
+                  </div>
+                  <ul className="space-y-2 text-md font-medium text-white/70">
+                    <li className="hover:text-accent transition-colors">
+                      <a href="/legal/subprocessors">Sub-processors</a>
+                    </li>
+                    <li className="hover:text-accent transition-colors">
+                      <a href="/legal/acceptable-use">Acceptable Use</a>
+                    </li>
+                    <li className="hover:text-accent transition-colors">
+                      <a href="/legal/dpa">Data Processing (DPA)</a>
+                    </li>
+                    <li className="hover:text-accent transition-colors">
+                      <a href="/legal/sla-terms">SLA Guarantee</a>
+                    </li>
+                  </ul>
+                </div>
               </div>
             </div>
           </div>

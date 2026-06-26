@@ -142,7 +142,7 @@ export default function PrivacyPolicyPage() {
             Depending on your location (GDPR/UK GDPR, CCPA/CPRA, others), you
             may have rights to access, correct, delete, port, or restrict your
             data, and to opt out of certain processing. Exercise them at{" "}
-            <code>hi@scalewithalap.com</code>. You may also complain to your
+            <code>legal@scalewithalap.com</code>. You may also complain to your
             local authority. We honor browser opt-out signals where required.
           </p>
         </div>
@@ -161,7 +161,7 @@ export default function PrivacyPolicyPage() {
           </h2>
           <p>
             We may update this policy; material changes will be posted with a
-            new effective date. Questions: <code>hi@scalewithalap.com</code> ·
+            new effective date. Questions: <code>legal@scalewithalap.com</code> ·
             Scale with Alap, Kolkata, West Bengal, India.
           </p>
         </div>

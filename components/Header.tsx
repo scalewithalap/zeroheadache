@@ -17,11 +17,11 @@ export default function Navbar() {
   }, []);
 
   const navLinks = [
-    { name: "How it Works", href: "#how-it-works" },
-    { name: "ROI Calculator", href: "#roi-calculator" },
-    { name: "Industries", href: "#industries" },
-    { name: "Pricing", href: "#pricing" },
-    { name: "FAQ", href: "#faq" },
+    { name: "How it Works", href: "/#how-it-works" },
+    { name: "ROI Calculator", href: "/#roi-calculator" },
+    { name: "Industries", href: "/#industries" },
+    { name: "Pricing", href: "/#pricing" },
+    { name: "FAQ", href: "/#faq" },
   ];
 
   return (
@@ -67,16 +67,16 @@ export default function Navbar() {
           <div className="hidden md:flex items-center gap-4">
             {/* CTAs */}
             <a
-              href="/checkout"
+              href="/pricing"
               className="text-sm font-semibold text-main hover:text-brand transition-colors duration-200 px-3 py-2 cursor-pointer"
             >
-              Start Plan
+              Get Started
             </a>
             <a
               href="/book-a-call"
               className="inline-flex items-center justify-center gap-2 bg-brand text-white font-semibold text-sm px-5 py-2.5 rounded-full hover:bg-brand/90 transition-all duration-200 shadow-sm group cursor-pointer"
             >
-              Book a 30-min call
+              Book a 30-min Call
               <ArrowRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-1" />
             </a>
           </div>
@@ -122,18 +122,18 @@ export default function Navbar() {
             </nav>
             <div className="flex flex-col gap-3 pt-2">
               <a
-                href="/checkout"
+                href="/pricing"
                 onClick={() => setIsMobileMenuOpen(false)}
                 className="flex items-center justify-center border border-border text-main py-3 rounded-full font-semibold text-base"
               >
-                Start Plan
+                Get Started
               </a>
               <a
                 href="/book-a-call"
                 onClick={() => setIsMobileMenuOpen(false)}
                 className="flex items-center justify-center gap-2 bg-brand text-white py-3 rounded-full font-semibold text-base"
               >
-                Book a 30-min call
+                Book a 30-min Call
                 <ArrowRight className="w-4.5 h-4.5" />
               </a>
             </div>

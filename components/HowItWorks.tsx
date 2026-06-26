@@ -117,20 +117,20 @@ export default function HowItWorks() {
     >
       <div className="mx-auto max-w-7xl px-2 w-full relative z-10">
         {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto mb-20">
-          <div className="text-sm font-sans uppercase tracking-widest text-brand mb-4">
-            OUR THREE-STEP SYSTEM
+        <div className="text-center max-w-4xl mx-auto mb-12">
+          <div className="flex items-center justify-center gap-3 mb-4">
+            <div className="h-px w-8 bg-brand/30" />
+            <p className="text-sm font-sans font-medium uppercase tracking-widest text-brand">
+              Our Three-Step System
+            </p>
+            <div className="h-px w-8 bg-brand/30" />
           </div>
-          <h2 className="text-4xl md:text-5xl font-serif text-main mb-6 leading-tight">
+          <h2 className="italic text-4xl md:text-6xl font-serif text-main mb-2 leading-tight">
             How it works:{" "}
-            <span className="italic text-brand">
-              from setup to auto-booking
-            </span>
+            <span className="text-gradient">from setup to auto-booking</span>
           </h2>
-          <p className="text-base md:text-lg text-muted leading-relaxed font-medium">
-            We build and manage the entire infrastructure. Within days, your
-            business responds to inbound leads with lightning speed without
-            adding headcount.
+          <p className="text-base md:text-lg text-muted leading-normal font-medium mx-auto">
+            We build and manage the entire infrastructure. Within days, your business responds to inbound leads with lightning speed without adding headcount.
           </p>
         </div>
 

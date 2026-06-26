@@ -61,12 +61,16 @@ export default function Pricing() {
       <div className="mx-auto max-w-7xl px-2 w-full">
         {/* Header */}
         <div className="text-center max-w-4xl mx-auto mb-12">
-          <p className="text-sm font-sans uppercase tracking-widest text-brand mb-2.5">
-            Simple Pricing
-          </p>
-          <h2 className="text-4xl md:text-6xl font-serif text-main mb-2 leading-tight">
+          <div className="flex items-center justify-center gap-3 mb-4">
+            <div className="h-px w-8 bg-brand/30" />
+            <p className="text-sm font-sans font-medium uppercase tracking-widest text-brand">
+              Simple Pricing
+            </p>
+            <div className="h-px w-8 bg-brand/30" />
+          </div>
+          <h2 className="italic text-4xl md:text-6xl font-serif text-main mb-2 leading-tight">
             Outcome-based Pricing.{" "}
-            <span className="italic text-brand">Built for ROI</span>.
+            <span className="text-gradient">Built for ROI.</span>
           </h2>
           <p className="text-base md:text-lg text-muted leading-normal font-medium mx-auto">
             You pay only for the conversations we handle and the booked
@@ -175,7 +179,7 @@ export default function Pricing() {
               {/* //TODO: Action Buttons (Setup the buttons properly) */}
               <div className="space-y-2">
                 <a
-                  href={`/checkout?plan=${plan.name.toLowerCase()}`}
+                  href={`/pricing?plan=${plan.name.toLowerCase()}`}
                   className={`w-full inline-flex items-center justify-center gap-2 font-semibold text-md px-6 py-3.5 rounded-full transition-all duration-200 text-center cursor-pointer ${
                     plan.popular
                       ? "bg-brand text-white hover:bg-brand/90 shadow-md"

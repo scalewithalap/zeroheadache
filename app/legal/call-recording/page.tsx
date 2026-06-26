@@ -46,7 +46,7 @@ export default function CallRecordingPage() {
           <li>
             <strong>Your choices:</strong> You may request access to, correction
             of, or deletion of a call recording by contacting the business you
-            reached out to, or us directly at <code>hi@scalewithalap.com</code>.
+            reached out to, or us directly at <code>legal@scalewithalap.com</code>.
           </li>
         </ul>
 

@@ -118,18 +118,19 @@ export default function ComparisonGrid() {
     >
       <div className="mx-auto max-w-7xl px-2 w-full">
         {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <div className="text-sm font-sans uppercase tracking-widest text-brand mb-4">
-            COMPETITIVE MATRIX
+        <div className="text-center max-w-4xl mx-auto mb-12">
+          <div className="flex items-center justify-center gap-3 mb-4">
+            <div className="h-px w-8 bg-brand/30" />
+            <p className="text-sm font-sans font-medium uppercase tracking-widest text-brand">
+              Competitive Matrix
+            </p>
+            <div className="h-px w-8 bg-brand/30" />
           </div>
-          <h2 className="text-4xl md:text-5xl font-serif text-main mb-6 leading-tight">
-            How we compare to{" "}
-            <span className="italic text-accent">the alternatives</span>
+          <h2 className="italic text-4xl md:text-6xl font-serif text-main mb-2 leading-tight">
+            How we compare to <span className="text-gradient">the alternatives</span>
           </h2>
-          <p className="text-base md:text-lg text-muted leading-relaxed font-medium">
-            Other solutions charge you for hours worked, minutes logged, or
-            clicks received. Scale with Alap is outcome-driven. You pay when a
-            qualified booking drops into your schedule.
+          <p className="text-base md:text-lg text-muted leading-normal font-medium mx-auto">
+            Other solutions charge you for hours worked, minutes logged, or clicks received. Scale with Alap is outcome-driven. You pay when a qualified booking drops into your schedule.
           </p>
         </div>
 
