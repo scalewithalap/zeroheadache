@@ -29,7 +29,9 @@ const PARTNER_LOGOS = [
   { name: "AccuLynx", src: "/logos/acculynx.svg" },
   { name: "Affinity", src: "/logos/affinity.svg" },
   { name: "AgencyZoom", src: "/logos/agencyzoom.svg" },
+  { name: "Attio", src: "/logos/attio.svg" },
   { name: "Blackbaud", src: "/logos/blackbaud.svg" },
+  { name: "Capsule CRM", src: "/logos/capsule.svg" },
   { name: "CentralStationCRM", src: "/logos/centralstationcrm.svg" },
   { name: "Clientary", src: "/logos/clientary.svg" },
   { name: "Close", src: "/logos/close.svg" },
@@ -41,19 +43,21 @@ const PARTNER_LOGOS = [
   { name: "Fireberry", src: "/logos/fireberry.svg" },
   { name: "Firmao", src: "/logos/firmao.svg" },
   { name: "Folk", src: "/logos/folk.svg" },
+  { name: "Follow Up Boss", src: "/logos/followupboss.svg" },
   { name: "ForceManager", src: "/logos/forcemanager.svg" },
   { name: "Google Sheets", src: "/logos/googlesheets.svg" },
-  { name: "HelloLeads", src: "/logos/helloleads.svg" },
   { name: "GoHighLevel", src: "/logos/highlevel.svg" },
   { name: "HubSpot", src: "/logos/hubspot.svg" },
   { name: "Instagram", src: "/logos/instagram.svg" },
   { name: "JobNimbus", src: "/logos/jobnimbus.svg" },
   { name: "Kommo", src: "/logos/kommo.svg" },
   { name: "Messenger", src: "/logos/messenger.svg" },
+  { name: "NetHunt CRM", src: "/logos/nethunt.svg" },
+  { name: "noCRM.io", src: "/logos/nocrm.svg" },
   { name: "Nutshell", src: "/logos/nutshell.svg" },
   { name: "Outlook", src: "/logos/outlook.svg" },
-  { name: "Parma", src: "/logos/parma.svg" },
   { name: "Pipedrive", src: "/logos/pipedrive.svg" },
+  { name: "Pipeline CRM", src: "/logos/pipelinecrm.svg" },
   { name: "PostHog", src: "/logos/posthog.svg" },
   { name: "RepairShopr", src: "/logos/repairshopr.svg" },
   { name: "Resend", src: "/logos/resend.svg" },
@@ -67,6 +71,7 @@ const PARTNER_LOGOS = [
   { name: "Vapi", src: "/logos/vapi.svg" },
   { name: "WhatsApp", src: "/logos/whatsapp.svg" },
   { name: "Zixflow", src: "/logos/zixflow.svg" },
+  { name: "Zoho Bigin", src: "/logos/bigin.svg" },
   { name: "Zoho CRM", src: "/logos/zoho.svg" },
 ];
 
@@ -134,7 +139,7 @@ export const TechStack = memo(function TechStack() {
   return (
     <div className="w-full flex flex-col items-center justify-center pb-6 md:pb-12 pt-2 md:pt-4">
       {/* Editorial eyebrow with subtle visual pulses */}
-      <div className="flex items-center justify-center gap-3 mb-10">
+      <div className="flex items-center justify-center gap-3 mb-12">
         <span className="w-1.5 h-1.5 rounded-full bg-brand/40 animate-pulse" />
         <p className="text-lg uppercase tracking-wide text-muted/90 font-sans font-bold select-none">
           We have partnered with the best to serve you better

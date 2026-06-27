@@ -1,9 +1,12 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useRef } from "react";
+import { motion, useInView } from "motion/react";
 import { ArrowRight, HelpCircle, TrendingUp, Sparkles } from "lucide-react";
 
 export default function RoiCalculator() {
+  const headerRef = useRef<HTMLDivElement>(null);
+  const isHeaderInView = useInView(headerRef, { once: true, margin: "-100px" });
   // Slider inputs
   const [avgValue, setAvgValue] = useState(1500); // $100 to $10,000, default $1,500
   const [leadsPerMonth, setLeadsPerMonth] = useState(100); // 10 to 500, default 100
@@ -75,19 +78,35 @@ export default function RoiCalculator() {
       <div className="mx-auto max-w-7xl px-2 w-full relative z-10">
         {/* Header */}
         <div className="text-center max-w-4xl mx-auto mb-12">
-          <div className="flex items-center justify-center gap-3 mb-4">
+          <motion.div
+            ref={headerRef}
+            initial={{ opacity: 0, y: 20 }}
+            animate={isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
+            transition={{ duration: 0.5, delay: 0.1 }}
+            className="flex items-center justify-center gap-3 mb-4"
+          >
             <div className="h-px w-8 bg-brand/30" />
             <p className="text-sm font-sans font-medium uppercase tracking-widest text-brand">
               ROI Projection Model
             </p>
             <div className="h-px w-8 bg-brand/30" />
-          </div>
-          <h2 className="italic text-4xl md:text-6xl font-serif text-main mb-2 leading-tight">
+          </motion.div>
+          <motion.h2
+            initial={{ opacity: 0, y: 20 }}
+            animate={isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
+            transition={{ duration: 0.5, delay: 0.15 }}
+            className="italic text-4xl md:text-6xl font-serif text-main mb-2 leading-tight"
+          >
             Calculate what unanswered leads <span className="text-gradient">are costing you</span>
-          </h2>
-          <p className="text-base md:text-lg text-muted leading-normal font-medium mx-auto">
+          </motion.h2>
+          <motion.p
+            initial={{ opacity: 0, y: 20 }}
+            animate={isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
+            transition={{ duration: 0.5, delay: 0.2 }}
+            className="text-base md:text-lg text-muted leading-normal font-medium mx-auto"
+          >
             Adjust the sliders below based on your current business metrics. Watch how fast missed phone calls and unread messages compound into lost revenue, and see what you recover.
-          </p>
+          </motion.p>
         </div>
 
         {/* Calculator Grid */}

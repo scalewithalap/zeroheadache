@@ -1,181 +1,210 @@
 "use client";
 
-import React, { useState, useRef } from "react";
-import {
-  Phone,
-  MessageCircle,
-  Mail,
-  Sparkles,
-  Form,
-  User,
-  Bot,
-} from "lucide-react";
-import { motion, AnimatePresence } from "motion/react";
+import React, { useRef } from "react";
+import { motion, useInView } from "motion/react";
+import { Phone, MessageCircle, Mail, Sparkles, Form } from "lucide-react";
 import CurvedLoop from "../components/ui/CurvedLoop";
 import Image from "next/image";
+import Link from "next/link";
 
 interface Channel {
+  slug: string;
   name: string;
+  eyebrow: string;
   icon: React.ReactNode;
   description: string;
-  demoMessage: string;
-  demoReply: string;
-  accent: string;
+  bgImage: string;
+  gradient: string;
+  colSpan: string;
+  rowSpan: string;
 }
 
 export default function ChannelsGrid() {
-  const [activeHover, setActiveHover] = useState<number | null>(null);
   const sectionRef = useRef<HTMLDivElement>(null);
+  const headerRef = useRef<HTMLDivElement>(null);
+  const isHeaderInView = useInView(headerRef, { once: true, margin: "-100px" });
 
   const channels: Channel[] = [
     {
-      name: "Phone/Voice",
-      icon: <Phone className="w-6 h-6 text-brand" />,
+      slug: "phone-voice",
+      name: "Voice Call",
+      eyebrow: "VOICE",
+      icon: <Phone className="w-5 h-5 text-white" />,
       description:
         "Answered in a warm, natural assistant voice in under 60 seconds.",
-      demoMessage: "Hey, my kitchen pipe just burst — can someone come today?",
-      demoReply:
-        "Yep! I've got a plumber free at 2 PM. Want me to lock that in?",
-      accent: "bg-brand/10 border-brand/20",
+      bgImage:
+        "https://images.pexels.com/photos/23496956/pexels-photo-23496956.jpeg",
+      gradient: "from-teal-900/95 via-teal-900/60 to-teal-500/20",
+      colSpan: "md:col-span-2 lg:col-span-2",
+      rowSpan: "md:row-span-1 lg:row-span-1",
     },
     {
-      name: "SMS/Text",
-      icon: <MessageCircle className="w-6 h-6 text-accent" />,
+      slug: "sms-text",
+      name: "Text SMS",
+      eyebrow: "TEXT",
+      icon: <MessageCircle className="w-5 h-5 text-white" />,
       description:
         "Instant text messages qualifying and scheduling leads in seconds.",
-      demoMessage: "How much for a new furnace?",
-      demoReply:
-        "Great question! Do you own the home? I can book a free estimate for you.",
-      accent: "bg-accent/10 border-accent/20",
+      bgImage:
+        "https://images.pexels.com/photos/7968334/pexels-photo-7968334.jpeg",
+      gradient: "from-indigo-900/95 via-indigo-900/60 to-indigo-500/20",
+      colSpan: "md:col-span-2 lg:col-span-1",
+      rowSpan: "md:row-span-2 lg:row-span-2",
     },
     {
+      slug: "email",
       name: "Email",
-      icon: <Mail className="w-6 h-6 text-yellow-500" />,
+      eyebrow: "EMAIL",
+      icon: <Mail className="w-5 h-5 text-white" />,
       description:
         "Scan incoming emails and respond with appointment links immediately.",
-      demoMessage: "Hi, I need a quote on a hot water heater replacement.",
-      demoReply:
-        "Thanks for reaching out! Here's a link to pick a site visit time 👇",
-      accent: "bg-yellow-500/10 border-yellow-500/20",
+      bgImage:
+        "https://images.pexels.com/photos/8284724/pexels-photo-8284724.jpeg",
+      gradient: "from-purple-900/95 via-purple-900/60 to-purple-500/20",
+      colSpan: "md:col-span-1 lg:col-span-1",
+      rowSpan: "md:row-span-1 lg:row-span-1",
     },
     {
+      slug: "ai-chatbot",
       name: "AI Chatbot on Website",
-      icon: <Sparkles className="w-6 h-6 text-emerald-500" />,
+      eyebrow: "CHATBOT",
+      icon: <Sparkles className="w-5 h-5 text-white" />,
       description:
         "Engage website visitors immediately before they bounce to competitors.",
-      demoMessage: "Do you guys do Saturday cleanings?",
-      demoReply:
-        "We do! Two slots open this Saturday. Want me to grab one for you?",
-      accent: "bg-emerald-500/10 border-emerald-500/20",
+      bgImage:
+        "https://cdn.dribbble.com/userupload/47520800/file/efab2740fcce00496bcc843c685fdb4a.png?resize=1504x1128&vertical=center",
+      gradient: "from-sky-900/95 via-sky-900/60 to-sky-500/20",
+      colSpan: "md:col-span-1 lg:col-span-1",
+      rowSpan: "md:row-span-1 lg:row-span-1",
     },
     {
+      slug: "contact-form",
       name: "Contact Form on Website",
-      icon: <Form className="w-6 h-6 text-accent-2" />,
+      eyebrow: "FORM",
+      icon: <Form className="w-5 h-5 text-white" />,
       description:
         "Auto-follow up via text/email within seconds of submission.",
-      demoMessage: "I'd like a roof inspection please.",
-      demoReply:
-        "Got it! Just texted you a link to pick a time — takes 10 seconds.",
-      accent: "bg-accent-2/10 border-accent-2/20",
+      bgImage:
+        "https://images.unsplash.com/photo-1423666639041-f56000c27a9a?q=80&w=1174&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      gradient: "from-purple-900/95 via-purple-900/60 to-purple-500/20",
+      colSpan: "md:col-span-2 lg:col-span-2",
+      rowSpan: "md:row-span-1 lg:row-span-1",
     },
     {
+      slug: "facebook-leads",
       name: "Facebook Leads Form",
+      eyebrow: "SOCIAL",
       icon: (
-        <div className="relative w-6 h-6 flex items-center justify-center">
+        <div className="relative w-5 h-5 flex items-center justify-center">
           <Image
             src="/logos/facebook.svg"
             alt="Facebook"
             fill
-            className="object-contain"
+            className="object-contain brightness-0 invert"
           />
         </div>
       ),
       description:
         "Capture leads from Facebook ads and instantly trigger qualify workflows.",
-      demoMessage: "Saw your ad — how much for a custom deck?",
-      demoReply:
-        "Love the interest! Let me text you a link to book a free consult 🔨",
-      accent: "bg-blue-600/10 border-blue-600/20",
+      bgImage:
+        "https://images.pexels.com/photos/3850254/pexels-photo-3850254.jpeg",
+      gradient: "from-blue-900/95 via-blue-900/60 to-blue-500/20",
+      colSpan: "md:col-span-1 lg:col-span-1",
+      rowSpan: "md:row-span-2 lg:row-span-2",
     },
     {
+      slug: "messenger-dms",
       name: "Messenger DMs",
+      eyebrow: "CHAT",
       icon: (
-        <div className="relative w-6 h-6 flex items-center justify-center">
+        <div className="relative w-5 h-5 flex items-center justify-center">
           <Image
             src="/logos/messenger.svg"
             alt="Messenger"
             fill
-            className="object-contain"
+            className="object-contain brightness-0 invert"
           />
         </div>
       ),
       description:
         "Instantly handle chats from Facebook pages and Click-to-Messenger ads.",
-      demoMessage: "Hey! Any openings left this week?",
-      demoReply: "Thursday's wide open! Tap here to grab your spot 📅",
-      accent: "bg-blue-500/10 border-blue-500/20",
+      bgImage:
+        "https://images.pexels.com/photos/5426409/pexels-photo-5426409.jpeg",
+      gradient: "from-cyan-900/95 via-cyan-900/60 to-cyan-500/20",
+      colSpan: "md:col-span-1 lg:col-span-1",
+      rowSpan: "md:row-span-1 lg:row-span-1",
     },
     {
-      name: "Instagram Lead Form",
+      slug: "instagram-leads",
+      name: "Instagram Leads Form",
+      eyebrow: "SOCIAL",
       icon: (
-        <div className="relative w-6 h-6 flex items-center justify-center">
+        <div className="relative w-5 h-5 flex items-center justify-center">
           <Image
             src="/logos/instagram.svg"
             alt="Instagram"
             fill
-            className="object-contain"
+            className="object-contain brightness-0 invert"
           />
         </div>
       ),
       description:
         "Synchronize Instagram ad leads to qualify and book automatically.",
-      demoMessage: "Hey, what's the ballpark for a kitchen remodel?",
-      demoReply:
-        "Great timing! Can I grab your number? I'll text you a quote link.",
-      accent: "bg-pink-600/10 border-pink-600/20",
+      bgImage:
+        "https://images.pexels.com/photos/27552013/pexels-photo-27552013.jpeg",
+      gradient: "from-fuchsia-900/95 via-fuchsia-900/60 to-fuchsia-500/20",
+      colSpan: "md:col-span-2 lg:col-span-2",
+      rowSpan: "md:row-span-1 lg:row-span-1",
     },
     {
+      slug: "instagram-dms",
       name: "Instagram DMs",
+      eyebrow: "SOCIAL",
       icon: (
-        <div className="relative w-6 h-6 flex items-center justify-center">
+        <div className="relative w-5 h-5 flex items-center justify-center">
           <Image
             src="/logos/instagram.svg"
             alt="Instagram"
             fill
-            className="object-contain"
+            className="object-contain brightness-0 invert"
           />
         </div>
       ),
       description:
         "Turn social media DMs and comments into booked calendar entries.",
-      demoMessage: "Love your work! Do you do cabinet refinishing?",
-      demoReply:
-        "Thanks! Yes we do 🙌 Want me to set up a quick virtual consult?",
-      accent: "bg-pink-500/10 border-pink-500/20",
+      bgImage:
+        "https://images.pexels.com/photos/15189496/pexels-photo-15189496.jpeg",
+      gradient: "from-pink-900/95 via-pink-900/60 to-pink-500/20",
+      colSpan: "md:col-span-1 lg:col-span-1",
+      rowSpan: "md:row-span-1 lg:row-span-1",
     },
     {
+      slug: "whatsapp-dms",
       name: "WhatsApp DMs",
+      eyebrow: "CHAT",
       icon: (
-        <div className="relative w-6 h-6 flex items-center justify-center">
+        <div className="relative w-5 h-5 flex items-center justify-center">
           <Image
             src="/logos/whatsapp.svg"
             alt="WhatsApp"
             fill
-            className="object-contain"
+            className="object-contain brightness-0 invert"
           />
         </div>
       ),
       description:
         "Direct messaging for international or mobile-first customer demographics.",
-      demoMessage: "Hi! I need to book a teeth cleaning.",
-      demoReply:
-        "Tomorrow works! Do you have insurance? I'll get you set up either way.",
-      accent: "bg-[#25D366]/10 border-[#25D366]/20",
+      bgImage:
+        "https://images.pexels.com/photos/267392/pexels-photo-267392.jpeg",
+      gradient: "from-emerald-900/95 via-emerald-900/60 to-emerald-500/20",
+      colSpan: "md:col-span-2 lg:col-span-2",
+      rowSpan: "md:row-span-1 lg:row-span-1",
     },
   ];
 
   return (
     <section
+      id="channels"
       className="bg-bg border-b border-border relative overflow-hidden"
       ref={sectionRef}
     >
@@ -187,100 +216,102 @@ export default function ChannelsGrid() {
         className="text-brand font-sans text-[2.8rem] md:text-[4rem] tracking-tight"
       />
 
-      <div className="pb-24 mx-auto max-w-7xl px-2 w-full relative z-10">
-        <div className="text-center max-w-4xl mx-auto mb-12">
-          <div className="flex items-center justify-center gap-3 mb-4">
+      <div className="pb-22 mx-auto max-w-7xl px-2 w-full relative z-10">
+        <div className="text-center max-w-4xl mx-auto mb-8">
+          <motion.div
+            ref={headerRef}
+            initial={{ opacity: 0, y: 20 }}
+            animate={
+              isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }
+            }
+            transition={{ duration: 0.5, delay: 0.1 }}
+            className="flex items-center justify-center gap-3 mb-4"
+          >
             <div className="h-px w-8 bg-brand/30" />
             <p className="text-sm font-sans font-medium uppercase tracking-widest text-brand">
               Omnichannel Coverage
             </p>
             <div className="h-px w-8 bg-brand/30" />
-          </div>
-          <h2 className="italic text-4xl md:text-6xl font-serif text-main mb-2 leading-tight">
-            Every lead.
-            <span className="text-gradient"> Answered in seconds.</span>
-          </h2>
-          <p className="text-base md:text-lg text-muted leading-normal font-medium mx-auto px-4">
+          </motion.div>
+          <motion.h2
+            initial={{ opacity: 0, y: 20 }}
+            animate={
+              isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }
+            }
+            transition={{ duration: 0.5, delay: 0.15 }}
+            className="italic text-4xl md:text-6xl font-serif text-main mb-2 leading-tight"
+          >
+            Every Lead.
+            <span className="text-gradient"> Answered in Seconds.</span>
+          </motion.h2>
+          <motion.p
+            initial={{ opacity: 0, y: 20 }}
+            animate={
+              isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }
+            }
+            transition={{ duration: 0.5, delay: 0.2 }}
+            className="text-base md:text-lg text-muted leading-snug font-medium mx-auto px-4"
+          >
             We cover every channel where customers reach you—phone calls, texts,
-            social DMs, Meta ads, Google ads, and more. Every lead is answered,
+            social DMs, Google ads, Meta ads, and more. Every lead is answered,
             qualified, and booked automatically.
-          </p>
+          </motion.p>
         </div>
 
-        {/* 10 Channels Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-20">
-          {channels.map((channel, idx) => (
+        {/* 10 Channels Bento Grid */}
+        <div className="grid grid-flow-row-dense grid-cols-1 md:grid-cols-2 lg:grid-cols-4 auto-rows-[280px] gap-4 md:gap-6">
+          {channels.map((channel) => (
             <div
               key={channel.name}
-              onMouseEnter={() => setActiveHover(idx)}
-              onMouseLeave={() => setActiveHover(null)}
-              className="relative p-8 rounded-2xl border border-border bg-surface transition-all duration-300 hover:shadow-lg flex flex-col justify-between min-h-[220px] overflow-hidden cursor-pointer"
+              className={`relative rounded-3xl overflow-hidden group cursor-pointer border border-border shadow-md hover:shadow-xl transition-all duration-300 ${channel.colSpan} ${channel.rowSpan}`}
             >
-              {/* Channel Header */}
-              <div className="flex justify-between items-start mb-4">
-                <div
-                  className={`p-3 rounded-xl border border-transparent ${channel.accent}`}
-                >
-                  {channel.icon}
+              {/* Background Image */}
+              <div className="absolute inset-0 w-full h-full">
+                <Image
+                  src={channel.bgImage}
+                  alt={channel.name}
+                  fill
+                  sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                  className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
+                />
+              </div>
+
+              {/* Gradient Overlay */}
+              <div
+                className={`absolute inset-0 bg-linear-to-t ${channel.gradient} mix-blend-multiply opacity-90`}
+              />
+              <div
+                className={`absolute inset-0 bg-linear-to-t ${channel.gradient} opacity-80`}
+              />
+
+              {/* Card Content */}
+              <div className="absolute inset-0 p-6 flex flex-col justify-between z-10">
+                {/* Eyebrow Top & Icon */}
+                <div className="flex justify-between items-start">
+                  <div className="text-sm font-sans font-bold tracking-widest text-accent-3 uppercase mt-1">
+                    {channel.eyebrow}
+                  </div>
+                  <div className="w-12 h-12 rounded-full bg-white/10 backdrop-blur-md flex items-center justify-center border border-white/20 shadow-sm transition-transform duration-300 group-hover:scale-110">
+                    {channel.icon}
+                  </div>
+                </div>
+
+                {/* Bottom Content */}
+                <div className="mt-auto">
+                  <h3 className="text-2xl md:text-3xl font-bold text-white mb-2 leading-tight drop-shadow-md">
+                    {channel.name}
+                  </h3>
+                  <p className="text-sm md:text-base text-white/90 leading-tight font-medium mb-6 drop-shadow-sm max-w-sm">
+                    {channel.description}
+                  </p>
+                  <Link
+                    href={`/channels/${channel.slug}`}
+                    className="bg-white text-zinc-900 px-5 py-2.5 rounded-xl text-sm font-semibold hover:bg-zinc-100 transition-colors shadow-sm w-fit inline-block"
+                  >
+                    Learn more
+                  </Link>
                 </div>
               </div>
-
-              {/* Channel Meta */}
-              <div>
-                <h3 className="text-2xl font-bold text-brand mb-2">
-                  {channel.name}
-                </h3>
-                <p className="text-md text-muted leading-tight font-medium">
-                  {channel.description}
-                </p>
-              </div>
-
-              {/* Hover Chat-Bubble Overlay */}
-              <AnimatePresence>
-                {activeHover === idx && (
-                  <motion.div
-                    initial={{ opacity: 0 }}
-                    animate={{ opacity: 1 }}
-                    exit={{ opacity: 0 }}
-                    transition={{ duration: 0.2 }}
-                    className="absolute inset-0 bg-black/70 backdrop-blur-md rounded-2xl p-5 flex flex-col justify-center gap-3"
-                  >
-                    {/* Customer bubble — left-aligned */}
-                    <motion.div
-                      initial={{ opacity: 0, x: -20 }}
-                      animate={{ opacity: 1, x: 0 }}
-                      transition={{ delay: 0.15, duration: 0.25 }}
-                      className="flex items-start gap-2 max-w-[90%]"
-                    >
-                      <div className="shrink-0 w-6 h-6 rounded-full bg-white/15 flex items-center justify-center">
-                        <User className="w-3.5 h-3.5 text-white/70" />
-                      </div>
-                      <div className="bg-white/15 rounded-2xl rounded-tl-sm px-3.5 py-2">
-                        <p className="text-[13px] text-white/90 leading-snug">
-                          {channel.demoMessage}
-                        </p>
-                      </div>
-                    </motion.div>
-
-                    {/* AI bubble — right-aligned */}
-                    <motion.div
-                      initial={{ opacity: 0, x: 20 }}
-                      animate={{ opacity: 1, x: 0 }}
-                      transition={{ delay: 0.35, duration: 0.25 }}
-                      className="flex items-start gap-2 max-w-[90%] self-end flex-row-reverse"
-                    >
-                      <div className="shrink-0 w-6 h-6 rounded-full bg-brand/60 flex items-center justify-center">
-                        <Bot className="w-3.5 h-3.5 text-white" />
-                      </div>
-                      <div className="bg-brand/50 rounded-2xl rounded-tr-sm px-3.5 py-2">
-                        <p className="text-[13px] text-white leading-snug">
-                          {channel.demoReply}
-                        </p>
-                      </div>
-                    </motion.div>
-                  </motion.div>
-                )}
-              </AnimatePresence>
             </div>
           ))}
         </div>

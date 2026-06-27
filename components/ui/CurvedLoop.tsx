@@ -67,16 +67,51 @@ const CurvedLoop: FC<CurvedLoopProps> = ({
   const ready = spacing > 0;
 
   useEffect(() => {
-    if (measureRef.current)
-      setSpacing(measureRef.current.getComputedTextLength());
+    const handleResize = () => {
+      if (measureRef.current) {
+        setSpacing(measureRef.current.getComputedTextLength());
+      }
+    };
+
+    handleResize();
+
+    // Re-measure after fonts are loaded to ensure correct size
+    if (typeof document !== "undefined" && document.fonts) {
+      document.fonts.ready.then(handleResize);
+    }
+
+    const observer = new ResizeObserver(handleResize);
+    if (measureRef.current) {
+      observer.observe(measureRef.current);
+    }
+
+    window.addEventListener("resize", handleResize);
+
+    return () => {
+      observer.disconnect();
+      window.removeEventListener("resize", handleResize);
+    };
   }, [text, className]);
 
   useEffect(() => {
     if (!spacing) return;
     if (textPathRef.current) {
-      const initial = -spacing;
-      textPathRef.current.setAttribute("startOffset", initial + "px");
-      setOffset(initial);
+      const current = parseFloat(
+        textPathRef.current.getAttribute("startOffset") || "0"
+      );
+      // If current is 0 (or default uninitialized), set it to -spacing
+      if (current === 0) {
+        const initial = -spacing;
+        textPathRef.current.setAttribute("startOffset", initial + "px");
+        setOffset(initial);
+      } else {
+        // Wrap the current offset to stay within [-spacing, 0]
+        let next = current;
+        while (next <= -spacing) next += spacing;
+        while (next > 0) next -= spacing;
+        textPathRef.current.setAttribute("startOffset", next + "px");
+        setOffset(next);
+      }
     }
   }, [spacing]);
 
@@ -152,6 +187,7 @@ const CurvedLoop: FC<CurvedLoopProps> = ({
       >
         <text
           ref={measureRef}
+          className={className}
           xmlSpace="preserve"
           style={{ visibility: "hidden", opacity: 0, pointerEvents: "none" }}
         >

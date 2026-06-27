@@ -1,6 +1,7 @@
 "use client";
 
-import React from "react";
+import React, { useRef } from "react";
+import { motion, useInView } from "motion/react";
 import { ArrowRight, ShieldCheck, Sparkles, CheckCircle } from "lucide-react";
 
 interface Plan {
@@ -17,6 +18,8 @@ interface Plan {
 }
 
 export default function Pricing() {
+  const headerRef = useRef<HTMLDivElement>(null);
+  const isHeaderInView = useInView(headerRef, { once: true, margin: "-100px" });
   const plans: Plan[] = [
     {
       name: "Launch",
@@ -61,22 +64,38 @@ export default function Pricing() {
       <div className="mx-auto max-w-7xl px-2 w-full">
         {/* Header */}
         <div className="text-center max-w-4xl mx-auto mb-12">
-          <div className="flex items-center justify-center gap-3 mb-4">
+          <motion.div
+            ref={headerRef}
+            initial={{ opacity: 0, y: 20 }}
+            animate={isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
+            transition={{ duration: 0.5, delay: 0.1 }}
+            className="flex items-center justify-center gap-3 mb-4"
+          >
             <div className="h-px w-8 bg-brand/30" />
             <p className="text-sm font-sans font-medium uppercase tracking-widest text-brand">
               Simple Pricing
             </p>
             <div className="h-px w-8 bg-brand/30" />
-          </div>
-          <h2 className="italic text-4xl md:text-6xl font-serif text-main mb-2 leading-tight">
+          </motion.div>
+          <motion.h2
+            initial={{ opacity: 0, y: 20 }}
+            animate={isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
+            transition={{ duration: 0.5, delay: 0.15 }}
+            className="italic text-4xl md:text-6xl font-serif text-main mb-2 leading-tight"
+          >
             Outcome-based Pricing.{" "}
             <span className="text-gradient">Built for ROI.</span>
-          </h2>
-          <p className="text-base md:text-lg text-muted leading-normal font-medium mx-auto">
+          </motion.h2>
+          <motion.p
+            initial={{ opacity: 0, y: 20 }}
+            animate={isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
+            transition={{ duration: 0.5, delay: 0.2 }}
+            className="text-base md:text-lg text-muted leading-normal font-medium mx-auto"
+          >
             You pay only for the conversations we handle and the booked
             appointments we place on your calendar. Never per minute, per text
             message, or per API call.
-          </p>
+          </motion.p>
         </div>
 
         {/* Pricing Cards Grid */}

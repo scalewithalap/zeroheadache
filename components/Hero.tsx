@@ -175,7 +175,7 @@ export default function Hero() {
         <div className="absolute inset-0 bg-grid-pattern opacity-[0.03]" />
       </div>
 
-      <div className="mx-auto max-w-7xl px-2 w-full z-10 flex flex-col items-center justify-center gap-16 py-12">
+      <div className="mx-auto px-2 w-full z-10 flex flex-col items-center justify-center gap-16 py-12">
         {/* Left Column: Typography & Conversion Copy */}
         <div className="w-full flex flex-col items-center text-center max-w-6xl">
           <div className="text-muted flex items-center animate-fade-in-up mb-14 max-w-fit mx-auto">
@@ -284,8 +284,8 @@ export default function Hero() {
         </div>
 
         {/* Right Column: Live Mock Lead Simulator */}
-        <div className="w-full flex justify-center items-center relative mt-8">
-          <div className="absolute -top-19.5 right-65 z-9 scale-75 hidden md:block">
+        <div className="w-full flex justify-center items-center relative mt-8 max-w-6xl">
+          <div className="absolute -top-20.5 right-50.5 z-9 scale-75 hidden md:block">
             <CircularText
               text="BOOK A CALL NOW • GROW YOUR BUSINESS • "
               onHover="speedUp"

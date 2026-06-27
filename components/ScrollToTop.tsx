@@ -67,7 +67,7 @@ export default function ScrollToTop() {
           cx="22"
           cy="22"
           r={radius}
-          className="stroke-brand fill-none transition-all duration-100"
+          className="stroke-brand group-hover:stroke-accent fill-none transition-all duration-100"
           strokeWidth="2.5"
           strokeDasharray={circumference}
           strokeDashoffset={strokeDashoffset}
@@ -76,7 +76,7 @@ export default function ScrollToTop() {
       </svg>
 
       <div className="w-6 h-6 flex items-center justify-center relative z-10 text-brand group-hover:text-accent transition-colors duration-200">
-        <ArrowUp className="w-5 h-5 transition-transform duration-200 group-hover:-translate-y-0.5" />
+        <ArrowUp className="w-5 h-5 transition-transform duration-200 group-hover:scale-110" />
       </div>
     </button>
   );

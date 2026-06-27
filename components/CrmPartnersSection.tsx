@@ -16,43 +16,52 @@ export default function CrmPartnersSection() {
   const [hoveredCrm, setHoveredCrm] = useState<string | null>(null);
 
   const partners: CrmPartner[] = [
-    { name: "HubSpot", logo: "/logos/hubspot.svg", color: "#FF7A59" },
     { name: "Salesforce", logo: "/logos/salesforce.svg", color: "#00A1E0" },
+    { name: "HubSpot", logo: "/logos/hubspot.svg", color: "#FF7A59" },
     { name: "Zoho CRM", logo: "/logos/zoho.svg", color: "#F4B223" },
-    { name: "GoHighLevel", logo: "/logos/highlevel.svg", color: "#1565D8" },
-    { name: "Pipedrive", logo: "/logos/pipedrive.svg", color: "#00A343" },
     { name: "Dynamics 365", logo: "/logos/dynamics365.svg", color: "#0078D4" },
-    { name: "Close", logo: "/logos/close.svg", color: "#4A90E2" },
+    { name: "Pipedrive", logo: "/logos/pipedrive.svg", color: "#00A343" },
+    { name: "GoHighLevel", logo: "/logos/highlevel.svg", color: "#1565D8" },
+    {
+      name: "Follow Up Boss",
+      logo: "/logos/followupboss.svg",
+      color: "#0A84FF",
+    },
     { name: "Nutshell", logo: "/logos/nutshell.svg", color: "#F68B1F" },
+    { name: "Close", logo: "/logos/close.svg", color: "#4A90E2" },
+    { name: "Attio", logo: "/logos/attio.svg", color: "#000000" },
+    { name: "JobNimbus", logo: "/logos/jobnimbus.svg", color: "#1B4965" },
+    { name: "AccuLynx", logo: "/logos/acculynx.svg", color: "#01569B" },
     { name: "Kommo", logo: "/logos/kommo.svg", color: "#313942" },
-    { name: "EspoCRM", logo: "/logos/espocrm.svg", color: "#4A525D" },
+    { name: "Affinity", logo: "/logos/affinity.svg", color: "#111111" },
+    { name: "Folk", logo: "/logos/folk.svg", color: "#000000" },
+    { name: "noCRM.io", logo: "/logos/nocrm.svg", color: "#0F4C81" },
+    { name: "NetHunt CRM", logo: "/logos/nethunt.svg", color: "#2E5BFF" },
+    { name: "Zoho Bigin", logo: "/logos/bigin.svg", color: "#00A389" },
     { name: "Salesflare", logo: "/logos/salesflare.svg", color: "#4A6EAA" },
     { name: "Salesmate", logo: "/logos/salesmate.svg", color: "#0F2E52" },
-    { name: "AccuLynx", logo: "/logos/acculynx.svg", color: "#01569B" },
-    { name: "Affinity", logo: "/logos/affinity.svg", color: "#111111" },
-    { name: "AgencyZoom", logo: "/logos/agencyzoom.svg", color: "#0D47A1" },
+    { name: "Pipeline CRM", logo: "/logos/pipelinecrm.svg", color: "#00BFFF" },
     { name: "Blackbaud", logo: "/logos/blackbaud.svg", color: "#00828A" },
+    { name: "Capsule CRM", logo: "/logos/capsule.svg", color: "#3B3B98" },
+    { name: "RepairShopr", logo: "/logos/repairshopr.svg", color: "#F77F00" },
+    { name: "AgencyZoom", logo: "/logos/agencyzoom.svg", color: "#0D47A1" },
+    { name: "Fireberry", logo: "/logos/fireberry.svg", color: "#E63946" },
+    { name: "EspoCRM", logo: "/logos/espocrm.svg", color: "#4A525D" },
+    { name: "Zixflow", logo: "/logos/zixflow.svg", color: "#5C677D" },
+    { name: "ForceManager", logo: "/logos/forcemanager.svg", color: "#457B9D" },
     {
-      name: "CentralStation CRM",
+      name: "CentralStation",
       logo: "/logos/centralstationcrm.svg",
       color: "#3A5A40",
     },
     { name: "Clientary", logo: "/logos/clientary.svg", color: "#2E294E" },
-    { name: "Fireberry", logo: "/logos/fireberry.svg", color: "#E63946" },
     { name: "Firmao", logo: "/logos/firmao.svg", color: "#1D3557" },
-    { name: "Folk", logo: "/logos/folk.svg", color: "#000000" },
-    { name: "ForceManager", logo: "/logos/forcemanager.svg", color: "#457B9D" },
-    { name: "HelloLeads", logo: "/logos/helloleads.svg", color: "#1A936F" },
-    { name: "JobNimbus", logo: "/logos/jobnimbus.svg", color: "#1B4965" },
-    { name: "Parma", logo: "/logos/parma.svg", color: "#6200EE" },
-    { name: "RepairShopr", logo: "/logos/repairshopr.svg", color: "#F77F00" },
-    { name: "Zixflow", logo: "/logos/zixflow.svg", color: "#5C677D" },
   ];
 
   return (
     <section
       ref={containerRef}
-      className="relative pt-24 pb-16 overflow-hidden bg-bg"
+      className="relative py-18 overflow-hidden bg-bg"
     >
       {/* Background Gradients */}
       <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
@@ -63,32 +72,37 @@ export default function CrmPartnersSection() {
       </div>
       {/* Header */}
       <div className="text-center mb-8 relative z-10">
-        <div className="flex items-center justify-center gap-3 mb-4">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
+          transition={{ duration: 0.5, delay: 0.1 }}
+          className="flex items-center justify-center gap-3 mb-4"
+        >
           <div className="h-px w-8 bg-brand/30" />
           <p className="text-sm font-sans font-medium uppercase tracking-widest text-brand">
-            Works With Your Tools
+            Zero-Friction Integration
           </p>
           <div className="h-px w-8 bg-brand/30" />
-        </div>
+        </motion.div>
 
         <motion.h3
           initial={{ opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
-          transition={{ duration: 0.6, delay: 0.1 }}
-          className="italic text-4xl md:text-5xl lg:text-6xl font-serif text-main leading-tight"
+          transition={{ duration: 0.5, delay: 0.15 }}
+          className="italic text-4xl md:text-5xl lg:text-6xl mb-2 font-serif text-main leading-tight"
         >
-          Your CRM, <span className="text-gradient">Our AI. Integrated.</span>
+          Instantly Synced with <span className="text-gradient">Your CRM.</span>
         </motion.h3>
 
         <motion.p
           initial={{ opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
-          transition={{ duration: 0.6, delay: 0.2 }}
-          className="text-base md:text-lg text-muted max-w-3xl mx-auto px-4 leading-relaxed font-medium"
+          transition={{ duration: 0.5, delay: 0.2 }}
+          className="text-base md:text-lg text-muted max-w-4xl mx-auto leading-snug font-medium px-6"
         >
-          Every lead our AI captures and qualifies syncs straight into the CRM
+          Every lead our AI captures & qualifies, syncs straight into the CRM
           you already use. No setup headaches, no switching tools — it just
-          connects.
+          connects seemlessly.
         </motion.p>
       </div>
 
@@ -106,7 +120,7 @@ export default function CrmPartnersSection() {
               },
             },
           }}
-          className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4"
+          className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-8 gap-4"
         >
           {partners.map((partner) => (
             <motion.div
@@ -120,7 +134,7 @@ export default function CrmPartnersSection() {
               className="group relative"
             >
               <div
-                className="relative p-5 rounded-xl border bg-surface/80 backdrop-blur-xs transition-all duration-300 flex flex-col items-center justify-center h-28 cursor-pointer select-none overflow-hidden"
+                className="relative p-4 rounded-2xl border bg-surface/80 backdrop-blur-xs transition-all duration-300 flex flex-col items-center justify-center h-28 cursor-pointer select-none overflow-hidden"
                 style={{
                   borderColor:
                     hoveredCrm === partner.name
@@ -141,25 +155,23 @@ export default function CrmPartnersSection() {
                 />
 
                 {/* Logo Image */}
-                <div className="relative h-12 w-28 flex items-center justify-center mb-2">
+                <div className="relative h-12 w-24 flex items-center justify-center mb-2.5 mt-0.5">
                   <Image
                     src={partner.logo}
                     alt={partner.name}
                     width={100}
                     height={40}
-                    className="object-contain max-h-full w-auto transition-all duration-300 group-hover:scale-105"
-                    style={{
-                      filter:
-                        hoveredCrm === partner.name
-                          ? "none"
-                          : "grayscale(100%) opacity(60%)",
-                    }}
+                    className={`object-contain max-h-full w-auto transition-all duration-300 ${
+                      partner.name === "GoHighLevel"
+                        ? "scale-[1.25] group-hover:scale-[1.35]"
+                        : "group-hover:scale-105"
+                    }`}
                   />
                 </div>
 
                 {/* Partner Name */}
                 <span
-                  className="text-xs font-semibold tracking-wide transition-colors duration-300"
+                  className="text-sm text-center font-semibold leading-tight tracking-wide transition-colors duration-300"
                   style={{
                     color:
                       hoveredCrm === partner.name
@@ -193,19 +205,23 @@ export default function CrmPartnersSection() {
           <div className="absolute -right-16 -top-16 w-32 h-32 bg-emerald-500/10 rounded-full blur-2xl group-hover:scale-150 transition-transform duration-500 pointer-events-none" />
 
           {/* Google Sheets Icon Container */}
-          <div className="relative shrink-0 w-16 h-16 flex items-center justify-center bg-white rounded-xl shadow-md border border-emerald-500/10 transition-transform duration-300 group-hover:scale-110">
+          <div className="relative shrink-0 w-16 h-16 flex items-center justify-center bg-white rounded-xl shadow-md border border-emerald-500/10 transition-transform duration-300">
             <Image
               src="/logos/googlesheets.svg"
               alt="Google Sheets"
               width={40}
               height={40}
-              className="object-contain"
+              className="object-contain group-hover:scale-105"
             />
           </div>
 
           <div className="flex-1">
-            <h4 className="text-xl font-bold text-brand mb-1">
-              No CRM? No problem. We've got you covered.🤝
+            <h4 className="text-2xl font-bold text-brand mb-0.75">
+              No CRM? No problem.{" "}
+              <span className="underline underline-offset-2 decoration-accent">
+                We've got you covered.
+              </span>
+              🤝
             </h4>
             <p className="text-md text-muted font-medium">
               We provide Google Sheets as a free fallback CRM with every single

@@ -1,8 +1,9 @@
 "use client";
 
-import React, { useState } from "react";
-import { Plus, Minus, Search, HelpCircle } from "lucide-react";
-import { motion, AnimatePresence } from "motion/react";
+import React, { useState, useRef } from "react";
+import { Search, HelpCircle } from "lucide-react";
+import { motion, useInView } from "motion/react";
+import FaqAccordion from "./FaqAccordion";
 
 interface FaqItem {
   question: string;
@@ -10,7 +11,8 @@ interface FaqItem {
 }
 
 export default function Faq() {
-  const [openIdx, setOpenIdx] = useState<number | null>(null);
+  const headerRef = useRef<HTMLDivElement>(null);
+  const isHeaderInView = useInView(headerRef, { once: true, margin: "-100px" });
   const [searchQuery, setSearchQuery] = useState("");
 
   const faqs: FaqItem[] = [
@@ -77,9 +79,7 @@ export default function Faq() {
       faq.answer.toLowerCase().includes(searchQuery.toLowerCase()),
   );
 
-  const toggleFaq = (idx: number) => {
-    setOpenIdx(openIdx === idx ? null : idx);
-  };
+
 
   const faqSchema = {
     "@context": "https://schema.org",
@@ -104,26 +104,42 @@ export default function Faq() {
       />
       <div className="mx-auto max-w-5xl w-full">
         {/* Header */}
-        <div className="text-center max-w-4xl mx-auto mb-12">
-          <div className="flex items-center justify-center gap-3 mb-4">
+        <div className="text-center max-w-4xl mx-auto mb-8">
+          <motion.div
+            ref={headerRef}
+            initial={{ opacity: 0, y: 20 }}
+            animate={isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
+            transition={{ duration: 0.5, delay: 0.1 }}
+            className="flex items-center justify-center gap-3 mb-4"
+          >
             <div className="h-px w-8 bg-brand/30" />
             <p className="text-sm font-sans font-medium uppercase tracking-widest text-brand">
               Frequently Asked Questions
             </p>
             <div className="h-px w-8 bg-brand/30" />
-          </div>
-          <h2 className="italic text-4xl md:text-6xl font-serif text-main mb-2 leading-tight">
+          </motion.div>
+          <motion.h2
+            initial={{ opacity: 0, y: 20 }}
+            animate={isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
+            transition={{ duration: 0.5, delay: 0.15 }}
+            className="italic text-4xl md:text-6xl font-serif text-main mb-2 leading-tight"
+          >
             No Secrets Kept.{" "}
             <span className="text-gradient">Crystal Clear Answers.</span>
-          </h2>
-          <p className="text-base md:text-lg text-muted leading-normal font-medium mx-auto">
+          </motion.h2>
+          <motion.p
+            initial={{ opacity: 0, y: 20 }}
+            animate={isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
+            transition={{ duration: 0.5, delay: 0.2 }}
+            className="text-base md:text-lg text-muted leading-normal font-medium mx-auto"
+          >
             Everything you need to know about Scale with Alap - onboarding,
             setup, deploy and managing your 24/7 AI-native lead capture,
             qualification, and CRM-synced booking system.
-          </p>
+          </motion.p>
 
           {/* Search bar */}
-          <div className="relative mt-6 max-w-md mx-auto">
+          <div className="relative mt-5 max-w-md mx-auto">
             <div className="absolute inset-y-0 left-5 flex items-center pointer-events-none text-muted">
               <Search className="w-4 h-4" />
             </div>
@@ -139,51 +155,9 @@ export default function Faq() {
 
         {/* FAQ Accordion List */}
         {filteredFaqs.length > 0 ? (
-          <div className="space-y-4">
-            {filteredFaqs.map((faq, idx) => {
-              const isOpen = openIdx === idx;
-              return (
-                <div
-                  key={idx}
-                  className="border border-border rounded-2xl bg-surface overflow-hidden transition-all duration-200"
-                >
-                  <button
-                    onClick={() => toggleFaq(idx)}
-                    className="w-full flex justify-between items-center p-6 text-left cursor-pointer group"
-                    aria-expanded={isOpen}
-                  >
-                    <span className="text-lg font-semibold text-main group-hover:text-brand transition-colors duration-200">
-                      {faq.question}
-                    </span>
-                    <div className="p-1 rounded-full bg-surface-2 border border-border ml-4 shrink-0 text-main">
-                      {isOpen ? (
-                        <Minus className="w-4 h-4" />
-                      ) : (
-                        <Plus className="w-4 h-4" />
-                      )}
-                    </div>
-                  </button>
-
-                  <AnimatePresence initial={false}>
-                    {isOpen && (
-                      <motion.div
-                        initial={{ height: 0 }}
-                        animate={{ height: "auto" }}
-                        exit={{ height: 0 }}
-                        transition={{ duration: 0.25, ease: "easeInOut" }}
-                      >
-                        <div className="px-6 pb-6 text-md text-muted leading-relaxed font-medium border-t border-border/60 pt-4">
-                          {faq.answer}
-                        </div>
-                      </motion.div>
-                    )}
-                  </AnimatePresence>
-                </div>
-              );
-            })}
-          </div>
+            <FaqAccordion faqs={filteredFaqs} />
         ) : (
-          <div className="text-center py-12 border border-dashed border-border rounded-2xl">
+          <div className="text-center py-18 border border-dashed border-border rounded-2xl">
             <HelpCircle className="w-8 h-8 text-muted mx-auto mb-3" />
             <p className="text-sm text-muted">
               Nothing found for"{searchQuery}"!

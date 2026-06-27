@@ -1,6 +1,7 @@
 "use client";
 
-import React from "react";
+import React, { useRef } from "react";
+import { motion, useInView } from "motion/react";
 import {
   Clock,
   PhoneMissed,
@@ -11,6 +12,9 @@ import {
 } from "lucide-react";
 
 export default function ProblemTimeline() {
+  const headerRef = useRef<HTMLDivElement>(null);
+  const isHeaderInView = useInView(headerRef, { once: true, margin: "-100px" });
+
   const events = [
     {
       time: "9:00 AM",
@@ -55,26 +59,47 @@ export default function ProblemTimeline() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
           {/* Left Column: Sticky Problem copy */}
           <div className="lg:col-span-5 lg:sticky lg:top-32 flex flex-col justify-start text-left">
-            <div className="flex items-center gap-3 mb-4">
+            <motion.div
+              ref={headerRef}
+              initial={{ opacity: 0, y: 20 }}
+              animate={isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
+              transition={{ duration: 0.5, delay: 0.1 }}
+              className="flex items-center gap-3 mb-4"
+            >
               <div className="h-px w-8 bg-brand/30" />
               <p className="text-sm font-sans font-medium uppercase tracking-widest text-brand">
                 The Hard Truth
               </p>
               <div className="h-px w-8 bg-brand/30" />
-            </div>
-            <h2 className="italic text-4xl md:text-5xl font-serif text-main mb-6 leading-tight">
+            </motion.div>
+            <motion.h2
+              initial={{ opacity: 0, y: 20 }}
+              animate={isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
+              transition={{ duration: 0.5, delay: 0.15 }}
+              className="italic text-4xl md:text-5xl font-serif text-main mb-6 leading-tight"
+            >
               Your growth has a ceiling, <span className="text-gradient">and it&apos;s the phone.</span>
-            </h2>
-            <p className="text-base md:text-lg text-muted leading-normal font-medium mb-6">
+            </motion.h2>
+            <motion.p
+              initial={{ opacity: 0, y: 20 }}
+              animate={isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
+              transition={{ duration: 0.5, delay: 0.2 }}
+              className="text-base md:text-lg text-muted leading-normal font-medium mb-6"
+            >
               You can&apos;t be on the job and on the phone at once; you can&apos;t answer
               a 9pm DM during dinner; and staffing a front desk around the clock
               is expensive, fragile, and prone to human error.
-            </p>
-            <p className="text-base md:text-lg text-muted leading-normal font-medium mb-8">
+            </motion.p>
+            <motion.p
+              initial={{ opacity: 0, y: 20 }}
+              animate={isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
+              transition={{ duration: 0.5, delay: 0.25 }}
+              className="text-base md:text-lg text-muted leading-normal font-medium mb-8"
+            >
               Most callers who hit voicemail never leave one — they just dial
               the next name on Google. You already paid to make that phone ring;
               then the lead walked, and you never knew.
-            </p>
+            </motion.p>
 
             {/* Callout box */}
             <div className="p-6 rounded-2xl bg-surface-2 border border-border">
