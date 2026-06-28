@@ -3,6 +3,7 @@
 import React, { useState, useEffect, useRef } from "react";
 import { motion, useInView } from "motion/react";
 import { ArrowRight, HelpCircle, TrendingUp, Sparkles } from "lucide-react";
+import CurvedLoop from "./ui/CurvedLoop";
 
 export default function RoiCalculator() {
   const headerRef = useRef<HTMLDivElement>(null);
@@ -66,9 +67,17 @@ export default function RoiCalculator() {
 
   return (
     <section
-      className="py-24 bg-bg text-main relative overflow-hidden"
+      className="pb-24 bg-bg relative overflow-hidden"
       id="roi-calculator"
     >
+      <CurvedLoop
+        marqueeText="SCALE ON AUTOPILOT ✦ NEVER MISS A LEAD ✦ AI AGENTS WORK 24/7 ✦ "
+        speed={1.2}
+        curveAmount={100}
+        interactive={false}
+        className="text-brand font-sans text-[2.8rem] md:text-[4rem] tracking-tight"
+      />
+
       {/* Background blobs */}
       <div className="absolute inset-0 z-0 pointer-events-none opacity-40">
         <div className="absolute top-[20%] left-[10%] w-[350px] h-[350px] rounded-full bg-accent-3/30 filter blur-3xl" />
@@ -81,7 +90,9 @@ export default function RoiCalculator() {
           <motion.div
             ref={headerRef}
             initial={{ opacity: 0, y: 20 }}
-            animate={isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
+            animate={
+              isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }
+            }
             transition={{ duration: 0.5, delay: 0.1 }}
             className="flex items-center justify-center gap-3 mb-4"
           >
@@ -93,19 +104,26 @@ export default function RoiCalculator() {
           </motion.div>
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
-            animate={isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
+            animate={
+              isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }
+            }
             transition={{ duration: 0.5, delay: 0.15 }}
             className="italic text-4xl md:text-6xl font-serif text-main mb-2 leading-tight"
           >
-            Calculate what unanswered leads <span className="text-gradient">are costing you</span>
+            Calculate what unanswered leads{" "}
+            <span className="text-gradient">are costing you</span>
           </motion.h2>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
-            animate={isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
+            animate={
+              isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }
+            }
             transition={{ duration: 0.5, delay: 0.2 }}
             className="text-base md:text-lg text-muted leading-normal font-medium mx-auto"
           >
-            Adjust the sliders below based on your current business metrics. Watch how fast missed phone calls and unread messages compound into lost revenue, and see what you recover.
+            Adjust the sliders below based on your current business metrics.
+            Watch how fast missed phone calls and unread messages compound into
+            lost revenue, and see what you recover.
           </motion.p>
         </div>
 

@@ -27,6 +27,9 @@ export default function Home() {
         {/* Chronological Day-Timeline of the Problem */}
         <ProblemTimeline />
 
+        {/* Interactive ROI Calculator */}
+        <RoiCalculator />
+
         {/* 10 Channels Coverage and Integrations Grid */}
         <ChannelsGrid />
 
@@ -34,9 +37,6 @@ export default function Home() {
 
         {/* 3 Step Integration Process */}
         <HowItWorks />
-
-        {/* Interactive ROI Calculator */}
-        <RoiCalculator />
 
         {/* Industry verticals carousel */}
         <IndustryCarousel />

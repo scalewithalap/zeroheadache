@@ -28,8 +28,8 @@ export default function BookCallPage() {
               Book your 30-minute strategy call
             </h1>
             <p className="text-lg text-muted leading-relaxed font-medium">
-              We&apos;ll map where your leads are leaking and show you exactly what
-              we&apos;d capture — no pressure, no fluff.
+              We'll map where your leads are leaking and show you exactly what
+              we'd capture — no pressure, no fluff.
             </p>
           </div>
 
@@ -74,8 +74,8 @@ export default function BookCallPage() {
                   Walk away with value either way
                 </h4>
                 <p className="text-xs text-muted font-medium mt-1">
-                  Actionable advice on your intake funnel, whether you hire
-                  us or not.
+                  Actionable advice on your intake funnel, whether you hire us
+                  or not.
                 </p>
               </div>
             </div>

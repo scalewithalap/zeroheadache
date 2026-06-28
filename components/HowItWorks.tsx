@@ -144,8 +144,8 @@ export default function HowItWorks() {
             transition={{ duration: 0.5, delay: 0.15 }}
             className="italic text-4xl md:text-6xl font-serif text-main mb-2 leading-tight"
           >
-            How it Works?{" "}
-            <span className="text-gradient">From Setup to Booked Jobs.</span>
+            How it Works?
+            <span className="text-gradient"> From Setup to Booked Jobs.</span>
           </motion.h2>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -156,8 +156,9 @@ export default function HowItWorks() {
             className="text-base md:text-lg text-muted leading-snug font-medium mx-auto"
           >
             We manage the complete infrastructure on your behalf. Within days,
-            your business will leverage AI to respond to inbound leads instantly,
-            scaling your capacity without the need for additional headcount.
+            your business will leverage AI to respond to inbound leads
+            instantly, scaling your capacity without the need for additional
+            headcount.
           </motion.p>
         </div>
 

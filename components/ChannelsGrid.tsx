@@ -3,7 +3,6 @@
 import React, { useRef } from "react";
 import { motion, useInView } from "motion/react";
 import { Phone, MessageCircle, Mail, Sparkles, Form } from "lucide-react";
-import CurvedLoop from "../components/ui/CurvedLoop";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -205,18 +204,10 @@ export default function ChannelsGrid() {
   return (
     <section
       id="channels"
-      className="bg-bg border-b border-border relative overflow-hidden"
+      className="bg-surface border-y pt-20 pb-24 border-border relative overflow-hidden"
       ref={sectionRef}
     >
-      <CurvedLoop
-        marqueeText="SCALE ON AUTOPILOT ✦ NEVER MISS A LEAD ✦ AI AGENTS WORK 24/7 ✦ "
-        speed={1.2}
-        curveAmount={100}
-        interactive={false}
-        className="text-brand font-sans text-[2.8rem] md:text-[4rem] tracking-tight"
-      />
-
-      <div className="pb-22 mx-auto max-w-7xl px-2 w-full relative z-10">
+      <div className="mx-auto max-w-7xl px-2 w-full relative z-10">
         <div className="text-center max-w-4xl mx-auto mb-8">
           <motion.div
             ref={headerRef}
@@ -306,7 +297,7 @@ export default function ChannelsGrid() {
                   </p>
                   <Link
                     href={`/channels/${channel.slug}`}
-                    className="bg-white text-zinc-900 px-5 py-2.5 rounded-xl text-sm font-semibold hover:bg-zinc-100 transition-colors shadow-sm w-fit inline-block"
+                    className={`bg-surface text-main border border-border px-5 py-2.5 rounded-xl ${getHoverClass(channel.slug)} text-sm font-semibold transition-all shadow-sm w-fit inline-block`}
                   >
                     Learn more
                   </Link>
@@ -318,4 +309,32 @@ export default function ChannelsGrid() {
       </div>
     </section>
   );
+}
+
+// Helper function to resolve static Tailwind hover classes based on channel slug
+function getHoverClass(slug: string) {
+  switch (slug) {
+    case "phone-voice":
+      return "hover:bg-teal-600 hover:text-white hover:border-teal-600";
+    case "sms-text":
+      return "hover:bg-indigo-600 hover:text-white hover:border-indigo-600";
+    case "email":
+      return "hover:bg-purple-600 hover:text-white hover:border-purple-600";
+    case "ai-chatbot":
+      return "hover:bg-sky-600 hover:text-white hover:border-sky-600";
+    case "contact-form":
+      return "hover:bg-purple-600 hover:text-white hover:border-purple-600";
+    case "facebook-leads":
+      return "hover:bg-blue-600 hover:text-white hover:border-blue-600";
+    case "messenger-dms":
+      return "hover:bg-cyan-600 hover:text-white hover:border-cyan-600";
+    case "instagram-leads":
+      return "hover:bg-fuchsia-600 hover:text-white hover:border-fuchsia-600";
+    case "instagram-dms":
+      return "hover:bg-pink-600 hover:text-white hover:border-pink-600";
+    case "whatsapp-dms":
+      return "hover:bg-emerald-600 hover:text-white hover:border-emerald-600";
+    default:
+      return "hover:bg-zinc-100 hover:text-zinc-900";
+  }
 }
