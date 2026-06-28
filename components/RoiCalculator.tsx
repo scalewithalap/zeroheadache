@@ -67,15 +67,18 @@ export default function RoiCalculator() {
 
   return (
     <section
-      className="pb-24 bg-bg relative overflow-hidden"
+      className="pb-18 bg-bg relative overflow-hidden"
       id="roi-calculator"
     >
+      {/* Grid Pattern Background */}
+      <div className="absolute inset-0 -mt-1 z-0 pointer-events-none bg-grid-pattern opacity-25" />
+
       <CurvedLoop
         marqueeText="SCALE ON AUTOPILOT ✦ NEVER MISS A LEAD ✦ AI AGENTS WORK 24/7 ✦ "
         speed={1.2}
-        curveAmount={100}
+        curveAmount={500}
         interactive={false}
-        className="text-brand font-sans text-[2.8rem] md:text-[4rem] tracking-tight"
+        className="text-brand font-sans tracking-tight"
       />
 
       {/* Background blobs */}
@@ -84,7 +87,7 @@ export default function RoiCalculator() {
         <div className="absolute bottom-[20%] right-[10%] w-[400px] h-[400px] rounded-full bg-accent-2/20 filter blur-3xl" />
       </div>
 
-      <div className="mx-auto max-w-7xl px-2 w-full relative z-10">
+      <div className="mx-auto max-w-7xl px-2 w-full relative z-10 -mt-32">
         {/* Header */}
         <div className="text-center max-w-4xl mx-auto mb-12">
           <motion.div

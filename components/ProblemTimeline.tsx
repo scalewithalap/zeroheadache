@@ -2,48 +2,16 @@
 
 import React, { useRef, useState, useEffect } from "react";
 import { motion, AnimatePresence, useInView } from "motion/react";
-import { Check, Phone, PhoneOff, Zap } from "lucide-react";
+import { CheckCircle, Phone, PhoneOff, Zap } from "lucide-react";
 import Image from "next/image";
-
-/* ─── Animated counter hook ────────────────────────────────────────────── */
-function useCountUp(
-  target: number,
-  duration: number,
-  shouldStart: boolean,
-): number {
-  const [value, setValue] = useState(0);
-  const startedRef = useRef(false);
-
-  useEffect(() => {
-    if (!shouldStart || startedRef.current) return;
-    startedRef.current = true;
-
-    const startTime = performance.now();
-    let rafId: number;
-
-    const tick = (now: number) => {
-      const elapsed = now - startTime;
-      const progress = Math.min(elapsed / duration, 1);
-      // Ease-out cubic
-      const eased = 1 - Math.pow(1 - progress, 3);
-      setValue(Math.round(target * eased));
-      if (progress < 1) {
-        rafId = requestAnimationFrame(tick);
-      }
-    };
-
-    rafId = requestAnimationFrame(tick);
-    return () => cancelAnimationFrame(rafId);
-  }, [target, duration, shouldStart]);
-
-  return value;
-}
 
 /* ─── Trades & Background Config ───────────────────────────────────────── */
 interface TradeOption {
   label: string;
   image: string;
   activity: string;
+  leadType: string;
+  value: string;
 }
 
 const TRADES: TradeOption[] = [
@@ -52,24 +20,32 @@ const TRADES: TradeOption[] = [
     image:
       "https://images.pexels.com/photos/32497161/pexels-photo-32497161.jpeg?auto=compress&cs=tinysrgb&w=1600",
     activity: "Under the hood",
+    leadType: "Main Line Clog (Emergency).",
+    value: "$950",
   },
   {
     label: "dentist",
     image:
       "https://images.pexels.com/photos/5622241/pexels-photo-5622241.jpeg?auto=compress&cs=tinysrgb&w=1600",
     activity: "Mid-treatment",
+    leadType: "Invisalign Consultation.",
+    value: "$3,500",
   },
   {
     label: "roofer",
     image:
       "https://images.pexels.com/photos/15964928/pexels-photo-15964928.jpeg?auto=compress&cs=tinysrgb&w=1600",
     activity: "On a roof",
+    leadType: "Storm Damage Roof Repair.",
+    value: "$6,200",
   },
   {
     label: "lawyer",
     image:
       "https://images.pexels.com/photos/8112231/pexels-photo-8112231.jpeg?auto=compress&cs=tinysrgb&w=1600",
     activity: "With a client",
+    leadType: "Personal Injury Case.",
+    value: "$4,500",
   },
 ];
 
@@ -78,17 +54,11 @@ export default function ProblemTimeline() {
   const headerRef = useRef<HTMLDivElement>(null);
 
   const isHeaderInView = useInView(headerRef, { once: true, margin: "-100px" });
-  const isSectionInView = useInView(sectionRef, {
-    once: true,
-    margin: "-100px",
-  });
 
   const [activeIdx, setActiveIdx] = useState(0);
   const [animStep, setAnimStep] = useState<"ringing" | "missed" | "booked">(
     "ringing",
   );
-
-  const animatedLostVal = useCountUp(15000, 1500, isSectionInView);
 
   // Multi-step animation loop synchronized with active index
   useEffect(() => {
@@ -96,11 +66,11 @@ export default function ProblemTimeline() {
 
     const missedTimeout = setTimeout(() => {
       setAnimStep("missed");
-    }, 1800);
+    }, 2500);
 
     const bookedTimeout = setTimeout(() => {
       setAnimStep("booked");
-    }, 3200);
+    }, 5500);
 
     return () => {
       clearTimeout(missedTimeout);
@@ -112,18 +82,18 @@ export default function ProblemTimeline() {
   useEffect(() => {
     const interval = setInterval(() => {
       setActiveIdx((prev) => (prev + 1) % TRADES.length);
-    }, 4800);
+    }, 9000);
     return () => clearInterval(interval);
   }, []);
 
   return (
     <section
       ref={sectionRef}
-      className="py-24 bg-bg text-main relative overflow-hidden"
+      className="pt-24 pb-12 bg-bg text-main relative overflow-hidden"
       id="problem"
     >
       {/* Grid Pattern Background */}
-      <div className="absolute inset-0 z-0 pointer-events-none bg-grid-pattern opacity-[0.05]" />
+      <div className="absolute inset-0 z-0 pointer-events-none bg-grid-pattern opacity-25" />
 
       <div className="mx-auto max-w-7xl px-2 w-full relative z-10 flex flex-col">
         {/* ─── CENTERED HEADER SECTION (matching standard site headers) ─── */}
@@ -149,7 +119,7 @@ export default function ProblemTimeline() {
               isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }
             }
             transition={{ duration: 0.5, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl text-main mb-2 leading-16"
+            className="italic text-4xl md:text-6xl text-main mb-3 leading-16"
           >
             Your Best Leads Call while{" "}
             <span className="text-gradient-underline">
@@ -163,7 +133,7 @@ export default function ProblemTimeline() {
               isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }
             }
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="text-base md:text-lg text-muted leading-relaxed px-2 font-medium mx-auto mb-4"
+            className="text-base md:text-lg text-main leading-snug px-2 font-medium mx-auto"
           >
             <p>
               Under the hood, mid-treatment, on a roof, with a client — that's
@@ -175,11 +145,11 @@ export default function ProblemTimeline() {
         </div>
 
         {/* ─── SINGLE ROW FOR VISUAL CARD & REFRAME CARD ─── */}
-        <div className="flex flex-col lg:flex-row gap-8 items-stretch w-full">
+        <div className="flex flex-col lg:flex-row gap-6 items-stretch w-full">
           {/* Left Column: DYNAMIC VISUAL DASHBOARD CARD (Framed Visuals + Notification) */}
-          <div className="w-full lg:w-[448px] lg:shrink-0 bg-surface border border-border rounded-3xl p-5 shadow-lg flex flex-col gap-4 relative justify-between">
+          <div className="w-full lg:w-[420px] lg:shrink-0 bg-surface border border-border rounded-3xl p-4 shadow-lg flex flex-col gap-4 relative justify-between ring-1 ring-black/5">
             {/* Framed Image Container */}
-            <div className="relative h-60 w-full rounded-2xl overflow-hidden bg-surface-2 flex-1 min-h-[220px]">
+            <div className="relative h-60 w-full rounded-2xl overflow-hidden bg-surface-2 flex-1 min-h-[220px] shadow-inner">
               {TRADES.map((trade, idx) => (
                 <motion.div
                   key={trade.image}
@@ -199,18 +169,18 @@ export default function ProblemTimeline() {
                 </motion.div>
               ))}
 
-              {/* Ink & Ember Duotone Overlay */}
-              <div className="absolute inset-0 bg-linear-to-tr from-[#0f0f10]/80 via-[#0f0f10]/55 to-accent/40 mix-blend-color pointer-events-none" />
+              {/* Subtle Gradient Overlay */}
+              <div className="absolute inset-0 bg-linear-to-b from-black/20 via-transparent to-black/80 pointer-events-none" />
 
               {/* Status pill inside image frame */}
-              <div className="absolute top-3 left-3 bg-zinc-950/80 backdrop-blur-xs text-white text-[10px] font-sans font-bold uppercase tracking-wider px-2.5 py-1 rounded-full border border-white/10 flex items-center gap-1.5 z-10">
-                <span className="w-1.5 h-1.5 rounded-full bg-red-500 animate-ping" />
-                Status: {TRADES[activeIdx].activity}
+              <div className="absolute top-4 left-4 bg-white/95 backdrop-blur-md text-main text-xs font-sans font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-md flex items-center gap-2 z-10 border border-black/5">
+                <span className="w-2 h-2 rounded-full bg-brand animate-pulse shadow-[0_0_8px_rgba(235,90,40,0.8)]" />
+                <span className="mt-0.25">{TRADES[activeIdx].activity}</span>
               </div>
             </div>
 
             {/* Notification area directly below the frame */}
-            <div className="relative min-h-[96px] w-full flex items-center mt-2">
+            <div className="relative min-h-[100px] w-full flex items-center">
               <AnimatePresence mode="wait">
                 {animStep === "ringing" && (
                   <motion.div
@@ -219,38 +189,33 @@ export default function ProblemTimeline() {
                     animate={{ opacity: 1, scale: 1, y: 0 }}
                     exit={{ opacity: 0, scale: 0.95, y: -10 }}
                     transition={{ type: "spring", stiffness: 100, damping: 15 }}
-                    className="bg-zinc-950/95 backdrop-blur-xs border border-white/10 rounded-2xl p-4 shadow-md w-full text-white flex items-center gap-4 relative overflow-hidden"
+                    className="bg-white border border-border rounded-2xl p-4 shadow-[0_8px_30px_rgb(0,0,0,0.08)] w-full flex items-center gap-4 relative overflow-hidden ring-1 ring-black/5"
                   >
-                    <span className="absolute inset-0 bg-accent/5 animate-pulse pointer-events-none" />
+                    <span className="absolute inset-0 bg-brand/5 animate-pulse pointer-events-none" />
 
-                    <div className="relative">
-                      <span className="absolute inset-0 rounded-full bg-accent/30 animate-ping" />
-                      <div className="w-10 h-10 rounded-full bg-accent flex items-center justify-center text-white relative z-10">
-                        <Phone className="w-4 h-4 animate-bounce" />
+                    <div className="relative shrink-0">
+                      <span className="absolute inset-0 rounded-full bg-brand/20 animate-ping" />
+                      <div className="w-12 h-12 rounded-full bg-brand flex items-center justify-center text-white relative z-10 shadow-md">
+                        <Phone className="w-5 h-5" />
                       </div>
                     </div>
 
                     <div className="flex-1 min-w-0">
-                      <div className="text-[10px] font-sans font-bold uppercase tracking-wider text-accent">
-                        Incoming Call...
+                      <div className="text-[11px] font-bold uppercase tracking-wider text-brand mb-0.5">
+                        High-Value Lead Incoming
                       </div>
-                      <div className="text-sm font-semibold truncate">
-                        Google Local Services Lead
+                      <div className="text-sm font-bold text-main truncate">
+                        {TRADES[activeIdx].leadType}
                       </div>
-                      <div className="text-[11px] text-zinc-400">
-                        Status:{" "}
-                        <span className="italic">
-                          {TRADES[activeIdx].activity}
-                        </span>
+                      <div className="text-xs text-muted font-medium mt-0.5">
+                        Est. Value: {TRADES[activeIdx].value} •{" "}
+                        {TRADES[activeIdx].activity}
                       </div>
                     </div>
 
-                    <div className="flex flex-col gap-1 text-right text-xs">
-                      <span className="bg-white/10 px-2 py-0.5 rounded border border-white/10 text-zinc-300">
+                    <div className="flex flex-col gap-1.5 shrink-0 text-right">
+                      <span className="text-[11px] text-accent font-black uppercase tracking-wider bg-accent/5 px-2.5 py-1 rounded-md border border-accent/10">
                         Declined
-                      </span>
-                      <span className="text-[9px] text-zinc-400">
-                        Voicemail
                       </span>
                     </div>
                   </motion.div>
@@ -263,25 +228,25 @@ export default function ProblemTimeline() {
                     animate={{ opacity: 1, scale: 1, y: 0 }}
                     exit={{ opacity: 0, scale: 0.95, y: -10 }}
                     transition={{ duration: 0.3 }}
-                    className="bg-zinc-950/95 backdrop-blur-xs border border-red-500/20 rounded-2xl p-4 shadow-md w-full text-white flex items-center gap-4 relative"
+                    className="bg-white border border-accent/10 rounded-2xl p-4 shadow-[0_8px_30px_rgb(220,38,38,0.08)] w-full flex items-center gap-4 relative ring-1 ring-accent/10"
                   >
-                    <div className="w-10 h-10 rounded-full bg-red-500/10 border border-red-500/30 flex items-center justify-center text-red-500">
-                      <PhoneOff className="w-4 h-4" />
+                    <div className="shrink-0 w-12 h-12 rounded-full bg-accent/5 flex items-center justify-center text-accent border border-accent/20">
+                      <PhoneOff className="w-5 h-5" />
                     </div>
-                    <div className="flex-1">
-                      <div className="text-[10px] font-sans font-bold uppercase tracking-wider text-red-500">
-                        Missed Call
+                    <div className="flex-1 min-w-0">
+                      <div className="text-[11px] font-bold uppercase tracking-wider text-accent mb-0.5">
+                        Lead Abandoned
                       </div>
-                      <div className="text-sm font-semibold text-zinc-200">
-                        No message left
+                      <div className="text-sm font-bold text-main truncate">
+                        Caller hung up after 3 rings.
                       </div>
-                      <div className="text-[11px] text-zinc-400">
-                        Today, 9:14 PM
+                      <div className="text-xs text-muted font-medium mt-0.5">
+                        80% of callers go to competitors
                       </div>
                     </div>
-                    <div className="text-right">
-                      <span className="text-xs text-red-400 font-bold uppercase tracking-wide">
-                        Stealing...
+                    <div className="shrink-0 text-right">
+                      <span className="text-[11px] text-accent font-black uppercase tracking-wider bg-accent/5 px-2.5 py-1 rounded-md border border-accent/10">
+                        Lead Lost
                       </span>
                     </div>
                   </motion.div>
@@ -290,29 +255,29 @@ export default function ProblemTimeline() {
                 {animStep === "booked" && (
                   <motion.div
                     key="booked"
-                    initial={{ opacity: 0, scale: 0.95, x: 20 }}
-                    animate={{ opacity: 1, scale: 1, x: 0 }}
-                    exit={{ opacity: 0, scale: 0.95, x: -20 }}
-                    transition={{ type: "spring", stiffness: 120, damping: 14 }}
-                    className="bg-emerald-600 border border-emerald-500 rounded-2xl p-4 shadow-md w-full text-white flex items-center gap-4 relative"
+                    initial={{ opacity: 0, scale: 0.95, y: 10 }}
+                    animate={{ opacity: 1, scale: 1, y: 0 }}
+                    exit={{ opacity: 0, scale: 0.95, y: -10 }}
+                    transition={{ duration: 0.3 }}
+                    className="bg-white border border-success/10 rounded-2xl p-4 shadow-[0_8px_30px_rgba(152,131,255,0.08)] w-full flex items-center gap-4 relative ring-1 ring-success/5"
                   >
-                    <div className="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center text-white">
-                      <Check className="w-5 h-5 stroke-3" />
+                    <div className="shrink-0 w-12 h-12 rounded-full bg-success/5 flex items-center justify-center text-success border border-success/20">
+                      <CheckCircle className="w-5 h-5" />
                     </div>
-                    <div className="flex-1">
-                      <div className="text-[10px] font-sans font-bold uppercase tracking-wider text-emerald-100">
-                        Competitor Steal
+                    <div className="flex-1 min-w-0">
+                      <div className="text-[11px] font-bold uppercase tracking-wider text-success mb-0.5 flex items-center gap-1.5">
+                        Client calls competitor
                       </div>
-                      <div className="text-sm font-semibold">
-                        ✓ Job Booked instantly
+                      <div className="text-sm font-bold text-main truncate">
+                        Competitor answered in 35s.
                       </div>
-                      <div className="text-[11px] text-emerald-100">
-                        Competitor answered in 45s
+                      <div className="text-xs text-muted font-medium mt-0.5">
+                        Appointment confirmed & booked
                       </div>
                     </div>
-                    <div className="text-right">
-                      <span className="text-xs bg-white/10 px-2 py-0.5 rounded font-bold">
-                        -$1,200
+                    <div className="shrink-0 text-right">
+                      <span className="text-[11px] text-success font-black uppercase tracking-wider bg-success/5 px-2.5 py-1 rounded-md border border-success/20">
+                        -{TRADES[activeIdx].value}
                       </span>
                     </div>
                   </motion.div>
@@ -322,95 +287,124 @@ export default function ProblemTimeline() {
           </div>
 
           {/* Right Column: THE REFRAME CALLOUT */}
-          <div className="flex-1 w-full relative p-px rounded-3xl bg-linear-to-b from-zinc-800 via-zinc-900 to-red-500/20 shadow-[0_20px_50px_rgba(0,0,0,0.4)] group/reframe overflow-hidden flex flex-col justify-between h-full">
-            <div className="w-full h-full p-8 md:p-10 rounded-[23px] bg-zinc-950 text-white overflow-hidden flex flex-col justify-between relative">
-              {/* Mesh glowing accents */}
-              <div className="absolute -bottom-20 -right-20 w-80 h-80 bg-red-500/10 rounded-full blur-[100px] pointer-events-none group-hover/reframe:bg-red-500/20 transition-all duration-1000 animate-pulse" />
-              <div className="absolute -top-20 -left-20 w-80 h-80 bg-brand/10 rounded-full blur-[100px] pointer-events-none group-hover/reframe:bg-brand/15 transition-all duration-1000 animate-pulse" />
-              <div className="absolute inset-0 bg-grid-pattern opacity-[0.02] pointer-events-none" />
+          <div className="flex-1 w-full relative p-6 md:p-8 rounded-3xl bg-zinc-950 text-white border border-zinc-800 shadow-xl overflow-hidden flex flex-col justify-between h-full">
+            {/* Mesh glowing accents */}
+            <div className="absolute -bottom-20 -right-20 w-64 h-64 bg-brand/35 rounded-full blur-[90px] pointer-events-none" />
+            <div className="absolute -top-20 -left-20 w-64 h-64 bg-accent/20 rounded-full blur-[90px] pointer-events-none" />
+            <div className="absolute inset-0 bg-grid-pattern opacity-[0.03] pointer-events-none" />
 
-              <div className="relative z-10 flex flex-col h-full justify-between gap-6">
-                <div>
-                  <div className="inline-flex items-center gap-1.5 bg-red-500/10 px-3 py-1.5 rounded-full text-xs font-sans tracking-wider uppercase mb-6 border border-red-500/25 text-red-400 font-semibold shadow-[0_0_15px_rgba(239,68,68,0.1)]">
-                    <Zap className="w-3.5 h-3.5 text-accent animate-pulse" />
-                    The Reframe
-                  </div>
-
-                  <div className="font-semibold text-white text-2xl md:text-3xl relative z-10 mb-2.5 leading-tighter tracking-tight">
-                    Every time your leads dial the next{" "}
-                    <span className="inline-block relative pb-1.5">
-                      <AnimatePresence mode="wait">
-                        <motion.span
-                          key={activeIdx}
-                          initial={{ opacity: 0, y: 6 }}
-                          animate={{ opacity: 1, y: 0 }}
-                          exit={{ opacity: 0, y: -6 }}
-                          transition={{ duration: 0.25 }}
-                          className="text-gradient font-serif italic font-bold"
-                        >
-                          {TRADES[activeIdx].label}
-                        </motion.span>
-                      </AnimatePresence>
-                    </span>{" "}
-                    on Google
-                  </div>
-
-                  <div className="inline-flex items-center font-sans gap-3 bg-red-950/40 border border-red-500/30 px-5 py-3 rounded-2xl relative z-10 text-red-400 font-bold mb-6 shadow-[0_0_20px_rgba(239,68,68,0.15)] backdrop-blur-md">
-                    <span className="text-base md:text-lg tracking-tight">
-                      ≈ ${animatedLostVal.toLocaleString()}/month in booked jobs
-                      is lost!
-                    </span>
-                  </div>
-
-                  <p className="text-sm md:text-base font-medium leading-relaxed opacity-90 text-zinc-350 mb-3">
-                    You already paid for that lead. A competitor down the road
-                    just turned your ad spend into their booked revenue.
-                  </p>
-                  <p className="text-sm md:text-base font-medium leading-relaxed opacity-90 text-zinc-355">
-                    <strong className="text-white font-semibold">
-                      This isn't a lead generation problem. It's a lead capture
-                      problem.
-                    </strong>{" "}
-                    You don't need more marketing budget. Alap hooks into your
-                    existing lines and makes sure every qualified lead gets
-                    answered, booked, and logged in your CRM — 24/7.
-                  </p>
-                </div>
-
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 border-t border-white/10 pt-6 mt-auto">
-                  {/* Bullet 1 */}
-                  <div className="flex items-start gap-3.5 p-3 rounded-2xl bg-white/2 border border-white/5 transition-all duration-300 hover:bg-white/4 hover:border-white/8 hover:shadow-[0_4px_20px_rgba(0,0,0,0.2)]">
-                    <div className="p-1.5 rounded-full bg-white/10 text-white mt-0.5 border border-white/15 shadow-inner">
-                      <Check className="w-3.5 h-3.5 text-accent-2" />
+            <div className="relative z-10 flex flex-col h-full justify-between gap-6">
+              <div>
+                {" "}
+                <h4 className="font-semibold text-white font-serif text-2xl md:text-4xl relative z-10 mb-4.5 leading-snug">
+                  Every time your customers dial the{" "}
+                  <span className="inline-block relative text-accent font-bold">
+                    next{" "}
+                    <AnimatePresence mode="wait">
+                      <motion.span
+                        key={activeIdx}
+                        initial={{ opacity: 0, y: -20, rotateX: 90 }}
+                        animate={{ opacity: 1, y: 0, rotateX: 0 }}
+                        exit={{ opacity: 0, y: 20, rotateX: -90 }}
+                        transition={{ duration: 0.3, ease: "easeInOut" }}
+                        className="inline-block origin-center"
+                      >
+                        {TRADES[activeIdx].label}
+                      </motion.span>
+                    </AnimatePresence>
+                  </span>{" "}
+                  on Google, about{" "}
+                  <span className="text-accent font-bold underline underline-offset-3">
+                    $15,000/month
+                  </span>{" "}
+                  in booked jobs is lost! This isn't a{" "}
+                  <span className="line-through decoration-accent decoration-4 text-white/80">
+                    lead generation
+                  </span>{" "}
+                  problem. It's a{" "}
+                  <span className="text-accent font-bold underline underline-offset-3">
+                    lead capture
+                  </span>{" "}
+                  problem.
+                </h4>
+                <div className="flex flex-col gap-5 mt-6">
+                  {/* Reality vs Solution Side-by-Side */}
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    {/* The Reality */}
+                    <div className="p-5 rounded-2xl bg-accent-2/5 border border-accent-2/10 relative overflow-hidden">
+                      <div className="absolute top-0 left-0 w-1 h-full bg-accent-2/40" />
+                      <div className="text-sm font-bold uppercase tracking-wide text-accent-2 mb-2">
+                        The Reality
+                      </div>
+                      <p className="text-md font-medium leading-relaxed text-white/80">
+                        You already paid to generate leads. When you miss their
+                        calls, a competitor down the road instantly turns your{" "}
+                        <span className="text-accent-2 font-semibold">
+                          ad spend into their booked revenue
+                        </span>
+                        .
+                      </p>
                     </div>
-                    <div>
-                      <div className="text-sm font-semibold text-white">
-                        Keep Your Existing Marketing
+                    {/* The Solution */}
+                    <div className="p-5 rounded-2xl bg-success/5 border border-success/10 relative overflow-hidden">
+                      <div className="absolute top-0 left-0 w-1 h-full bg-success/40" />
+                      <div className="flex items-center gap-2 mb-2">
+                        <div className="text-sm font-bold uppercase tracking-wide text-success">
+                          The Solution
+                        </div>
+                        <span className="inline-flex items-center gap-1 text-success font-semibold bg-success/10 border border-success/20 px-2 py-0.5 rounded-md text-xs uppercase tracking-wider">
+                          24/7
+                        </span>
                       </div>
-                      <div className="text-xs text-zinc-400 mt-1 leading-relaxed">
-                        We don't touch your ads or website. We just secure the
-                        value you've already paid for.
-                      </div>
-                    </div>
-                  </div>
-
-                  {/* Bullet 2 */}
-                  <div className="flex items-start gap-3.5 p-3 rounded-2xl bg-white/2 border border-white/5 transition-all duration-300 hover:bg-white/4 hover:border-white/8 hover:shadow-[0_4px_20px_rgba(0,0,0,0.2)]">
-                    <div className="p-1.5 rounded-full bg-white/10 text-white mt-0.5 border border-white/15 shadow-inner">
-                      <Check className="w-3.5 h-3.5 text-accent-2" />
-                    </div>
-                    <div>
-                      <div className="text-sm font-semibold text-white">
-                        Outcome-Based Pricing
-                      </div>
-                      <div className="text-xs text-zinc-400 mt-1 leading-relaxed">
-                        You only pay for booked appointments on your calendar.
-                        No setup fees, no monthly minimums, no risk.
-                      </div>
+                      <p className="text-md font-medium leading-relaxed text-white/80">
+                        Our AI agent integrates with your existing channels,
+                        ensuring every qualified lead is instantly{" "}
+                        <span className="text-success/90 font-semibold">
+                          answered, booked, and logged
+                        </span>{" "}
+                        into your CRM.
+                      </p>
                     </div>
                   </div>
                 </div>
               </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Horizontal Bullets */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
+          {/* Bullet 1 */}
+          <div className="flex items-start gap-4 p-6 rounded-3xl bg-surface border border-border shadow-lg transition-all duration-300">
+            <div className="shrink-0 p-2.5 rounded-xl bg-brand/5 border border-brand/10 text-brand">
+              <CheckCircle className="w-5 h-5" />
+            </div>
+            <div>
+              <h4 className="text-2xl font-semibold text-brand">
+                Keep Your Existing Marketing
+              </h4>
+              <p className="text-md font-medium text-muted leading-snug mt-1.5">
+                We don't modify your ads, website, content or SEO. We simply
+                connect our AI agent to your existing channels to capture and
+                secure the high-value leads you have already paid for.
+              </p>
+            </div>
+          </div>
+
+          {/* Bullet 2 */}
+          <div className="flex items-start gap-4 p-6 rounded-3xl bg-surface border border-border shadow-lg transition-all duration-300">
+            <div className="shrink-0 p-2.5 rounded-xl bg-brand/5 border border-brand/10 text-brand">
+              <Zap className="w-5 h-5" />
+            </div>
+            <div>
+              <h4 className="text-2xl font-semibold text-brand">
+                Outcome-Driven Pricing
+              </h4>
+              <p className="text-md font-medium text-muted leading-snug mt-1.5">
+                Monthly tiers scaled directly to your booked appointments. Pay
+                only for the results we deliver, with zero per-minute,
+                per-message, or hidden API connection charges.
+              </p>
             </div>
           </div>
         </div>

@@ -44,14 +44,21 @@ const CurvedLoop: FC<CurvedLoopProps> = ({
   const uid = useId();
   const pathId = `curve-${uid}`;
 
-  // Dynamically calculate viewBox height and path to prevent vertical clipping
+  // Dynamically calculate viewBox height and wavy path to prevent vertical clipping
   const absCurve = Math.abs(curveAmount);
-  // Base offset of path from edge to prevent letter clipping at start/end
-  const startY = curveAmount > 0 ? 60 : 60 + absCurve;
-  const controlY = startY + curveAmount;
-  const viewBoxHeight = Math.max(120, 60 + absCurve + 80);
+  const isPositive = curveAmount >= 0;
 
-  const pathD = `M-100,${startY} Q720,${controlY} 1540,${startY}`;
+  const startY = isPositive ? -30 + absCurve * 0.2 : 80 + absCurve * 0.65;
+  const viewBoxHeight = isPositive
+    ? startY + absCurve * 0.65 + 30
+    : startY + absCurve * 0.2 + 30;
+
+  const y0 = isPositive ? startY + absCurve * 0.15 : startY - absCurve * 0.15;
+  const y1 = isPositive ? startY - absCurve * 0.2 : startY + absCurve * 0.2;
+  const y2 = isPositive ? startY + absCurve * 0.65 : startY - absCurve * 0.65;
+  const y3 = isPositive ? startY - absCurve * 0.1 : startY + absCurve * 0.1;
+
+  const pathD = `M-100,${y0} C250,${y1} 850,${y2} 1640,${y3}`;
 
   const dragRef = useRef(false);
   const lastXRef = useRef(0);
@@ -97,7 +104,7 @@ const CurvedLoop: FC<CurvedLoopProps> = ({
     if (!spacing) return;
     if (textPathRef.current) {
       const current = parseFloat(
-        textPathRef.current.getAttribute("startOffset") || "0"
+        textPathRef.current.getAttribute("startOffset") || "0",
       );
       // If current is 0 (or default uninitialized), set it to -spacing
       if (current === 0) {
@@ -181,7 +188,7 @@ const CurvedLoop: FC<CurvedLoopProps> = ({
       onPointerLeave={endDrag}
     >
       <svg
-        className="select-none w-full overflow-visible block text-[5rem] md:text-[6rem] font-bold uppercase leading-none"
+        className="select-none w-full overflow-visible block text-[3.5rem] md:text-[4.5rem] font-bold uppercase leading-none"
         style={{ aspectRatio: `1440 / ${viewBoxHeight}` }}
         viewBox={`0 0 1440 ${viewBoxHeight}`}
       >
