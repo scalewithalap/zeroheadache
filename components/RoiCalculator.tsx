@@ -2,17 +2,24 @@
 
 import React, { useState, useEffect, useRef } from "react";
 import { motion, useInView } from "motion/react";
-import { ArrowRight, HelpCircle, TrendingUp, Sparkles } from "lucide-react";
+import {
+  ArrowRight,
+  HelpCircle,
+  TrendingUp,
+  Sparkles,
+  TrendingDown,
+  CircleCheckBig,
+} from "lucide-react";
 import CurvedLoop from "./ui/CurvedLoop";
 
 export default function RoiCalculator() {
   const headerRef = useRef<HTMLDivElement>(null);
   const isHeaderInView = useInView(headerRef, { once: true, margin: "-100px" });
   // Slider inputs
-  const [avgValue, setAvgValue] = useState(1500); // $100 to $10,000, default $1,500
-  const [leadsPerMonth, setLeadsPerMonth] = useState(100); // 10 to 500, default 100
-  const [missedPercent, setMissedPercent] = useState(35); // 5% to 80%, default 35%
-  const [bookingRate, setBookingRate] = useState(40); // 10% to 90%, default 40%
+  const [avgValue, setAvgValue] = useState(1000); // $100 to $9,500, default $1000
+  const [leadsPerMonth, setLeadsPerMonth] = useState(150); // 10 to 500, default 150 leads
+  const [missedPercent, setMissedPercent] = useState(30); // 5% to 80%, default 30%
+  const [bookingRate, setBookingRate] = useState(50); // 10% to 90%, default 50%
 
   // Calculated values
   const [missedLeads, setMissedLeads] = useState(0);
@@ -42,11 +49,11 @@ export default function RoiCalculator() {
     const recRev = Math.round(bookings * avgValue);
     setRecoveredRevenue(recRev);
 
-    // 5. Select recommended plan
+    // 5. Select recommended plan based on monthly leads capacity
     let plan = { name: "Launch", price: 997 };
-    if (bookings > 100 && bookings <= 225) {
+    if (leadsPerMonth > 300 && leadsPerMonth <= 625) {
       plan = { name: "Scale", price: 1997 };
-    } else if (bookings > 225) {
+    } else if (leadsPerMonth > 625) {
       plan = { name: "Growth", price: 2997 };
     }
     setRecommendedPlan(plan);
@@ -65,6 +72,9 @@ export default function RoiCalculator() {
     }).format(val);
   };
 
+  const rescueRatio =
+    losingRevenue > 0 ? (recoveredRevenue / losingRevenue) * 100 : 90;
+
   return (
     <section
       className="pb-18 bg-bg relative overflow-hidden"
@@ -74,8 +84,8 @@ export default function RoiCalculator() {
       <div className="absolute inset-0 -mt-1 z-0 pointer-events-none bg-grid-pattern opacity-25" />
 
       <CurvedLoop
-        marqueeText="SCALE ON AUTOPILOT ✦ NEVER MISS A LEAD ✦ AI AGENTS WORK 24/7 ✦ "
-        speed={1.2}
+        marqueeText="BOOK APPOINTMENTS 24/7 WITH AI ✦ CAPTURE EVERY SINGLE CALL ✦ STOP BLEEDING LEADS TO COMPETITORS ✦ TURN MISSED CALLS INTO REVENUE ✦ "
+        speed={1}
         curveAmount={500}
         interactive={false}
         className="text-brand font-sans tracking-tight"
@@ -83,15 +93,14 @@ export default function RoiCalculator() {
 
       {/* Background blobs */}
       <div className="absolute inset-0 z-0 pointer-events-none opacity-40">
-        <div className="absolute top-[20%] left-[10%] w-[350px] h-[350px] rounded-full bg-accent-3/30 filter blur-3xl" />
+        <div className="absolute top-[20%] left-[10%] w-[400px] h-[400px] rounded-full bg-brand/20 filter blur-3xl" />
         <div className="absolute bottom-[20%] right-[10%] w-[400px] h-[400px] rounded-full bg-accent-2/20 filter blur-3xl" />
       </div>
 
-      <div className="mx-auto max-w-7xl px-2 w-full relative z-10 -mt-32">
+      <div className="mx-auto max-w-7xl px-2 w-full relative z-10 -mt-36">
         {/* Header */}
-        <div className="text-center max-w-4xl mx-auto mb-12">
+        <div ref={headerRef} className="text-center max-w-6xl mx-auto mb-8">
           <motion.div
-            ref={headerRef}
             initial={{ opacity: 0, y: 20 }}
             animate={
               isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }
@@ -101,81 +110,83 @@ export default function RoiCalculator() {
           >
             <div className="h-px w-8 bg-brand/30" />
             <p className="text-sm font-sans font-medium uppercase tracking-widest text-brand">
-              ROI Projection Model
+              Calculate Your Potential ROI
             </p>
             <div className="h-px w-8 bg-brand/30" />
           </motion.div>
+
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
             animate={
               isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }
             }
             transition={{ duration: 0.5, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl font-serif text-main mb-2 leading-tight"
+            className="italic text-4xl md:text-6xl text-main mb-3 leading-16"
           >
-            Calculate what unanswered leads{" "}
-            <span className="text-gradient">are costing you</span>
+            What Unanswered Leads{" "}
+            <span className="text-gradient-underline pr-[2px]">Cost You?</span>
           </motion.h2>
-          <motion.p
+
+          <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={
               isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }
             }
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="text-base md:text-lg text-muted leading-normal font-medium mx-auto"
+            className="text-base md:text-lg text-main leading-snug px-6 font-medium mx-auto max-w-4xl"
           >
             Adjust the sliders below based on your current business metrics.
             Watch how fast missed phone calls and unread messages compound into
             lost revenue, and see what you recover.
-          </motion.p>
+          </motion.div>
         </div>
 
         {/* Calculator Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-stretch">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
           {/* Sliders (Left Column) */}
           <div className="lg:col-span-7 bg-surface border border-border rounded-3xl p-8 shadow-xs flex flex-col justify-between">
             <div className="space-y-8">
               {/* Slider 1: Average Job Value */}
               <div>
                 <div className="flex justify-between items-center mb-3">
-                  <label className="text-sm font-semibold text-main flex items-center gap-1.5">
+                  <label className="text-lg font-semibold text-main flex items-center gap-1.5">
                     Average Job Value
                     <span className="group relative cursor-pointer text-muted hover:text-main">
                       <HelpCircle className="w-3.5 h-3.5" />
-                      <span className="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-48 p-2 bg-main text-bg text-[10px] rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-center font-normal">
+                      <span className="absolute left-full top-1/2 -translate-y-1/2 ml-2 w-64 p-2 bg-main text-bg text-sm rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-center font-normal">
                         The average gross revenue generated from one completed
                         service booking.
                       </span>
                     </span>
                   </label>
-                  <span className="text-lg font-sans font-bold text-brand bg-brand/10 px-3 py-1 rounded-lg">
-                    {formatCurrency(avgValue)}
+                  <span className="text-lg font-sans font-bold text-accent bg-accent/10 px-3 py-1 rounded-lg">
+                    {formatCurrency(avgValue)} / job
                   </span>
                 </div>
                 <input
                   type="range"
                   min="100"
-                  max="10000"
+                  max="9500"
                   step="100"
                   value={avgValue}
                   onChange={(e) => setAvgValue(Number(e.target.value))}
-                  className="w-full h-1.5 bg-border rounded-lg appearance-none cursor-pointer accent-brand"
+                  className="w-full h-1.5 bg-border rounded-lg appearance-none cursor-pointer accent-accent"
                 />
-                <div className="flex justify-between text-[10px] text-muted mt-1 font-sans">
+                <div className="flex justify-between text-xs text-muted mt-1 font-sans">
                   <span>$100</span>
                   <span>$5,000</span>
-                  <span>$10,000</span>
+                  <span>$9,500</span>
                 </div>
               </div>
 
               {/* Slider 2: Inbound Leads / Month */}
               <div>
                 <div className="flex justify-between items-center mb-3">
-                  <label className="text-sm font-semibold text-main flex items-center gap-1.5">
+                  <label className="text-lg font-semibold text-main flex items-center gap-1.5">
                     Inbound Leads / Month
                     <span className="group relative cursor-pointer text-muted hover:text-main">
                       <HelpCircle className="w-3.5 h-3.5" />
-                      <span className="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-48 p-2 bg-main text-bg text-[10px] rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-center font-normal">
+                      <span className="absolute left-full top-1/2 -translate-y-1/2 ml-2 w-64 p-2 bg-main text-bg text-sm rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-center font-normal">
                         Total inquiries across phone, SMS, web chat, forms, and
                         DMs.
                       </span>
@@ -188,27 +199,27 @@ export default function RoiCalculator() {
                 <input
                   type="range"
                   min="10"
-                  max="500"
-                  step="5"
+                  max="1000"
+                  step="10"
                   value={leadsPerMonth}
                   onChange={(e) => setLeadsPerMonth(Number(e.target.value))}
                   className="w-full h-1.5 bg-border rounded-lg appearance-none cursor-pointer accent-brand"
                 />
-                <div className="flex justify-between text-[10px] text-muted mt-1 font-sans">
+                <div className="flex justify-between text-xs text-muted mt-1 font-sans">
                   <span>10 leads</span>
-                  <span>250 leads</span>
                   <span>500 leads</span>
+                  <span>1,000 leads</span>
                 </div>
               </div>
 
               {/* Slider 3: % Leads Missed */}
               <div>
                 <div className="flex justify-between items-center mb-3">
-                  <label className="text-sm font-semibold text-main flex items-center gap-1.5">
+                  <label className="text-lg font-semibold text-main flex items-center gap-1.5">
                     Leads Currently Missed (%)
                     <span className="group relative cursor-pointer text-muted hover:text-main">
                       <HelpCircle className="w-3.5 h-3.5" />
-                      <span className="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-48 p-2 bg-main text-bg text-[10px] rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-center font-normal">
+                      <span className="absolute left-full top-1/2 -translate-y-1/2 ml-2 w-64 p-2 bg-main text-bg text-sm rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-center font-normal">
                         Percentage of leads missed due to busy line, off-hours,
                         or slow DMs.
                       </span>
@@ -227,7 +238,7 @@ export default function RoiCalculator() {
                   onChange={(e) => setMissedPercent(Number(e.target.value))}
                   className="w-full h-1.5 bg-border rounded-lg appearance-none cursor-pointer accent-accent"
                 />
-                <div className="flex justify-between text-[10px] text-muted mt-1 font-sans">
+                <div className="flex justify-between text-xs text-muted mt-1 font-sans">
                   <span>5%</span>
                   <span>42%</span>
                   <span>80%</span>
@@ -237,11 +248,11 @@ export default function RoiCalculator() {
               {/* Slider 4: Booking Rate (%) */}
               <div>
                 <div className="flex justify-between items-center mb-3">
-                  <label className="text-sm font-semibold text-main flex items-center gap-1.5">
+                  <label className="text-lg font-semibold text-main flex items-center gap-1.5">
                     Qualified Lead Booking Rate (%)
                     <span className="group relative cursor-pointer text-muted hover:text-main">
                       <HelpCircle className="w-3.5 h-3.5" />
-                      <span className="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-48 p-2 bg-main text-bg text-[10px] rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-center font-normal">
+                      <span className="absolute left-full top-1/2 -translate-y-1/2 ml-2 w-64 p-2 bg-main text-bg text-sm rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-center font-normal">
                         The % of qualified inquiries that schedule an
                         appointment on your calendar.
                       </span>
@@ -260,7 +271,7 @@ export default function RoiCalculator() {
                   onChange={(e) => setBookingRate(Number(e.target.value))}
                   className="w-full h-1.5 bg-border rounded-lg appearance-none cursor-pointer accent-brand"
                 />
-                <div className="flex justify-between text-[10px] text-muted mt-1 font-sans">
+                <div className="flex justify-between text-xs text-muted mt-1 font-sans">
                   <span>10%</span>
                   <span>50%</span>
                   <span>90%</span>
@@ -270,112 +281,236 @@ export default function RoiCalculator() {
 
             {/* Formula Callout */}
             <div className="border-t border-border/80 pt-6 mt-8">
-              <div className="text-[10px] font-sans uppercase tracking-wider text-muted mb-2">
-                Mathematical SLA Model
-              </div>
-              <div className="text-[11px] text-muted bg-surface-2 p-3 rounded-lg border border-border/50 font-sans">
-                Formula:{" "}
-                <span className="text-main font-semibold">
-                  missed ({missedLeads})
-                </span>{" "}
-                ×{" "}
-                <span className="text-main font-semibold">
-                  booking rate ({bookingRate}%)
-                </span>{" "}
-                × <span className="text-brand font-semibold">0.9 SLA</span> ×{" "}
-                <span className="text-main font-semibold">
-                  value ({formatCurrency(avgValue)})
+              <label className="text-lg font-semibold text-main flex items-center gap-1.5 mb-2.5">
+                Projection Methodology
+                <span className="group relative cursor-pointer text-muted hover:text-main">
+                  <HelpCircle className="w-3.5 h-3.5" />
+                  <span className="absolute left-full top-1/2 -translate-y-1/2 ml-2 w-64 p-2 bg-main text-bg text-sm rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-center font-normal">
+                    We're assuming a conservative 90% capture rate to account
+                    for immediate hang-ups.
+                  </span>
                 </span>
+              </label>
+
+              <div className="flex flex-wrap items-center justify-between gap-2 p-2.5 bg-surface-2/45 rounded-2xl border border-border/40 font-sans text-sm text-muted leading-relaxed">
+                <div className="flex items-center gap-1.5 px-2 py-1 bg-accent/5 border border-accent/15 rounded-lg text-main">
+                  <span className="font-medium">Missed Leads</span>
+                  <span className="font-semibold text-accent">
+                    {missedLeads}
+                  </span>
+                </div>
+
+                <span className="text-muted">×</span>
+
+                <div className="flex items-center gap-1.5 px-2 py-1 bg-brand/5 border border-brand/15 rounded-lg text-main">
+                  <span className="font-medium">Booking Rate</span>
+                  <span className="font-semibold text-brand">
+                    {bookingRate}%
+                  </span>
+                </div>
+
+                <span className="text-muted">×</span>
+
+                <div className="flex items-center gap-1.5 px-2 py-1 bg-accent/5 border border-accent/15 rounded-lg text-main">
+                  <span className="font-medium">Avg Value</span>
+                  <span className="font-semibold text-accent">
+                    {formatCurrency(avgValue)}
+                  </span>
+                </div>
+
+                <span className="text-muted">×</span>
+
+                <div className="flex items-center gap-1.5 px-2 py-1 bg-brand/5 border border-brand/15 rounded-lg text-main">
+                  <span className="font-medium">Capture Rate</span>
+                  <span className="font-semibold text-brand">90%</span>
+                </div>
               </div>
             </div>
           </div>
 
           {/* Results Display (Right Column) */}
-          <div className="lg:col-span-5 bg-brand text-white rounded-3xl p-8 shadow-xl flex flex-col justify-between relative overflow-hidden">
-            {/* Background glow overlay */}
-            <div className="absolute top-0 right-0 w-32 h-32 bg-white/10 rounded-full blur-2xl" />
+          <div className="lg:col-span-5 bg-zinc-950 text-white border border-zinc-800 rounded-3xl p-6 shadow-2xl flex flex-col relative overflow-hidden group">
+            {/* Animated Mesh glowing accents */}
+            <div className="absolute -bottom-32 -right-32 w-96 h-96 bg-brand/20 rounded-full blur-[100px] pointer-events-none group-hover:bg-brand/30 transition-colors duration-1000" />
+            <div className="absolute -top-32 -left-32 w-96 h-96 bg-accent/10 rounded-full blur-[100px] pointer-events-none group-hover:bg-accent/20 transition-colors duration-1000" />
+            <div className="absolute inset-0 bg-grid-pattern opacity-[0.02] pointer-events-none" />
 
-            <div className="relative z-10">
-              <div className="flex items-center gap-2 mb-6">
-                <TrendingUp className="w-5 h-5 text-accent-2" />
-                <span className="text-sm font-sans uppercase tracking-widest text-accent-2 font-semibold">
-                  Recovery Projections
-                </span>
-              </div>
-
-              {/* Losses */}
-              <div className="mb-6">
-                <div className="text-sm opacity-75 font-medium">
-                  You are losing approximately
-                </div>
-                <div className="text-3xl font-serif text-accent font-bold mt-1">
-                  {formatCurrency(losingRevenue)}{" "}
-                  <span className="text-sm font-sans opacity-70 font-normal">
-                    / month
+            <div className="relative z-10 flex flex-col h-full">
+              {/* Header */}
+              <div className="flex items-center justify-between mb-4">
+                <div className="flex items-center gap-2">
+                  <Sparkles className="w-4.5 h-4.5 text-accent-3" />
+                  <span className="text-accent-3 font-semibold text-xl">
+                    Recovery Projections
                   </span>
-                </div>
-                <div className="text-sm opacity-60 mt-1">
-                  From ~{missedLeads} unanswered leads hitting voicemail.
                 </div>
               </div>
 
-              {/* Recovered */}
-              <div className="mb-8 p-6 bg-white/10 rounded-2xl border border-white/15">
-                <div className="flex items-center gap-1.5 text-sm text-accent-2 font-semibold mb-2">
-                  <Sparkles className="w-3.5 h-3.5" /> Scale with Alap Recovers
-                </div>
-                <div className="text-4xl font-serif text-white font-bold">
-                  {formatCurrency(recoveredRevenue)}{" "}
-                  <span className="text-sm font-sans opacity-80 font-normal">
-                    / month
-                  </span>
-                </div>
-                <div className="text-sm opacity-80 mt-1">
-                  Rescuing{" "}
-                  <span className="font-semibold text-white">
-                    {recoveredBookings} booked appointments
-                  </span>{" "}
-                  on your calendar.
-                </div>
-              </div>
+              <div className="flex-1 flex flex-col gap-4 mb-6">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.75">
+                  {/* Leaked Revenue (Losses) */}
+                  <div className="relative px-6 py-4 rounded-2xl bg-zinc-900/40 border border-zinc-800 overflow-hidden backdrop-blur-sm transition-all duration-300 hover:bg-zinc-900/60 hover:border-zinc-700/50 flex flex-col justify-between">
+                    <div className="absolute left-0 top-0 w-1 h-full bg-linear-to-b from-accent to-transparent opacity-70" />
+                    <div>
+                      <p className="text-sm text-white/80 font-semibold mb-2.25 flex items-center gap-1.5">
+                        Monthly Leakage
+                        <TrendingDown className="w-4 h-4 text-accent" />
+                      </p>
+                      <div className="flex items-baseline gap-1 py-1">
+                        <div className="text-4xl font-serif text-accent font-bold leading-none">
+                          {formatCurrency(losingRevenue)}
+                        </div>
+                        <span className="text-xs font-sans font-medium text-white/80">
+                          /mo
+                        </span>
+                      </div>
+                    </div>
+                    <p className="text-sm text-white/80 mt-2 flex items-center gap-1.5">
+                      <span className="inline-block w-1.5 h-1.5 rounded-full bg-accent animate-pulse" />
+                      Losing ~{missedLeads} leads
+                    </p>
+                  </div>
 
-              {/* Recommended Plan */}
-              <div className="border-t border-white/20 pt-6 mb-8">
-                <div className="flex justify-between items-center text-sm opacity-75 mb-2">
-                  <span>Recommended Plan:</span>
-                  <span className="font-sans bg-white/15 px-2 py-0.5 rounded font-semibold text-white">
-                    {recommendedPlan.name} Plan
-                  </span>
+                  {/* Recovery Potential (Recovered) */}
+                  <div className="relative px-6 py-4 rounded-2xl bg-zinc-900/40 border border-zinc-800 overflow-hidden backdrop-blur-sm transition-all duration-300 hover:bg-zinc-900/60 hover:border-zinc-700/50 flex flex-col justify-between">
+                    <div className="absolute left-0 top-0 w-1 h-full bg-linear-to-b from-success to-transparent opacity-70" />
+                    <div>
+                      <p className="text-sm text-white/80 font-semibold mb-2.25 flex items-center gap-1.5">
+                        Recovered Monthly
+                        <TrendingUp className="w-4 h-4 text-success" />
+                      </p>
+                      <div className="flex items-baseline gap-1 py-1">
+                        <div className="text-4xl font-serif text-success font-bold leading-none">
+                          {formatCurrency(recoveredRevenue)}
+                        </div>
+                        <span className="text-xs font-sans font-medium text-white/80">
+                          /mo
+                        </span>
+                      </div>
+                    </div>
+                    <p className="text-sm text-white/80 mt-2 flex items-center gap-1.5">
+                      <span className="inline-block w-1.5 h-1.5 rounded-full bg-success animate-pulse" />
+                      Securing ~{recoveredBookings} bookings
+                    </p>
+                  </div>
                 </div>
-                <div className="flex justify-between items-baseline">
-                  <span className="text-2xl font-serif font-bold">
-                    {formatCurrency(recommendedPlan.price)}{" "}
-                    <span className="text-sm font-sans opacity-75 font-normal">
-                      / month
+
+                {/* Recovery Efficiency Bar */}
+                <div className="space-y-2.5 p-5 rounded-2xl bg-zinc-900/30 border border-zinc-800 backdrop-blur-sm">
+                  <div className="flex justify-between items-center text-base text-white/80 font-semibold mb-2.25">
+                    <p className="flex items-center gap-1.5">
+                      <CircleCheckBig className="w-4 h-4 text-success" />
+                      Recovery Efficiency
+                    </p>
+                    <span className="text-success font-semibold">
+                      {rescueRatio.toFixed(0)}% Rescued
                     </span>
-                  </span>
-                  <span className="text-sm font-sans text-accent-2 font-bold bg-white/10 px-2.5 py-1 rounded-full">
-                    {roiMultiple}x Est. ROI
-                  </span>
+                  </div>
+                  <div className="h-2 w-full bg-red-500 rounded-full overflow-hidden border border-zinc-800/80 relative">
+                    <div
+                      className="h-full bg-linear-to-r from-success to-success/80 rounded-full transition-all duration-500 shadow-[0_0_8px_rgba(15,175,0,0.25)]"
+                      style={{ width: `${rescueRatio}%` }}
+                    />
+                  </div>
+                  <div className="flex justify-between text-sm text-white/80 font-sans mt-2.25">
+                    <span className="flex items-center gap-1.5">
+                      <span className="w-1.5 h-1.5 rounded-full bg-success animate-pulse" />
+                      {formatCurrency(recoveredRevenue)} Captured
+                    </span>
+                    <span className="flex items-center gap-1.5">
+                      <span className="w-1.5 h-1.5 rounded-full bg-accent animate-pulse" />
+                      {formatCurrency(losingRevenue - recoveredRevenue)} Lost
+                    </span>
+                  </div>
+                </div>
+
+                {/* Scale with Alap Advantages Checklist */}
+                <div className="pt-2 space-y-2.5">
+                  <p className="text-white/80 text-xl font-semibold mb-3">
+                    Included with Scale with Alap
+                  </p>
+                  <div className="grid grid-cols-2 gap-x-4 gap-y-1.5 text-lg text-accent-3">
+                    <div className="flex items-center gap-2">
+                      <CircleCheckBig className="w-4 h-4 text-accent-2 shrink-0" />
+                      <span className="text-accent-2">24/7 Availability</span>
+                    </div>
+                    <div className="flex items-center gap-2">
+                      <CircleCheckBig className="w-4 h-4 text-accent-3 shrink-0" />
+                      <span className="text-accent-3">
+                        &lt;60s response SLA
+                      </span>
+                    </div>
+                    <div className="flex items-center gap-2">
+                      <CircleCheckBig className="w-4 h-4 text-accent-3 shrink-0" />
+                      <span className="text-accent-3">Instant CRM Sync</span>
+                    </div>
+                    <div className="flex items-center gap-2">
+                      <CircleCheckBig className="w-4 h-4 text-accent-2 shrink-0" />
+                      <span className="text-accent-2">Auto Booking</span>
+                    </div>
+                  </div>
                 </div>
               </div>
-            </div>
 
-            {/* CTAs */}
-            <div className="space-y-3 relative z-10">
-              <a
-                href="/pricing"
-                className="w-full inline-flex items-center justify-center gap-2 bg-white text-brand font-semibold px-6 py-3.5 rounded-full hover:bg-opacity-95 transition-all duration-200 shadow-md group text-sm cursor-pointer"
-              >
-                Start your plan
-                <ArrowRight className="w-4 h-4 text-brand transition-transform duration-200 group-hover:translate-x-1" />
-              </a>
-              <a
-                href="/book-a-call"
-                className="w-full inline-flex items-center justify-center border border-white/20 bg-white/5 hover:bg-white/15 transition-all duration-200 text-white font-semibold px-6 py-3.5 rounded-full text-sm cursor-pointer"
-              >
-                Book a 30-min call
-              </a>
+              {/* Recommended Plan / ROI Section */}
+              <div className="my-auto">
+                <div className="p-4 rounded-2xl bg-zinc-900/60 border border-zinc-800 flex flex-col sm:flex-row justify-between items-center gap-4 mb-6 relative overflow-hidden">
+                  <div className="absolute right-0 top-0 w-32 h-32 bg-accent-2/10 rounded-full blur-2xl -mr-16 -mt-16 pointer-events-none" />
+
+                  <div className="relative z-10 w-full sm:w-auto text-center sm:text-left">
+                    <p className="text-sm text-white/80 font-semibold mb-1">
+                      {recoveredRevenue === 0
+                        ? "My Recommendation"
+                        : "Best Fit Plan"}
+                    </p>
+                    <div className="flex items-baseline justify-center sm:justify-start gap-1.5 py-1">
+                      {recoveredRevenue === 0 ? (
+                        <span className="text-2xl font-serif font-bold text-accent-2 leading-none">
+                          Work on your marketing first
+                        </span>
+                      ) : (
+                        <span className="text-2xl font-serif font-bold text-accent leading-none">
+                          {recommendedPlan.name} Plan (
+                          {formatCurrency(recommendedPlan.price)}/mo)
+                        </span>
+                      )}
+                    </div>
+                  </div>
+
+                  <div className="hidden sm:block w-px h-12 bg-zinc-800" />
+
+                  <div className="relative z-10 w-full sm:w-auto text-center sm:text-right">
+                    <p className="text-sm text-white/80 font-semibold mb-1">
+                      Projected ROI
+                    </p>
+                    <div className="flex items-baseline justify-center sm:justify-end gap-1.5 py-1">
+                      <div className="text-2xl font-serif text-success font-bold leading-none flex items-center gap-1.5 justify-center sm:justify-end">
+                        <TrendingUp className="w-5 h-5 text-success" />
+                        {roiMultiple}x Return
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                {/* CTAs */}
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 relative z-10">
+                  <a
+                    href="/pricing"
+                    className="w-full inline-flex items-center justify-center gap-2 bg-white text-zinc-950 font-bold px-5 py-4 rounded-xl hover:bg-zinc-200 transition-all duration-300 shadow-[0_0_20px_rgba(255,255,255,0.1)] hover:shadow-[0_0_25px_rgba(255,255,255,0.2)] hover:-translate-y-0.5 text-sm cursor-pointer"
+                  >
+                    {recoveredRevenue === 0
+                      ? "Explore Plans"
+                      : `Start ${recommendedPlan.name} Plan`}
+                    <ArrowRight className="w-4 h-4 text-zinc-950 transition-transform duration-300 group-hover:translate-x-1" />
+                  </a>
+                  <a
+                    href="/book-a-call"
+                    className="w-full inline-flex items-center justify-center border border-zinc-700 bg-zinc-900/50 hover:bg-zinc-800 hover:border-zinc-600 transition-all duration-300 text-white font-semibold px-5 py-4 rounded-xl text-sm cursor-pointer hover:-translate-y-0.5"
+                  >
+                    Talk to Sales
+                  </a>
+                </div>
+              </div>
             </div>
           </div>
         </div>

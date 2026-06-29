@@ -173,9 +173,11 @@ export default function ProblemTimeline() {
               <div className="absolute inset-0 bg-linear-to-b from-black/20 via-transparent to-black/80 pointer-events-none" />
 
               {/* Status pill inside image frame */}
-              <div className="absolute top-4 left-4 bg-white/95 backdrop-blur-md text-main text-xs font-sans font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-md flex items-center gap-2 z-10 border border-black/5">
+              <div className="absolute top-4 left-4 bg-white/95 backdrop-blur-md text-main text-[11px] font-sans font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-md flex items-center gap-2 z-10 border border-black/5">
                 <span className="w-2 h-2 rounded-full bg-brand animate-pulse shadow-[0_0_8px_rgba(235,90,40,0.8)]" />
-                <span className="mt-0.25">{TRADES[activeIdx].activity}</span>
+                <span className="mt-0.25">
+                  You're {TRADES[activeIdx].activity}
+                </span>
               </div>
             </div>
 
@@ -202,20 +204,19 @@ export default function ProblemTimeline() {
 
                     <div className="flex-1 min-w-0">
                       <div className="text-[11px] font-bold uppercase tracking-wider text-brand mb-0.5">
-                        High-Value Lead Incoming
+                        Incoming High-Value Lead
                       </div>
                       <div className="text-sm font-bold text-main truncate">
                         {TRADES[activeIdx].leadType}
                       </div>
-                      <div className="text-xs text-muted font-medium mt-0.5">
-                        Est. Value: {TRADES[activeIdx].value} •{" "}
-                        {TRADES[activeIdx].activity}
+                      <div className="text-xs text-main/90 font-medium mt-0.5">
+                        Estimated Value of the Job: {TRADES[activeIdx].value}
                       </div>
                     </div>
 
                     <div className="flex flex-col gap-1.5 shrink-0 text-right">
                       <span className="text-[11px] text-accent font-black uppercase tracking-wider bg-accent/5 px-2.5 py-1 rounded-md border border-accent/10">
-                        Declined
+                        Missed
                       </span>
                     </div>
                   </motion.div>
@@ -235,7 +236,7 @@ export default function ProblemTimeline() {
                     </div>
                     <div className="flex-1 min-w-0">
                       <div className="text-[11px] font-bold uppercase tracking-wider text-accent mb-0.5">
-                        Lead Abandoned
+                        Customer Abandoned
                       </div>
                       <div className="text-sm font-bold text-main truncate">
                         Caller hung up after 3 rings.
@@ -246,7 +247,7 @@ export default function ProblemTimeline() {
                     </div>
                     <div className="shrink-0 text-right">
                       <span className="text-[11px] text-accent font-black uppercase tracking-wider bg-accent/5 px-2.5 py-1 rounded-md border border-accent/10">
-                        Lead Lost
+                        Lost Lead
                       </span>
                     </div>
                   </motion.div>
@@ -266,7 +267,7 @@ export default function ProblemTimeline() {
                     </div>
                     <div className="flex-1 min-w-0">
                       <div className="text-[11px] font-bold uppercase tracking-wider text-success mb-0.5 flex items-center gap-1.5">
-                        Client calls competitor
+                        Customer calls competitor
                       </div>
                       <div className="text-sm font-bold text-main truncate">
                         Competitor answered in 35s.
@@ -276,7 +277,7 @@ export default function ProblemTimeline() {
                       </div>
                     </div>
                     <div className="shrink-0 text-right">
-                      <span className="text-[11px] text-success font-black uppercase tracking-wider bg-success/5 px-2.5 py-1 rounded-md border border-success/20">
+                      <span className="text-xs text-success font-black uppercase tracking-wider bg-success/5 px-2.5 py-1 rounded-md border border-success/20">
                         -{TRADES[activeIdx].value}
                       </span>
                     </div>
