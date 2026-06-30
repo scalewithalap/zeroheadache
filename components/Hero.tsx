@@ -33,7 +33,7 @@ const scenarios: Scenario[] = [
   {
     channel: "SMS / Text",
     icon: <MessageSquare className="w-4 h-4 text-accent" />,
-    industry: "HVAC & Plumbing",
+    industry: "HVAC Services",
     value: "$450 Value",
     messages: [
       {
@@ -67,29 +67,29 @@ const scenarios: Scenario[] = [
   {
     channel: "Web Chat",
     icon: <Zap className="w-4 h-4 text-brand" />,
-    industry: "Dental & Ortho",
-    value: "$800 Value",
+    industry: "EV Charger Installation",
+    value: "$1,800 Value",
     messages: [
       {
         sender: "user",
-        text: "Do you have any emergency dental slots tomorrow? Woke up in severe pain.",
+        text: "Hi, I just bought a Tesla and need a Level 2 charger installed at my home.",
         delay: 800,
       },
       {
         sender: "ai",
-        text: "So sorry to hear that. Do you have dental insurance or will this be self-pay?",
+        text: "Congratulations on the new car! Do you already have the charger unit, or would you like us to provide one?",
         delay: 1800,
       },
-      { sender: "user", text: "I have Delta Dental.", delay: 1000 },
+      { sender: "user", text: "I have the Tesla Wall Connector already.", delay: 1000 },
       {
         sender: "ai",
-        text: "Perfect. I have a 9:30 AM emergency slot open tomorrow. Shall I lock that in for you?",
+        text: "Perfect. We can send an electrician tomorrow at 10:00 AM for a site assessment and installation quote. Does that work?",
         delay: 2000,
       },
-      { sender: "user", text: "Yes please, booking it now.", delay: 900 },
+      { sender: "user", text: "Yes, 10 AM is great.", delay: 900 },
       {
         sender: "system",
-        text: "✓ Emergency Slot Reserved! Synced to Dentrix.",
+        text: "✓ Appointment Booked! Synced to ServiceTitan.",
         delay: 1200,
       },
     ],

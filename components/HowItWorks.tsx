@@ -1,115 +1,69 @@
 "use client";
 
-import React, { useRef } from "react";
-import { motion, useInView } from "motion/react";
-import { Link, ClipboardCheck, CalendarCheck, HelpCircle } from "lucide-react";
+import React, { useRef, useState } from "react";
+import Image from "next/image";
+import { motion, AnimatePresence, useInView } from "motion/react";
+import { Link, CalendarCheck, Zap } from "lucide-react";
 
 export default function HowItWorks() {
   const headerRef = useRef<HTMLDivElement>(null);
   const isHeaderInView = useInView(headerRef, { once: true, margin: "-100px" });
+  const [activeStep, setActiveStep] = useState(0);
+
   const steps = [
     {
       num: "01",
-      title: "Connect",
-      subtitle: "Seamless integrations, live in days",
-      desc: "We connect your existing phone lines, web forms, social media profiles, and directories to our system. We sync directly with your CRM and calendar. Nothing changes for your customers except response speed.",
-      icon: <Link className="w-8 h-8 text-brand" />,
+      title: "Connect & Configure",
+      desc: "We integrate with your lead sources and CRM in days. We design your custom qualification rules, train the AI, and provision dedicated concurrent call lines for your volume.",
+      icon: <Link className="w-5 h-5" />,
       bullets: [
-        "Integrates with ServiceTitan, Jobber, Dentrix, etc.",
-        "Uses your existing phone number and brand assets",
-        "Setup completed by our engineering team in days",
+        "Direct CRM or Google Sheets sync",
+        "Custom qualification rules & training",
       ],
-      visual: (
-        <div className="relative p-6 bg-surface border border-border rounded-2xl h-48 flex items-center justify-center overflow-hidden">
-          <div className="absolute inset-0 bg-grid-pattern opacity-[0.03]" />
-          <div className="flex items-center gap-4 relative z-10">
-            <div className="w-12 h-12 rounded-xl bg-surface-2 border border-border flex items-center justify-center font-bold text-sm">
-              CRM
-            </div>
-            <div className="h-[2px] w-8 bg-brand/35 border-t border-dashed border-brand/50 relative">
-              <span className="absolute w-2 h-2 rounded-full bg-brand top-[-3px] left-0 animate-ping" />
-            </div>
-            <div className="w-16 h-16 rounded-2xl bg-brand text-white flex items-center justify-center shadow-lg font-serif italic font-semibold text-lg">
-              Alap
-            </div>
-            <div className="h-[2px] w-8 bg-brand/35 border-t border-dashed border-brand/50 relative">
-              <span className="absolute w-2 h-2 rounded-full bg-brand top-[-3px] right-0 animate-ping" />
-            </div>
-            <div className="w-12 h-12 rounded-xl bg-surface-2 border border-border flex items-center justify-center font-bold text-sm">
-              Calendar
-            </div>
-          </div>
-        </div>
-      ),
+      image:
+        "https://images.unsplash.com/photo-1556761175-5973dc0f32d7?auto=format&fit=crop&w=1200&q=80",
+      themeColor: "brand",
+      bgGradient: "from-[#0400E1]/20 via-[#0400E1]/5 to-transparent",
+      borderColor: "border-[#0400E1]/50",
+      iconColor: "text-[#0400E1]",
+      glowColor: "shadow-[0_0_40px_-10px_rgba(4,0,225,0.4)]",
+      badgeText: "Setup Phase",
     },
     {
       num: "02",
       title: "Capture & Qualify",
-      subtitle: "Instant response on your rules",
-      desc: "Every inbound inquiry is answered in seconds. Using rules you approve, the AI qualifies the lead (address, service type, urgency, home ownership). It never freelances or advises; out-of-scope queries route to you.",
-      icon: <ClipboardCheck className="w-8 h-8 text-accent" />,
+      desc: "SWA responds to inbound leads instantly on available call lines, 24/7. The AI strictly follows your playbook and smoothly handles queued calls when concurrency is maxed.",
+      icon: <Zap className="w-5 h-5" />,
       bullets: [
-        "Answers in under 60 seconds, 24/7/365",
-        "Supports 75+ languages automatically",
-        "Qualifies strictly on parameters you approve",
+        "Under-60s SLA on available lines",
+        "Strict compliance with your playbook",
       ],
-      visual: (
-        <div className="relative p-5 bg-surface border border-border rounded-2xl h-48 flex flex-col justify-center overflow-hidden">
-          <div className="absolute inset-0 bg-grid-pattern opacity-[0.03]" />
-          <div className="space-y-2 relative z-10 text-left">
-            <div className="flex items-center justify-between p-2 rounded-xl bg-success/10 border border-success/20 text-sm text-success">
-              <span>Is Home Owner?</span>
-              <span className="font-semibold font-sans">YES [QUALIFIED]</span>
-            </div>
-            <div className="flex items-center justify-between p-2 rounded-xl bg-success/10 border border-success/20 text-sm text-success">
-              <span>Service Area Match?</span>
-              <span className="font-semibold font-sans">YES [QUALIFIED]</span>
-            </div>
-            <div className="flex items-center justify-between p-2 rounded-xl bg-surface-2 border border-border text-sm text-muted">
-              <span>Wants Advice on Code?</span>
-              <span className="font-semibold font-sans text-accent flex items-center gap-1">
-                <HelpCircle className="w-3.5 h-3.5" /> ROUTE TO HUMAN
-              </span>
-            </div>
-          </div>
-        </div>
-      ),
+      image:
+        "https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&w=1200&q=80",
+      themeColor: "accent",
+      bgGradient: "from-[#FF5623]/20 via-[#FF5623]/5 to-transparent",
+      borderColor: "border-[#FF5623]/50",
+      iconColor: "text-[#FF5623]",
+      glowColor: "shadow-[0_0_40px_-10px_rgba(255,86,35,0.4)]",
+      badgeText: "Active State",
     },
     {
       num: "03",
       title: "Book & Sync",
-      subtitle: "Appointments locked into CRM",
-      desc: "Qualified leads choose open slots directly from your schedule. Booked jobs appear on your calendar instantly. Every detail of the conversation is logged and synced back into your CRM automatically.",
-      icon: <CalendarCheck className="w-8 h-8 text-accent-2" />,
+      desc: "Fully qualified leads choose available slots directly from your calendar. Appointments and complete transcripts sync instantly back to your CRM with zero double-entry.",
+      icon: <CalendarCheck className="w-5 h-5" />,
       bullets: [
-        "Integrates with Google Calendar, Outlook, etc.",
-        "Zero double entry; full transcripts logged in CRM",
-        "Dispatches notifications instantly to your staff",
+        "Real-time calendar booking",
+        "Zero manual data entry required",
       ],
-      visual: (
-        <div className="relative p-5 bg-surface border border-border rounded-2xl h-48 flex flex-col justify-center overflow-hidden">
-          <div className="absolute inset-0 bg-grid-pattern opacity-[0.03]" />
-          <div className="relative z-10 text-left border border-border bg-surface-2/40 rounded-xl p-4 shadow-xs">
-            <div className="flex justify-between items-center mb-2">
-              <span className="text-sm uppercase font-sans tracking-wider text-brand font-semibold">
-                Appointment Booked
-              </span>
-              <span className="text-[10px] font-sans bg-success/10 text-success px-1.5 py-0.5 rounded border border-success/20">
-                Synced
-              </span>
-            </div>
-            <div className="text-sm font-semibold text-main">
-              Emergency AC Diagnostics
-            </div>
-            <div className="text-sm text-muted mt-1">
-              Today, 2:00 PM — 3:00 PM
-            </div>
-            <div className="text-sm text-muted mt-2 border-t border-border/60 pt-2 font-sans">
-              CRM Sync: Dispatching tech to 124 Oak Road...
-            </div>
-          </div>
-        </div>
-      ),
+      image:
+        "https://images.unsplash.com/photo-1506784365847-bbad939e9335?auto=format&fit=crop&w=1200&q=80",
+      themeColor: "accent-2",
+      bgGradient: "from-[#9883FF]/20 via-[#9883FF]/5 to-transparent",
+      borderColor: "border-[#9883FF]/50",
+      iconColor: "text-[#9883FF]",
+      glowColor: "shadow-[0_0_40px_-10px_rgba(152,131,255,0.4)]",
+      badgeText: "Success State",
     },
   ];
 
@@ -118,7 +72,7 @@ export default function HowItWorks() {
       className="py-24 bg-surface border-y border-border relative overflow-hidden"
       id="how-it-works"
     >
-      <div className="mx-auto max-w-7xl px-2 w-full relative z-10">
+      <div className="mx-auto max-w-7xl px-4 w-full relative z-10">
         {/* Section Header */}
         <div className="text-center max-w-5xl mx-auto mb-8">
           <motion.div
@@ -153,66 +107,176 @@ export default function HowItWorks() {
               isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }
             }
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="text-base md:text-lg text-muted leading-snug font-medium mx-auto"
+            className="text-base md:text-lg text-muted max-w-5xl leading-snug font-medium mx-auto md:px-2"
           >
-            We manage the complete infrastructure on your behalf. Within days,
-            your business will leverage AI to respond to inbound leads
-            instantly, scaling your capacity without the need for additional
-            headcount.
+            We handle the entire implementation process from end-to-end. Our
+            team connects your existing channels, integrates your CRM &
+            calendar, and trains the AI on your specific business rules so you
+            can go live without changing your current workflow.
           </motion.p>
         </div>
 
-        {/* Steps Cards Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-          {steps.map((step) => (
-            <div
-              key={step.num}
-              className="flex flex-col justify-between p-8 rounded-3xl border border-border bg-surface transition-all duration-300 hover:shadow-lg relative"
-            >
-              <div>
-                {/* Number & Icon header */}
-                <div className="flex justify-between items-center mb-8">
-                  <span className="text-5xl font-serif italic text-muted/20 font-bold">
+        {/* Split Screen Layout */}
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-stretch">
+          {/* Left Side: Accordion Steps */}
+          <div className="flex flex-col gap-4">
+            {steps.map((step, idx) => {
+              const isOpen = activeStep === idx;
+              return (
+                <div
+                  key={step.num}
+                  onClick={() => setActiveStep(idx)}
+                  className={`relative rounded-3xl transition-all duration-500 cursor-pointer overflow-hidden border backdrop-blur-sm group ${
+                    isOpen
+                      ? `bg-surface border-transparent scale-[1.02] ${step.glowColor}`
+                      : "bg-surface-2/40 border-border hover:bg-surface-2/80 hover:border-border/80"
+                  }`}
+                >
+                  {/* Fancy Animated Background Gradient */}
+                  <AnimatePresence>
+                    {isOpen && (
+                      <motion.div
+                        initial={{ opacity: 0 }}
+                        animate={{ opacity: 1 }}
+                        exit={{ opacity: 0 }}
+                        transition={{ duration: 0.5 }}
+                        className={`absolute inset-0 bg-linear-to-br ${step.bgGradient} opacity-80 pointer-events-none`}
+                      />
+                    )}
+                  </AnimatePresence>
+
+                  {/* Active Border Glow */}
+                  <AnimatePresence>
+                    {isOpen && (
+                      <motion.div
+                        layoutId="activeBorder"
+                        className={`absolute inset-0 border-2 rounded-3xl pointer-events-none ${step.borderColor}`}
+                        transition={{
+                          type: "spring",
+                          bounce: 0.2,
+                          duration: 0.6,
+                        }}
+                      />
+                    )}
+                  </AnimatePresence>
+
+                  {/* Watermark Number */}
+                  <div
+                    className={`absolute -right-4 -bottom-6 text-9xl font-serif font-black italic opacity-[0.03] pointer-events-none transition-colors duration-500 ${isOpen ? step.iconColor : "text-main"}`}
+                  >
                     {step.num}
-                  </span>
-                  <div className="p-3 bg-surface-2 rounded-2xl border border-border">
-                    {step.icon}
                   </div>
-                </div>
 
-                {/* Content */}
-                <div className="mb-8">
-                  <h3 className="text-2xl font-serif text-main mb-1">
-                    {step.title}
-                  </h3>
-                  <div className="text-sm text-brand font-medium tracking-wide uppercase mb-4">
-                    {step.subtitle}
-                  </div>
-                  <p className="text-sm text-muted leading-relaxed font-medium mb-6">
-                    {step.desc}
-                  </p>
-
-                  {/* Bullet checklist */}
-                  <ul className="space-y-2 border-t border-border/60 pt-4">
-                    {step.bullets.map((bullet, bidx) => (
-                      <li
-                        key={bidx}
-                        className="flex items-start gap-2 text-sm text-muted leading-relaxed font-medium"
+                  <div className="p-6 md:p-8 relative z-10">
+                    {/* Header Row */}
+                    <div className="flex flex-wrap items-center gap-4 mb-2">
+                      <div
+                        className={`flex items-center justify-center size-12 rounded-2xl border transition-all duration-500 ${
+                          isOpen
+                            ? `bg-bg shadow-sm ${step.borderColor} ${step.iconColor} scale-110`
+                            : "bg-surface-2 border-border text-muted"
+                        }`}
                       >
-                        <span className="text-brand font-bold text-base leading-none">
-                          •
-                        </span>
-                        <span>{bullet}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              </div>
+                        {step.icon}
+                      </div>
+                      <div className="flex-1">
+                        <div className="flex items-center justify-between mb-1">
+                          <span
+                            className={`text-[10px] uppercase font-sans tracking-widest font-bold transition-colors duration-500 ${
+                              isOpen ? step.iconColor : "text-muted/60"
+                            }`}
+                          >
+                            Step {step.num}
+                          </span>
+                          {isOpen && (
+                            <motion.span
+                              initial={{ opacity: 0, x: -10 }}
+                              animate={{ opacity: 1, x: 0 }}
+                              className={`text-[10px] uppercase font-sans tracking-widest font-bold px-2 py-0.5 rounded-full border bg-bg/50 ${step.borderColor} ${step.iconColor}`}
+                            >
+                              {step.badgeText}
+                            </motion.span>
+                          )}
+                        </div>
+                        <h3
+                          className={`text-2xl font-serif font-semibold transition-colors duration-500 ${
+                            isOpen ? "text-main" : "text-muted"
+                          }`}
+                        >
+                          {step.title}
+                        </h3>
+                      </div>
+                    </div>
 
-              {/* Visual preview widget */}
-              <div className="mt-4">{step.visual}</div>
-            </div>
-          ))}
+                    {/* Expandable Content */}
+                    <AnimatePresence initial={false}>
+                      {isOpen && (
+                        <motion.div
+                          initial={{ height: 0, opacity: 0 }}
+                          animate={{ height: "auto", opacity: 1 }}
+                          exit={{ height: 0, opacity: 0 }}
+                          transition={{ duration: 0.4, ease: "easeInOut" }}
+                          className="overflow-hidden"
+                        >
+                          <div className="pt-4 md:pl-16 space-y-5">
+                            <p className="text-sm md:text-base text-main/80 leading-relaxed font-medium">
+                              {step.desc}
+                            </p>
+                            <ul className="space-y-3 pt-2">
+                              {step.bullets.map((bullet, bidx) => (
+                                <motion.li
+                                  key={bidx}
+                                  initial={{ opacity: 0, y: 5 }}
+                                  animate={{ opacity: 1, y: 0 }}
+                                  transition={{ delay: 0.2 + bidx * 0.1 }}
+                                  className="flex items-start gap-3 text-sm text-main/80 font-medium"
+                                >
+                                  <span
+                                    className={`flex items-center justify-center size-5 rounded-full border bg-bg/50 ${step.borderColor} ${step.iconColor} text-[10px] font-bold shrink-0 mt-0.5`}
+                                  >
+                                    ✓
+                                  </span>
+                                  <span>{bullet}</span>
+                                </motion.li>
+                              ))}
+                            </ul>
+                          </div>
+                        </motion.div>
+                      )}
+                    </AnimatePresence>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+
+          {/* Right Side: Embedded Covered Stock Images */}
+          <div className="relative w-full h-[400px] lg:h-auto rounded-4xl overflow-hidden border border-border bg-surface shadow-xl">
+            <AnimatePresence mode="wait">
+              <motion.div
+                key={activeStep}
+                initial={{ opacity: 0, scale: 1.05 }}
+                animate={{ opacity: 1, scale: 1 }}
+                exit={{ opacity: 0 }}
+                transition={{ duration: 0.6, ease: "easeInOut" }}
+                className="absolute inset-0 w-full h-full"
+              >
+                <Image
+                  src={steps[activeStep].image}
+                  alt={steps[activeStep].title}
+                  fill
+                  className="object-cover"
+                  sizes="(max-w-1024px) 100vw, 50vw"
+                  priority
+                />
+                {/* Dual Gradient Overlay to ensure contrast and add mood */}
+                <div className="absolute inset-0 bg-linear-to-t from-black/60 via-black/10 to-transparent" />
+                <div
+                  className={`absolute inset-0 bg-linear-to-tr ${steps[activeStep].bgGradient} mix-blend-color opacity-50`}
+                />
+              </motion.div>
+            </AnimatePresence>
+          </div>
         </div>
       </div>
     </section>

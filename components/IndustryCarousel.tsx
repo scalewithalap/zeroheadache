@@ -2,8 +2,8 @@
 
 import React, { useState, useRef } from "react";
 import Image from "next/image";
-import { ArrowRight, Check } from "lucide-react";
-import { motion, AnimatePresence, useInView } from "motion/react";
+import { Check } from "lucide-react";
+import { motion, AnimatePresence } from "motion/react";
 
 interface IndustryItem {
   id: string;
@@ -13,61 +13,13 @@ interface IndustryItem {
   questions: string[];
   integration: string;
   outcome: string;
+  solutionStatement: string;
 }
 
 export default function IndustryCarousel() {
-  const headerRef = useRef<HTMLDivElement>(null);
-  const isHeaderInView = useInView(headerRef, { once: true, margin: "-100px" });
   const [activeIdx, setActiveIdx] = useState(0);
 
   const industries: IndustryItem[] = [
-    {
-      id: "hvac",
-      name: "HVAC & Plumbing",
-      image:
-        "https://images.pexels.com/photos/32497161/pexels-photo-32497161.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      tagline:
-        "Lock in high-value emergency repairs and system installs immediately.",
-      questions: [
-        "Are you experiencing an active leak or loss of heat/cooling?",
-        "Do you own the property where service is requested?",
-        "What is the age and brand of the current system?",
-      ],
-      integration: "Housecall Pro / ServiceTitan",
-      outcome:
-        "Dispatches emergency technicians and schedules maintenance calls on open routes.",
-    },
-    {
-      id: "roofing",
-      name: "Roofing & Contractors",
-      image:
-        "https://images.pexels.com/photos/15964928/pexels-photo-15964928.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      tagline:
-        "Capture storms, leaks, and roof inspections before competitors answer.",
-      questions: [
-        "Is there active interior water damage or leaking?",
-        "What is the roof material (shingle, metal, tile)?",
-        "Have you filed an insurance claim yet?",
-      ],
-      integration: "Jobber / HubSpot",
-      outcome:
-        "Schedules inspectors for free evaluations and tags insurance emergencies.",
-    },
-    {
-      id: "dental",
-      name: "Dental & Orthodontics",
-      image:
-        "https://images.pexels.com/photos/5622241/pexels-photo-5622241.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      tagline: "Book emergency patient slots and cosmetic consultations 24/7.",
-      questions: [
-        "Are you experiencing severe pain, swelling, or bleeding?",
-        "Do you have private dental insurance (e.g. Delta)?",
-        "When was your last dental cleaning?",
-      ],
-      integration: "Dentrix / Open Dental",
-      outcome:
-        "Instantly books dental cleanings or forwards clinical emergencies.",
-    },
     {
       id: "medspa",
       name: "Med Spas & Aesthetics",
@@ -83,6 +35,152 @@ export default function IndustryCarousel() {
       integration: "Mindbody / Boulevard",
       outcome:
         "Fills consultation calendars and collects contact info for treatment plans.",
+      solutionStatement:
+        "Late-night inquiries on social media are the highest intent, yet they get missed the most. We solve this by deploying an AI agent that automatically engages prospects 24/7, answering pricing queries, qualifying their treatment interests, and booking them directly into Mindbody or Boulevard before they click away.",
+    },
+    {
+      id: "home-healthcare",
+      name: "Home Healthcare",
+      image:
+        "https://images.pexels.com/photos/7173200/pexels-photo-7173200.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      tagline:
+        "Instantly qualify patient needs and match them with available care providers.",
+      questions: [
+        "What type of in-home care is required?",
+        "Is this for a senior, post-surgery, or specialized care?",
+        "Are you looking for part-time or 24/7 assistance?",
+      ],
+      integration: "ClearCare / AxisCare",
+      outcome:
+        "Schedules initial assessments and matches patients with appropriate caregivers.",
+      solutionStatement:
+        "When families seek home care, speed and empathy are everything. SWA ensures that every inbound message or call is handled instantly, capturing patient requirements (care types, schedules, urgency) and scheduling assessments directly to ClearCare or AxisCare, keeping you ahead of competitors.",
+    },
+    {
+      id: "ev-charger",
+      name: "EV Charger Installation",
+      image:
+        "https://images.pexels.com/photos/19129598/pexels-photo-19129598.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      tagline:
+        "Capture the surging demand for residential and commercial EV charging setups.",
+      questions: [
+        "Is this for a residential home or a commercial property?",
+        "Do you already have the EV charger equipment?",
+        "What is the make and model of your electric vehicle?",
+      ],
+      integration: "ServiceTitan / Housecall Pro",
+      outcome:
+        "Dispatches electricians for site evaluations and installation quotes.",
+      solutionStatement:
+        "Residential installation leads are highly time-sensitive. We solve the follow-up bottleneck by instantly qualifying the home ownership, panel specs, and charger availability, then scheduling site visits directly on your calendar, allowing your electricians to focus on jobs, not dispatching.",
+    },
+    {
+      id: "pest-control",
+      name: "Pest Control",
+      image:
+        "https://images.pexels.com/photos/6319808/pexels-photo-6319808.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      tagline:
+        "Respond immediately to pest emergencies and secure recurring service plans.",
+      questions: [
+        "What type of pest issue are you experiencing?",
+        "Is this a residential or commercial property?",
+        "Do you need a one-time treatment or a recurring plan?",
+      ],
+      integration: "PestPac / GorillaDesk",
+      outcome:
+        "Books emergency treatments and schedules routine property inspections.",
+      solutionStatement:
+        "Pest infestations are active emergencies. If you don't respond in minutes, the homeowner calls someone else. SWA captures wasp, rodent, or termite queries instantly, qualifies the location/urgency, and books an inspection in PestPac, locking in recurring service contracts 24/7.",
+    },
+    {
+      id: "hvac",
+      name: "HVAC Services",
+      image:
+        "https://images.pexels.com/photos/32497161/pexels-photo-32497161.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      tagline:
+        "Lock in high-value emergency repairs and system installs immediately.",
+      questions: [
+        "Are you experiencing an active loss of heat or cooling?",
+        "Do you own the property where service is requested?",
+        "What is the age and brand of the current system?",
+      ],
+      integration: "ServiceTitan / Housecall Pro",
+      outcome:
+        "Dispatches emergency technicians and schedules maintenance calls on open routes.",
+      solutionStatement:
+        "No heat or cooling in peak seasons is an emergency. We immediately capture these urgent service calls, screen for homeowner status and system type, and route emergency dispatches straight to ServiceTitan or Housecall Pro, filling open technician routes without front-desk delays.",
+    },
+    {
+      id: "solar",
+      name: "Solar Installation",
+      image:
+        "https://images.pexels.com/photos/9875679/pexels-photo-9875679.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      tagline:
+        "Qualify high-ticket solar leads before they shop around with competitors.",
+      questions: [
+        "Do you own the home you are inquiring about?",
+        "What is your average monthly electricity bill?",
+        "Is your roof heavily shaded by trees?",
+      ],
+      integration: "HubSpot / Aurora",
+      outcome:
+        "Schedules free site evaluations and syncs lead data for proposal generation.",
+      solutionStatement:
+        "Solar leads are expensive to acquire and require extensive qualification (home ownership, shade, electricity bills). SWA filters out non-qualifying prospects instantly by running through these checks, booking qualified consultations on HubSpot so your sales reps only speak to high-intent homeowners.",
+    },
+    {
+      id: "electrical",
+      name: "Electrical Services",
+      image:
+        "https://images.pexels.com/photos/2228580/pexels-photo-2228580.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      tagline:
+        "Book emergency electrical repairs and high-value residential upgrades 24/7.",
+      questions: [
+        "Are you experiencing a complete power outage or a specific issue?",
+        "Is this a residential or commercial property?",
+        "Do you own the property?",
+      ],
+      integration: "ServiceTitan / Jobber",
+      outcome:
+        "Dispatches licensed electricians for urgent repairs or home upgrades.",
+      solutionStatement:
+        "Power outages and panel upgrades can't wait for business hours. We solve the phone babysitting problem by instantly answering emergency calls and panel inquiries, qualifying the scope of work and property details, and booking the job into Jobber.",
+    },
+    {
+      id: "roofing",
+      name: "Roofing & Exteriors",
+      image:
+        "https://images.pexels.com/photos/15964928/pexels-photo-15964928.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      tagline:
+        "Capture storms, leaks, and roof inspections before competitors answer.",
+      questions: [
+        "Is there active interior water damage or leaking?",
+        "What is the roof material (shingle, metal, tile)?",
+        "Have you filed an insurance claim yet?",
+      ],
+      integration: "AccuLynx / Jobber",
+      outcome:
+        "Schedules inspectors for free evaluations and tags insurance emergencies.",
+      solutionStatement:
+        "Storm leaks require rapid response to secure insurance cases before competitors do. SWA instantly responds to storm damage leads, qualifies the damage extent and insurance status, and schedules inspectors via AccuLynx to lock in high-ticket roof replacements.",
+    },
+    {
+      id: "plumbing",
+      name: "Plumbing Services",
+      image:
+        "https://images.pexels.com/photos/2581698/pexels-photo-2581698.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      tagline:
+        "Turn after-hours pipe bursts and leaks into instantly dispatched jobs.",
+      questions: [
+        "Are you dealing with an active water leak or flood?",
+        "Is this a residential or commercial property?",
+        "Is the issue localized to one room or the entire property?",
+      ],
+      integration: "ServiceTitan / Housecall Pro",
+      outcome:
+        "Dispatches emergency plumbers and schedules non-urgent maintenance.",
+      solutionStatement:
+        "A burst pipe or backed-up sewer line is a high-ticket emergency. We handle late-night plumbing crises instantly, guide callers through water shut-off instructions to limit damage, qualify the job, and dispatch emergency plumbers immediately in Housecall Pro.",
     },
     {
       id: "law",
@@ -98,35 +196,12 @@ export default function IndustryCarousel() {
       integration: "Clio / Filevine",
       outcome:
         "Secures consultation appointments and logs initial intakes securely.",
-    },
-    {
-      id: "salon",
-      name: "Salons & Spas",
-      image:
-        "https://images.pexels.com/photos/13068377/pexels-photo-13068377.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      tagline:
-        "Handle high-frequency booking requests without front desk bottlenecks.",
-      questions: [
-        "Which stylist or service level do you request?",
-        "Do you require coloring, styling, or treatments?",
-      ],
-      integration: "Boulevard / Fresha",
-      outcome: "Books styling slots and syncs client records with history.",
-    },
-    {
-      id: "gyms",
-      name: "Gyms & Fitness",
-      image:
-        "https://images.pexels.com/photos/2247179/pexels-photo-2247179.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      tagline: "Convert class inquiries and membership leads instantly.",
-      questions: [
-        "Have you visited our location before?",
-        "Are you interested in group classes or personal training?",
-      ],
-      integration: "Mindbody / Zen Planner",
-      outcome: "Registers visitors for free trial passes or trial classes.",
+      solutionStatement:
+        "Legal leads (especially personal injury) are won by the firm that answers first. We solve the intake bottleneck by qualifying case details, accident timelines, and checking for existing counsel 24/7, sending qualified cases straight to Clio for immediate consultation.",
     },
   ];
+
+  const scrollRef = useRef<HTMLDivElement>(null);
 
   return (
     <section
@@ -135,11 +210,11 @@ export default function IndustryCarousel() {
     >
       <div className="mx-auto max-w-7xl px-2 w-full">
         {/* Header */}
-        <div className="text-center max-w-4xl mx-auto mb-12">
+        <div className="text-center mb-8 relative z-10">
           <motion.div
-            ref={headerRef}
             initial={{ opacity: 0, y: 20 }}
-            animate={isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.1 }}
             className="flex items-center justify-center gap-3 mb-4"
           >
@@ -149,121 +224,145 @@ export default function IndustryCarousel() {
             </p>
             <div className="h-px w-8 bg-brand/30" />
           </motion.div>
-          <motion.h2
+          <motion.h3
             initial={{ opacity: 0, y: 20 }}
-            animate={isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl font-serif text-main mb-2 leading-tight"
+            className="italic text-4xl md:text-5xl lg:text-6xl mb-2 font-serif text-main leading-tight"
           >
-            Tailored qualification rules <span className="text-gradient">for your specific industry</span>
-          </motion.h2>
+            Tailored qualification rules{" "}
+            <span className="text-gradient">for your specific industry</span>
+          </motion.h3>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
-            animate={isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="text-base md:text-lg text-muted leading-normal font-medium mx-auto"
+            className="text-base md:text-lg text-muted max-w-4xl mx-auto leading-snug font-medium px-6"
           >
-            We configure specialized agent scripts mapping to your operating vertical. If you run a local-service business with a <span className="font-semibold text-main">$100+ average service value</span>, Scale with Alap is engineered for you.
+            We configure specialized agent scripts mapping to your operating
+            vertical. If you run a local-service business with a{" "}
+            <span className="font-semibold text-main">
+              $100+ average service value
+            </span>
+            , Scale with Alap is engineered for you.
           </motion.p>
         </div>
 
-        {/* Dynamic Selector & Detail Column Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
-          {/* Left: Button list selector */}
-          <div className="lg:col-span-4 flex flex-col justify-start gap-2 border-r border-border/40 pr-0 lg:pr-8">
+        {/* Horizontal Tabs Selector Wrapper */}
+        <div className="relative max-w-7xl mx-auto mb-6">
+          {/* Tab Container */}
+          <div
+            ref={scrollRef}
+            className="flex items-center gap-2 overflow-x-auto cursor-pointer pb-4 sleek-scrollbar snap-x snap-mandatory scroll-smooth w-full"
+          >
             {industries.map((ind, idx) => (
               <button
                 key={ind.id}
-                onClick={() => setActiveIdx(idx)}
-                className={`w-full text-left px-5 py-4 rounded-xl font-semibold transition-all duration-200 border cursor-pointer ${
+                onClick={() => {
+                  setActiveIdx(idx);
+                  scrollRef.current?.children[idx]?.scrollIntoView({
+                    behavior: "smooth",
+                    block: "nearest",
+                    inline: "center",
+                  });
+                }}
+                className={`shrink-0 px-5 py-3 rounded-full text-sm font-semibold transition-all duration-200 border cursor-pointer snap-start ${
                   activeIdx === idx
                     ? "bg-brand text-white border-brand shadow-sm"
-                    : "bg-transparent text-muted hover:text-main border-transparent hover:bg-surface-2"
+                    : "bg-surface border-border text-muted hover:text-main hover:bg-surface-2"
                 }`}
               >
-                <div className="flex justify-between items-center">
-                  <span>{ind.name}</span>
-                  {activeIdx === idx && (
-                    <ArrowRight className="w-4 h-4 text-white" />
-                  )}
-                </div>
+                {ind.name}
               </button>
             ))}
           </div>
+        </div>
 
-          {/* Right: Detailed Showcase Card */}
-          <div className="lg:col-span-8">
-            <AnimatePresence mode="wait">
-              <motion.div
-                key={activeIdx}
-                initial={{ opacity: 0, x: 20 }}
-                animate={{ opacity: 1, x: 0 }}
-                exit={{ opacity: 0, x: -20 }}
-                transition={{ duration: 0.3 }}
-                className="bg-surface-2 border border-border rounded-3xl overflow-hidden grid grid-cols-1 md:grid-cols-2 h-full"
-              >
-                {/* Photo half */}
-                <div className="relative min-h-[300px] md:min-h-full w-full bg-surface-2">
-                  <Image
-                    src={industries[activeIdx].image}
-                    alt={industries[activeIdx].name}
-                    fill
-                    sizes="(max-w-768px) 100vw, 50vw"
-                    className="object-cover"
-                    priority
-                  />
-                  <div className="absolute inset-0 bg-linear-to-t from-black/60 via-transparent to-transparent md:bg-linear-to-r md:from-transparent md:to-black/10" />
+        {/* Detailed Showcase Card */}
+        <div className="max-w-7xl mx-auto w-full">
+          <AnimatePresence mode="wait">
+            <motion.div
+              key={activeIdx}
+              initial={{ opacity: 0, x: 20 }}
+              animate={{ opacity: 1, x: 0 }}
+              exit={{ opacity: 0, x: -20 }}
+              transition={{ duration: 0.3 }}
+              className="bg-surface-2 border border-border rounded-3xl overflow-hidden grid grid-cols-1 md:grid-cols-12 h-full animate-fade-in-up"
+            >
+              {/* Image side (md:col-span-6) */}
+              <div className="relative min-h-[350px] md:min-h-full w-full bg-surface-3 md:col-span-6">
+                <Image
+                  src={industries[activeIdx].image}
+                  alt={industries[activeIdx].name}
+                  fill
+                  className="object-cover"
+                  priority
+                />
+                <div className="absolute inset-0 bg-linear-to-t from-black/80 via-black/20 to-transparent md:bg-linear-to-r md:from-transparent md:to-black/30" />
+                <div className="absolute bottom-6 left-6 md:hidden">
+                  <span className="text-[10px] font-sans font-bold uppercase tracking-wider text-brand bg-brand/10 backdrop-blur-md px-2.5 py-1 rounded-md border border-brand/20">
+                    Playbook Specs
+                  </span>
+                  <h3 className="text-2xl font-serif text-white font-semibold mt-1">
+                    {industries[activeIdx].name}
+                  </h3>
                 </div>
+              </div>
 
-                {/* Detail half */}
-                <div className="p-8 flex flex-col justify-between">
-                  <div>
-                    <span className="text-sm font-sans uppercase tracking-widest text-brand bg-brand/10 px-2.5 py-1 rounded-md">
-                      Industry Playbook
-                    </span>
-                    <h3 className="text-3xl font-serif text-main mt-4 mb-2">
-                      {industries[activeIdx].name}
-                    </h3>
-                    <p className="text-sm text-muted leading-relaxed font-medium mb-6">
-                      {industries[activeIdx].tagline}
-                    </p>
+              {/* Details side (md:col-span-6) */}
+              <div className="p-8 md:p-12 flex flex-col justify-between h-full md:col-span-6">
+                <div>
+                  <span className="hidden md:inline-block text-[10px] font-sans font-bold uppercase tracking-wider text-brand bg-brand/10 px-2.5 py-1 rounded-md border border-brand/20 mb-4 animate-fade-in-up">
+                    Playbook Specs
+                  </span>
+                  <h3 className="hidden md:block text-3xl font-serif text-main mb-3 animate-fade-in-up">
+                    {industries[activeIdx].name}
+                  </h3>
+                  <p className="text-base text-main leading-relaxed font-semibold mb-6 animate-fade-in-up">
+                    {industries[activeIdx].tagline}
+                  </p>
 
-                    {/* Checklists */}
-                    <div className="space-y-3 mb-6">
-                      <div className="text-sm font-sans uppercase tracking-wider text-muted">
-                        Approved Qualification Checks
-                      </div>
-                      <div className="space-y-2">
-                        {industries[activeIdx].questions.map((q, qidx) => (
-                          <div
-                            key={qidx}
-                            className="flex items-start gap-2 text-sm font-medium text-main leading-relaxed"
-                          >
-                            <Check className="w-4 h-4 text-success shrink-0 mt-0.5" />
-                            <span>{q}</span>
-                          </div>
-                        ))}
-                      </div>
-                    </div>
-                  </div>
-
-                  {/* Actions & Integration footer */}
-                  <div className="border-t border-border/80 pt-6">
-                    <div className="flex justify-between items-center text-sm font-sans text-muted mb-2">
-                      <span>Preferred Integration:</span>
-                      <span className="text-brand font-semibold">
-                        {industries[activeIdx].integration}
-                      </span>
+                  {/* How We Solve Your Lead Capture Problem */}
+                  <div className="space-y-2 mb-6 animate-fade-in-up">
+                    <div className="text-[11px] font-sans font-bold uppercase tracking-widest text-brand">
+                      How We Solve Your Lead Capture
                     </div>
                     <p className="text-sm text-muted leading-relaxed font-medium">
-                      <span className="font-semibold text-main">Outcome:</span>{" "}
-                      {industries[activeIdx].outcome}
+                      {industries[activeIdx].solutionStatement}
                     </p>
                   </div>
+
+                  {/* Checklists */}
+                  <div className="space-y-3 animate-fade-in-up">
+                    <div className="text-[11px] font-sans font-bold uppercase tracking-widest text-muted">
+                      Approved Qualification Checks
+                    </div>
+                    <div className="space-y-2">
+                      {industries[activeIdx].questions.map((q, qidx) => (
+                        <div
+                          key={qidx}
+                          className="flex items-start gap-2 text-sm font-medium text-main leading-relaxed"
+                        >
+                          <Check className="w-4 h-4 text-success shrink-0 mt-0.5" />
+                          <span>{q}</span>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
                 </div>
-              </motion.div>
-            </AnimatePresence>
-          </div>
+
+                {/* Outcome Footer */}
+                <div className="border-t border-border pt-6 mt-8 animate-fade-in-up">
+                  <p className="text-sm text-muted leading-relaxed font-medium">
+                    <span className="font-semibold text-main">Outcome:</span>{" "}
+                    {industries[activeIdx].outcome}
+                  </p>
+                </div>
+              </div>
+            </motion.div>
+          </AnimatePresence>
         </div>
       </div>
     </section>

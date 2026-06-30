@@ -243,9 +243,9 @@ export default function ChannelsGrid() {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="text-base md:text-lg text-muted leading-snug font-medium mx-auto px-4"
           >
-            We cover every channel where customers reach you—phone calls, texts,
-            social DMs, Google ads, Meta ads, and more. Every lead is answered,
-            qualified, and booked automatically.
+            We cover the major channels where customers reach you — phone calls,
+            texts, social DMs, emails, Google ads, Meta ads, etc. Every lead is
+            answered, qualified, and booked automatically.
           </motion.p>
         </div>
 

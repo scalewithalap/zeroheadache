@@ -31,7 +31,7 @@ export default function ResultsPage() {
     },
     {
       client: "Vanguard Home Services",
-      vertical: "HVAC & Plumbing",
+      vertical: "HVAC Services",
       size: "8 Dispatch Vehicles",
       leak: "High call volume in peak summer causing 15%+ dropped calls during dispatch bottlenecks.",
       action:

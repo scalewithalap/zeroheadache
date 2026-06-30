@@ -13,7 +13,7 @@
 //   • ComparisonGrid.tsx— 24/7 coverage, all 10 channels, calendar booking,
 //                         custom qualification rules, CRM auto-sync
 //   • ProblemTimeline   — missed calls, unanswered DMs, after-hours inquiries
-//   • IndustryCarousel  — HVAC, roofing, dental, med-spa verticals
+//   • IndustryCarousel  — HVAC, roofing, med-spa, home healthcare verticals
 //   • CrmPartners       — 27+ CRM integrations, Google Sheets fallback
 //   • FounderNote       — $42k+ recovered annually, under-60s SLA
 //   • About page        — operator-founded, not a lead-gen/SEO/ads agency
@@ -117,7 +117,7 @@ export const channelPages: Record<string, ChannelPageData> = {
       {
         title: "Direct CRM Auto-Sync",
         description:
-          "Full transcripts, contact details, and booked appointments are pushed to your CRM automatically. No manual double entry. Supports 27+ CRMs including ServiceTitan, Jobber, and Dentrix.",
+          "Full transcripts, contact details, and booked appointments are pushed to your CRM automatically. No manual double entry. Supports 27+ CRMs including ServiceTitan, Jobber, and ClearCare.",
       },
       {
         title: "Custom Qualification Rules",
@@ -243,7 +243,7 @@ export const channelPages: Record<string, ChannelPageData> = {
       {
         question: "What CRMs are supported?",
         answer:
-          "We support 27+ CRMs including ServiceTitan, Jobber, Dentrix, HubSpot, Salesforce, GoHighLevel, Pipedrive, AccuLynx, and more. Google Sheets is included as a free fallback with every plan.",
+          "We support 27+ CRMs including ServiceTitan, Jobber, ClearCare, HubSpot, Salesforce, GoHighLevel, Pipedrive, AccuLynx, and more. Google Sheets is included as a free fallback with every plan.",
       },
     ],
   },
@@ -404,9 +404,9 @@ export const channelPages: Record<string, ChannelPageData> = {
       },
     ],
     useCase: {
-      title: "11:45 PM — A patient searches for emergency dental on Google",
+      title: "11:45 PM — A family searches for overnight home care on Google",
       story:
-        "A patient wakes up with severe tooth pain and searches 'emergency dentist near me' on Google. They click through to your website. No phone number is obvious, and your office is closed. With Scale with Alap's chatbot, the AI greets them instantly: 'So sorry to hear that. Do you have dental insurance or will this be self-pay?' After qualifying them, it offers a 9:30 AM emergency slot the next morning. The booking syncs to your Dentrix system. By the time you arrive at the office, the patient is already confirmed on your schedule.",
+        "A family realizes their elderly mother needs immediate overnight assistance after a fall, and they search 'emergency home caregivers near me' on Google. They click through to your website. No phone number is obvious, and your office is closed. With Scale with Alap's chatbot, the AI greets them instantly: 'So sorry to hear that. What type of in-home care is required, and is this for a senior or post-surgery?' After qualifying them, it offers an 8:30 AM assessment slot the next morning. The booking syncs to your ClearCare system. By the time you arrive at the office, the family is already confirmed on your schedule.",
     },
     faqs: [
       {
@@ -948,9 +948,9 @@ export const channelPages: Record<string, ChannelPageData> = {
     ],
     useCase: {
       title:
-        "2:00 AM — An international customer WhatsApps about a dental emergency",
+        "2:00 AM — A homeowner WhatsApps about a plumbing emergency",
       story:
-        "A customer traveling from abroad messages your dental practice on WhatsApp in Spanish: 'Tengo un dolor de muela muy fuerte. ¿Tienen citas de emergencia?' Your office is closed and no one speaks Spanish on staff. With Scale with Alap, the AI responds in Spanish within seconds, confirms their insurance status, and books a 9:30 AM emergency slot. The appointment and translated conversation appear in your Dentrix system before your team arrives in the morning.",
+        "A homeowner messages your plumbing business on WhatsApp in Spanish: 'Tengo una fuga de agua muy grande. ¿Tienen servicio de emergencia?' Your office is closed and no one speaks Spanish on staff. With Scale with Alap, the AI responds in Spanish within seconds, confirms the address, and books a 3:00 AM emergency dispatch. The appointment and translated conversation appear in your ServiceTitan system before the tech even wakes up.",
     },
     faqs: [
       {

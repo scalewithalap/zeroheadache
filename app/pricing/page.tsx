@@ -354,7 +354,7 @@ function PricingPageContent() {
               Franchise
             </h3>
             <p className="text-sm text-muted leading-relaxed font-medium mb-6">
-              Do you operate a franchise network, dental DSO, medical group, or
+              Do you operate a franchise network, home healthcare network, medical group, or
               multi-state service brand with custom requirements? SWA supports
               bespoke integrations, dedicated telephony compliance, and volume
               scaling.

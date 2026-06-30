@@ -102,7 +102,7 @@ export default function CrmPartnersSection() {
         >
           Every lead our AI captures & qualifies, syncs straight into the CRM
           you already use. No setup headaches, no switching tools — it just
-          connects seemlessly.
+          connects seemlessly & securely.
         </motion.p>
       </div>
 

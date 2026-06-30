@@ -215,3 +215,21 @@ h6 {
 .testimonial-track-right:hover {
   animation-play-state: paused;
 }
+
+/* Sleek & Cool Horizontal Scrollbar */
+.sleek-scrollbar::-webkit-scrollbar {
+  height: 5px;
+}
+.sleek-scrollbar::-webkit-scrollbar-track {
+  background: rgba(20, 20, 30, 0.05);
+  border-radius: 10px;
+}
+.sleek-scrollbar::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 10px;
+  transition: all 0.2s ease;
+}
+.sleek-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: var(--brand);
+}
+

@@ -11,6 +11,7 @@ import {
   CircleCheckBig,
 } from "lucide-react";
 import CurvedLoop from "./ui/CurvedLoop";
+import Link from "next/link";
 
 export default function RoiCalculator() {
   const headerRef = useRef<HTMLDivElement>(null);
@@ -97,7 +98,7 @@ export default function RoiCalculator() {
         <div className="absolute bottom-[20%] right-[10%] w-[400px] h-[400px] rounded-full bg-accent-2/20 filter blur-3xl" />
       </div>
 
-      <div className="mx-auto max-w-7xl px-2 w-full relative z-10 -mt-36">
+      <div className="mx-auto max-w-7xl px-2 w-full relative -mt-36">
         {/* Header */}
         <div ref={headerRef} className="text-center max-w-6xl mx-auto mb-8">
           <motion.div
@@ -153,7 +154,7 @@ export default function RoiCalculator() {
                     Average Job Value
                     <span className="group relative cursor-pointer text-muted hover:text-main">
                       <HelpCircle className="w-3.5 h-3.5" />
-                      <span className="absolute left-full top-1/2 -translate-y-1/2 ml-2 w-64 p-2 bg-main text-bg text-sm rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-center font-normal">
+                      <span className="absolute left-full top-1/2 -translate-y-1/2 ml-2 w-72 px-4 py-2 bg-main text-bg text-sm rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-left font-normal">
                         The average gross revenue generated from one completed
                         service booking.
                       </span>
@@ -174,7 +175,7 @@ export default function RoiCalculator() {
                 />
                 <div className="flex justify-between text-xs text-muted mt-1 font-sans">
                   <span>$100</span>
-                  <span>$5,000</span>
+                  <span className="ml-10">$5,000</span>
                   <span>$9,500</span>
                 </div>
               </div>
@@ -186,7 +187,7 @@ export default function RoiCalculator() {
                     Inbound Leads / Month
                     <span className="group relative cursor-pointer text-muted hover:text-main">
                       <HelpCircle className="w-3.5 h-3.5" />
-                      <span className="absolute left-full top-1/2 -translate-y-1/2 ml-2 w-64 p-2 bg-main text-bg text-sm rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-center font-normal">
+                      <span className="absolute left-full top-1/2 -translate-y-1/2 ml-2 w-72 px-4 py-2 bg-main text-bg text-sm rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-left font-normal">
                         Total inquiries across phone, SMS, web chat, forms, and
                         DMs.
                       </span>
@@ -207,7 +208,7 @@ export default function RoiCalculator() {
                 />
                 <div className="flex justify-between text-xs text-muted mt-1 font-sans">
                   <span>10 leads</span>
-                  <span>500 leads</span>
+                  <span className="ml-3">500 leads</span>
                   <span>1,000 leads</span>
                 </div>
               </div>
@@ -219,9 +220,9 @@ export default function RoiCalculator() {
                     Leads Currently Missed (%)
                     <span className="group relative cursor-pointer text-muted hover:text-main">
                       <HelpCircle className="w-3.5 h-3.5" />
-                      <span className="absolute left-full top-1/2 -translate-y-1/2 ml-2 w-64 p-2 bg-main text-bg text-sm rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-center font-normal">
-                        Percentage of leads missed due to busy line, off-hours,
-                        or slow DMs.
+                      <span className="absolute left-full top-1/2 -translate-y-1/2 ml-2 w-72 px-4 py-2 bg-main text-bg text-sm rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-left font-normal">
+                        The percentage of leads missed due to busy line,
+                        off-hours, slow replies, etc.
                       </span>
                     </span>
                   </label>
@@ -231,7 +232,7 @@ export default function RoiCalculator() {
                 </div>
                 <input
                   type="range"
-                  min="5"
+                  min="10"
                   max="80"
                   step="1"
                   value={missedPercent}
@@ -239,8 +240,8 @@ export default function RoiCalculator() {
                   className="w-full h-1.5 bg-border rounded-lg appearance-none cursor-pointer accent-accent"
                 />
                 <div className="flex justify-between text-xs text-muted mt-1 font-sans">
-                  <span>5%</span>
-                  <span>42%</span>
+                  <span>10%</span>
+                  <span className="ml-2">45%</span>
                   <span>80%</span>
                 </div>
               </div>
@@ -252,8 +253,8 @@ export default function RoiCalculator() {
                     Qualified Lead Booking Rate (%)
                     <span className="group relative cursor-pointer text-muted hover:text-main">
                       <HelpCircle className="w-3.5 h-3.5" />
-                      <span className="absolute left-full top-1/2 -translate-y-1/2 ml-2 w-64 p-2 bg-main text-bg text-sm rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-center font-normal">
-                        The % of qualified inquiries that schedule an
+                      <span className="absolute left-full top-1/2 -translate-y-1/2 ml-2 w-72 px-4 py-2 bg-main text-bg text-sm rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-left font-normal">
+                        The percentage of qualified inquiries that schedule an
                         appointment on your calendar.
                       </span>
                     </span>
@@ -273,7 +274,7 @@ export default function RoiCalculator() {
                 />
                 <div className="flex justify-between text-xs text-muted mt-1 font-sans">
                   <span>10%</span>
-                  <span>50%</span>
+                  <span className="ml-2.5">50%</span>
                   <span>90%</span>
                 </div>
               </div>
@@ -285,7 +286,7 @@ export default function RoiCalculator() {
                 Projection Methodology
                 <span className="group relative cursor-pointer text-muted hover:text-main">
                   <HelpCircle className="w-3.5 h-3.5" />
-                  <span className="absolute left-full top-1/2 -translate-y-1/2 ml-2 w-64 p-2 bg-main text-bg text-sm rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-center font-normal">
+                  <span className="absolute left-full top-1/2 -translate-y-1/2 ml-2 w-72 px-4 py-2 bg-main text-bg text-sm rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-left font-normal">
                     We're assuming a conservative 90% capture rate to account
                     for immediate hang-ups.
                   </span>
@@ -335,7 +336,7 @@ export default function RoiCalculator() {
             <div className="absolute -top-32 -left-32 w-96 h-96 bg-accent/10 rounded-full blur-[100px] pointer-events-none group-hover:bg-accent/20 transition-colors duration-1000" />
             <div className="absolute inset-0 bg-grid-pattern opacity-[0.02] pointer-events-none" />
 
-            <div className="relative z-10 flex flex-col h-full">
+            <div className="relative flex flex-col h-full">
               {/* Header */}
               <div className="flex items-center justify-between mb-4">
                 <div className="flex items-center gap-2">
@@ -353,8 +354,8 @@ export default function RoiCalculator() {
                     <div className="absolute left-0 top-0 w-1 h-full bg-linear-to-b from-accent to-transparent opacity-70" />
                     <div>
                       <p className="text-sm text-white/80 font-semibold mb-2.25 flex items-center gap-1.5">
-                        Monthly Leakage
                         <TrendingDown className="w-4 h-4 text-accent" />
+                        Monthly Leakage
                       </p>
                       <div className="flex items-baseline gap-1 py-1">
                         <div className="text-4xl font-serif text-accent font-bold leading-none">
@@ -376,8 +377,8 @@ export default function RoiCalculator() {
                     <div className="absolute left-0 top-0 w-1 h-full bg-linear-to-b from-success to-transparent opacity-70" />
                     <div>
                       <p className="text-sm text-white/80 font-semibold mb-2.25 flex items-center gap-1.5">
-                        Recovered Monthly
                         <TrendingUp className="w-4 h-4 text-success" />
+                        Recovered Monthly
                       </p>
                       <div className="flex items-baseline gap-1 py-1">
                         <div className="text-4xl font-serif text-success font-bold leading-none">
@@ -425,14 +426,14 @@ export default function RoiCalculator() {
                 </div>
 
                 {/* Scale with Alap Advantages Checklist */}
-                <div className="pt-2 space-y-2.5">
+                <div className="pt-3.5 space-y-2.5">
                   <p className="text-white/80 text-xl font-semibold mb-3">
-                    Included with Scale with Alap
+                    Included on all plans
                   </p>
-                  <div className="grid grid-cols-2 gap-x-4 gap-y-1.5 text-lg text-accent-3">
+                  <div className="grid grid-cols-2 gap-x-4 gap-y-2 text-lg text-accent-3">
                     <div className="flex items-center gap-2">
-                      <CircleCheckBig className="w-4 h-4 text-accent-2 shrink-0" />
-                      <span className="text-accent-2">24/7 Availability</span>
+                      <CircleCheckBig className="w-4 h-4 text-accent-3 shrink-0" />
+                      <span className="text-accent-3">24/7 Availability</span>
                     </div>
                     <div className="flex items-center gap-2">
                       <CircleCheckBig className="w-4 h-4 text-accent-3 shrink-0" />
@@ -445,8 +446,10 @@ export default function RoiCalculator() {
                       <span className="text-accent-3">Instant CRM Sync</span>
                     </div>
                     <div className="flex items-center gap-2">
-                      <CircleCheckBig className="w-4 h-4 text-accent-2 shrink-0" />
-                      <span className="text-accent-2">Auto Booking</span>
+                      <CircleCheckBig className="w-4 h-4 text-accent-3 shrink-0" />
+                      <span className="text-accent-3">
+                        Auto Booking with AI
+                      </span>
                     </div>
                   </div>
                 </div>
@@ -457,7 +460,7 @@ export default function RoiCalculator() {
                 <div className="p-4 rounded-2xl bg-zinc-900/60 border border-zinc-800 flex flex-col sm:flex-row justify-between items-center gap-4 mb-6 relative overflow-hidden">
                   <div className="absolute right-0 top-0 w-32 h-32 bg-accent-2/10 rounded-full blur-2xl -mr-16 -mt-16 pointer-events-none" />
 
-                  <div className="relative z-10 w-full sm:w-auto text-center sm:text-left">
+                  <div className="relative w-full sm:w-auto text-center sm:text-left">
                     <p className="text-sm text-white/80 font-semibold mb-1">
                       {recoveredRevenue === 0
                         ? "My Recommendation"
@@ -479,7 +482,7 @@ export default function RoiCalculator() {
 
                   <div className="hidden sm:block w-px h-12 bg-zinc-800" />
 
-                  <div className="relative z-10 w-full sm:w-auto text-center sm:text-right">
+                  <div className="relative w-full sm:w-auto text-center sm:text-right">
                     <p className="text-sm text-white/80 font-semibold mb-1">
                       Projected ROI
                     </p>
@@ -493,22 +496,24 @@ export default function RoiCalculator() {
                 </div>
 
                 {/* CTAs */}
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 relative z-10">
-                  <a
+                <div className="flex justify-between gap-3 relative">
+                  <Link
                     href="/pricing"
-                    className="w-full inline-flex items-center justify-center gap-2 bg-white text-zinc-950 font-bold px-5 py-4 rounded-xl hover:bg-zinc-200 transition-all duration-300 shadow-[0_0_20px_rgba(255,255,255,0.1)] hover:shadow-[0_0_25px_rgba(255,255,255,0.2)] hover:-translate-y-0.5 text-sm cursor-pointer"
+                    className="w-full text-md inline-flex items-center justify-center gap-2 bg-linear-to-r from-brand to-accent text-white font-bold px-5 py-2.5 rounded-xl hover:from-brand/95 hover:to-accent/95 transition-all duration-300 shadow-[0_0_20px_rgba(152,131,255,0.25)] hover:shadow-[0_0_30px_rgba(152,131,255,0.45)] hover:-translate-y-0.5 cursor-pointer group"
                   >
                     {recoveredRevenue === 0
-                      ? "Explore Plans"
-                      : `Start ${recommendedPlan.name} Plan`}
-                    <ArrowRight className="w-4 h-4 text-zinc-950 transition-transform duration-300 group-hover:translate-x-1" />
-                  </a>
-                  <a
-                    href="/book-a-call"
-                    className="w-full inline-flex items-center justify-center border border-zinc-700 bg-zinc-900/50 hover:bg-zinc-800 hover:border-zinc-600 transition-all duration-300 text-white font-semibold px-5 py-4 rounded-xl text-sm cursor-pointer hover:-translate-y-0.5"
-                  >
-                    Talk to Sales
-                  </a>
+                      ? "Explore Plans & Pricing"
+                      : `Get Started with ${recommendedPlan.name} Plan`}
+                    <ArrowRight className="w-4 h-4 text-white transition-transform duration-300 group-hover:translate-x-1" />
+                  </Link>
+                  {recoveredRevenue != 0 && (
+                    <Link
+                      href="/book-a-call"
+                      className="w-fit whitespace-nowrap text-md inline-flex items-center justify-center bg-white text-zinc-950 hover:bg-zinc-100 transition-all duration-300 font-bold px-5 py-2.5 rounded-xl cursor-pointer hover:-translate-y-0.5 shadow-[0_0_20px_rgba(255,255,255,0.15)] hover:shadow-[0_0_25px_rgba(255,255,255,0.25)]"
+                    >
+                      Book a Call
+                    </Link>
+                  )}
                 </div>
               </div>
             </div>
