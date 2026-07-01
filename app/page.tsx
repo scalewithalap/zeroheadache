@@ -30,28 +30,29 @@ export default function Home() {
         {/* Interactive ROI Calculator */}
         <RoiCalculator />
 
+        {/* Industry verticals carousel */}
+        <IndustryCarousel />
+
         {/* 10 Channels Coverage and Integrations Grid */}
         <ChannelsGrid />
 
+        {/* CRM Partners Section */}
         <CrmPartnersSection />
 
+        {/* Transparent outcome-based pricing */}
+        <Pricing />
+        
         {/* 3 Step Integration Process */}
         <HowItWorks />
-
-        {/* Industry verticals carousel */}
-        <IndustryCarousel />
 
         {/* Competitor comparison matrix */}
         <ComparisonGrid />
 
-        {/* Transparent outcome-based pricing */}
-        <Pricing />
+        {/* Interactive FAQs Accordion */}
+        <Faq />
 
         {/* Founders letter */}
         <FounderNote />
-
-        {/* Interactive FAQs Accordion */}
-        <Faq />
       </main>
 
       {/* Footer and Final CTA */}

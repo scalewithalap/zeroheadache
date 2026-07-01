@@ -61,15 +61,8 @@ export default function CrmPartnersSection() {
   return (
     <section
       ref={containerRef}
-      className="relative py-18 overflow-hidden bg-bg"
+      className="relative py-18 overflow-hidden bg-surface"
     >
-      {/* Background Gradients */}
-      <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
-        <div className="absolute top-[-40%] left-[-20%] w-[80%] h-[80%] rounded-full bg-accent-3/40 filter blur-[150px] animate-glow-1" />
-        <div className="absolute top-[20%] right-[-30%] w-[85%] h-[85%] rounded-full bg-accent-2/30 filter blur-[150px] animate-glow-2" />
-        <div className="absolute bottom-[-20%] left-[0%] w-[60%] h-[60%] rounded-full bg-accent-3/20 filter blur-[150px] animate-glow-3" />
-        <div className="absolute inset-0 bg-grid-pattern opacity-[0.03]" />
-      </div>
       {/* Header */}
       <div className="text-center mb-8 relative z-10">
         <motion.div

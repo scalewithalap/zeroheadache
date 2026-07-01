@@ -1,13 +1,11 @@
 "use client";
 
-import React, { useRef, useState } from "react";
+import React, { useState } from "react";
 import Image from "next/image";
-import { motion, AnimatePresence, useInView } from "motion/react";
+import { motion, AnimatePresence } from "motion/react";
 import { Link, CalendarCheck, Zap } from "lucide-react";
 
 export default function HowItWorks() {
-  const headerRef = useRef<HTMLDivElement>(null);
-  const isHeaderInView = useInView(headerRef, { once: true, margin: "-100px" });
   const [activeStep, setActiveStep] = useState(0);
 
   const steps = [
@@ -68,19 +66,14 @@ export default function HowItWorks() {
   ];
 
   return (
-    <section
-      className="py-24 bg-surface border-y border-border relative overflow-hidden"
-      id="how-it-works"
-    >
+    <section className="py-18 bg-bg relative overflow-hidden" id="how-it-works">
       <div className="mx-auto max-w-7xl px-4 w-full relative z-10">
         {/* Section Header */}
         <div className="text-center max-w-5xl mx-auto mb-8">
           <motion.div
-            ref={headerRef}
             initial={{ opacity: 0, y: 20 }}
-            animate={
-              isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }
-            }
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.5, delay: 0.1 }}
             className="flex items-center justify-center gap-3 mb-4"
           >
@@ -92,9 +85,8 @@ export default function HowItWorks() {
           </motion.div>
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
-            animate={
-              isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }
-            }
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.5, delay: 0.15 }}
             className="italic text-4xl md:text-6xl font-serif text-main mb-2 leading-tight"
           >
@@ -103,9 +95,8 @@ export default function HowItWorks() {
           </motion.h2>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
-            animate={
-              isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }
-            }
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.5, delay: 0.2 }}
             className="text-base md:text-lg text-muted max-w-5xl leading-snug font-medium mx-auto md:px-2"
           >

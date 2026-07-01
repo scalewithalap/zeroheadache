@@ -1,7 +1,6 @@
 "use client";
 
-import React, { useRef } from "react";
-import { motion, useInView } from "motion/react";
+import { motion } from "motion/react";
 import { ArrowRight, ShieldCheck, Sparkles, CheckCircle } from "lucide-react";
 
 interface Plan {
@@ -18,8 +17,6 @@ interface Plan {
 }
 
 export default function Pricing() {
-  const headerRef = useRef<HTMLDivElement>(null);
-  const isHeaderInView = useInView(headerRef, { once: true, margin: "-100px" });
   const plans: Plan[] = [
     {
       name: "Launch",
@@ -60,58 +57,72 @@ export default function Pricing() {
   ];
 
   return (
-    <section className="py-24 bg-surface border-y border-border" id="pricing">
-      <div className="mx-auto max-w-7xl px-2 w-full">
-        {/* Header */}
-        <div className="text-center max-w-4xl mx-auto mb-12">
-          <motion.div
-            ref={headerRef}
-            initial={{ opacity: 0, y: 20 }}
-            animate={isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
-            transition={{ duration: 0.5, delay: 0.1 }}
-            className="flex items-center justify-center gap-3 mb-4"
-          >
-            <div className="h-px w-8 bg-brand/30" />
-            <p className="text-sm font-sans font-medium uppercase tracking-widest text-brand">
-              Simple Pricing
-            </p>
-            <div className="h-px w-8 bg-brand/30" />
-          </motion.div>
-          <motion.h2
-            initial={{ opacity: 0, y: 20 }}
-            animate={isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
-            transition={{ duration: 0.5, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl font-serif text-main mb-2 leading-tight"
-          >
-            Outcome-based Pricing.{" "}
-            <span className="text-gradient">Built for ROI.</span>
-          </motion.h2>
-          <motion.p
-            initial={{ opacity: 0, y: 20 }}
-            animate={isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
-            transition={{ duration: 0.5, delay: 0.2 }}
-            className="text-base md:text-lg text-muted leading-normal font-medium mx-auto"
-          >
-            You pay only for the conversations we handle and the booked
-            appointments we place on your calendar. Never per minute, per text
-            message, or per API call.
-          </motion.p>
-        </div>
+    <section
+      className="py-18 bg-bg border-b border-border overflow-hidden relative"
+      id="pricing"
+    >
+      {/* Background Gradients */}
+      <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
+        <div className="absolute top-[-40%] left-[-20%] w-[80%] h-[80%] rounded-full bg-accent-3/40 filter blur-[150px] animate-glow-1 opacity-25" />
+        <div className="absolute top-[20%] right-[-30%] w-[85%] h-[85%] rounded-full bg-accent-2/30 filter blur-[150px] animate-glow-2 opacity-25" />
+        <div className="absolute bottom-[-20%] left-[0%] w-[60%] h-[60%] rounded-full bg-accent-3/20 filter blur-[150px] animate-glow-3 opacity-25" />
+      </div>
 
+      {/* Header */}
+      <div className="text-center mb-8 relative z-10">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-100px" }}
+          transition={{ duration: 0.5, delay: 0.1 }}
+          className="flex items-center justify-center gap-3 mb-4"
+        >
+          <div className="h-px w-8 bg-brand/30" />
+          <p className="text-sm font-sans font-medium uppercase tracking-widest text-brand">
+            Simple Pricing
+          </p>
+          <div className="h-px w-8 bg-brand/30" />
+        </motion.div>
+
+        <motion.h3
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-100px" }}
+          transition={{ duration: 0.5, delay: 0.15 }}
+          className="italic text-4xl md:text-5xl lg:text-6xl mb-2 font-serif text-main leading-tight"
+        >
+          Outcome-based Pricing.{" "}
+          <span className="text-gradient">Built for ROI.</span>
+        </motion.h3>
+
+        <motion.p
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-100px" }}
+          transition={{ duration: 0.5, delay: 0.2 }}
+          className="text-base md:text-lg text-muted max-w-4xl mx-auto leading-snug font-medium"
+        >
+          You pay only for the conversations we handle and the booked
+          appointments we place on your calendar. Never per minute, per text
+          message, or per API call.
+        </motion.p>
+      </div>
+
+      <div className="mx-auto max-w-7xl px-2 w-full z-10">
         {/* Pricing Cards Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch mb-16">
           {plans.map((plan) => (
             <div
               key={plan.name}
-              className={`rounded-3xl p-8 border flex flex-col justify-between relative transition-all duration-300 ${
+              className={`rounded-3xl p-8 flex flex-col justify-between relative transition-all duration-300 ${
                 plan.popular
-                  ? "bg-surface border-brand shadow-lg ring-1 ring-brand"
-                  : "bg-surface-2/40 border-border shadow-xs hover:shadow-md"
+                  ? "bg-bg border-2 border-brand/5 shadow-lg ring-1 ring-brand"
+                  : "bg-surface border border-border shadow-xs hover:shadow-md"
               }`}
             >
               {/* Popular flag */}
               {plan.popular && (
-                <span className="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-brand text-white text-[10px] font-sans font-bold tracking-widest uppercase px-4 py-1 rounded-full shadow-sm">
+                <span className="mt-0.25 absolute -top-3.5 left-1/2 -translate-x-1/2 bg-brand text-white text-[10px] font-sans font-bold tracking-widest uppercase px-4 py-1 rounded-full shadow-sm">
                   ★ Most popular
                 </span>
               )}

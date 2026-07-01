@@ -1,7 +1,7 @@
 "use client";
 
-import React, { useRef } from "react";
-import { motion, useInView } from "motion/react";
+import React from "react";
+import { motion } from "motion/react";
 import { Phone, MessageCircle, Mail, Sparkles, Form } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
@@ -19,9 +19,7 @@ interface Channel {
 }
 
 export default function ChannelsGrid() {
-  const sectionRef = useRef<HTMLDivElement>(null);
-  const headerRef = useRef<HTMLDivElement>(null);
-  const isHeaderInView = useInView(headerRef, { once: true, margin: "-100px" });
+  const sectionRef = React.useRef<HTMLDivElement>(null);
 
   const channels: Channel[] = [
     {
@@ -204,17 +202,15 @@ export default function ChannelsGrid() {
   return (
     <section
       id="channels"
-      className="bg-surface border-y pt-20 pb-24 border-border relative overflow-hidden"
+      className="bg-bg py-18 relative overflow-hidden"
       ref={sectionRef}
     >
       <div className="mx-auto max-w-7xl px-2 w-full relative z-10">
         <div className="text-center max-w-4xl mx-auto mb-8">
           <motion.div
-            ref={headerRef}
             initial={{ opacity: 0, y: 20 }}
-            animate={
-              isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }
-            }
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.5, delay: 0.1 }}
             className="flex items-center justify-center gap-3 mb-4"
           >
@@ -226,9 +222,8 @@ export default function ChannelsGrid() {
           </motion.div>
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
-            animate={
-              isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }
-            }
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.5, delay: 0.15 }}
             className="italic text-4xl md:text-6xl font-serif text-main mb-2 leading-tight"
           >
@@ -237,9 +232,8 @@ export default function ChannelsGrid() {
           </motion.h2>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
-            animate={
-              isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }
-            }
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.5, delay: 0.2 }}
             className="text-base md:text-lg text-muted leading-snug font-medium mx-auto px-4"
           >

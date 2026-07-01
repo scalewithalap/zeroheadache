@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState, useEffect, useRef } from "react";
-import { motion, useInView } from "motion/react";
+import { motion } from "motion/react";
 import {
   ArrowRight,
   HelpCircle,
@@ -14,8 +14,6 @@ import CurvedLoop from "./ui/CurvedLoop";
 import Link from "next/link";
 
 export default function RoiCalculator() {
-  const headerRef = useRef<HTMLDivElement>(null);
-  const isHeaderInView = useInView(headerRef, { once: true, margin: "-100px" });
   // Slider inputs
   const [avgValue, setAvgValue] = useState(1000); // $100 to $9,500, default $1000
   const [leadsPerMonth, setLeadsPerMonth] = useState(150); // 10 to 500, default 150 leads
@@ -100,12 +98,11 @@ export default function RoiCalculator() {
 
       <div className="mx-auto max-w-7xl px-2 w-full relative -mt-36">
         {/* Header */}
-        <div ref={headerRef} className="text-center max-w-6xl mx-auto mb-8">
+        <div className="text-center max-w-6xl mx-auto mb-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
-            animate={
-              isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }
-            }
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.5, delay: 0.1 }}
             className="flex items-center justify-center gap-3 mb-4"
           >
@@ -118,9 +115,8 @@ export default function RoiCalculator() {
 
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
-            animate={
-              isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }
-            }
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.5, delay: 0.15 }}
             className="italic text-4xl md:text-6xl text-main mb-3 leading-16"
           >
@@ -130,9 +126,8 @@ export default function RoiCalculator() {
 
           <motion.div
             initial={{ opacity: 0, y: 20 }}
-            animate={
-              isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }
-            }
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.5, delay: 0.2 }}
             className="text-base md:text-lg text-main leading-snug px-6 font-medium mx-auto max-w-4xl"
           >

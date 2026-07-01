@@ -1,7 +1,7 @@
 "use client";
 
-import React, { useRef, useState, useEffect } from "react";
-import { motion, AnimatePresence, useInView } from "motion/react";
+import React, { useState, useEffect } from "react";
+import { motion, AnimatePresence } from "motion/react";
 import { CheckCircle, Phone, PhoneOff, Zap } from "lucide-react";
 import Image from "next/image";
 
@@ -50,11 +50,6 @@ const TRADES: TradeOption[] = [
 ];
 
 export default function ProblemTimeline() {
-  const sectionRef = useRef<HTMLDivElement>(null);
-  const headerRef = useRef<HTMLDivElement>(null);
-
-  const isHeaderInView = useInView(headerRef, { once: true, margin: "-100px" });
-
   const [activeIdx, setActiveIdx] = useState(0);
   const [animStep, setAnimStep] = useState<"ringing" | "missed" | "booked">(
     "ringing",
@@ -88,7 +83,6 @@ export default function ProblemTimeline() {
 
   return (
     <section
-      ref={sectionRef}
       className="pt-24 pb-12 bg-bg text-main relative overflow-hidden"
       id="problem"
     >
@@ -97,12 +91,11 @@ export default function ProblemTimeline() {
 
       <div className="mx-auto max-w-7xl px-2 w-full relative z-10 flex flex-col">
         {/* ─── CENTERED HEADER SECTION (matching standard site headers) ─── */}
-        <div ref={headerRef} className="text-center max-w-6xl mx-auto mb-8">
+        <div className="text-center max-w-6xl mx-auto mb-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
-            animate={
-              isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }
-            }
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.5, delay: 0.1 }}
             className="flex items-center justify-center gap-3 mb-4"
           >
@@ -115,9 +108,8 @@ export default function ProblemTimeline() {
 
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
-            animate={
-              isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }
-            }
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.5, delay: 0.15 }}
             className="italic text-4xl md:text-6xl text-main mb-3 leading-16"
           >
@@ -129,9 +121,8 @@ export default function ProblemTimeline() {
 
           <motion.div
             initial={{ opacity: 0, y: 20 }}
-            animate={
-              isHeaderInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }
-            }
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.5, delay: 0.2 }}
             className="text-base md:text-lg text-main leading-snug px-2 font-medium mx-auto"
           >

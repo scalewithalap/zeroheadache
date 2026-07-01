@@ -9,7 +9,7 @@
       "source_file": "eslint.config.mjs",
       "source_location": "L1",
       "id": "eslint_config_mjs",
-      "community": 30,
+      "community": 31,
       "norm_label": "eslint.config.mjs"
     },
     {
@@ -18,7 +18,7 @@
       "source_file": "next.config.ts",
       "source_location": "L1",
       "id": "next_config_ts",
-      "community": 31,
+      "community": 32,
       "norm_label": "next.config.ts"
     },
     {
@@ -27,7 +27,7 @@
       "source_file": "postcss.config.mjs",
       "source_location": "L1",
       "id": "postcss_config_mjs",
-      "community": 32,
+      "community": 33,
       "norm_label": "postcss.config.mjs"
     },
     {
@@ -54,7 +54,7 @@
       "source_file": "app\\not-found.tsx",
       "source_location": "L1",
       "id": "app_not_found_tsx",
-      "community": 33,
+      "community": 34,
       "norm_label": "not-found.tsx"
     },
     {
@@ -135,7 +135,7 @@
       "source_file": "app\\case-studies\\page.tsx",
       "source_location": "L1",
       "id": "app_case_studies_page_tsx",
-      "community": 34,
+      "community": 35,
       "norm_label": "page.tsx"
     },
     {
@@ -396,7 +396,7 @@
       "source_file": "app\\legal\\terms-of-service\\page.tsx",
       "source_location": "L1",
       "id": "app_legal_terms_of_service_page_tsx",
-      "community": 35,
+      "community": 36,
       "norm_label": "page.tsx"
     },
     {
@@ -405,7 +405,7 @@
       "source_file": "app\\me\\page.tsx",
       "source_location": "L1",
       "id": "app_me_page_tsx",
-      "community": 36,
+      "community": 37,
       "norm_label": "page.tsx"
     },
     {
@@ -441,7 +441,7 @@
       "source_file": "app\\security\\page.tsx",
       "source_location": "L1",
       "id": "app_security_page_tsx",
-      "community": 37,
+      "community": 38,
       "norm_label": "page.tsx"
     },
     {
@@ -504,7 +504,7 @@
       "source_file": "components\\ChannelsGrid.tsx",
       "source_location": "L1",
       "id": "components_channelsgrid_tsx",
-      "community": 38,
+      "community": 39,
       "norm_label": "channelsgrid.tsx"
     },
     {
@@ -513,7 +513,7 @@
       "source_file": "components\\ComparisonGrid.tsx",
       "source_location": "L1",
       "id": "components_comparisongrid_tsx",
-      "community": 39,
+      "community": 40,
       "norm_label": "comparisongrid.tsx"
     },
     {
@@ -522,7 +522,7 @@
       "source_file": "components\\CrmPartnersSection.tsx",
       "source_location": "L1",
       "id": "components_crmpartnerssection_tsx",
-      "community": 40,
+      "community": 41,
       "norm_label": "crmpartnerssection.tsx"
     },
     {
@@ -531,7 +531,7 @@
       "source_file": "components\\Faq.tsx",
       "source_location": "L1",
       "id": "components_faq_tsx",
-      "community": 41,
+      "community": 42,
       "norm_label": "faq.tsx"
     },
     {
@@ -540,7 +540,7 @@
       "source_file": "components\\FaqAccordion.tsx",
       "source_location": "L1",
       "id": "components_faqaccordion_tsx",
-      "community": 42,
+      "community": 43,
       "norm_label": "faqaccordion.tsx"
     },
     {
@@ -549,7 +549,7 @@
       "source_file": "components\\Footer.tsx",
       "source_location": "L1",
       "id": "components_footer_tsx",
-      "community": 43,
+      "community": 44,
       "norm_label": "footer.tsx"
     },
     {
@@ -612,7 +612,7 @@
       "source_file": "components\\HowItWorks.tsx",
       "source_location": "L1",
       "id": "components_howitworks_tsx",
-      "community": 44,
+      "community": 45,
       "norm_label": "howitworks.tsx"
     },
     {
@@ -621,8 +621,17 @@
       "source_file": "components\\IndustryCarousel.tsx",
       "source_location": "L1",
       "id": "components_industrycarousel_tsx",
-      "community": 45,
+      "community": 26,
       "norm_label": "industrycarousel.tsx"
+    },
+    {
+      "label": "scroll()",
+      "file_type": "code",
+      "source_file": "components\\IndustryCarousel.tsx",
+      "source_location": "L15",
+      "id": "components_industrycarousel_scroll",
+      "community": 26,
+      "norm_label": "scroll()"
     },
     {
       "label": "Pricing.tsx",
@@ -648,16 +657,16 @@
       "source_file": "components\\RoiCalculator.tsx",
       "source_location": "L1",
       "id": "components_roicalculator_tsx",
-      "community": 26,
+      "community": 27,
       "norm_label": "roicalculator.tsx"
     },
     {
       "label": "formatCurrency()",
       "file_type": "code",
       "source_file": "components\\RoiCalculator.tsx",
-      "source_location": "L68",
+      "source_location": "L66",
       "id": "components_roicalculator_formatcurrency",
-      "community": 26,
+      "community": 27,
       "norm_label": "formatcurrency()"
     },
     {
@@ -666,7 +675,7 @@
       "source_file": "components\\ScrollToTop.tsx",
       "source_location": "L1",
       "id": "components_scrolltotop_tsx",
-      "community": 27,
+      "community": 28,
       "norm_label": "scrolltotop.tsx"
     },
     {
@@ -675,7 +684,7 @@
       "source_file": "components\\ScrollToTop.tsx",
       "source_location": "L6",
       "id": "components_scrolltotop_scrolltotop",
-      "community": 27,
+      "community": 28,
       "norm_label": "scrolltotop()"
     },
     {
@@ -684,7 +693,7 @@
       "source_file": "components\\SmoothScroll.tsx",
       "source_location": "L1",
       "id": "components_smoothscroll_tsx",
-      "community": 28,
+      "community": 29,
       "norm_label": "smoothscroll.tsx"
     },
     {
@@ -693,7 +702,7 @@
       "source_file": "components\\SmoothScroll.tsx",
       "source_location": "L6",
       "id": "components_smoothscroll_smoothscroll",
-      "community": 28,
+      "community": 29,
       "norm_label": "smoothscroll()"
     },
     {
@@ -801,7 +810,7 @@
       "source_file": "components\\ui\\TestimonialMarquee.tsx",
       "source_location": "L1",
       "id": "components_ui_testimonialmarquee_tsx",
-      "community": 29,
+      "community": 30,
       "norm_label": "testimonialmarquee.tsx"
     },
     {
@@ -810,7 +819,7 @@
       "source_file": "components\\ui\\TestimonialMarquee.tsx",
       "source_location": "L16",
       "id": "ui_testimonialmarquee_verifiedbadge",
-      "community": 29,
+      "community": 30,
       "norm_label": "verifiedbadge()"
     },
     {
@@ -821,6 +830,15 @@
       "id": "lib_channels_ts",
       "community": 49,
       "norm_label": "channels.ts"
+    },
+    {
+      "label": "industries.ts",
+      "file_type": "code",
+      "source_file": "lib\\industries.ts",
+      "source_location": "L1",
+      "id": "lib_industries_ts",
+      "community": 50,
+      "norm_label": "industries.ts"
     }
   ],
   "links": [
@@ -1175,8 +1193,20 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "components\\IndustryCarousel.tsx",
+      "source_location": "L15",
+      "weight": 1.0,
+      "_src": "components_industrycarousel_tsx",
+      "_tgt": "components_industrycarousel_scroll",
+      "source": "components_industrycarousel_tsx",
+      "target": "components_industrycarousel_scroll",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "components\\RoiCalculator.tsx",
-      "source_location": "L68",
+      "source_location": "L66",
       "weight": 1.0,
       "_src": "components_roicalculator_tsx",
       "_tgt": "components_roicalculator_formatcurrency",
