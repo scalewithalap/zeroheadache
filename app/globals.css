@@ -128,6 +128,24 @@ html.lenis {
   animation: ambient-glow 18s infinite ease-in-out 4s;
 }
 
+/* Ambient hub glow — used by HowItWorks' diagram hub nodes.
+   Reads --hub-glow-color set inline per step so one rule serves every accent. */
+@keyframes hub-glow {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0
+      color-mix(in srgb, var(--hub-glow-color) 35%, transparent);
+  }
+  50% {
+    box-shadow: 0 0 0 8px
+      color-mix(in srgb, var(--hub-glow-color) 0%, transparent);
+  }
+}
+
+.animate-hub-glow {
+  animation: hub-glow 2.6s ease-in-out infinite;
+}
+
 /* Type styling helpers */
 h1,
 h2,
@@ -160,7 +178,7 @@ h6 {
     100% 2px;
   background-position:
     0 0,
-    calc(100% + 4px) calc(100% - 10px);
+    calc(100% - 5px) calc(100% - 10px);
   background-repeat: no-repeat;
   -webkit-background-clip: text, border-box;
   background-clip: text, border-box;

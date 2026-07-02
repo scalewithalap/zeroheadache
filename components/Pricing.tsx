@@ -83,7 +83,7 @@ export default function Pricing() {
         >
           <div className="h-px w-8 bg-brand/30" />
           <p className="text-sm font-sans font-medium uppercase tracking-widest text-brand">
-            Simple Pricing
+            Transparent Pricing & No Undisclosed Fees
           </p>
           <div className="h-px w-8 bg-brand/30" />
         </motion.div>
@@ -355,12 +355,12 @@ export default function Pricing() {
           <div className="border border-border bg-surface p-8 rounded-3xl flex flex-col justify-between">
             <div>
               <h3 className="text-2xl font-serif text-brand font-bold mb-4 flex items-center gap-1.5">
-                <ShieldCheck className="w-5 h-5 text-brand" /> Enterprise &
-                Franchise Organizations
+                <ShieldCheck className="w-5 h-5 text-brand" />
+                <span>Enterprise & Franchise Organizations</span>
               </h3>
               <p className="text-md text-muted leading-relaxed font-medium mb-4">
                 Are you operating a franchise group or large multi-location
-                brand beyond 5 locations? Need custom HIPAA compliance or
+                brand beyond 6 locations? Need custom HIPAA compliance or
                 zero-data-retention security policies for healthcare or legal
                 practices?
               </p>

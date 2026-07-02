@@ -266,7 +266,7 @@ export const channelPages: Record<string, ChannelPageData> = {
         step: "01",
         title: "Email Received",
         description:
-          "A lead emails your business — whether from a Yelp inquiry, Google listing, or a referral. The AI detects it's a service request and begins processing instantly.",
+          "A lead emails your business — whether from an inquiry, Google listing, or a referral. The AI detects it's a service request and begins processing instantly.",
       },
       {
         step: "02",
@@ -320,7 +320,8 @@ export const channelPages: Record<string, ChannelPageData> = {
           "Yes. Replies are sent from your business email address so the experience is seamless for the customer.",
       },
       {
-        question: "Can it distinguish service requests from spam or newsletters?",
+        question:
+          "Can it distinguish service requests from spam or newsletters?",
         answer:
           "Yes. The AI identifies genuine service inquiries and ignores newsletters, marketing emails, and spam. Only actionable leads trigger a response.",
       },
@@ -797,8 +798,7 @@ export const channelPages: Record<string, ChannelPageData> = {
     name: "Instagram DMs",
     eyebrow: "SOCIAL",
     iconName: "/logos/instagram.svg",
-    tagline:
-      "Turn social media DMs and comments into booked calendar entries.",
+    tagline: "Turn social media DMs and comments into booked calendar entries.",
     description:
       "Instagram DMs from potential customers often sit unread for hours — especially during evenings, weekends, and busy workdays. By the time you reply, the lead has moved on. Our AI responds to every Instagram DM in seconds, qualifies the lead through a natural conversation, and books a confirmed appointment.",
     bgImage:
@@ -891,8 +891,7 @@ export const channelPages: Record<string, ChannelPageData> = {
       "Direct messaging for international or mobile-first customer demographics.",
     description:
       "WhatsApp is the primary communication channel for billions of people worldwide — especially in international and mobile-first markets. Our AI handles every inbound WhatsApp message in seconds, qualifies leads conversationally, and books confirmed appointments on your calendar. Ideal for businesses serving diverse, multilingual customer bases.",
-    bgImage:
-      "https://images.pexels.com/photos/267392/pexels-photo-267392.jpeg",
+    bgImage: "https://images.pexels.com/photos/267392/pexels-photo-267392.jpeg",
     gradient: "from-emerald-900/95 via-emerald-900/60 to-emerald-500/20",
     howItWorks: [
       {
@@ -947,8 +946,7 @@ export const channelPages: Record<string, ChannelPageData> = {
       },
     ],
     useCase: {
-      title:
-        "2:00 AM — A homeowner WhatsApps about a plumbing emergency",
+      title: "2:00 AM — A homeowner WhatsApps about a plumbing emergency",
       story:
         "A homeowner messages your plumbing business on WhatsApp in Spanish: 'Tengo una fuga de agua muy grande. ¿Tienen servicio de emergencia?' Your office is closed and no one speaks Spanish on staff. With Scale with Alap, the AI responds in Spanish within seconds, confirms the address, and books a 3:00 AM emergency dispatch. The appointment and translated conversation appear in your ServiceTitan system before the tech even wakes up.",
     },

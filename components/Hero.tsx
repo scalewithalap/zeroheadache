@@ -7,7 +7,6 @@ import {
   MessageSquare,
   Phone,
   Calendar,
-  ArrowUpRight,
   Zap,
   Star,
 } from "lucide-react";
@@ -80,7 +79,11 @@ const scenarios: Scenario[] = [
         text: "Congratulations on the new car! Do you already have the charger unit, or would you like us to provide one?",
         delay: 1800,
       },
-      { sender: "user", text: "I have the Tesla Wall Connector already.", delay: 1000 },
+      {
+        sender: "user",
+        text: "I have the Tesla Wall Connector already.",
+        delay: 1000,
+      },
       {
         sender: "ai",
         text: "Perfect. We can send an electrician tomorrow at 10:00 AM for a site assessment and installation quote. Does that work?",
@@ -90,40 +93,6 @@ const scenarios: Scenario[] = [
       {
         sender: "system",
         text: "✓ Appointment Booked! Synced to ServiceTitan.",
-        delay: 1200,
-      },
-    ],
-  },
-  {
-    channel: "Yelp Inbound",
-    icon: <ArrowUpRight className="w-4 h-4 text-accent-2" />,
-    industry: "Roofing & Exteriors",
-    value: "$3,800 Value",
-    messages: [
-      {
-        sender: "user",
-        text: "Need an estimate on a roof patch. A tree branch made a hole in my shingles.",
-        delay: 800,
-      },
-      {
-        sender: "ai",
-        text: "That is urgent. Do you own the property, and is it a shingle or metal roof?",
-        delay: 2000,
-      },
-      {
-        sender: "user",
-        text: "Yes I own it, standard shingles.",
-        delay: 1000,
-      },
-      {
-        sender: "ai",
-        text: "Got it. I can get an inspector there at 4:30 PM today to assess and seal it. What is your best number?",
-        delay: 2200,
-      },
-      { sender: "user", text: "555-0199. Thanks!", delay: 900 },
-      {
-        sender: "system",
-        text: "✓ Lead Qualified & Calendar Booked! Synced to CRM.",
         delay: 1200,
       },
     ],

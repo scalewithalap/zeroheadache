@@ -1,18 +1,22 @@
 "use client";
 
 import React from "react";
-import Image from "next/image";
 import { motion } from "motion/react";
 import { Link, Zap, CalendarCheck, ShieldCheck, Check } from "lucide-react";
+import {
+  ConnectAndGoLiveVisual,
+  AnswerAndQualifyVisual,
+  BookAndSyncVisual,
+  ProveAndProtectVisual,
+} from "./HowItWorksVisuals";
 
 interface StepItem {
   num: string;
   title: string;
-  badge: string;
   desc: string;
   bullets: string[];
   icon: React.ReactNode;
-  image: string;
+  visual: React.ReactNode;
   accent: string;
   accentSoft: string;
   glow: string;
@@ -22,61 +26,63 @@ export default function HowItWorks() {
   const steps: StepItem[] = [
     {
       num: "01",
-      title: "Connect & Go Live",
-      badge: "No Rip-and-Replace",
-      desc: "We plug into your existing phone number, lead channels, and CRM — nothing to rip out, nothing to migrate. Your qualification rules are built around how your business actually operates, not a generic script.",
-      bullets: ["Keep your number, calendar & CRM", "Live in days, not months"],
+      title: "Connect Stacks & Go Live in Days",
+      desc: "We plug directly into your existing phone numbers, lead channels (SMS, Web Chat, Lead forms, WhatsApp, Messenger, Instagram, etc.), and CRM platforms like JobNimbus or HubSpot. There is nothing to rip out or migrate. Your AI's qualification rules are custom-built around your actual business operations and service areas, not a generic template.",
+      bullets: [
+        "Keep your existing phone numbers & software",
+        "Integrates natively with JobNimbus, HubSpot & more",
+        "Custom qualification rules built for your business specifically",
+      ],
       icon: <Link className="w-5 h-5" />,
-      image:
-        "https://images.pexels.com/photos/13988974/pexels-photo-13988974.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      accent: "#0400E1",
-      accentSoft: "rgba(4,0,225,0.12)",
-      glow: "shadow-[0_20px_60px_-20px_rgba(4,0,225,0.35)]",
+      visual: <ConnectAndGoLiveVisual />,
+      accent: "var(--brand)",
+      accentSoft: "color-mix(in srgb, var(--brand) 5%, transparent)",
+      glow: "shadow-[0_20px_60px_-20px_color-mix(in_srgb,var(--brand)_35%,transparent)]",
     },
     {
       num: "02",
-      title: "Answer & Qualify",
-      badge: "24/7 Live Response",
-      desc: "Every call, text, and DM gets answered in seconds, 24/7 — in a natural voice trained on your exact playbook. Anything outside the script gets handed straight to a real person, never guessed at.",
+      title: "Answer to Leads & Qualify Them",
+      desc: "Every inbound call, text message & form submission gets answered instantly, 24/7. The AI speaks in a natural, conversational voice trained exactly on your playbook to triage emergencies, qualify job types, and capture the lead. Anything outside its scope is immediately escalated to your human team.",
       bullets: [
-        "Under-60-second response, day or night",
-        "Escalates to a human when it should",
+        "Zero missed calls while you are on the job",
+        "Natural voice AI trained on your specific services",
+        "Escalates complex issues to a real human instantly",
       ],
       icon: <Zap className="w-5 h-5" />,
-      image:
-        "https://images.pexels.com/photos/6862836/pexels-photo-6862836.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      accent: "#FF5623",
-      accentSoft: "rgba(255,86,35,0.12)",
-      glow: "shadow-[0_20px_60px_-20px_rgba(255,86,35,0.35)]",
+      visual: <AnswerAndQualifyVisual />,
+      accent: "var(--accent)",
+      accentSoft: "color-mix(in srgb, var(--accent) 5%, transparent)",
+      glow: "shadow-[0_20px_60px_-20px_color-mix(in_srgb,var(--accent)_35%,transparent)]",
     },
     {
       num: "03",
-      title: "Book & Sync",
-      badge: "Instant CRM Sync",
-      desc: "Qualified leads pick an open slot straight from your live calendar — no back-and-forth, no double-booking. The appointment, the transcript, and the contact details sync to your CRM automatically.",
-      bullets: ["Real-time calendar booking", "Zero manual data entry"],
+      title: "Book Jobs & Sync Instantly",
+      desc: "Once a lead is qualified, the AI instantly offers open slots straight from your live calendar. No more back-and-forth scheduling or double-booking. The confirmed appointment, full chat transcript, and customer details sync directly into your CRM so your dispatch team is ready.",
+      bullets: [
+        "Direct integration with your live calendar",
+        "Eliminates back-and-forth scheduling friction",
+        "Zero manual data entry required from your team",
+      ],
       icon: <CalendarCheck className="w-5 h-5" />,
-      image:
-        "https://images.pexels.com/photos/6473735/pexels-photo-6473735.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      accent: "#9883FF",
-      accentSoft: "rgba(152,131,255,0.14)",
-      glow: "shadow-[0_20px_60px_-20px_rgba(152,131,255,0.35)]",
+      visual: <BookAndSyncVisual />,
+      accent: "var(--brand)",
+      accentSoft: "color-mix(in srgb, var(--brand) 5%, transparent)",
+      glow: "shadow-[0_20px_60px_-20px_color-mix(in_srgb,var(--brand)_35%,transparent)]",
     },
     {
       num: "04",
-      title: "Prove & Protect",
-      badge: "SLA-Backed",
-      desc: "You get a live dashboard showing every call answered, every lead qualified, and every job booked — so you're never just taking our word for it. It's backed by our response-time SLA: if we miss it, you don't pay.",
+      title: "Prove ROI & Protect Revenue",
+      desc: "Stop guessing your ROI. You get a transparent, live dashboard showing every call answered, lead qualified, and high-value job booked. We guarantee our performance with an SLA: if we drop the ball on a response, you do not pay for it.",
       bullets: [
-        "Full visibility into every interaction",
-        "Backed by our response-time SLA",
+        "Real-time dashboard of every captured lead",
+        "Track exact ROI and revenue recovered",
+        "Full visibility into AI conversation logs",
       ],
       icon: <ShieldCheck className="w-5 h-5" />,
-      image:
-        "https://images.pexels.com/photos/35501997/pexels-photo-35501997.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      accent: "#0FAF00",
-      accentSoft: "rgba(15,175,0,0.12)",
-      glow: "shadow-[0_20px_60px_-20px_rgba(15,175,0,0.3)]",
+      visual: <ProveAndProtectVisual />,
+      accent: "var(--accent)",
+      accentSoft: "color-mix(in srgb, var(--accent) 5%, transparent)",
+      glow: "shadow-[0_20px_60px_-20px_color-mix(in_srgb,var(--accent)_35%,transparent)]",
     },
   ];
 
@@ -136,7 +142,7 @@ export default function HowItWorks() {
                 <div key={step.num} className="relative">
                   {/* Node on the spine — desktop only */}
                   <div
-                    className="hidden md:flex absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-20 items-center justify-center size-16 rounded-full bg-surface border-2"
+                    className="hidden md:flex absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-20 items-center justify-center size-12 rounded-full bg-surface border-2"
                     style={{ borderColor: step.accent, color: step.accent }}
                   >
                     {step.icon}
@@ -156,30 +162,8 @@ export default function HowItWorks() {
                         imageFirst ? "md:order-1" : "md:order-2"
                       }`}
                     >
-                      <div
-                        className={`relative w-full aspect-video rounded-2xl overflow-hidden border border-border bg-surface-2 ${step.glow}`}
-                      >
-                        <Image
-                          src={step.image}
-                          alt={step.title}
-                          fill
-                          className="object-cover"
-                          sizes="(max-width: 768px) 100vw, 50vw"
-                        />
-                        <div className="absolute inset-0 bg-linear-to-t from-black/50 via-transparent to-transparent" />
-
-                        {/* Reassurance badge overlay */}
-                        <div className="absolute bottom-4 left-4">
-                          <span
-                            className="text-xs font-sans font-semibold uppercase tracking-wider text-white backdrop-blur-md px-2.5 py-1 rounded-lg border"
-                            style={{
-                              backgroundColor: "rgba(0,0,0,0.35)",
-                              borderColor: "rgba(255,255,255,0.25)",
-                            }}
-                          >
-                            {step.badge}
-                          </span>
-                        </div>
+                      <div className="relative w-full aspect-3/2 overflow-hidden">
+                        {step.visual}
                       </div>
                     </motion.div>
 
