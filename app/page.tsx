@@ -39,11 +39,11 @@ export default function Home() {
         {/* CRM Partners Section */}
         <CrmPartnersSection />
 
-        {/* Transparent outcome-based pricing */}
-        <Pricing />
-        
         {/* 3 Step Integration Process */}
         <HowItWorks />
+
+        {/* Transparent outcome-based pricing */}
+        <Pricing />
 
         {/* Competitor comparison matrix */}
         <ComparisonGrid />

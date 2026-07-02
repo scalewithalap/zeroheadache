@@ -228,7 +228,10 @@ export default function ChannelsGrid() {
             className="italic text-4xl md:text-6xl font-serif text-main mb-2 leading-tight"
           >
             Every Lead.
-            <span className="text-gradient"> Answered in Seconds.</span>
+            <span className="text-gradient-underline">
+              {" "}
+              Answered in Seconds.
+            </span>
           </motion.h2>
           <motion.p
             initial={{ opacity: 0, y: 20 }}

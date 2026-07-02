@@ -51,8 +51,8 @@ export default function IndustryCarousel() {
             transition={{ duration: 0.5, delay: 0.15 }}
             className="italic text-4xl md:text-6xl text-main mb-3 leading-16"
           >
-            Purposefully-built for{" "}
-            <span className="text-gradient-underline">Your Industry.</span>
+            Purposefully-built for
+            <span className="text-gradient-underline"> Your Industry.</span>
           </motion.h3>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -75,7 +75,7 @@ export default function IndustryCarousel() {
           {/* Left Arrow Button */}
           <button
             onClick={() => scroll("left")}
-            className="absolute left-0 top-[6.25px] z-10 p-1.5 rounded-full border border-border bg-surface hover:bg-surface-2/50 text-main shadow-xs transition-all cursor-pointer flex items-center justify-center size-8"
+            className="absolute left-0 top-[5.5px] z-10 p-1.5 rounded-full border border-border bg-surface hover:bg-surface-2/50 text-main shadow-xs transition-all cursor-pointer flex items-center justify-center size-8"
             aria-label="Scroll left"
           >
             <ChevronLeft className="w-4.5 h-4.5" />
@@ -146,7 +146,7 @@ export default function IndustryCarousel() {
                       <span className="relative inline-flex rounded-full size-1.5 bg-brand"></span>
                     </span>
                     <span className="text-sm font-bold uppercase tracking-widest text-white/90">
-                      Industry-Specific AI Agents
+                      AI Employee Optimized for Your Industry
                     </span>
                   </div>
                   <h3 className="text-2xl font-serif text-white font-semibold mt-1">
@@ -159,7 +159,7 @@ export default function IndustryCarousel() {
               <div className="px-6 md:px-10 py-4 md:py-8 flex flex-col justify-between h-full md:col-span-6">
                 <div>
                   <span className="hidden md:inline-block text-xs font-sans font-bold uppercase tracking-wider text-brand bg-brand/5 px-2.5 py-1 rounded-md border border-brand/20 mb-4 animate-fade-in-up">
-                    Industry-Specific AI Agents
+                    AI Employee Optimized for Your Industry
                   </span>
                   <h3 className="hidden md:block text-4xl md:text-5xl font-bold text-accent mb-3 animate-fade-in-up">
                     {industries[activeIdx].name}

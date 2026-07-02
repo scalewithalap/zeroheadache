@@ -84,7 +84,8 @@ export default function CrmPartnersSection() {
           transition={{ duration: 0.5, delay: 0.15 }}
           className="italic text-4xl md:text-5xl lg:text-6xl mb-2 font-serif text-main leading-tight"
         >
-          Instantly Synced with <span className="text-gradient">Your CRM.</span>
+          Instantly Synced with
+          <span className="text-gradient-underline"> Your CRM.</span>
         </motion.h3>
 
         <motion.p

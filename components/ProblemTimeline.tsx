@@ -86,9 +86,6 @@ export default function ProblemTimeline() {
       className="pt-24 pb-12 bg-bg text-main relative overflow-hidden"
       id="problem"
     >
-      {/* Grid Pattern Background */}
-      <div className="absolute inset-0 z-0 pointer-events-none bg-grid-pattern opacity-25" />
-
       <div className="mx-auto max-w-7xl px-2 w-full relative z-10 flex flex-col">
         {/* ─── CENTERED HEADER SECTION (matching standard site headers) ─── */}
         <div className="text-center max-w-6xl mx-auto mb-8">
@@ -113,8 +110,9 @@ export default function ProblemTimeline() {
             transition={{ duration: 0.5, delay: 0.15 }}
             className="italic text-4xl md:text-6xl text-main mb-3 leading-16"
           >
-            Your Best Leads Call while{" "}
+            Your Best Leads Call while
             <span className="text-gradient-underline">
+              {" "}
               Your Hands are Full.
             </span>
           </motion.h2>

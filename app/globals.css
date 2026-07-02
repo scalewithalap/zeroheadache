@@ -160,7 +160,7 @@ h6 {
     100% 2px;
   background-position:
     0 0,
-    calc(100% - 5px) calc(100% - 10px);
+    calc(100% + 4px) calc(100% - 10px);
   background-repeat: no-repeat;
   -webkit-background-clip: text, border-box;
   background-clip: text, border-box;
@@ -238,7 +238,6 @@ h6 {
   display: none;
 }
 .scrollbar-none {
-  -ms-overflow-style: none;  /* IE and Edge */
-  scrollbar-width: none;  /* Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
 }
-

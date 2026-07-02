@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useEffect, useRef } from "react";
+import React, { useState, useEffect } from "react";
 import { motion } from "motion/react";
 import {
   ArrowRight,
@@ -79,9 +79,6 @@ export default function RoiCalculator() {
       className="pb-18 bg-bg relative overflow-hidden"
       id="roi-calculator"
     >
-      {/* Grid Pattern Background */}
-      <div className="absolute inset-0 -mt-1 z-0 pointer-events-none bg-grid-pattern opacity-25" />
-
       <CurvedLoop
         marqueeText="BOOK APPOINTMENTS 24/7 WITH AI ✦ CAPTURE EVERY SINGLE CALL ✦ STOP BLEEDING LEADS TO COMPETITORS ✦ TURN MISSED CALLS INTO REVENUE ✦ "
         speed={1}
@@ -92,7 +89,7 @@ export default function RoiCalculator() {
 
       {/* Background blobs */}
       <div className="absolute inset-0 z-0 pointer-events-none opacity-40">
-        <div className="absolute top-[20%] left-[10%] w-[400px] h-[400px] rounded-full bg-brand/20 filter blur-3xl" />
+        <div className="absolute top-[20%] left-[30%] w-[400px] h-[400px] rounded-full bg-brand/10 filter blur-3xl" />
         <div className="absolute bottom-[20%] right-[10%] w-[400px] h-[400px] rounded-full bg-accent-2/20 filter blur-3xl" />
       </div>
 
@@ -120,8 +117,8 @@ export default function RoiCalculator() {
             transition={{ duration: 0.5, delay: 0.15 }}
             className="italic text-4xl md:text-6xl text-main mb-3 leading-16"
           >
-            What Unanswered Leads{" "}
-            <span className="text-gradient-underline pr-[2px]">Cost You?</span>
+            What Unanswered Leads
+            <span className="text-gradient-underline pr-[2px]"> Cost You?</span>
           </motion.h2>
 
           <motion.div
@@ -494,7 +491,7 @@ export default function RoiCalculator() {
                 <div className="flex justify-between gap-3 relative">
                   <Link
                     href="/pricing"
-                    className="w-full text-md inline-flex items-center justify-center gap-2 bg-linear-to-r from-brand to-accent text-white font-bold px-5 py-2.5 rounded-xl hover:from-brand/95 hover:to-accent/95 transition-all duration-300 shadow-[0_0_20px_rgba(152,131,255,0.25)] hover:shadow-[0_0_30px_rgba(152,131,255,0.45)] hover:-translate-y-0.5 cursor-pointer group"
+                    className="w-full text-md inline-flex items-center justify-center gap-2 bg-brand text-white font-bold px-5 py-2.5 rounded-xl hover:bg-brand/95 transition-all duration-300 shadow-[0_0_20px_rgba(152,131,255,0.25)] hover:shadow-[0_0_30px_rgba(152,131,255,0.45)] hover:-translate-y-0.5 cursor-pointer group"
                   >
                     {recoveredRevenue === 0
                       ? "Explore Plans & Pricing"
