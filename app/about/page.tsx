@@ -1,8 +1,6 @@
 import React from "react";
 import Image from "next/image";
 import { Mail, ArrowRight, CheckCircle2 } from "lucide-react";
-import Navbar from "@/components/Header";
-import Footer from "@/components/Footer";
 
 export const metadata = {
   title: "About Scale with Alap — Founder Story",
@@ -12,10 +10,7 @@ export const metadata = {
 
 export default function AboutPage() {
   return (
-    <>
-      <Navbar />
-
-      <main className="flex-1 flex flex-col w-full relative pt-28">
+    <main className="flex-1 flex flex-col w-full relative pt-28">
         <div className="absolute inset-0 z-0 pointer-events-none bg-grid-pattern opacity-[0.2]" />
 
         <section className="relative z-10 py-16 md:py-24 max-w-5xl mx-auto px-4 w-full">
@@ -122,9 +117,6 @@ export default function AboutPage() {
             </div>
           </div>
         </section>
-      </main>
-
-      <Footer />
-    </>
+    </main>
   );
 }

@@ -2,7 +2,13 @@
 
 import React from "react";
 import { motion } from "motion/react";
-import { Link, Zap, CalendarCheck, ShieldCheck, Check } from "lucide-react";
+import {
+  Link,
+  Zap,
+  CalendarCheck,
+  ShieldCheck,
+  CircleCheckBig,
+} from "lucide-react";
 import {
   ConnectAndGoLiveVisual,
   AnswerAndQualifyVisual,
@@ -26,8 +32,8 @@ export default function HowItWorks() {
   const steps: StepItem[] = [
     {
       num: "01",
-      title: "Connect Stacks & Go Live in Days",
-      desc: "We plug directly into your existing phone numbers, lead channels (SMS, Web Chat, Lead forms, WhatsApp, Messenger, Instagram, etc.), and CRM platforms like JobNimbus or HubSpot. There is nothing to rip out or migrate. Your AI's qualification rules are custom-built around your actual business operations and service areas, not a generic template.",
+      title: "Connect Your Stack & Go Live in Days",
+      desc: "We plug directly into your existing phone numbers, lead channels (SMS, Web Chat, Lead forms, WhatsApp, Messenger, Instagram, etc.), and CRM platforms like JobNimbus or HubSpot. There is nothing to rip out or migrate. Your AI agent's qualification rules are custom-built around your actual business operations and service areas, not a generic template.",
       bullets: [
         "Keep your existing phone numbers & software",
         "Integrates natively with JobNimbus, HubSpot & more",
@@ -42,7 +48,7 @@ export default function HowItWorks() {
     {
       num: "02",
       title: "Answer to Leads & Qualify Them",
-      desc: "Every inbound call, text message & form submission gets answered instantly, 24/7. The AI speaks in a natural, conversational voice trained exactly on your playbook to triage emergencies, qualify job types, and capture the lead. Anything outside its scope is immediately escalated to your human team.",
+      desc: "Every inbound call, text message & form submission gets answered instantly, 24/7. Our AI agent speaks in a natural, conversational voice trained exactly on your playbook to triage emergencies, qualify job types, and capture the lead. Anything outside its scope is immediately escalated to your human team.",
       bullets: [
         "Zero missed calls while you are on the job",
         "Natural voice AI trained on your specific services",
@@ -57,7 +63,7 @@ export default function HowItWorks() {
     {
       num: "03",
       title: "Book Jobs & Sync Instantly",
-      desc: "Once a lead is qualified, the AI instantly offers open slots straight from your live calendar. No more back-and-forth scheduling or double-booking. The confirmed appointment, full chat transcript, and customer details sync directly into your CRM so your dispatch team is ready.",
+      desc: "Once a lead is qualified, the AI agent instantly offers open slots straight from your live calendar. No more back-and-forth scheduling or double-booking. The confirmed appointment, full chat transcript, and customer details sync directly into your CRM so your dispatch team is ready.",
       bullets: [
         "Direct integration with your live calendar",
         "Eliminates back-and-forth scheduling friction",
@@ -196,22 +202,17 @@ export default function HowItWorks() {
                       <p className="text-sm md:text-base text-muted leading-snug font-medium mb-4">
                         {step.desc}
                       </p>
-                      <ul className="space-y-2.5">
+                      <ul className="space-y-2.5 pl-1">
                         {step.bullets.map((bullet, bidx) => (
                           <li
                             key={bidx}
-                            className="flex items-center gap-3 text-lg text-main font-medium"
+                            className="flex items-center gap-2.5 text-lg text-main font-medium"
                           >
-                            <span
-                              className="flex items-center justify-center size-5 rounded-full border shrink-0"
-                              style={{
-                                borderColor: step.accent,
-                                color: step.accent,
-                                backgroundColor: step.accentSoft,
-                              }}
-                            >
-                              <Check className="size-3" strokeWidth={3} />
-                            </span>
+                            <CircleCheckBig
+                              className="size-4.5 shrink-0"
+                              style={{ color: step.accent }}
+                              strokeWidth={2}
+                            />
                             <span>{bullet}.</span>
                           </li>
                         ))}

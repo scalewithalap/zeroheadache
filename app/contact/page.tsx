@@ -1,7 +1,5 @@
 import React from "react";
 import { Mail, Calendar, ArrowRight, ShieldCheck } from "lucide-react";
-import Navbar from "@/components/Header";
-import Footer from "@/components/Footer";
 
 export const metadata = {
   title: "Contact Scale with Alap — Let's Book a Strategy Call",
@@ -11,10 +9,7 @@ export const metadata = {
 
 export default function ContactPage() {
   return (
-    <>
-      <Navbar />
-
-      <main className="flex-1 flex flex-col w-full relative pt-28">
+    <main className="flex-1 flex flex-col w-full relative pt-28">
         <div className="absolute inset-0 z-0 pointer-events-none bg-grid-pattern opacity-[0.2]" />
 
         <section className="relative z-10 py-16 md:py-24 max-w-4xl mx-auto px-4 w-full">
@@ -151,9 +146,6 @@ export default function ContactPage() {
             </p>
           </div>
         </section>
-      </main>
-
-      <Footer />
-    </>
+    </main>
   );
 }

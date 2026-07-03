@@ -30,13 +30,13 @@ export default function Navbar() {
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
           isScrolled
             ? "py-2 px-4 md:px-8"
-            : "py-1 px-4 md:px-8 border-b border-border/70"
+            : "py-1 px-4 md:px-8 border-b border-border/50"
         }`}
       >
         <div
           className={`mx-auto max-w-7xl rounded-full transition-all duration-300 flex items-center justify-between px-6 py-3 border ${
             isScrolled
-              ? "bg-surface/80 backdrop-blur-md shadow-lg border-border"
+              ? "bg-surface/80 backdrop-blur-md shadow-lg border-border/50"
               : "bg-transparent border-transparent"
           }`}
         >
@@ -87,7 +87,7 @@ export default function Navbar() {
           <div className="flex md:hidden items-center gap-3">
             <button
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-              className="p-2 rounded-full border border-border bg-surface cursor-pointer text-main"
+              className="p-2 rounded-full border border-border/50 bg-surface cursor-pointer text-main"
               aria-label="Toggle mobile menu"
             >
               {isMobileMenuOpen ? (
@@ -108,7 +108,7 @@ export default function Navbar() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
             transition={{ duration: 0.2 }}
-            className="fixed top-[76px] left-4 right-4 z-40 bg-surface border border-border rounded-2xl shadow-xl p-6 md:hidden flex flex-col gap-6"
+            className="fixed top-[76px] left-4 right-4 z-40 bg-surface border border-border/50 rounded-2xl shadow-xl p-6 md:hidden flex flex-col gap-6"
           >
             <nav className="flex flex-col gap-4">
               {navLinks.map((link) => (
@@ -116,7 +116,7 @@ export default function Navbar() {
                   key={link.name}
                   href={link.href}
                   onClick={() => setIsMobileMenuOpen(false)}
-                  className="text-lg font-medium text-main border-b border-border pb-2"
+                  className="text-lg font-medium text-main border-b border-border/50 pb-2"
                 >
                   {link.name}
                 </a>
@@ -126,7 +126,7 @@ export default function Navbar() {
               <a
                 href="/pricing"
                 onClick={() => setIsMobileMenuOpen(false)}
-                className="flex items-center justify-center border border-border text-main py-3 rounded-full font-semibold text-base"
+                className="flex items-center justify-center border border-border/50 text-main py-3 rounded-full font-semibold text-base"
               >
                 Get Started
               </a>

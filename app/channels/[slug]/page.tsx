@@ -1,8 +1,6 @@
 import React from "react";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import Navbar from "@/components/Header";
-import Footer from "@/components/Footer";
 import { channelPages, allChannelSlugs } from "@/lib/channels";
 import ChannelPageContent from "@/components/ChannelPageContent";
 
@@ -76,11 +74,5 @@ export default async function ChannelPage({
     notFound();
   }
 
-  return (
-    <>
-      <Navbar />
-      <ChannelPageContent channel={channel} />
-      <Footer />
-    </>
-  );
+  return <ChannelPageContent channel={channel} />;
 }

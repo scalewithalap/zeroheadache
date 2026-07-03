@@ -10,11 +10,11 @@ import {
   Activity,
   PhoneIncoming,
   Database,
-  Volume2,
-  CheckCircle2,
+  CircleCheckBig,
   BotMessageSquare,
   PhoneCall,
   UserRound,
+  Clock,
 } from "lucide-react";
 
 // ---------------------------------------------------------------------------
@@ -326,25 +326,25 @@ export function AnswerAndQualifyVisual() {
               <div className="size-2.5 rounded-full bg-amber-500" />
               <div className="size-2.5 rounded-full bg-green-500" />
             </div>
-            <span className="text-xs font-sans font-bold uppercase tracking-wider text-muted/80">
+            <span className="text-sm font-sans font-bold uppercase tracking-wider text-muted/80">
               AI Receptionist
             </span>
           </div>
-          <div className="flex items-center gap-1.5 bg-brand/5 border border-brand/20 px-2 py-1 rounded-md text-xs font-bold text-brand shadow-sm">
-            <Volume2 className="size-3" />
-            <span>Real-time Voice & Text Chat</span>
+          <div className="flex items-center gap-1.25 bg-brand/5 border border-brand/20 px-2 py-1 rounded-md text-xs font-bold text-brand shadow-sm">
+            <PhoneCall className="size-3.25" />
+            <span>Zero Missed Calls</span>
           </div>
         </div>
 
         {/* Workspace splitting Voice Wave (Left) & Chat Bubbles (Right) */}
         <div className="flex-1 grid grid-cols-5 p-3 gap-3 overflow-hidden">
           {/* Left panel: Voice Call status & animated waveform */}
-          <div className="col-span-2 bg-white rounded-xl border border-slate-100 shadow-sm p-4 flex flex-col justify-between items-center relative overflow-hidden">
+          <div className="col-span-2 bg-white rounded-xl border border-border shadow-sm p-4 flex flex-col justify-between items-center relative overflow-hidden">
             <div className="text-center z-10 w-full">
               <span className="text-[9px] font-sans font-bold uppercase tracking-widest text-muted/80 block mb-1">
                 Texas • Active Line
               </span>
-              <div className="flex items-center justify-center gap-1.5 text-sm font-bold text-slate-800 bg-slate-50 py-1.5 rounded-lg border border-slate-100">
+              <div className="flex items-center justify-center gap-1.5 text-sm font-bold text-slate-800 bg-slate-50 py-1.5 rounded-lg border border-border">
                 <PhoneCall className="h-4 w-4 text-brand animate-pulse" /> +1
                 202 555 0123
               </div>
@@ -429,7 +429,7 @@ export function AnswerAndQualifyVisual() {
             </div>
 
             {/* Simulated Live Transcript Bubble */}
-            <div className="w-full bg-slate-50 border border-slate-200/60 rounded-lg p-2 text-[10px] font-medium text-slate-600 text-center z-10 shadow-inner">
+            <div className="w-full bg-muted/5 border border-border/60 rounded-lg p-2 text-[10px] font-medium text-muted/80 text-center z-10 shadow-inner">
               <span className="opacity-50 text-[9px] block mb-0.5 uppercase tracking-wider font-bold">
                 Live Transcript
               </span>
@@ -441,14 +441,14 @@ export function AnswerAndQualifyVisual() {
           </div>
 
           {/* Right panel: Chat messages rendering sequentially */}
-          <div className="col-span-3 bg-slate-50/50 rounded-xl border border-slate-100 items-center p-3 flex flex-col gap-2.5 justify-end overflow-hidden shadow-inner">
+          <div className="col-span-3 bg-slate-50/50 rounded-xl border border-border items-center p-3 flex flex-col gap-2.5 justify-end overflow-hidden shadow-inner">
             <AnimatePresence initial={false}>
               {/* User message */}
               {stage >= 0 && (
                 <motion.div
                   key="msg-1"
                   layout
-                  className="bg-white border border-slate-200 rounded-2xl rounded-tl-sm p-3 max-w-[80%] self-start shadow-sm"
+                  className="bg-white border border-border/70 rounded-2xl rounded-tl-sm p-3 max-w-[80%] self-start shadow-sm"
                   initial={{ opacity: 0, y: 15, scale: 0.9 }}
                   animate={{ opacity: 1, y: 0, scale: 1 }}
                 >
@@ -530,7 +530,7 @@ export function AnswerAndQualifyVisual() {
                 <motion.div
                   key="msg-3"
                   layout
-                  className="bg-white border border-slate-200 rounded-2xl rounded-tl-sm p-3 max-w-[80%] self-start shadow-sm"
+                  className="bg-white border border-border/70 rounded-2xl rounded-tl-sm p-3 max-w-[80%] self-start shadow-sm"
                   initial={{ opacity: 0, y: 15, scale: 0.9 }}
                   animate={{ opacity: 1, y: 0, scale: 1 }}
                 >
@@ -558,178 +558,260 @@ export function AnswerAndQualifyVisual() {
 // ---------------------------------------------------------------------------
 export function BookAndSyncVisual() {
   const [bookingState, setBookingState] = useState(0); // 0: select, 1: packet fly, 2: crm update
+  const [currentDate, setCurrentDate] = useState("Jul 01, 2026");
+  const [currentDateShort, setCurrentDateShort] = useState("Jul 01");
 
   useEffect(() => {
+    const today = new Date();
+    const formattedLong = today.toLocaleDateString("en-US", {
+      month: "short",
+      day: "numeric",
+      year: "numeric",
+    });
+    const formattedShort = today.toLocaleDateString("en-US", {
+      month: "short",
+      day: "numeric",
+    });
+    setCurrentDate(formattedLong);
+    setCurrentDateShort(formattedShort);
+
     const timer = setInterval(() => {
       setBookingState((prev) => (prev + 1) % 3);
-    }, 2000);
+    }, 2000); // slightly slower pace for premium feel
     return () => clearInterval(timer);
   }, []);
 
   return (
     <div className="absolute inset-0 flex items-center justify-center p-4 overflow-hidden">
-      {/* Container for Flat Layout */}
-      <div className="w-full h-full relative flex items-center justify-center scale-90">
-        {/* Left: Calendar Component */}
-        <div className="absolute left-[-5%] md:left-[5%] w-[200px] bg-white rounded-2xl border border-slate-200 shadow-xl p-4 z-10">
-          <div className="flex items-center gap-2 mb-4 border-b border-slate-100 pb-3">
-            <div className="p-2 bg-brand/10 rounded-lg">
-              <Calendar className="size-5 text-brand" />
+      {/* Outer Glassmorphic Browser Mockup */}
+      <div className="w-full h-full bg-white/70 rounded-2xl border border-border shadow-md overflow-hidden flex flex-col aspect-video relative z-10">
+        {/* Header bar */}
+        <div className="bg-slate-50/80 px-4 py-2.5 border-b border-border flex items-center justify-between">
+          <div className="flex items-center gap-2.5">
+            <div className="flex gap-1.5">
+              <div className="size-2.5 rounded-full bg-red-500" />
+              <div className="size-2.5 rounded-full bg-amber-500" />
+              <div className="size-2.5 rounded-full bg-green-500" />
             </div>
-            <div>
-              <div className="text-sm font-bold text-slate-800">Booking</div>
-              <div className="text-[10px] font-semibold uppercase tracking-wider text-slate-400">
-                Oct 24, 2026
-              </div>
-            </div>
+            <span className="text-sm font-sans font-bold uppercase tracking-wider text-muted/80">
+              AI Scheduler
+            </span>
           </div>
-
-          <div className="grid grid-cols-2 gap-2">
-            {["09:00 AM", "10:30 AM", "01:00 PM", "03:45 PM"].map(
-              (time, idx) => {
-                const isSelected = idx === 1; // 10:30 AM is the target
-                const isActive = isSelected && bookingState >= 1;
-                return (
-                  <motion.div
-                    key={time}
-                    className={`text-xs font-medium text-center py-2.5 rounded-lg border relative overflow-hidden ${
-                      isActive
-                        ? "bg-brand text-white border-brand shadow-[0_0_15px_rgba(4,0,225,0.4)]"
-                        : "bg-slate-50 border-slate-200 text-slate-600"
-                    }`}
-                    animate={
-                      isSelected && bookingState === 0
-                        ? { scale: [1, 1.05, 1] }
-                        : {}
-                    }
-                    transition={{ duration: 1, repeat: Infinity }}
-                  >
-                    <span className="relative z-10">{time}</span>
-                    {/* Ripple Effect inside active slot */}
-                    {isActive && (
-                      <motion.div
-                        className="absolute inset-0 bg-white/30 rounded-lg"
-                        initial={{ scale: 0, opacity: 1 }}
-                        animate={{ scale: 2, opacity: 0 }}
-                        transition={{ duration: 1 }}
-                      />
-                    )}
-                  </motion.div>
-                );
-              },
-            )}
+          <div className="flex items-center gap-1.25 bg-brand/5 border border-brand/20 px-2 py-1 rounded-md text-xs font-bold text-brand shadow-sm">
+            <Database className="size-3.25" />
+            <span>Instant CRM Sync</span>
           </div>
         </div>
 
-        {/* The Flying Data Packet (Curved Trajectory) */}
-        <AnimatePresence>
-          {bookingState === 1 && (
-            <motion.div
-              className="absolute z-50 flex items-center justify-center"
-              initial={{ x: "-10%", y: 20, scale: 0 }}
-              animate={{
-                x: ["-10%", "20%", "50%"],
-                y: [20, -60, -20], // Parabolic arc
-                scale: [0.5, 1.2, 0.8],
-                opacity: [0, 1, 1],
-              }}
-              exit={{ opacity: 0, scale: 0 }}
-              transition={{ duration: 1.8, ease: "easeInOut" }}
-              style={{ left: "30%", top: "45%" }}
-            >
-              <div className="bg-white rounded-xl shadow-2xl border border-brand/30 p-2 flex items-center gap-3">
-                <div className="size-8 rounded-full bg-brand/10 flex items-center justify-center">
-                  <Activity className="size-4 text-brand" />
-                </div>
-                <div className="pr-2">
-                  <div className="text-[10px] font-bold text-slate-800">
-                    New Appointment
-                  </div>
-                  <div className="text-[9px] text-slate-500">
-                    Syncing to CRM...
-                  </div>
-                </div>
-              </div>
-            </motion.div>
-          )}
-        </AnimatePresence>
-
-        {/* Right: CRM Sync Component */}
-        <div className="absolute right-[-5%] md:right-[5%] w-[220px] bg-white rounded-2xl border border-slate-200 shadow-xl p-4 z-10">
-          <div className="flex items-center gap-2 mb-4 border-b border-slate-100 pb-3">
-            <div className="p-2 bg-accent/10 rounded-lg">
-              <Database className="size-5 text-accent" />
-            </div>
+        {/* Mockup Workspace */}
+        <div className="flex-1 grid grid-cols-2 p-3 gap-3 overflow-hidden bg-slate-50/50 relative">
+          {/* Left: Live Calendar Card */}
+          <div className="bg-white rounded-xl border border-border shadow-sm p-4 flex flex-col justify-between h-full relative z-10">
             <div>
-              <div className="text-sm font-bold text-slate-800">CRM Record</div>
-              <div className="text-[10px] font-semibold uppercase tracking-wider text-slate-400">
-                HubSpot Live
+              <div className="flex items-center gap-2 mb-3 border-b border-border pb-2.5">
+                <div className="p-1.75 bg-brand/5 rounded-lg text-brand border border-brand/15">
+                  <Calendar className="size-4" />
+                </div>
+                <div>
+                  <div className="text-xs font-bold text-slate-800">
+                    Jobs Calendar
+                  </div>
+                  <div className="text-[10px] font-semibold uppercase tracking-wide text-muted/80">
+                    {currentDate}
+                  </div>
+                </div>
               </div>
+
+              <div className="grid grid-cols-2 gap-2">
+                {[
+                  "09:00 AM",
+                  "10:30 AM",
+                  "12:30 PM",
+                  "02:00 PM",
+                  "03:45 PM",
+                ].map((time, idx) => {
+                  const isSelected = idx === 1; // 10:30 AM is the target
+                  const isActive = isSelected && bookingState >= 1;
+                  return (
+                    <motion.div
+                      key={time}
+                      className={`text-sm font-semibold text-center py-1.5 rounded-lg border relative overflow-hidden transition-all duration-300 ${
+                        isActive
+                          ? "bg-brand text-white border-brand shadow-[0_0_12px_rgba(4,0,225,0.3)] font-bold"
+                          : "bg-slate-50 border-border/70 text-muted/80"
+                      }`}
+                      animate={
+                        isSelected && bookingState === 0
+                          ? { scale: [1, 1.03, 1] }
+                          : {}
+                      }
+                      transition={{ duration: 1.2, repeat: Infinity }}
+                    >
+                      <span className="relative z-10">{time}</span>
+                      {isActive && (
+                        <motion.div
+                          className="absolute inset-0 rounded-lg"
+                          initial={{ scale: 0, opacity: 1 }}
+                          animate={{ scale: 2.2, opacity: 0 }}
+                          transition={{ duration: 1.2, repeat: Infinity }}
+                        />
+                      )}
+                    </motion.div>
+                  );
+                })}
+              </div>
+            </div>
+
+            <div className="text-xs text-muted/80 font-semibold bg-slate-50 border border-border rounded-lg p-2 flex items-center gap-1">
+              <span className="h-1.5 w-1.5 rounded-full bg-success shrink-0 animate-pulse" />
+              <span>Checking technician availability</span>
             </div>
           </div>
 
-          <div className="space-y-3">
-            <div className="flex justify-between items-center bg-slate-50 p-2.5 rounded-lg border border-slate-100">
-              <div className="flex items-center gap-2">
-                <div className="size-6 rounded-full bg-slate-200" />
+          {/* Right: CRM Card */}
+          <div className="bg-white rounded-xl border border-border shadow-sm p-3 flex flex-col justify-between h-full relative z-10">
+            <div>
+              <div className="flex items-center gap-2 mb-3 border-b border-border pb-2.5">
+                <div className="p-1.75 bg-accent/5 rounded-lg text-accent border border-accent/15">
+                  <Database className="size-4" />
+                </div>
                 <div>
-                  <div className="text-xs font-bold text-slate-700">
-                    John Doe
+                  <div className="text-xs font-bold text-slate-800">
+                    JobNimbus CRM
                   </div>
-                  <div className="text-[9px] text-slate-500">Lead • Active</div>
+                  <div className="text-[10px] font-semibold uppercase tracking-wide text-muted/80">
+                    Leads Database
+                  </div>
                 </div>
               </div>
-              <CheckCircle2 className="size-4 text-slate-300" />
-            </div>
 
-            {/* Target CRM Entry that updates */}
-            <motion.div
-              className={`flex justify-between items-center p-2.5 rounded-lg border relative overflow-hidden transition-colors duration-500 ${
-                bookingState === 2
-                  ? "bg-brand/5 border-brand/30"
-                  : "bg-slate-50 border-slate-100"
-              }`}
-            >
-              {bookingState === 2 && (
-                <motion.div
-                  className="absolute inset-0 bg-brand/10"
-                  initial={{ x: "-100%" }}
-                  animate={{ x: "100%" }}
-                  transition={{ duration: 1.5, ease: "easeInOut" }}
-                />
-              )}
-              <div className="flex items-center gap-2 relative z-10">
-                <div
-                  className={`p-1.5 rounded-md ${bookingState === 2 ? "bg-brand text-white" : "bg-slate-200 text-slate-500"}`}
-                >
-                  <Calendar className="size-3.5" />
-                </div>
-                <div>
-                  <div
-                    className={`text-[10px] font-bold ${bookingState === 2 ? "text-brand" : "text-slate-500"}`}
-                  >
-                    {bookingState === 2
-                      ? "Appointment Booked"
-                      : "Pending Schedule"}
+              <div className="space-y-2">
+                <div className="flex justify-between items-center bg-slate-50 p-2.5 rounded-lg border border-border">
+                  <div className="flex items-center gap-2.5">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src="https://i.pravatar.cc/100?img=33"
+                      alt="John Doe"
+                      className="size-7 rounded-full object-cover border border-border"
+                    />
+                    <div>
+                      <div className="text-xs font-bold text-muted">
+                        John Doe
+                      </div>
+                      <div className="text-[10px] text-muted/80 font-medium">
+                        Lead • Dispatch Pending
+                      </div>
+                    </div>
                   </div>
-                  <div className="text-[9px] text-slate-400">
-                    {bookingState === 2
-                      ? "Oct 24 • 10:30 AM"
-                      : "Awaiting user..."}
-                  </div>
+                  <CircleCheckBig className="size-4 text-success" />
                 </div>
-              </div>
-              {bookingState === 2 && (
+
                 <motion.div
-                  initial={{ scale: 0 }}
-                  animate={{ scale: 1 }}
-                  className="relative z-10"
+                  className={`flex justify-between items-center p-2.5 rounded-lg border relative overflow-hidden transition-all duration-500 ${
+                    bookingState === 2
+                      ? "bg-brand/5 border-brand/30 shadow-[0_0_10px_rgba(4,0,225,0.05)]"
+                      : "bg-slate-50 border-border"
+                  }`}
                 >
-                  <CheckCircle2 className="size-4 text-brand" />
+                  {bookingState === 2 && (
+                    <motion.div
+                      className="absolute inset-0 bg-brand/5"
+                      initial={{ x: "-100%" }}
+                      animate={{ x: "100%" }}
+                      transition={{
+                        duration: 2,
+                        repeat: Infinity,
+                        ease: "easeInOut",
+                      }}
+                    />
+                  )}
+                  <div className="flex items-center gap-2.5 relative z-10">
+                    <div
+                      className={`p-1.5 rounded-lg transition-colors duration-300 ${
+                        bookingState === 2
+                          ? "bg-brand text-white"
+                          : "bg-muted/5 text-muted"
+                      }`}
+                    >
+                      <Calendar className="size-4" />
+                    </div>
+                    <div>
+                      <div
+                        className={`text-xs font-bold transition-colors duration-300 ${
+                          bookingState === 2 ? "text-brand" : "text-muted"
+                        }`}
+                      >
+                        {bookingState === 2
+                          ? "Appointment Booked"
+                          : "Pending Schedule"}
+                      </div>
+                      <div className="text-[10px] text-muted/80">
+                        {bookingState === 2
+                          ? `${currentDateShort} • 10:30 AM`
+                          : "Awaiting sync..."}
+                      </div>
+                    </div>
+                  </div>
+                  {bookingState === 2 && (
+                    <motion.div
+                      initial={{ scale: 0 }}
+                      animate={{ scale: 1 }}
+                      className="relative z-10 text-brand"
+                    >
+                      <CircleCheckBig className="size-4" />
+                    </motion.div>
+                  )}
                 </motion.div>
-              )}
-            </motion.div>
+              </div>
+            </div>
+
+            <div className="text-xs text-muted/80 font-semibold bg-slate-50 border border-border rounded-lg py-2 px-3 flex items-center justify-between">
+              <span>Status:</span>
+              <span
+                className={`font-semibold flex items-center gap-1.25 ${
+                  bookingState === 2 ? "text-brand" : "text-accent"
+                }`}
+              >
+                {bookingState === 2 ? (
+                  <>
+                    <CircleCheckBig className="size-3" />
+                    <span>Synced</span>
+                  </>
+                ) : (
+                  <>
+                    <Clock className="size-3" />
+                    <span>Waiting...</span>
+                  </>
+                )}
+              </span>
+            </div>
           </div>
+
+          {/* Curved Flight Packet */}
+          <AnimatePresence>
+            {bookingState === 1 && (
+              <motion.div
+                className="absolute z-30 flex items-center justify-center pointer-events-none"
+                initial={{ x: -110, y: 10, scale: 0.5, opacity: 0 }}
+                animate={{
+                  x: [-110, 0, 110],
+                  y: [10, -50, 0],
+                  scale: [0.7, 1.2, 0.7],
+                  opacity: [0, 1, 0],
+                }}
+                exit={{ opacity: 0 }}
+                transition={{ duration: 1.5, ease: "easeInOut" }}
+                style={{ left: "50%", top: "45%" }}
+              >
+                <div className="bg-brand text-white rounded-lg shadow-lg border border-brand/20 p-1.5 flex items-center gap-1.5 backdrop-blur-md">
+                  <Activity className="size-3 text-white" />
+                  <span className="text-xs font-bold uppercase tracking-wide">
+                    Syncing
+                  </span>
+                </div>
+              </motion.div>
+            )}
+          </AnimatePresence>
         </div>
       </div>
     </div>
@@ -740,194 +822,345 @@ export function BookAndSyncVisual() {
 // Step 4: Prove & Protect (Dashboards)
 // ---------------------------------------------------------------------------
 export function ProveAndProtectVisual() {
-  const logs = [
-    { text: "INCOMING CALL CONNECTED", status: "ok" },
-    { text: "intent_identified: 'booking'", status: "info" },
-    { text: "CHECKING CALENDAR AVAILABILITY...", status: "info" },
-    { text: "SLOT FOUND: 10:30 AM", status: "ok" },
-    { text: "sync_crm(hubspot, event_293)", status: "warn" },
-    { text: "SUCCESS: CRM RECORD UPDATED", status: "ok" },
-    { text: "dispatch_notification(team)", status: "info" },
-  ];
-
-  const [activeLog, setActiveLog] = useState(0);
-
-  useEffect(() => {
-    const timer = setInterval(() => {
-      setActiveLog((prev) => (prev + 1) % logs.length);
-    }, 1200);
-    return () => clearInterval(timer);
-  }, [logs.length]);
-
   return (
     <div className="absolute inset-0 flex items-center justify-center p-4 overflow-hidden">
-      <div className="w-full max-w-[500px] grid grid-cols-2 gap-4 z-10">
-        {/* Left Col: Charts & Gauge */}
-        <div className="flex flex-col gap-4">
-          {/* Animated SVG Area Chart */}
-          <div className="bg-white p-4 rounded-xl border border-slate-200 shadow-sm flex flex-col h-32 relative overflow-hidden">
-            <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 mb-2 z-10">
-              Lead Conversion
+      {/* Outer Glassmorphic Browser Mockup */}
+      <div className="w-full h-full bg-white/70 rounded-2xl border border-border shadow-md overflow-hidden flex flex-col aspect-video relative z-10">
+        {/* Header bar */}
+        <div className="bg-slate-50/80 px-4 py-2.5 border-b border-border flex items-center justify-between">
+          <div className="flex items-center gap-2.5">
+            <div className="flex gap-1.5">
+              <div className="size-2.5 rounded-full bg-red-500" />
+              <div className="size-2.5 rounded-full bg-amber-500" />
+              <div className="size-2.5 rounded-full bg-green-500" />
+            </div>
+            <span className="text-sm font-bold uppercase tracking-wider text-muted/80">
+              Real-Time Dashboard
             </span>
-
-            <div className="flex-1 relative z-10">
-              <svg
-                viewBox="0 0 100 40"
-                className="w-full h-full overflow-visible"
-                preserveAspectRatio="none"
-              >
-                <defs>
-                  <linearGradient
-                    id="chartGradient"
-                    x1="0"
-                    y1="0"
-                    x2="0"
-                    y2="1"
-                  >
-                    <stop offset="0%" stopColor="#0400e1" stopOpacity="0.4" />
-                    <stop offset="100%" stopColor="#0400e1" stopOpacity="0" />
-                  </linearGradient>
-                </defs>
-                {/* Area Fill */}
-                <motion.path
-                  d="M 0 40 L 0 30 L 20 25 L 40 10 L 60 20 L 80 5 L 100 15 L 100 40 Z"
-                  fill="url(#chartGradient)"
-                  initial={{ opacity: 0 }}
-                  animate={{ opacity: 1 }}
-                  transition={{ duration: 1, delay: 0.5 }}
-                />
-                {/* Line Path */}
-                <motion.path
-                  d="M 0 30 L 20 25 L 40 10 L 60 20 L 80 5 L 100 15"
-                  fill="none"
-                  stroke="#0400e1"
-                  strokeWidth="2"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  initial={{ pathLength: 0 }}
-                  animate={{ pathLength: 1 }}
-                  transition={{
-                    duration: 2,
-                    ease: "easeOut",
-                    repeat: Infinity,
-                    repeatDelay: 3,
-                  }}
-                />
-
-                {/* Data Points */}
-                {[
-                  { cx: 40, cy: 10 },
-                  { cx: 80, cy: 5 },
-                ].map((pt, i) => (
-                  <motion.circle
-                    key={i}
-                    cx={pt.cx}
-                    cy={pt.cy}
-                    r="2.5"
-                    fill="white"
-                    stroke="#0400e1"
-                    strokeWidth="1.5"
-                    initial={{ scale: 0 }}
-                    animate={{ scale: [0, 1.5, 1] }}
-                    transition={{ delay: 1 + i * 0.5, duration: 0.5 }}
-                  />
-                ))}
-              </svg>
-            </div>
-            <div className="absolute bottom-2 right-3 text-lg font-black text-slate-800 z-10 flex items-center gap-1">
-              <TrendingUp className="size-4 text-green-500" />
-              <span>+42%</span>
-            </div>
           </div>
-
-          {/* Animated Circular Gauge */}
-          <div className="bg-white p-4 rounded-xl border border-slate-200 shadow-sm flex items-center justify-between h-24">
-            <div>
-              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 block mb-1">
-                SLA Met
-              </span>
-              <div className="text-xl font-black text-slate-800">99.9%</div>
-              <div className="text-[9px] font-semibold text-green-500 mt-1 flex items-center gap-1">
-                <CheckCircle2 className="size-3" />
-                <span>Response &lt; 60s</span>
-              </div>
-            </div>
-
-            <div className="relative size-14">
-              <svg viewBox="0 0 36 36" className="w-full h-full -rotate-90">
-                {/* Background Ring */}
-                <path
-                  className="stroke-slate-100"
-                  strokeWidth="4"
-                  fill="none"
-                  d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"
-                />
-                {/* Animated Progress Ring */}
-                <motion.path
-                  className="stroke-brand"
-                  strokeWidth="4"
-                  strokeDasharray="100, 100"
-                  strokeLinecap="round"
-                  fill="none"
-                  d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"
-                  initial={{ strokeDashoffset: 100 }}
-                  animate={{ strokeDashoffset: 10 }} // 90% full
-                  transition={{ duration: 2, ease: "easeOut" }}
-                />
-              </svg>
-              <div className="absolute inset-0 flex items-center justify-center">
-                <ShieldCheck className="size-5 text-brand" />
-              </div>
-            </div>
+          <div className="flex items-center gap-1.25 bg-brand/5 border border-brand/20 px-2 py-1 rounded-md text-xs font-bold text-brand shadow-sm">
+            <ShieldCheck className="size-3.25" />
+            <span>Performance Guaranteed</span>
           </div>
         </div>
 
-        {/* Right Col: Terminal Logs */}
-        <div className="bg-[#0f172a] rounded-xl border border-slate-700 shadow-xl p-4 flex flex-col h-full font-mono relative overflow-hidden">
-          <div className="flex items-center gap-1.5 mb-3">
-            <div className="size-2.5 rounded-full bg-slate-600" />
-            <div className="size-2.5 rounded-full bg-slate-600" />
-            <div className="size-2.5 rounded-full bg-slate-600" />
-            <span className="text-[9px] uppercase tracking-widest text-slate-500 ml-2 font-sans font-bold">
-              System Logs
-            </span>
+        {/* Workspace content */}
+        <div className="flex-1 grid grid-cols-2 p-4 gap-4 overflow-hidden bg-slate-50/50">
+          {/* Left Col: Charts & Gauge */}
+          <div className="flex flex-col gap-3 justify-between h-full">
+            {/* Animated SVG Area Chart */}
+            <div className="bg-white p-3 rounded-xl border border-border shadow-sm flex flex-col justify-between flex-1 relative overflow-hidden">
+              <div className="flex justify-between items-center">
+                <span className="text-xs font-bold uppercase tracking-wide text-muted/80">
+                  Lead Conversion Rate
+                </span>
+                <span className="text-xs bg-success/5 text-success px-1.5 py-0.5 rounded-sm font-bold border border-success/15">
+                  Live
+                </span>
+              </div>
+
+              <div className="flex-1 relative z-10 min-h-[70px] flex items-center justify-center w-full mt-2 pb-1">
+                <svg
+                  viewBox="0 0 300 120"
+                  className="w-full h-full overflow-visible"
+                  preserveAspectRatio="xMidYMid meet"
+                >
+                  <defs>
+                    <linearGradient
+                      id="chartPremiumGradient"
+                      x1="0"
+                      y1="0"
+                      x2="0"
+                      y2="1"
+                    >
+                      <stop
+                        offset="0%"
+                        stopColor="var(--brand)"
+                        stopOpacity="0.4"
+                      />
+                      <stop
+                        offset="60%"
+                        stopColor="var(--brand)"
+                        stopOpacity="0.1"
+                      />
+                      <stop
+                        offset="100%"
+                        stopColor="var(--brand)"
+                        stopOpacity="0"
+                      />
+                    </linearGradient>
+                    <filter
+                      id="lineGlow"
+                      x="-20%"
+                      y="-20%"
+                      width="140%"
+                      height="140%"
+                    >
+                      <feGaussianBlur stdDeviation="3" result="blur" />
+                      <feComposite
+                        in="SourceGraphic"
+                        in2="blur"
+                        operator="over"
+                      />
+                    </filter>
+                  </defs>
+
+                  {/* Subtle Grid Lines */}
+                  <line
+                    x1="0"
+                    y1="20"
+                    x2="300"
+                    y2="20"
+                    stroke="rgba(0,0,0,0.04)"
+                    strokeWidth="1"
+                    strokeDasharray="3,3"
+                  />
+                  <line
+                    x1="0"
+                    y1="50"
+                    x2="300"
+                    y2="50"
+                    stroke="rgba(0,0,0,0.04)"
+                    strokeWidth="1"
+                    strokeDasharray="3,3"
+                  />
+                  <line
+                    x1="0"
+                    y1="80"
+                    x2="300"
+                    y2="80"
+                    stroke="rgba(0,0,0,0.04)"
+                    strokeWidth="1"
+                    strokeDasharray="3,3"
+                  />
+
+                  {/* Vertical Drop Line for the 'Active' point */}
+                  <motion.line
+                    x1="270"
+                    y1="30"
+                    x2="270"
+                    y2="100"
+                    stroke="var(--brand)"
+                    strokeWidth="1"
+                    strokeDasharray="4,4"
+                    initial={{ opacity: 0 }}
+                    animate={{ opacity: 0.5 }}
+                    transition={{ delay: 2.2, duration: 0.5 }}
+                  />
+
+                  {/* Area Fill */}
+                  <motion.path
+                    d="M 0 90 C 40 85 60 40 100 45 C 140 50 160 70 200 65 C 230 60 250 30 270 30 C 285 30 295 40 300 45 L 300 100 L 0 100 Z"
+                    fill="url(#chartPremiumGradient)"
+                    initial={{ opacity: 0, y: 10 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 1.2, ease: "easeOut" }}
+                  />
+
+                  {/* Background Glow Path */}
+                  <motion.path
+                    d="M 0 90 C 40 85 60 40 100 45 C 140 50 160 70 200 65 C 230 60 250 30 270 30 C 285 30 295 40 300 45"
+                    fill="none"
+                    stroke="var(--brand)"
+                    strokeWidth="6"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    filter="url(#lineGlow)"
+                    initial={{ pathLength: 0, opacity: 0 }}
+                    animate={{ pathLength: 1, opacity: 0.3 }}
+                    transition={{ duration: 2, ease: [0.25, 1, 0.5, 1] }}
+                  />
+
+                  {/* Main Line Path */}
+                  <motion.path
+                    d="M 0 90 C 40 85 60 40 100 45 C 140 50 160 70 200 65 C 230 60 250 30 270 30 C 285 30 295 40 300 45"
+                    fill="none"
+                    stroke="var(--brand)"
+                    strokeWidth="2.5"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    initial={{ pathLength: 0 }}
+                    animate={{ pathLength: 1 }}
+                    transition={{ duration: 2, ease: [0.25, 1, 0.5, 1] }}
+                  />
+
+                  {/* Floating Data Points */}
+                  {[
+                    { cx: 100, cy: 45 },
+                    { cx: 200, cy: 65 },
+                  ].map((pt, i) => (
+                    <motion.circle
+                      key={i}
+                      cx={pt.cx}
+                      cy={pt.cy}
+                      r="3.5"
+                      fill="white"
+                      stroke="var(--brand)"
+                      strokeWidth="2"
+                      initial={{ scale: 0, opacity: 0 }}
+                      animate={{ scale: 1, opacity: 1 }}
+                      transition={{
+                        delay: 1 + i * 0.4,
+                        duration: 0.5,
+                        type: "spring",
+                      }}
+                    />
+                  ))}
+
+                  {/* Active/Current Pulsing Data Point */}
+                  <motion.g
+                    initial={{ opacity: 0 }}
+                    animate={{ opacity: 1 }}
+                    transition={{ delay: 2, duration: 0.5 }}
+                  >
+                    <motion.circle
+                      cx="270"
+                      cy="30"
+                      r="8"
+                      fill="var(--brand)"
+                      initial={{ scale: 0.8, opacity: 0.6 }}
+                      animate={{ scale: 2.2, opacity: 0 }}
+                      transition={{
+                        repeat: Infinity,
+                        duration: 1.5,
+                        ease: "easeOut",
+                      }}
+                    />
+                    <circle
+                      cx="270"
+                      cy="30"
+                      r="4"
+                      fill="white"
+                      stroke="var(--brand)"
+                      strokeWidth="2.5"
+                    />
+                  </motion.g>
+
+                  {/* Faint X-Axis Labels */}
+                  <text
+                    x="270"
+                    y="115"
+                    fontSize="8"
+                    fill="var(--brand)"
+                    fontWeight="black"
+                    textAnchor="middle"
+                  >
+                    NOW
+                  </text>
+                </svg>
+              </div>
+              <div className="flex justify-between items-center mt-1.5 z-10">
+                <div className="text-xs text-muted/80 font-semibold flex items-center gap-1">
+                  <CircleCheckBig className="size-3.25" />
+                  Avg. Response Time
+                </div>
+                <div className="text-sm font-black text-accent gap-0.5">
+                  <span>&lt; 7.5s</span>
+                </div>
+              </div>
+            </div>
+
+            {/* Animated Circular Gauge */}
+            <div className="bg-white p-3 rounded-xl border border-border shadow-sm flex items-center justify-between h-[65px]">
+              <div>
+                <span className="text-xs font-bold uppercase tracking-wide text-muted/80">
+                  Target SLA Hit
+                </span>
+                <div className="text-md font-black text-success leading-tight">
+                  100%
+                </div>
+              </div>
+
+              <div className="relative size-10.5">
+                <svg viewBox="0 0 36 36" className="w-full h-full -rotate-90">
+                  <defs>
+                    <linearGradient
+                      id="gaugeGradient"
+                      x1="0"
+                      y1="0"
+                      x2="1"
+                      y2="1"
+                    >
+                      <stop offset="0%" stopColor="var(--brand)" />
+                      <stop offset="100%" stopColor="#ff5623" />
+                    </linearGradient>
+                  </defs>
+                  <path
+                    className="stroke-muted/60"
+                    strokeWidth="2"
+                    fill="none"
+                    d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"
+                  />
+                  <motion.path
+                    stroke="url(#gaugeGradient)"
+                    strokeWidth="2"
+                    strokeDasharray="100, 100"
+                    strokeLinecap="round"
+                    fill="none"
+                    d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"
+                    initial={{ strokeDashoffset: 100 }}
+                    animate={{ strokeDashoffset: 0.1 }}
+                    transition={{ duration: 2, ease: "easeOut" }}
+                  />
+                </svg>
+                <div className="absolute inset-0 flex items-center justify-center text-brand drop-shadow-[0_2px_4px_rgba(4,0,225,0.2)]">
+                  <ShieldCheck className="size-4.5" />
+                </div>
+              </div>
+            </div>
           </div>
 
-          <div className="flex-1 flex flex-col justify-end overflow-hidden space-y-1.5 relative">
-            <div className="absolute inset-x-0 top-0 h-8 bg-linear-to-b from-[#0f172a] to-transparent z-10" />
+          {/* Right Col: Revenue Bar Chart */}
+          <div className="bg-white p-4 rounded-xl border border-border shadow-sm flex flex-col h-full relative overflow-hidden">
+            <span className="text-xs font-bold uppercase tracking-wide text-muted/80 mb-2">
+              Revenue Secured
+            </span>
 
-            <AnimatePresence>
-              {logs.slice(0, activeLog + 1).map((log, idx) => {
-                const isLast = idx === activeLog;
-                let textColor = "text-slate-400";
-                if (log.status === "ok") textColor = "text-green-400";
-                if (log.status === "warn") textColor = "text-amber-400";
-                if (log.status === "info") textColor = "text-blue-400";
+            <div className="text-2xl font-black text-brand mb-1 flex items-center justify-between">
+              $42,500
+              <div className="text-xs font-bold text-success bg-success/5 px-2 py-1 rounded-md flex items-center gap-1 border border-success/15">
+                <TrendingUp className="size-4" />
+                <span>+34% YoY</span>
+              </div>
+            </div>
+            <div className="text-xs font-medium text-muted/80 mb-2.5 leading-tight">
+              Recovered from missed leads this quarter.
+            </div>
 
-                return (
-                  <motion.div
-                    key={idx}
-                    initial={{ opacity: 0, x: -10 }}
-                    animate={{ opacity: isLast ? 1 : 0.6, x: 0 }}
-                    className="text-[9px] leading-tight flex items-start gap-2"
-                  >
-                    <span className="text-slate-600 shrink-0">{`[${10 + idx}:42:01]`}</span>
-                    <span
-                      className={`${textColor} ${isLast && log.status === "ok" ? "drop-shadow-[0_0_5px_rgba(74,222,128,0.5)]" : ""}`}
+            <div className="flex-1 flex items-end justify-between gap-2 mt-auto pt-4 border-t border-border">
+              {[
+                { label: "Jan", value: 35 },
+                { label: "Feb", value: 45 },
+                { label: "Mar", value: 35 },
+                { label: "Apr", value: 65 },
+                { label: "May", value: 80 },
+                { label: "Jun", value: 92 },
+              ].map((item, i) => (
+                <div
+                  key={i}
+                  className="flex-1 flex flex-col justify-end items-center gap-1.5 h-full group"
+                >
+                  <div className="w-full bg-brand/5 rounded-sm relative overflow-hidden flex items-end h-full min-h-[80px]">
+                    <motion.div
+                      className="w-full bg-brand/80 rounded-sm group-hover:bg-brand transition-colors relative"
+                      initial={{ height: 0 }}
+                      animate={{ height: `${item.value}%` }}
+                      transition={{
+                        duration: 1,
+                        delay: i * 0.1,
+                        ease: "easeOut",
+                      }}
                     >
-                      {log.text}
-                    </span>
-                  </motion.div>
-                );
-              })}
-            </AnimatePresence>
-
-            {/* Blinking cursor */}
-            <motion.div
-              className="w-1.5 h-3 bg-slate-500 mt-1"
-              animate={{ opacity: [1, 0, 1] }}
-              transition={{ duration: 0.8, repeat: Infinity }}
-            />
+                      {/* Gradient overlay for premium feel */}
+                      <div className="absolute inset-0 bg-linear-to-t from-black/10 to-transparent" />
+                    </motion.div>
+                  </div>
+                  <span className="text-[8px] text-muted/80 font-bold uppercase tracking-wider">
+                    {item.label}
+                  </span>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </div>

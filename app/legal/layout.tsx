@@ -17,8 +17,7 @@ import {
   Undo2,
   ChevronDown,
 } from "lucide-react";
-import Navbar from "@/components/Header";
-import Footer from "@/components/Footer";
+
 
 const legalLinks = [
   { name: "Privacy Policy", href: "/legal/privacy-policy", icon: ShieldCheck },
@@ -72,10 +71,7 @@ export default function LegalLayout({
   };
 
   return (
-    <>
-      <Navbar />
-
-      <main className="flex-1 flex flex-col w-full relative pt-28 bg-surface-2/10">
+    <main className="flex-1 flex flex-col w-full relative pt-28 bg-surface-2/10">
         <div className="absolute inset-0 z-0 pointer-events-none bg-grid-pattern opacity-[0.15]" />
 
         <div className="mx-auto max-w-7xl px-4 py-12 w-full relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
@@ -146,9 +142,6 @@ export default function LegalLayout({
             {children}
           </article>
         </div>
-      </main>
-
-      <Footer />
-    </>
+    </main>
   );
 }

@@ -18,8 +18,6 @@ import {
   Sparkles,
   Terminal,
 } from "lucide-react";
-import Navbar from "@/components/Header";
-import Footer from "@/components/Footer";
 
 export const metadata = {
   title: "Alap Putatunda — Founding AI Engineer & Full-Stack AI Developer",
@@ -148,10 +146,7 @@ export default function MePage() {
   ];
 
   return (
-    <>
-      <Navbar />
-
-      <main className="flex-1 flex flex-col w-full relative pt-28">
+    <main className="flex-1 flex flex-col w-full relative pt-28">
         {/* Soft grid background */}
         <div className="absolute inset-0 z-0 pointer-events-none bg-grid-pattern opacity-[0.25]" />
 
@@ -824,9 +819,6 @@ export default function MePage() {
             </div>
           </div>
         </section>
-      </main>
-
-      <Footer />
-    </>
+    </main>
   );
 }

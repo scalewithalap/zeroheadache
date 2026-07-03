@@ -3,7 +3,7 @@
 import React, { useState } from "react";
 import { Search, HelpCircle } from "lucide-react";
 import { motion } from "motion/react";
-import FaqAccordion from "./FaqAccordion";
+import FaqAccordion from "./ui/FaqAccordion";
 
 interface FaqItem {
   question: string;

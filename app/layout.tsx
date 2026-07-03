@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Instrument_Serif, Bricolage_Grotesque } from "next/font/google";
 import "./globals.css";
+import Navbar from "../components/Header";
+import Footer from "../components/Footer";
 import ScrollToTop from "../components/ScrollToTop";
 
 const instrumentSerif = Instrument_Serif({
@@ -60,10 +62,12 @@ export default function RootLayout({
     >
       <head />
       <body
-        className="min-h-full flex flex-col font-sans bg-bg text-main relative overflow-x-hidden"
+        className="min-h-full flex flex-col font-sans text-main relative overflow-x-hidden"
         suppressHydrationWarning
       >
+        <Navbar />
         {children}
+        <Footer />
         <ScrollToTop />
       </body>
     </html>

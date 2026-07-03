@@ -64,16 +64,9 @@ export default function Pricing() {
   ];
 
   return (
-    <section className="py-18 bg-surface overflow-hidden relative" id="pricing">
-      {/* Background Gradients */}
-      <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
-        <div className="absolute top-[-40%] left-[-20%] w-[80%] h-[80%] rounded-full bg-accent-3/40 filter blur-[150px] animate-glow-1 opacity-25" />
-        <div className="absolute top-[20%] right-[-30%] w-[85%] h-[85%] rounded-full bg-accent-2/30 filter blur-[150px] animate-glow-2 opacity-25" />
-        <div className="absolute bottom-[-20%] left-[0%] w-[60%] h-[60%] rounded-full bg-accent-3/20 filter blur-[150px] animate-glow-3 opacity-25" />
-      </div>
-
+    <section className="py-18 overflow-hidden relative" id="pricing">
       {/* Header */}
-      <div className="text-center mb-12 relative z-10">
+      <div className="text-center mb-14 relative z-10">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
