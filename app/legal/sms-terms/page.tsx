@@ -10,7 +10,7 @@ export default function SmsTermsPage() {
   return (
     <div className="prose prose-slate max-w-none font-sans text-main">
       <h1 className="text-4xl font-serif text-main mb-2">
-        SMS / Messaging Terms &amp; Opt-Out
+        SMS / Messaging Terms & Opt-Out
       </h1>
       <p className="text-sm text-muted font-semibold mb-8">
         Effective date: June 25, 2026
@@ -30,7 +30,7 @@ export default function SmsTermsPage() {
             submission, or existing business relationship.
           </li>
           <li>
-            <strong>Frequency &amp; cost:</strong> Message frequency varies
+            <strong>Frequency & cost:</strong> Message frequency varies
             depending on the status of your booking or inquiry.{" "}
             <strong>Message and data rates may apply</strong> in accordance with
             your mobile carrier plan.

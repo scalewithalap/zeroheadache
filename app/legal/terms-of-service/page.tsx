@@ -54,7 +54,7 @@ export default function TermsOfServicePage() {
 
         <div className="space-y-4">
           <h2 className="text-2xl font-serif text-main">
-            3. Accounts &amp; client responsibilities
+            3. Accounts & client responsibilities
           </h2>
           <p>
             You must provide accurate information, maintain account security,
@@ -69,7 +69,7 @@ export default function TermsOfServicePage() {
 
         <div className="space-y-4">
           <h2 className="text-2xl font-serif text-main">
-            4. Plans, fees &amp; billing
+            4. Plans, fees & billing
           </h2>
           <p>
             Each plan (Launch, Scale, Growth) includes a monthly bundle of{" "}
@@ -109,7 +109,7 @@ export default function TermsOfServicePage() {
               fixed in your order/contract.
             </li>
             <li>
-              Payments are processed by our payment provider (see Refund &amp;
+              Payments are processed by our payment provider (see Refund &
               Billing Policy); fees are exclusive of taxes unless stated, and
               where the provider acts as merchant of record, applicable taxes
               are handled at checkout.
@@ -119,7 +119,7 @@ export default function TermsOfServicePage() {
 
         <div className="space-y-4">
           <h2 className="text-2xl font-serif text-main">
-            5. Service-Level commitment &amp; call concurrency
+            5. Service-Level commitment & call concurrency
           </h2>
           <p>
             Our response and booking commitment, and the sole remedy for missing
@@ -162,7 +162,7 @@ export default function TermsOfServicePage() {
 
         <div className="space-y-4">
           <h2 className="text-2xl font-serif text-main">
-            9. Term &amp; termination
+            9. Term & termination
           </h2>
           <p>
             Subscriptions renew monthly until cancelled. Either party may
@@ -176,7 +176,7 @@ export default function TermsOfServicePage() {
 
         <div className="space-y-4">
           <h2 className="text-2xl font-serif text-main">
-            10. Disclaimers &amp; limitation of liability
+            10. Disclaimers & limitation of liability
           </h2>
           <p>
             The Service is provided &quot;as is.&quot; To the maximum extent
@@ -199,7 +199,7 @@ export default function TermsOfServicePage() {
 
         <div className="space-y-4 border-t border-border pt-6">
           <h2 className="text-2xl font-serif text-main">
-            12. Governing law &amp; disputes
+            12. Governing law & disputes
           </h2>
           <p>
             These Terms are governed by the laws of West Bengal, India. Disputes

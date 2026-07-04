@@ -27,9 +27,7 @@ export default function DpaPage() {
         </p>
 
         <div className="space-y-4">
-          <h2 className="text-2xl font-serif text-main">
-            1. Scope &amp; roles
-          </h2>
+          <h2 className="text-2xl font-serif text-main">1. Scope & roles</h2>
           <p>
             We process end-customer personal data only to provide the Service
             and only on your documented instructions (your account
@@ -39,7 +37,7 @@ export default function DpaPage() {
 
         <div className="space-y-4">
           <h2 className="text-2xl font-serif text-main">
-            2. Subject matter &amp; details
+            2. Subject matter & details
           </h2>
           <ul className="list-disc pl-5 space-y-1 text-sm">
             <li>
@@ -74,7 +72,7 @@ export default function DpaPage() {
             <li>(b) ensure personnel are bound by confidentiality;</li>
             <li>
               (c) implement appropriate technical and organizational security
-              measures (see Security &amp; Data Protection);
+              measures (see Security & Data Protection);
             </li>
             <li>
               (d) assist you with data-subject requests and with security,

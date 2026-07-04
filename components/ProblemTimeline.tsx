@@ -281,7 +281,6 @@ export default function ProblemTimeline() {
             {/* Mesh glowing accents */}
             <div className="absolute -bottom-20 -right-20 w-64 h-64 bg-brand/35 rounded-full blur-[90px] pointer-events-none" />
             <div className="absolute -top-20 -left-20 w-64 h-64 bg-accent/20 rounded-full blur-[90px] pointer-events-none" />
-            <div className="absolute inset-0 bg-grid-pattern opacity-[0.03] pointer-events-none" />
 
             <div className="relative z-10 flex flex-col h-full justify-between gap-6">
               <div>

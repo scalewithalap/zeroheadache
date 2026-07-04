@@ -140,11 +140,9 @@ export const TechStack = memo(function TechStack() {
     <div className="w-full flex flex-col items-center justify-center pb-6 md:pb-12 pt-2 md:pt-4">
       {/* Editorial eyebrow with subtle visual pulses */}
       <div className="flex items-center justify-center gap-3 mb-12">
-        <span className="w-1.5 h-1.5 rounded-full bg-brand/40 animate-pulse" />
-        <p className="text-lg uppercase tracking-wide text-muted/90 font-sans font-bold select-none">
-          We have partnered with the best to serve you better
+        <p className="text-md tracking-tight text-muted/90 font-sans font-medium select-none">
+          We have partnered with the best & they trust us
         </p>
-        <span className="w-1.5 h-1.5 rounded-full bg-accent/40 animate-pulse" />
       </div>
 
       {/* Structured horizontal band with soft top and bottom borders */}

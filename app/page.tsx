@@ -6,7 +6,7 @@ import ProblemTimeline from "../components/ProblemTimeline";
 import HowItWorks from "../components/HowItWorks";
 import RoiCalculator from "../components/RoiCalculator";
 import IndustryCarousel from "../components/IndustryCarousel";
-import ComparisonGrid from "../components/ComparisonGrid";
+import ComparisonTable from "../components/ComparisonTable";
 import Pricing from "../components/Pricing";
 import FounderNote from "../components/FounderNote";
 import Faq from "../components/Faq";
@@ -41,7 +41,7 @@ export default function Home() {
         <Pricing />
 
         {/* Competitor comparison matrix */}
-        <ComparisonGrid />
+        <ComparisonTable />
 
         {/* Interactive FAQs Accordion */}
         <Faq />

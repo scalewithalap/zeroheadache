@@ -141,7 +141,6 @@ export default function Hero() {
         <div className="absolute top-[-40%] left-[-20%] w-[80%] h-[80%] rounded-full bg-accent-3/40 filter blur-[150px] animate-glow-1" />
         <div className="absolute top-[20%] right-[-30%] w-[85%] h-[85%] rounded-full bg-accent-2/30 filter blur-[150px] animate-glow-2" />
         <div className="absolute bottom-[-20%] left-[0%] w-[60%] h-[60%] rounded-full bg-accent-3/20 filter blur-[150px] animate-glow-3" />
-        <div className="absolute inset-0 bg-grid-pattern opacity-[0.03]" />
       </div>
 
       <div className="mx-auto px-2 w-full z-10 flex flex-col items-center justify-center gap-16 py-12">
@@ -181,7 +180,7 @@ export default function Hero() {
 
           <h1 className="text-5xl md:text-7xl lg:text-8xl font-serif text-main leading-[1.08] tracking-tight mb-6">
             You Didn't Build Your Business to{" "}
-            <span className="italic text-gradient font-normal">
+            <span className="italic text-gradient">
               Babysit Your Phone.
             </span>
           </h1>

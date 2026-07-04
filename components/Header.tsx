@@ -21,7 +21,7 @@ export default function Navbar() {
     { name: "ROI Calculator", href: "/#roi-calculator" },
     { name: "Industries", href: "/#industries" },
     { name: "Pricing", href: "/#pricing" },
-    { name: "FAQ", href: "/#faq" },
+    { name: "FAQ", href: "/faq" },
   ];
 
   return (

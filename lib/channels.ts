@@ -10,7 +10,7 @@
 //   • Pricing.tsx       — outcome-based pricing, plan tiers, overage rates
 //   • Faq.tsx           — voice quality, team augmentation, CRM list, language
 //                         support, HIPAA, SLA guarantee, not a lead-gen agency
-//   • ComparisonGrid.tsx— 24/7 coverage, all 10 channels, calendar booking,
+//   • ComparisonTable.tsx— 24/7 coverage, all 10 channels, calendar booking,
 //                         custom qualification rules, CRM auto-sync
 //   • ProblemTimeline   — missed calls, unanswered DMs, after-hours inquiries
 //   • IndustryCarousel  — HVAC, roofing, med-spa, home healthcare verticals

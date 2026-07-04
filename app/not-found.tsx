@@ -10,7 +10,6 @@ export const metadata = {
 export default function NotFound() {
   return (
     <main className="flex-1 flex flex-col w-full relative pt-28 items-center justify-center min-h-[60vh]">
-      <div className="absolute inset-0 z-0 pointer-events-none bg-grid-pattern opacity-[0.2]" />
 
       <section className="relative z-10 py-16 px-4 text-center max-w-lg space-y-6">
         <div className="bg-accent/5 p-4 rounded-full w-fit mx-auto border border-accent/10">

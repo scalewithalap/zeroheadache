@@ -36,7 +36,7 @@
       "source_file": "app\\layout.tsx",
       "source_location": "L1",
       "id": "app_layout_tsx",
-      "community": 4,
+      "community": 5,
       "norm_label": "layout.tsx"
     },
     {
@@ -45,7 +45,7 @@
       "source_file": "app\\layout.tsx",
       "source_location": "L52",
       "id": "app_layout_rootlayout",
-      "community": 4,
+      "community": 5,
       "norm_label": "rootlayout()"
     },
     {
@@ -63,7 +63,7 @@
       "source_file": "app\\page.tsx",
       "source_location": "L1",
       "id": "app_page_tsx",
-      "community": 5,
+      "community": 6,
       "norm_label": "page.tsx"
     },
     {
@@ -72,7 +72,7 @@
       "source_file": "app\\page.tsx",
       "source_location": "L15",
       "id": "app_page_home",
-      "community": 5,
+      "community": 6,
       "norm_label": "home()"
     },
     {
@@ -81,7 +81,7 @@
       "source_file": "app\\sitemap.ts",
       "source_location": "L1",
       "id": "app_sitemap_ts",
-      "community": 6,
+      "community": 7,
       "norm_label": "sitemap.ts"
     },
     {
@@ -90,7 +90,7 @@
       "source_file": "app\\sitemap.ts",
       "source_location": "L4",
       "id": "app_sitemap_sitemap",
-      "community": 6,
+      "community": 7,
       "norm_label": "sitemap()"
     },
     {
@@ -99,17 +99,8 @@
       "source_file": "app\\about\\page.tsx",
       "source_location": "L1",
       "id": "app_about_page_tsx",
-      "community": 7,
+      "community": 35,
       "norm_label": "page.tsx"
-    },
-    {
-      "label": "AboutPage()",
-      "file_type": "code",
-      "source_file": "app\\about\\page.tsx",
-      "source_location": "L11",
-      "id": "about_page_aboutpage",
-      "community": 7,
-      "norm_label": "aboutpage()"
     },
     {
       "label": "page.tsx",
@@ -117,17 +108,8 @@
       "source_file": "app\\book-a-call\\page.tsx",
       "source_location": "L1",
       "id": "app_book_a_call_page_tsx",
-      "community": 8,
+      "community": 36,
       "norm_label": "page.tsx"
-    },
-    {
-      "label": "BookCallPage()",
-      "file_type": "code",
-      "source_file": "app\\book-a-call\\page.tsx",
-      "source_location": "L11",
-      "id": "book_a_call_page_bookcallpage",
-      "community": 8,
-      "norm_label": "bookcallpage()"
     },
     {
       "label": "page.tsx",
@@ -135,7 +117,7 @@
       "source_file": "app\\case-studies\\page.tsx",
       "source_location": "L1",
       "id": "app_case_studies_page_tsx",
-      "community": 35,
+      "community": 37,
       "norm_label": "page.tsx"
     },
     {
@@ -150,8 +132,8 @@
     {
       "label": "generateStaticParams()",
       "file_type": "code",
-      "source_file": "app\\channels\\[slug]\\page.tsx",
-      "source_location": "L10",
+      "source_file": "app\\industries\\[slug]\\page.tsx",
+      "source_location": "L7",
       "id": "slug_page_generatestaticparams",
       "community": 1,
       "norm_label": "generatestaticparams()"
@@ -159,8 +141,8 @@
     {
       "label": "generateMetadata()",
       "file_type": "code",
-      "source_file": "app\\channels\\[slug]\\page.tsx",
-      "source_location": "L19",
+      "source_file": "app\\industries\\[slug]\\page.tsx",
+      "source_location": "L13",
       "id": "slug_page_generatemetadata",
       "community": 1,
       "norm_label": "generatemetadata()"
@@ -177,20 +159,74 @@
     {
       "label": "page.tsx",
       "file_type": "code",
-      "source_file": "app\\contact\\page.tsx",
+      "source_file": "app\\faq\\page.tsx",
       "source_location": "L1",
-      "id": "app_contact_page_tsx",
-      "community": 9,
+      "id": "app_faq_page_tsx",
+      "community": 0,
       "norm_label": "page.tsx"
     },
     {
-      "label": "ContactPage()",
+      "label": "SectionIcon()",
       "file_type": "code",
-      "source_file": "app\\contact\\page.tsx",
-      "source_location": "L10",
-      "id": "contact_page_contactpage",
-      "community": 9,
-      "norm_label": "contactpage()"
+      "source_file": "app\\faq\\page.tsx",
+      "source_location": "L23",
+      "id": "faq_page_sectionicon",
+      "community": 0,
+      "norm_label": "sectionicon()"
+    },
+    {
+      "label": "scroll()",
+      "file_type": "code",
+      "source_file": "app\\faq\\page.tsx",
+      "source_location": "L55",
+      "id": "faq_page_scroll",
+      "community": 0,
+      "norm_label": "scroll()"
+    },
+    {
+      "label": "handleHashChange()",
+      "file_type": "code",
+      "source_file": "app\\faq\\page.tsx",
+      "source_location": "L68",
+      "id": "faq_page_handlehashchange",
+      "community": 0,
+      "norm_label": "handlehashchange()"
+    },
+    {
+      "label": "observerCallback()",
+      "file_type": "code",
+      "source_file": "app\\faq\\page.tsx",
+      "source_location": "L107",
+      "id": "faq_page_observercallback",
+      "community": 0,
+      "norm_label": "observercallback()"
+    },
+    {
+      "label": "handleScrollToSection()",
+      "file_type": "code",
+      "source_file": "app\\faq\\page.tsx",
+      "source_location": "L173",
+      "id": "faq_page_handlescrolltosection",
+      "community": 0,
+      "norm_label": "handlescrolltosection()"
+    },
+    {
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "app\\industries\\[slug]\\page.tsx",
+      "source_location": "L1",
+      "id": "app_industries_slug_page_tsx",
+      "community": 1,
+      "norm_label": "page.tsx"
+    },
+    {
+      "label": "IndustryPage()",
+      "file_type": "code",
+      "source_file": "app\\industries\\[slug]\\page.tsx",
+      "source_location": "L56",
+      "id": "slug_page_industrypage",
+      "community": 1,
+      "norm_label": "industrypage()"
     },
     {
       "label": "layout.tsx",
@@ -198,7 +234,7 @@
       "source_file": "app\\legal\\layout.tsx",
       "source_location": "L1",
       "id": "app_legal_layout_tsx",
-      "community": 10,
+      "community": 8,
       "norm_label": "layout.tsx"
     },
     {
@@ -207,7 +243,7 @@
       "source_file": "app\\legal\\layout.tsx",
       "source_location": "L68",
       "id": "legal_layout_handleselectpage",
-      "community": 10,
+      "community": 8,
       "norm_label": "handleselectpage()"
     },
     {
@@ -216,7 +252,7 @@
       "source_file": "app\\legal\\acceptable-use\\page.tsx",
       "source_location": "L1",
       "id": "app_legal_acceptable_use_page_tsx",
-      "community": 11,
+      "community": 9,
       "norm_label": "page.tsx"
     },
     {
@@ -225,7 +261,7 @@
       "source_file": "app\\legal\\acceptable-use\\page.tsx",
       "source_location": "L9",
       "id": "acceptable_use_page_acceptableusepage",
-      "community": 11,
+      "community": 9,
       "norm_label": "acceptableusepage()"
     },
     {
@@ -234,7 +270,7 @@
       "source_file": "app\\legal\\ai-disclosure\\page.tsx",
       "source_location": "L1",
       "id": "app_legal_ai_disclosure_page_tsx",
-      "community": 12,
+      "community": 10,
       "norm_label": "page.tsx"
     },
     {
@@ -243,7 +279,7 @@
       "source_file": "app\\legal\\ai-disclosure\\page.tsx",
       "source_location": "L9",
       "id": "ai_disclosure_page_aidisclosurepage",
-      "community": 12,
+      "community": 10,
       "norm_label": "aidisclosurepage()"
     },
     {
@@ -252,7 +288,7 @@
       "source_file": "app\\legal\\call-recording\\page.tsx",
       "source_location": "L1",
       "id": "app_legal_call_recording_page_tsx",
-      "community": 13,
+      "community": 11,
       "norm_label": "page.tsx"
     },
     {
@@ -261,7 +297,7 @@
       "source_file": "app\\legal\\call-recording\\page.tsx",
       "source_location": "L9",
       "id": "call_recording_page_callrecordingpage",
-      "community": 13,
+      "community": 11,
       "norm_label": "callrecordingpage()"
     },
     {
@@ -270,7 +306,7 @@
       "source_file": "app\\legal\\cookie-policy\\page.tsx",
       "source_location": "L1",
       "id": "app_legal_cookie_policy_page_tsx",
-      "community": 14,
+      "community": 12,
       "norm_label": "page.tsx"
     },
     {
@@ -279,7 +315,7 @@
       "source_file": "app\\legal\\cookie-policy\\page.tsx",
       "source_location": "L8",
       "id": "cookie_policy_page_cookiespage",
-      "community": 14,
+      "community": 12,
       "norm_label": "cookiespage()"
     },
     {
@@ -288,7 +324,7 @@
       "source_file": "app\\legal\\dpa\\page.tsx",
       "source_location": "L1",
       "id": "app_legal_dpa_page_tsx",
-      "community": 15,
+      "community": 13,
       "norm_label": "page.tsx"
     },
     {
@@ -297,7 +333,7 @@
       "source_file": "app\\legal\\dpa\\page.tsx",
       "source_location": "L9",
       "id": "dpa_page_dpapage",
-      "community": 15,
+      "community": 13,
       "norm_label": "dpapage()"
     },
     {
@@ -306,7 +342,7 @@
       "source_file": "app\\legal\\privacy-policy\\page.tsx",
       "source_location": "L1",
       "id": "app_legal_privacy_policy_page_tsx",
-      "community": 16,
+      "community": 14,
       "norm_label": "page.tsx"
     },
     {
@@ -315,7 +351,7 @@
       "source_file": "app\\legal\\privacy-policy\\page.tsx",
       "source_location": "L9",
       "id": "privacy_policy_page_privacypolicypage",
-      "community": 16,
+      "community": 14,
       "norm_label": "privacypolicypage()"
     },
     {
@@ -324,16 +360,16 @@
       "source_file": "app\\legal\\refund-policy\\page.tsx",
       "source_location": "L1",
       "id": "app_legal_refund_policy_page_tsx",
-      "community": 17,
+      "community": 15,
       "norm_label": "page.tsx"
     },
     {
       "label": "RefundPolicyPage()",
       "file_type": "code",
       "source_file": "app\\legal\\refund-policy\\page.tsx",
-      "source_location": "L8",
+      "source_location": "L9",
       "id": "refund_policy_page_refundpolicypage",
-      "community": 17,
+      "community": 15,
       "norm_label": "refundpolicypage()"
     },
     {
@@ -342,7 +378,7 @@
       "source_file": "app\\legal\\sla-terms\\page.tsx",
       "source_location": "L1",
       "id": "app_legal_sla_terms_page_tsx",
-      "community": 18,
+      "community": 16,
       "norm_label": "page.tsx"
     },
     {
@@ -351,7 +387,7 @@
       "source_file": "app\\legal\\sla-terms\\page.tsx",
       "source_location": "L9",
       "id": "sla_terms_page_slapage",
-      "community": 18,
+      "community": 16,
       "norm_label": "slapage()"
     },
     {
@@ -360,7 +396,7 @@
       "source_file": "app\\legal\\sms-terms\\page.tsx",
       "source_location": "L1",
       "id": "app_legal_sms_terms_page_tsx",
-      "community": 19,
+      "community": 17,
       "norm_label": "page.tsx"
     },
     {
@@ -369,7 +405,7 @@
       "source_file": "app\\legal\\sms-terms\\page.tsx",
       "source_location": "L9",
       "id": "sms_terms_page_smstermspage",
-      "community": 19,
+      "community": 17,
       "norm_label": "smstermspage()"
     },
     {
@@ -378,7 +414,7 @@
       "source_file": "app\\legal\\subprocessors\\page.tsx",
       "source_location": "L1",
       "id": "app_legal_subprocessors_page_tsx",
-      "community": 20,
+      "community": 18,
       "norm_label": "page.tsx"
     },
     {
@@ -387,7 +423,7 @@
       "source_file": "app\\legal\\subprocessors\\page.tsx",
       "source_location": "L9",
       "id": "subprocessors_page_subprocessorspage",
-      "community": 20,
+      "community": 18,
       "norm_label": "subprocessorspage()"
     },
     {
@@ -396,7 +432,7 @@
       "source_file": "app\\legal\\terms-of-service\\page.tsx",
       "source_location": "L1",
       "id": "app_legal_terms_of_service_page_tsx",
-      "community": 36,
+      "community": 38,
       "norm_label": "page.tsx"
     },
     {
@@ -405,7 +441,7 @@
       "source_file": "app\\me\\page.tsx",
       "source_location": "L1",
       "id": "app_me_page_tsx",
-      "community": 37,
+      "community": 39,
       "norm_label": "page.tsx"
     },
     {
@@ -414,16 +450,7 @@
       "source_file": "app\\pricing\\page.tsx",
       "source_location": "L1",
       "id": "app_pricing_page_tsx",
-      "community": 38,
-      "norm_label": "page.tsx"
-    },
-    {
-      "label": "page.tsx",
-      "file_type": "code",
-      "source_file": "app\\security\\page.tsx",
-      "source_location": "L1",
-      "id": "app_security_page_tsx",
-      "community": 39,
+      "community": 40,
       "norm_label": "page.tsx"
     },
     {
@@ -432,7 +459,7 @@
       "source_file": "components\\CalEmbed.tsx",
       "source_location": "L1",
       "id": "components_calembed_tsx",
-      "community": 21,
+      "community": 19,
       "norm_label": "calembed.tsx"
     },
     {
@@ -441,7 +468,7 @@
       "source_file": "components\\CalEmbed.tsx",
       "source_location": "L21",
       "id": "components_calembed_pushtoqueue",
-      "community": 21,
+      "community": 19,
       "norm_label": "pushtoqueue()"
     },
     {
@@ -450,7 +477,7 @@
       "source_file": "components\\ChannelPageContent.tsx",
       "source_location": "L1",
       "id": "components_channelpagecontent_tsx",
-      "community": 2,
+      "community": 3,
       "norm_label": "channelpagecontent.tsx"
     },
     {
@@ -459,7 +486,7 @@
       "source_file": "components\\ChannelPageContent.tsx",
       "source_location": "L35",
       "id": "components_channelpagecontent_channelicon",
-      "community": 2,
+      "community": 3,
       "norm_label": "channelicon()"
     },
     {
@@ -468,7 +495,7 @@
       "source_file": "components\\ChannelPageContent.tsx",
       "source_location": "L166",
       "id": "components_channelpagecontent_extractaccent",
-      "community": 2,
+      "community": 3,
       "norm_label": "extractaccent()"
     },
     {
@@ -477,7 +504,7 @@
       "source_file": "components\\ChannelPageContent.tsx",
       "source_location": "L175",
       "id": "components_channelpagecontent_animatedsection",
-      "community": 2,
+      "community": 3,
       "norm_label": "animatedsection()"
     },
     {
@@ -486,17 +513,26 @@
       "source_file": "components\\ChannelsGrid.tsx",
       "source_location": "L1",
       "id": "components_channelsgrid_tsx",
-      "community": 40,
+      "community": 41,
       "norm_label": "channelsgrid.tsx"
     },
     {
-      "label": "ComparisonGrid.tsx",
+      "label": "ComparisonTable.tsx",
       "file_type": "code",
-      "source_file": "components\\ComparisonGrid.tsx",
+      "source_file": "components\\ComparisonTable.tsx",
       "source_location": "L1",
-      "id": "components_comparisongrid_tsx",
-      "community": 41,
-      "norm_label": "comparisongrid.tsx"
+      "id": "components_comparisontable_tsx",
+      "community": 20,
+      "norm_label": "comparisontable.tsx"
+    },
+    {
+      "label": "renderCell()",
+      "file_type": "code",
+      "source_file": "components\\ComparisonTable.tsx",
+      "source_location": "L102",
+      "id": "components_comparisontable_rendercell",
+      "community": 20,
+      "norm_label": "rendercell()"
     },
     {
       "label": "CrmPartnersSection.tsx",
@@ -531,7 +567,7 @@
       "source_file": "components\\FounderNote.tsx",
       "source_location": "L1",
       "id": "components_foundernote_tsx",
-      "community": 22,
+      "community": 21,
       "norm_label": "foundernote.tsx"
     },
     {
@@ -540,7 +576,7 @@
       "source_file": "components\\FounderNote.tsx",
       "source_location": "L7",
       "id": "components_foundernote_foundernote",
-      "community": 22,
+      "community": 21,
       "norm_label": "foundernote()"
     },
     {
@@ -549,7 +585,7 @@
       "source_file": "components\\Header.tsx",
       "source_location": "L1",
       "id": "components_header_tsx",
-      "community": 23,
+      "community": 22,
       "norm_label": "header.tsx"
     },
     {
@@ -558,7 +594,7 @@
       "source_file": "components\\Header.tsx",
       "source_location": "L12",
       "id": "components_header_handlescroll",
-      "community": 23,
+      "community": 22,
       "norm_label": "handlescroll()"
     },
     {
@@ -567,7 +603,7 @@
       "source_file": "components\\Hero.tsx",
       "source_location": "L1",
       "id": "components_hero_tsx",
-      "community": 24,
+      "community": 23,
       "norm_label": "hero.tsx"
     },
     {
@@ -576,7 +612,7 @@
       "source_file": "components\\Hero.tsx",
       "source_location": "L114",
       "id": "components_hero_shownextmessage",
-      "community": 24,
+      "community": 23,
       "norm_label": "shownextmessage()"
     },
     {
@@ -594,7 +630,7 @@
       "source_file": "components\\HowItWorksVisuals.tsx",
       "source_location": "L1",
       "id": "components_howitworksvisuals_tsx",
-      "community": 25,
+      "community": 24,
       "norm_label": "howitworksvisuals.tsx"
     },
     {
@@ -603,7 +639,7 @@
       "source_file": "components\\HowItWorksVisuals.tsx",
       "source_location": "L257",
       "id": "components_howitworksvisuals_sequence",
-      "community": 25,
+      "community": 24,
       "norm_label": "sequence()"
     },
     {
@@ -612,17 +648,35 @@
       "source_file": "components\\IndustryCarousel.tsx",
       "source_location": "L1",
       "id": "components_industrycarousel_tsx",
-      "community": 26,
+      "community": 25,
       "norm_label": "industrycarousel.tsx"
     },
     {
       "label": "scroll()",
       "file_type": "code",
       "source_file": "components\\IndustryCarousel.tsx",
-      "source_location": "L15",
+      "source_location": "L16",
       "id": "components_industrycarousel_scroll",
-      "community": 26,
+      "community": 25,
       "norm_label": "scroll()"
+    },
+    {
+      "label": "IndustryPageContent.tsx",
+      "file_type": "code",
+      "source_file": "components\\IndustryPageContent.tsx",
+      "source_location": "L1",
+      "id": "components_industrypagecontent_tsx",
+      "community": 26,
+      "norm_label": "industrypagecontent.tsx"
+    },
+    {
+      "label": "AnimatedSection()",
+      "file_type": "code",
+      "source_file": "components\\IndustryPageContent.tsx",
+      "source_location": "L323",
+      "id": "components_industrypagecontent_animatedsection",
+      "community": 26,
+      "norm_label": "animatedsection()"
     },
     {
       "label": "Pricing.tsx",
@@ -702,7 +756,7 @@
       "source_file": "components\\ui\\CircularText.tsx",
       "source_location": "L1",
       "id": "components_ui_circulartext_tsx",
-      "community": 3,
+      "community": 4,
       "norm_label": "circulartext.tsx"
     },
     {
@@ -711,7 +765,7 @@
       "source_file": "components\\ui\\CircularText.tsx",
       "source_location": "L18",
       "id": "ui_circulartext_getrotationtransition",
-      "community": 3,
+      "community": 4,
       "norm_label": "getrotationtransition()"
     },
     {
@@ -720,7 +774,7 @@
       "source_file": "components\\ui\\CircularText.tsx",
       "source_location": "L31",
       "id": "ui_circulartext_gettransition",
-      "community": 3,
+      "community": 4,
       "norm_label": "gettransition()"
     },
     {
@@ -729,7 +783,7 @@
       "source_file": "components\\ui\\CircularText.tsx",
       "source_location": "L40",
       "id": "ui_circulartext_circulartext",
-      "community": 3,
+      "community": 4,
       "norm_label": "circulartext()"
     },
     {
@@ -738,7 +792,7 @@
       "source_file": "components\\ui\\CurvedLoop.tsx",
       "source_location": "L1",
       "id": "components_ui_curvedloop_tsx",
-      "community": 0,
+      "community": 2,
       "norm_label": "curvedloop.tsx"
     },
     {
@@ -747,7 +801,7 @@
       "source_file": "components\\ui\\CurvedLoop.tsx",
       "source_location": "L77",
       "id": "ui_curvedloop_handleresize",
-      "community": 0,
+      "community": 2,
       "norm_label": "handleresize()"
     },
     {
@@ -756,7 +810,7 @@
       "source_file": "components\\ui\\CurvedLoop.tsx",
       "source_location": "L128",
       "id": "ui_curvedloop_step",
-      "community": 0,
+      "community": 2,
       "norm_label": "step()"
     },
     {
@@ -765,7 +819,7 @@
       "source_file": "components\\ui\\CurvedLoop.tsx",
       "source_location": "L147",
       "id": "ui_curvedloop_onpointerdown",
-      "community": 0,
+      "community": 2,
       "norm_label": "onpointerdown()"
     },
     {
@@ -774,7 +828,7 @@
       "source_file": "components\\ui\\CurvedLoop.tsx",
       "source_location": "L156",
       "id": "ui_curvedloop_onpointermove",
-      "community": 0,
+      "community": 2,
       "norm_label": "onpointermove()"
     },
     {
@@ -783,7 +837,7 @@
       "source_file": "components\\ui\\CurvedLoop.tsx",
       "source_location": "L172",
       "id": "ui_curvedloop_enddrag",
-      "community": 0,
+      "community": 2,
       "norm_label": "enddrag()"
     },
     {
@@ -832,12 +886,21 @@
       "norm_label": "channels.ts"
     },
     {
+      "label": "faqs.ts",
+      "file_type": "code",
+      "source_file": "lib\\faqs.ts",
+      "source_location": "L1",
+      "id": "lib_faqs_ts",
+      "community": 51,
+      "norm_label": "faqs.ts"
+    },
+    {
       "label": "industries.ts",
       "file_type": "code",
       "source_file": "lib\\industries.ts",
       "source_location": "L1",
       "id": "lib_industries_ts",
-      "community": 51,
+      "community": 52,
       "norm_label": "industries.ts"
     }
   ],
@@ -881,30 +944,6 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "app\\about\\page.tsx",
-      "source_location": "L11",
-      "weight": 1.0,
-      "_src": "app_about_page_tsx",
-      "_tgt": "about_page_aboutpage",
-      "source": "app_about_page_tsx",
-      "target": "about_page_aboutpage",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app\\book-a-call\\page.tsx",
-      "source_location": "L11",
-      "weight": 1.0,
-      "_src": "app_book_a_call_page_tsx",
-      "_tgt": "book_a_call_page_bookcallpage",
-      "source": "app_book_a_call_page_tsx",
-      "target": "book_a_call_page_bookcallpage",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
       "source_file": "app\\channels\\[slug]\\page.tsx",
       "source_location": "L10",
       "weight": 1.0,
@@ -941,13 +980,97 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "app\\contact\\page.tsx",
-      "source_location": "L10",
+      "source_file": "app\\industries\\[slug]\\page.tsx",
+      "source_location": "L7",
       "weight": 1.0,
-      "_src": "app_contact_page_tsx",
-      "_tgt": "contact_page_contactpage",
-      "source": "app_contact_page_tsx",
-      "target": "contact_page_contactpage",
+      "_src": "app_industries_slug_page_tsx",
+      "_tgt": "slug_page_generatestaticparams",
+      "source": "slug_page_generatestaticparams",
+      "target": "app_industries_slug_page_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\industries\\[slug]\\page.tsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_src": "app_industries_slug_page_tsx",
+      "_tgt": "slug_page_generatemetadata",
+      "source": "slug_page_generatemetadata",
+      "target": "app_industries_slug_page_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\faq\\page.tsx",
+      "source_location": "L23",
+      "weight": 1.0,
+      "_src": "app_faq_page_tsx",
+      "_tgt": "faq_page_sectionicon",
+      "source": "app_faq_page_tsx",
+      "target": "faq_page_sectionicon",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\faq\\page.tsx",
+      "source_location": "L55",
+      "weight": 1.0,
+      "_src": "app_faq_page_tsx",
+      "_tgt": "faq_page_scroll",
+      "source": "app_faq_page_tsx",
+      "target": "faq_page_scroll",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\faq\\page.tsx",
+      "source_location": "L68",
+      "weight": 1.0,
+      "_src": "app_faq_page_tsx",
+      "_tgt": "faq_page_handlehashchange",
+      "source": "app_faq_page_tsx",
+      "target": "faq_page_handlehashchange",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\faq\\page.tsx",
+      "source_location": "L107",
+      "weight": 1.0,
+      "_src": "app_faq_page_tsx",
+      "_tgt": "faq_page_observercallback",
+      "source": "app_faq_page_tsx",
+      "target": "faq_page_observercallback",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\faq\\page.tsx",
+      "source_location": "L173",
+      "weight": 1.0,
+      "_src": "app_faq_page_tsx",
+      "_tgt": "faq_page_handlescrolltosection",
+      "source": "app_faq_page_tsx",
+      "target": "faq_page_handlescrolltosection",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\industries\\[slug]\\page.tsx",
+      "source_location": "L56",
+      "weight": 1.0,
+      "_src": "app_industries_slug_page_tsx",
+      "_tgt": "slug_page_industrypage",
+      "source": "app_industries_slug_page_tsx",
+      "target": "slug_page_industrypage",
       "confidence_score": 1.0
     },
     {
@@ -1038,7 +1161,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app\\legal\\refund-policy\\page.tsx",
-      "source_location": "L8",
+      "source_location": "L9",
       "weight": 1.0,
       "_src": "app_legal_refund_policy_page_tsx",
       "_tgt": "refund_policy_page_refundpolicypage",
@@ -1133,6 +1256,18 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "components\\ComparisonTable.tsx",
+      "source_location": "L102",
+      "weight": 1.0,
+      "_src": "components_comparisontable_tsx",
+      "_tgt": "components_comparisontable_rendercell",
+      "source": "components_comparisontable_tsx",
+      "target": "components_comparisontable_rendercell",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "components\\FounderNote.tsx",
       "source_location": "L7",
       "weight": 1.0,
@@ -1182,12 +1317,24 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "components\\IndustryCarousel.tsx",
-      "source_location": "L15",
+      "source_location": "L16",
       "weight": 1.0,
       "_src": "components_industrycarousel_tsx",
       "_tgt": "components_industrycarousel_scroll",
       "source": "components_industrycarousel_tsx",
       "target": "components_industrycarousel_scroll",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components\\IndustryPageContent.tsx",
+      "source_location": "L323",
+      "weight": 1.0,
+      "_src": "components_industrypagecontent_tsx",
+      "_tgt": "components_industrypagecontent_animatedsection",
+      "source": "components_industrypagecontent_tsx",
+      "target": "components_industrypagecontent_animatedsection",
       "confidence_score": 1.0
     },
     {

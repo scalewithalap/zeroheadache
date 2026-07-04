@@ -225,7 +225,7 @@ export default function ChannelsGrid() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.5, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl font-serif text-main mb-2 leading-tight"
+            className="italic text-4xl md:text-6xl font-serif text-main mb-3 leading-16"
           >
             Every Lead.
             <span className="text-gradient-underline">
@@ -293,7 +293,7 @@ export default function ChannelsGrid() {
                     {channel.description}
                   </p>
                   <Link
-                    href={`/channels/${channel.slug}`}
+                    href="/faq#channels-coverage"
                     className={`bg-surface text-main border border-border px-5 py-2.5 rounded-xl ${getHoverClass(channel.slug)} text-sm font-semibold transition-all shadow-sm w-fit inline-block`}
                   >
                     Learn more

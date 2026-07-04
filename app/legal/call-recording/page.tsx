@@ -10,7 +10,7 @@ export default function CallRecordingPage() {
   return (
     <div className="prose prose-slate max-w-none font-sans text-main">
       <h1 className="text-4xl font-serif text-main mb-2">
-        Call Recording &amp; Consent Policy
+        Call Recording & Consent Policy
       </h1>
       <p className="text-sm text-muted font-semibold mb-8">
         Effective date: June 25, 2026
@@ -25,7 +25,7 @@ export default function CallRecordingPage() {
 
         <ul className="list-disc pl-5 space-y-3.5 text-sm">
           <li>
-            <strong>Notice &amp; consent:</strong> Where applicable law requires
+            <strong>Notice & consent:</strong> Where applicable law requires
             (including &quot;all-party&quot; or &quot;two-party&quot; consent
             jurisdictions), callers are explicitly informed at the beginning of
             the interaction that their call is handled by an AI assistant and
@@ -38,7 +38,7 @@ export default function CallRecordingPage() {
             maintain service quality, and debug NLP/speech conversion models.
           </li>
           <li>
-            <strong>Storage &amp; access:</strong> All voice recordings and text
+            <strong>Storage & access:</strong> All voice recordings and text
             transcripts are stored securely, access-controlled, and retained in
             compliance with our Privacy Policy and our clients' specific data
             instructions.
@@ -46,7 +46,8 @@ export default function CallRecordingPage() {
           <li>
             <strong>Your choices:</strong> You may request access to, correction
             of, or deletion of a call recording by contacting the business you
-            reached out to, or us directly at <code>legal@scalewithalap.com</code>.
+            reached out to, or us directly at{" "}
+            <code>legal@scalewithalap.com</code>.
           </li>
         </ul>
 

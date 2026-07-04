@@ -93,7 +93,7 @@ export default function PrivacyPolicyPage() {
             The Service places and receives calls and messages and may{" "}
             <strong>record and transcribe</strong> them. Where required by law,
             callers are notified at the start of the interaction. See the Call
-            Recording &amp; Consent Policy and AI Disclosure Statement.
+            Recording & Consent Policy and AI Disclosure Statement.
           </p>
         </div>
 
@@ -120,7 +120,7 @@ export default function PrivacyPolicyPage() {
           <h2 className="text-2xl font-serif text-main">6. Security</h2>
           <p>
             We use encryption in transit and at rest, access controls, and
-            region-appropriate hosting. See Security &amp; Data Protection. No
+            region-appropriate hosting. See Security & Data Protection. No
             method is 100% secure.
           </p>
         </div>
@@ -157,12 +157,12 @@ export default function PrivacyPolicyPage() {
 
         <div className="space-y-4 border-t border-border pt-6">
           <h2 className="text-2xl font-serif text-main">
-            10. Changes &amp; contact
+            10. Changes & contact
           </h2>
           <p>
             We may update this policy; material changes will be posted with a
-            new effective date. Questions: <code>legal@scalewithalap.com</code> ·
-            Scale with Alap, Kolkata, West Bengal, India.
+            new effective date. Questions: <code>legal@scalewithalap.com</code>{" "}
+            · Scale with Alap, Kolkata, West Bengal, India.
           </p>
         </div>
       </div>

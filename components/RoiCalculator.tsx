@@ -146,7 +146,7 @@ export default function RoiCalculator() {
                     Average Job Value
                     <span className="group relative cursor-pointer text-muted hover:text-main">
                       <HelpCircle className="w-3.5 h-3.5" />
-                      <span className="absolute left-full top-1/2 -translate-y-1/2 ml-2 w-72 px-4 py-2 bg-main text-bg text-sm rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-left font-normal">
+                      <span className="absolute left-full top-1/2 -translate-y-1/2 ml-2 w-72 px-4 py-2 bg-main text-bg text-sm rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-left">
                         The average gross revenue generated from one completed
                         service booking.
                       </span>
@@ -179,7 +179,7 @@ export default function RoiCalculator() {
                     Inbound Leads / Month
                     <span className="group relative cursor-pointer text-muted hover:text-main">
                       <HelpCircle className="w-3.5 h-3.5" />
-                      <span className="absolute left-full top-1/2 -translate-y-1/2 ml-2 w-72 px-4 py-2 bg-main text-bg text-sm rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-left font-normal">
+                      <span className="absolute left-full top-1/2 -translate-y-1/2 ml-2 w-72 px-4 py-2 bg-main text-bg text-sm rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-left">
                         Total inquiries across phone, SMS, web chat, forms, and
                         DMs.
                       </span>
@@ -212,7 +212,7 @@ export default function RoiCalculator() {
                     Leads Currently Missed (%)
                     <span className="group relative cursor-pointer text-muted hover:text-main">
                       <HelpCircle className="w-3.5 h-3.5" />
-                      <span className="absolute left-full top-1/2 -translate-y-1/2 ml-2 w-72 px-4 py-2 bg-main text-bg text-sm rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-left font-normal">
+                      <span className="absolute left-full top-1/2 -translate-y-1/2 ml-2 w-72 px-4 py-2 bg-main text-bg text-sm rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-left">
                         The percentage of leads missed due to busy line,
                         off-hours, slow replies, etc.
                       </span>
@@ -245,7 +245,7 @@ export default function RoiCalculator() {
                     Qualified Lead Booking Rate (%)
                     <span className="group relative cursor-pointer text-muted hover:text-main">
                       <HelpCircle className="w-3.5 h-3.5" />
-                      <span className="absolute left-full top-1/2 -translate-y-1/2 ml-2 w-72 px-4 py-2 bg-main text-bg text-sm rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-left font-normal">
+                      <span className="absolute left-full top-1/2 -translate-y-1/2 ml-2 w-72 px-4 py-2 bg-main text-bg text-sm rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-left">
                         The percentage of qualified inquiries that schedule an
                         appointment on your calendar.
                       </span>
@@ -278,7 +278,7 @@ export default function RoiCalculator() {
                 Projection Methodology
                 <span className="group relative cursor-pointer text-muted hover:text-main">
                   <HelpCircle className="w-3.5 h-3.5" />
-                  <span className="absolute left-full top-1/2 -translate-y-1/2 ml-2 w-72 px-4 py-2 bg-main text-bg text-sm rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-left font-normal">
+                  <span className="absolute left-full top-1/2 -translate-y-1/2 ml-2 w-72 px-4 py-2 bg-main text-bg text-sm rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-left">
                     We're assuming a conservative 90% capture rate to account
                     for immediate hang-ups.
                   </span>
@@ -326,7 +326,6 @@ export default function RoiCalculator() {
             {/* Animated Mesh glowing accents */}
             <div className="absolute -bottom-32 -right-32 w-96 h-96 bg-brand/20 rounded-full blur-[100px] pointer-events-none group-hover:bg-brand/30 transition-colors duration-1000" />
             <div className="absolute -top-32 -left-32 w-96 h-96 bg-accent/10 rounded-full blur-[100px] pointer-events-none group-hover:bg-accent/20 transition-colors duration-1000" />
-            <div className="absolute inset-0 bg-grid-pattern opacity-[0.02] pointer-events-none" />
 
             <div className="relative flex flex-col h-full">
               {/* Header */}

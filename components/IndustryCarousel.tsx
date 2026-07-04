@@ -2,6 +2,7 @@
 
 import React, { useState, useRef } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { Check, ChevronLeft, ChevronRight } from "lucide-react";
 import { motion, AnimatePresence } from "motion/react";
 
@@ -197,12 +198,18 @@ export default function IndustryCarousel() {
                   </div>
                 </div>
 
-                {/* Outcome Footer */}
                 <div className="border-t border-border pt-4 mt-5 animate-fade-in-up">
-                  <p className="text-md text-muted font-medium leading-snug">
+                  <p className="text-md text-muted font-medium leading-snug mb-4">
                     <span className="font-semibold text-main">Outcome:</span>{" "}
                     {industries[activeIdx].outcome}
                   </p>
+                  <Link
+                    href={`/industries/${industries[activeIdx].id}`}
+                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-brand hover:text-brand-light transition-colors group"
+                  >
+                    View Industry Details
+                    <ChevronRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
+                  </Link>
                 </div>
               </div>
             </motion.div>

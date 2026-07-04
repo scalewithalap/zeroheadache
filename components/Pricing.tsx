@@ -23,7 +23,7 @@ interface Plan {
   popular: boolean;
 }
 
-export default function Pricing() {
+export default function Pricing({ hideHeader = false }: { hideHeader?: boolean }) {
   const plans: Plan[] = [
     {
       name: "Launch",
@@ -66,8 +66,9 @@ export default function Pricing() {
   return (
     <section className="py-18 overflow-hidden relative" id="pricing">
       {/* Header */}
-      <div className="text-center mb-14 relative z-10">
-        <motion.div
+      {!hideHeader && (
+        <div className="text-center mb-14 relative z-10">
+          <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-100px" }}
@@ -104,6 +105,7 @@ export default function Pricing() {
           message, or per API call.
         </motion.p>
       </div>
+      )}
 
       <div className="mx-auto max-w-7xl px-2 w-full z-10">
         {/* Pricing Cards Grid */}
@@ -283,7 +285,7 @@ export default function Pricing() {
                 <div className="font-semibold text-main">Extra Location</div>
                 <div className="text-brand font-sans font-bold mt-1">
                   $995{" "}
-                  <span className="text-sm text-muted font-normal">
+                  <span className="text-sm text-muted">
                     per location (one-time)
                   </span>
                 </div>
@@ -292,7 +294,7 @@ export default function Pricing() {
                 <div className="font-semibold text-main">Extra Lead Source</div>
                 <div className="text-brand font-sans font-bold mt-1">
                   $195{" "}
-                  <span className="text-sm text-muted font-normal">
+                  <span className="text-sm text-muted">
                     per source (one-time)
                   </span>
                 </div>
@@ -303,9 +305,7 @@ export default function Pricing() {
                 </div>
                 <div className="text-brand font-sans font-bold mt-1">
                   $495{" "}
-                  <span className="text-sm text-muted font-normal">
-                    per CRM (one-time)
-                  </span>
+                  <span className="text-sm text-muted">per CRM (one-time)</span>
                 </div>
               </div>
               <div className="p-4 bg-bg border border-border/60 rounded-xl">
@@ -313,10 +313,7 @@ export default function Pricing() {
                   Concurrent Call Line
                 </div>
                 <div className="text-brand font-sans font-bold mt-1">
-                  $15{" "}
-                  <span className="text-sm text-muted font-normal">
-                    / line / mo
-                  </span>
+                  $15 <span className="text-sm text-muted">/ line / mo</span>
                 </div>
               </div>
               <div className="p-4 bg-bg border border-border/60 rounded-xl">
@@ -325,9 +322,7 @@ export default function Pricing() {
                 </div>
                 <div className="text-brand font-sans font-bold mt-1">
                   $10{" "}
-                  <span className="text-sm text-muted font-normal">
-                    per appointment
-                  </span>
+                  <span className="text-sm text-muted">per appointment</span>
                 </div>
               </div>
               <div className="p-4 bg-bg border border-border/60 rounded-xl">
@@ -336,9 +331,7 @@ export default function Pricing() {
                 </div>
                 <div className="text-brand font-sans font-bold mt-1">
                   $2.50{" "}
-                  <span className="text-sm text-muted font-normal">
-                    per conversation
-                  </span>
+                  <span className="text-sm text-muted">per conversation</span>
                 </div>
               </div>
             </div>

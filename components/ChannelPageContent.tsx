@@ -275,7 +275,6 @@ export default function ChannelPageContent({
       <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
         <div className="absolute top-[-20%] left-[-10%] w-[60%] h-[60%] rounded-full bg-accent-3/20 filter blur-[130px] animate-glow-1" />
         <div className="absolute top-[30%] right-[-20%] w-[60%] h-[60%] rounded-full bg-accent-2/15 filter blur-[130px] animate-glow-2" />
-        <div className="absolute inset-0 bg-grid-pattern opacity-[0.15]" />
       </div>
 
       <div className="relative z-10 w-full max-w-6xl mx-auto px-4">
@@ -347,7 +346,7 @@ export default function ChannelPageContent({
             {/* Detailed Intro Section */}
             <AnimatedSection>
               <h2 className="text-2xl md:text-3xl font-serif text-main mb-4">
-                Overview &amp; Core Objective
+                Overview & Core Objective
               </h2>
               <div className="prose text-base md:text-lg text-muted space-y-5 leading-relaxed font-medium">
                 <p>{channel.description}</p>
@@ -455,7 +454,7 @@ export default function ChannelPageContent({
             <AnimatedSection>
               <div className="mb-8">
                 <h3 className="text-2xl md:text-3xl font-serif text-main mb-2">
-                  FAQ &amp; Details
+                  FAQ & Details
                 </h3>
                 <p className="text-sm md:text-base text-muted font-medium">
                   Everything you need to know about setting up and running{" "}

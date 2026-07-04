@@ -1,18 +1,18 @@
 import type { MetadataRoute } from "next";
-import { allChannelSlugs } from "@/lib/channels";
+import { industries } from "@/lib/industries";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://scalewithalap.com";
   const currentDate = new Date();
 
-  const channelRoutes = allChannelSlugs.map((slug) => ({
-    url: `/channels/${slug}`,
+  const industryRoutes = industries.map((ind) => ({
+    url: `/industries/${ind.id}`,
     priority: 0.8,
     changeFrequency: "weekly" as const,
   }));
 
   const routes = [
-    ...channelRoutes,
+    ...industryRoutes,
     { url: "", priority: 1.0, changeFrequency: "daily" as const },
     { url: "/security", priority: 0.7, changeFrequency: "monthly" as const },
     { url: "/about", priority: 0.6, changeFrequency: "monthly" as const },
