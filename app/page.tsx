@@ -1,5 +1,5 @@
 import React from "react";
-import SmoothScroll from "../components/SmoothScroll";
+import SmoothScroll from "../components/ui/SmoothScroll";
 import Hero from "../components/Hero";
 import ChannelsGrid from "../components/ChannelsGrid";
 import ProblemTimeline from "../components/ProblemTimeline";
@@ -7,7 +7,6 @@ import HowItWorks from "../components/HowItWorks";
 import RoiCalculator from "../components/RoiCalculator";
 import IndustryCarousel from "../components/IndustryCarousel";
 import ComparisonTable from "../components/ComparisonTable";
-import Pricing from "../components/Pricing";
 import FounderNote from "../components/FounderNote";
 import Faq from "../components/Faq";
 import CrmPartnersSection from "@/components/CrmPartnersSection";
@@ -28,17 +27,14 @@ export default function Home() {
         {/* Industry verticals carousel */}
         <IndustryCarousel />
 
+        {/* 4 Step Integration Process */}
+        <HowItWorks />
+
         {/* 10 Channels Coverage and Integrations Grid */}
         <ChannelsGrid />
 
         {/* CRM Partners Section */}
         <CrmPartnersSection />
-
-        {/* 3 Step Integration Process */}
-        <HowItWorks />
-
-        {/* Transparent outcome-based pricing */}
-        <Pricing />
 
         {/* Competitor comparison matrix */}
         <ComparisonTable />

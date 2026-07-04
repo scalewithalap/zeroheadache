@@ -202,11 +202,11 @@ export default function ChannelsGrid() {
   return (
     <section
       id="channels"
-      className="bg-bg py-18 relative overflow-hidden"
+      className="bg-surface py-18 relative overflow-hidden"
       ref={sectionRef}
     >
       <div className="mx-auto max-w-7xl px-2 w-full relative z-10">
-        <div className="text-center max-w-4xl mx-auto mb-8">
+        <div className="text-center mx-auto mb-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -227,22 +227,20 @@ export default function ChannelsGrid() {
             transition={{ duration: 0.5, delay: 0.15 }}
             className="italic text-4xl md:text-6xl font-serif text-main mb-3 leading-16"
           >
-            Every Lead.
-            <span className="text-gradient-underline">
-              {" "}
-              Answered in Seconds.
-            </span>
+            Any Channel. Any Time.{" "}
+            <span className="text-gradient-underline">Booked Instantly.</span>
           </motion.h2>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="text-base md:text-lg text-muted leading-snug font-medium mx-auto px-4"
+            className="text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-5xl"
           >
-            We cover the major channels where customers reach you — phone calls,
-            texts, social DMs, emails, Google ads, Meta ads, etc. Every lead is
-            answered, qualified, and booked automatically.
+            We cover all the major channels where customers reach you — phone
+            calls, texts, social DMs, emails, Google ads, Meta ads, lead forms,
+            web chat, etc. Every lead is answered, qualified & booked
+            automatically.
           </motion.p>
         </div>
 

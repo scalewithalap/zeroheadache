@@ -162,15 +162,35 @@ h6 {
 }
 
 .text-gradient-underline {
+  --edge-buffer-start: 0.05em; /* leading italic overshoot (A, B, W, etc.) */
+  --edge-buffer-end: 0.14em; /* trailing italic overshoot (e, y, descenders) */
+
+  display: inline;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+
+  padding-left: var(--edge-buffer-start);
+  padding-right: var(--edge-buffer-end);
+
   background-image:
     linear-gradient(160deg, var(--brand) 0%, var(--accent) 100%),
     linear-gradient(160deg, var(--brand) 0%, var(--accent) 100%);
+
+  /* Layer 1: fills the ENTIRE padded box — no math needed, since padding
+     already expanded the box to include both overshoot zones. */
   background-size:
     100% 100%,
-    100% 2px;
+    calc(100% - var(--edge-buffer-start) - var(--edge-buffer-end)) 2.75px;
+
+  /* Layer 1 starts at the true box edge (0,0) — covers left overshoot.
+     Layer 2 (underline) starts exactly at the visible text's left edge
+     (edge-buffer-start), not inside the buffer zone, then extends
+     +4px past the text's right edge for the tail. */
   background-position:
     0 0,
-    calc(100% + 4px) calc(100% - 10px);
+    calc((100% + var(--edge-buffer-start)) - var(--edge-buffer-end) - 8px)
+      calc(100% - 10px);
+
   background-repeat: no-repeat;
   -webkit-background-clip: text, border-box;
   background-clip: text, border-box;

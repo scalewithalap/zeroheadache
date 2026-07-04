@@ -23,7 +23,11 @@ interface Plan {
   popular: boolean;
 }
 
-export default function Pricing({ hideHeader = false }: { hideHeader?: boolean }) {
+export default function Pricing({
+  hideHeader = false,
+}: {
+  hideHeader?: boolean;
+}) {
   const plans: Plan[] = [
     {
       name: "Launch",
@@ -69,42 +73,42 @@ export default function Pricing({ hideHeader = false }: { hideHeader?: boolean }
       {!hideHeader && (
         <div className="text-center mb-14 relative z-10">
           <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-100px" }}
-          transition={{ duration: 0.5, delay: 0.1 }}
-          className="flex items-center justify-center gap-3 mb-4"
-        >
-          <div className="h-px w-8 bg-brand/30" />
-          <p className="text-sm font-sans font-medium uppercase tracking-widest text-brand">
-            Transparent Pricing & No Undisclosed Fees
-          </p>
-          <div className="h-px w-8 bg-brand/30" />
-        </motion.div>
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-100px" }}
+            transition={{ duration: 0.5, delay: 0.1 }}
+            className="flex items-center justify-center gap-3 mb-4"
+          >
+            <div className="h-px w-8 bg-brand/30" />
+            <p className="text-sm font-sans font-medium uppercase tracking-widest text-brand">
+              Transparent Pricing & No Undisclosed Fees
+            </p>
+            <div className="h-px w-8 bg-brand/30" />
+          </motion.div>
 
-        <motion.h3
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-100px" }}
-          transition={{ duration: 0.5, delay: 0.15 }}
-          className="italic text-4xl md:text-5xl lg:text-6xl mb-3 font-serif text-main leading-16"
-        >
-          Outcome-based Pricing.
-          <span className="text-gradient-underline"> Built for ROI.</span>
-        </motion.h3>
+          <motion.h3
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-100px" }}
+            transition={{ duration: 0.5, delay: 0.15 }}
+            className="italic text-4xl md:text-5xl lg:text-6xl mb-3 font-serif text-main leading-16"
+          >
+            Outcome-based Pricing.{" "}
+            <span className="text-gradient-underline">Built for ROI.</span>
+          </motion.h3>
 
-        <motion.p
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-100px" }}
-          transition={{ duration: 0.5, delay: 0.2 }}
-          className="text-base md:text-lg text-muted max-w-4xl mx-auto leading-snug font-medium"
-        >
-          You pay only for the conversations we handle and the booked
-          appointments we place on your calendar. Never per minute, per text
-          message, or per API call.
-        </motion.p>
-      </div>
+          <motion.p
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-100px" }}
+            transition={{ duration: 0.5, delay: 0.2 }}
+            className="text-base md:text-lg text-muted max-w-4xl mx-auto leading-snug font-medium"
+          >
+            You pay only for the conversations we handle and the booked
+            appointments we place on your calendar. Never per minute, per text
+            message, or per API call.
+          </motion.p>
+        </div>
       )}
 
       <div className="mx-auto max-w-7xl px-2 w-full z-10">

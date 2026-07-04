@@ -31,7 +31,7 @@ export default function Faq() {
   };
 
   return (
-    <section className="py-24 bg-surface border-y border-border" id="faq">
+    <section className="py-18 bg-bg" id="faq">
       {/* Inject JSON-LD Schema */}
       <script
         type="application/ld+json"
@@ -60,9 +60,8 @@ export default function Faq() {
             transition={{ duration: 0.5, delay: 0.15 }}
             className="italic text-4xl md:text-6xl font-serif text-main mb-3 leading-16"
           >
-            No Secrets Kept.
+            No Secrets Kept.{" "}
             <span className="text-gradient-underline">
-              {" "}
               Crystal Clear Answers.
             </span>
           </motion.h2>
@@ -73,22 +72,22 @@ export default function Faq() {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="text-base md:text-lg text-muted leading-snug font-medium mx-auto"
           >
-            Everything you need to know about Scale with Alap - onboarding,
-            setup, deploy and managing your 24/7 AI-native lead capture,
-            qualification, and CRM-synced booking system.
+            Got questions? We've got answers. Explore everything from
+            lightning-fast setup to how your AI employee captures & books leads
+            straight into your calendar.
           </motion.p>
 
           {/* Search bar */}
-          <div className="relative mt-5 max-w-md mx-auto">
+          <div className="relative mt-5 max-w-xl mx-auto">
             <div className="absolute inset-y-0 left-5 flex items-center pointer-events-none text-muted">
-              <Search className="w-4 h-4" />
+              <Search className="w-4.5 h-4.5" />
             </div>
             <input
               type="text"
               placeholder="Search questions or keywords..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              className="w-full pl-11 pr-4 py-3 bg-surface-2/40 border border-border rounded-full text-sm text-main placeholder-muted focus:outline-hidden focus:border-brand transition-colors duration-200"
+              className="w-full pl-12.5 pr-4 py-3 bg-surface border border-border rounded-full text-md text-main placeholder-muted focus:outline-hidden focus:border-brand transition-colors duration-200"
             />
           </div>
         </div>

@@ -3,7 +3,7 @@
 import React, { useState, useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { Check, ChevronLeft, ChevronRight } from "lucide-react";
+import { Check, ChevronLeft, ChevronRight, ExternalLink } from "lucide-react";
 import { motion, AnimatePresence } from "motion/react";
 
 import { industries } from "@/lib/industries";
@@ -41,7 +41,7 @@ export default function IndustryCarousel() {
           >
             <div className="h-px w-8 bg-brand/30" />
             <p className="text-sm font-sans font-medium uppercase tracking-widest text-brand">
-              Built For Your Exact Industry
+              Purposefully-built for your industry
             </p>
             <div className="h-px w-8 bg-brand/30" />
           </motion.div>
@@ -52,22 +52,21 @@ export default function IndustryCarousel() {
             transition={{ duration: 0.5, delay: 0.15 }}
             className="italic text-4xl md:text-6xl text-main mb-3 leading-16"
           >
-            Purposefully-built for
-            <span className="text-gradient-underline"> Your Industry.</span>
+            Your Revenue Engine.{" "}
+            <span className="text-gradient-underline">Supercharged by AI.</span>
           </motion.h3>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="text-base md:text-lg text-main leading-snug font-medium mx-auto max-w-5xl md:px-10"
+            className="text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-5xl"
           >
-            Every industry has its own emergencies, its own vocabulary, and its
-            own reasons customers call. We train your AI agent on all three —
-            then plug it straight into the lead sources, calendar and CRMs you
-            already use. If your average ticket or service is{" "}
-            <span className="font-semibold text-main">$100 or more</span>, this
-            was built with you in mind.
+            Your business isn't generic, and your AI employee shouldn't be
+            either. We train your AI agent on your industry's exact buying
+            triggers or vocabulary. If your average service is{" "}
+            <span className="font-semibold text-main">$100 or more</span>, we
+            will transform how you capture revenue.
           </motion.p>
         </div>
 
@@ -205,10 +204,10 @@ export default function IndustryCarousel() {
                   </p>
                   <Link
                     href={`/industries/${industries[activeIdx].id}`}
-                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-brand hover:text-brand-light transition-colors group"
+                    className="inline-flex items-center gap-1.5 text-md hover:-translate-y-0.5 font-semibold text-brand hover:text-brand-light transition-colors"
                   >
-                    View Industry Details
-                    <ChevronRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
+                    Learn more
+                    <ExternalLink className="w-3.5 h-3.5" strokeWidth={2.5} />
                   </Link>
                 </div>
               </div>

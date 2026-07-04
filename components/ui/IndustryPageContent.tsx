@@ -13,6 +13,7 @@ import {
   BookOpen,
   ChevronRight,
   ShieldCheck,
+  ArrowRight,
 } from "lucide-react";
 import { IndustryItem, industries } from "@/lib/industries";
 import { homeFaqs } from "@/lib/faqs";
@@ -181,142 +182,6 @@ const industryAccents: Record<
   },
 };
 
-const industryUseCases: Record<string, { title: string; story: string }> = {
-  "weight-loss-wellness-clinics": {
-    title: "6:30 PM — Instagram lead form submitted for Semaglutide",
-    story:
-      "A prospective patient sees a GLP-1 program ad while scrolling social media. They submit an inquiry expecting a response tomorrow. Our AI contacts them via SMS within 30 seconds, qualifies their treatment history, confirms they live in your medical license area, and schedules their intake consultation for tomorrow morning. Your team starts the day with confirmed appointments on the calendar.",
-  },
-  "medspas-aesthetics-centers": {
-    title: "10:15 PM — DM inquiry about Botox pricing",
-    story:
-      "A visitor sends a late-night DM asking for Botox pricing. Instead of waiting for your staff to open in the morning, our AI instantly replies, conversationally qualifies the customer as a new patient, answers their initial treatment queries, and secures a booking directly in your scheduling system.",
-  },
-  "elderly-care-in-home-services": {
-    title: "2:30 AM — Urgent call after hospital discharge",
-    story:
-      "A family realizes they need immediate home care after an unexpected discharge. They call your agency. Our AI answers on the first ring with genuine warmth, confirms the care level needed, and schedules tomorrow morning's home care assessment. The family rests easy knowing care is arranged.",
-  },
-  "hvac-repairing-services": {
-    title: "8:00 PM — Heating failure emergency call",
-    story:
-      "A homeowner's heat goes out on a freezing Sunday evening. They dial your number. The AI answers immediately, identifies the urgent breakdown, qualifies the property owner, and slots the diagnostic call to your on-call technician's dispatch queue — securing a high-value emergency dispatch.",
-  },
-  "electricians-electrical-services": {
-    title: "11:00 PM — Tripped panel in commercial building",
-    story:
-      "A commercial facility manager calls with a tripped main breaker panel. Our AI qualifies the call as a commercial property emergency, records key system specifications, and schedules the dispatch. The job is locked in before your competitors have even checked their voicemail.",
-  },
-  "pest-termite-control-services": {
-    title: "1:00 PM — Landlord spots active termite activity",
-    story:
-      "A landlord submits a web inquiry. The AI text follow-up triggers in seconds, qualifying the scope of the termite issue and scheduling a site inspection. Before scheduling, it mentions your seasonal home defense plans, paving the way for recurring protection contract revenue.",
-  },
-  "solar-panel-installation-services": {
-    title: "3:30 PM — Homeowner solar eligibility check",
-    story:
-      "A lead fills out a Facebook form. The AI instantly messages them to qualify home ownership, average electric bill size, and shade conditions. Only pre-qualified homeowners are booked onto your sales reps' schedules, ensuring zero wasted drive times.",
-  },
-  "roofing-exteriors-services": {
-    title: "5:00 PM — Storm damage roof leak inquiry",
-    story:
-      "After a massive storm, a homeowner emails about a leak. Our AI replies in seconds, confirms active water damage, checks if they've filed an insurance claim, and schedules an inspector to visit the house. Your crew is on the roof before competitors respond.",
-  },
-  "plumbing-cleaning-services": {
-    title: "6:00 AM — Frantic call about burst pipe flooding",
-    story:
-      "A burst pipe is flooding a basement. The homeowner calls. Our AI picks up, guides them step-by-step to shut off the main water valve to prevent damage, and simultaneously dispatches the next open technician to resolve the emergency.",
-  },
-  "law-firms-legal-practices": {
-    title: "9:15 PM — Personal injury lead calls down Google listings",
-    story:
-      "An accident victim calls your firm after-hours. Instead of going to voicemail, our AI answers, performs an initial conflict check, qualifies the matter type, and books their intake consultation. The lead stops calling other firms.",
-  },
-};
-
-interface IndustryMeta {
-  headlinePrefix: string;
-  headlineHighlight: string;
-  shortName: string;
-  subtitle: string;
-}
-
-const industryMetadata: Record<string, IndustryMeta> = {
-  "weight-loss-wellness-clinics": {
-    headlinePrefix:
-      "Every GLP-1 inquiry you miss is a $3,000+ patient your competitor books.",
-    headlineHighlight: "We answer them all.",
-    shortName: "Weight-Loss & Wellness",
-    subtitle:
-      "Semaglutide demand doesn't stop at 5 PM. Our AI qualifies patient eligibility, treatment history, and insurance status — then books the intake consultation before they check another clinic.",
-  },
-  "medspas-aesthetics-centers": {
-    headlinePrefix: "That 10 PM DM asking about Botox pricing?",
-    headlineHighlight: "It's tomorrow's $1,200 appointment.",
-    shortName: "Med Spa",
-    subtitle:
-      "Your highest-intent aesthetic leads come after-hours. Our AI responds in seconds, qualifies the treatment interest, and books the consultation — so your team opens to a packed schedule.",
-  },
-  "elderly-care-in-home-services": {
-    headlinePrefix:
-      "Families choosing home care call every agency on the page.",
-    headlineHighlight: "The first one to answer wins.",
-    shortName: "Elderly Care",
-    subtitle:
-      "Hospital discharges don't wait for business hours. Our AI answers with genuine warmth at 2 AM, qualifies the care level, and books the in-home assessment — before the family calls the next agency.",
-  },
-  "hvac-repairing-services": {
-    headlinePrefix: "No heat in January. No AC in July.",
-    headlineHighlight: "Your phone should never go to voicemail.",
-    shortName: "HVAC",
-    subtitle:
-      "Emergency HVAC calls are worth $450–$2,500. Our AI picks up on the first ring, confirms it's a real emergency, checks homeownership, and dispatches the job — even at 2 AM on a Sunday.",
-  },
-  "electricians-electrical-services": {
-    headlinePrefix: "A tripped panel at midnight. A rewiring quote by morning.",
-    headlineHighlight: "Both booked before your competitor wakes up.",
-    shortName: "Electrical",
-    subtitle:
-      "Electrical leads span emergencies and six-figure commercial projects. Our AI qualifies both — confirming property type, panel specs, and urgency — then books the right slot on your calendar.",
-  },
-  "pest-termite-control-services": {
-    headlinePrefix: "Nobody waits on a pest emergency.",
-    headlineHighlight: "They call the next name on Google in 90 seconds.",
-    shortName: "Pest Control",
-    subtitle:
-      "Our AI agent answers instantly, qualifies the infestation type and urgency, books the same-day inspection, and quietly offers the recurring protection plan that turns one panic call into years of contract revenue.",
-  },
-  "solar-panel-installation-services": {
-    headlinePrefix: "Half your solar leads are renters or shaded roofs.",
-    headlineHighlight: "Stop wasting your reps' drive time.",
-    shortName: "Solar",
-    subtitle:
-      "Solar leads cost $50–$200 each. Our AI runs every inquiry through your exact criteria — homeownership, electric bill, roof shade — so your sales reps only drive to homes worth the trip.",
-  },
-  "roofing-exteriors-services": {
-    headlinePrefix: "After a storm, homeowners call five roofers in one hour.",
-    headlineHighlight: "The one who inspects first wins the claim.",
-    shortName: "Roofing",
-    subtitle:
-      "Our AI agent answers every storm-damage call instantly, confirms active leaking and insurance status, and books the inspection — so your crew is on the roof before competitors return the voicemail.",
-  },
-  "plumbing-cleaning-services": {
-    headlinePrefix: "A burst pipe floods $10,000 in damage per hour.",
-    headlineHighlight:
-      "Our AI picks up and talks them through the shut-off valve.",
-    shortName: "Plumbing",
-    subtitle:
-      "While guiding the homeowner through stopping the damage, our AI agent simultaneously qualifies the severity and dispatches the nearest open technician — a booked emergency visit before you've even woken up.",
-  },
-  "law-firms-legal-practices": {
-    headlinePrefix: "The accident victim calling at 9 PM stops dialing",
-    headlineHighlight: "the moment someone picks up.",
-    shortName: "Legal",
-    subtitle:
-      "In personal injury and family law, the firm that answers first gets the case. Our AI agent qualifies the matter type, checks for existing representation, and books the intake consultation — 24/7.",
-  },
-};
-
 // ─────────────────────────────────────────────────────────────────────────────
 // Animated section wrapper
 // ─────────────────────────────────────────────────────────────────────────────
@@ -417,18 +282,6 @@ export default function IndustryPageContent({
   };
 
   const accent = gradientColorMap[config.accentKey] || gradientColorMap.teal;
-  const useCase = industryUseCases[industry.id] || {
-    title: `Real-world ${industry.name} scenario`,
-    story: industry.solutionStatement,
-  };
-
-  const meta = (industryMetadata[industry.id] as IndustryMeta) || {
-    headlinePrefix: `Every missed lead is revenue your competitor books.`,
-    headlineHighlight: `We answer them all for ${industry.name}.`,
-    shortName: industry.name,
-    subtitle: `Our AI agent answers every inbound lead across calls, texts, DMs, and web forms — qualifies them against your custom business rules — and books confirmed appointments directly onto your calendar. 24/7/365.`,
-  };
-
   const otherIndustries = industries.filter((ind) => ind.id !== industry.id);
 
   return (
@@ -449,9 +302,9 @@ export default function IndustryPageContent({
             transition={{ duration: 0.5, delay: 0.1 }}
             className="text-4xl md:text-6xl font-serif italic text-main tracking-tight leading-[1.15] max-w-5xl mx-auto"
           >
-            {meta.headlinePrefix}{" "}
+            {industry.headlinePrefix}{" "}
             <span className="text-gradient-underline">
-              {meta.headlineHighlight}
+              {industry.headlineHighlight}
             </span>
           </motion.h1>
 
@@ -462,7 +315,7 @@ export default function IndustryPageContent({
             transition={{ duration: 0.5, delay: 0.15 }}
             className="text-lg md:text-xl text-muted leading-relaxed font-medium max-w-5xl mx-auto mt-6"
           >
-            {meta.subtitle}
+            {industry.subtitle}
           </motion.p>
 
           <motion.div
@@ -470,13 +323,20 @@ export default function IndustryPageContent({
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="mt-8 mb-4"
+            className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4 w-full sm:w-auto mx-auto my-6"
           >
             <Link
-              href="/contact"
-              className={`inline-flex items-center justify-center gap-2 ${accent.bg} text-white font-sans font-semibold px-8 py-4 rounded-full transition-all duration-200 shadow-md hover:shadow-lg hover:scale-[1.02] uppercase text-sm tracking-wider`}
+              href="/book-a-call"
+              className="inline-flex items-center justify-center gap-2 bg-brand text-white font-semibold px-8 py-4 rounded-full hover:bg-brand/90 transition-all duration-200 shadow-md hover:shadow-lg group text-base text-center cursor-pointer"
             >
-              BOOK A DEMO
+              Book a 30-min Call
+              <ArrowRight className="w-5 h-5 transition-transform duration-200 group-hover:translate-x-1" />
+            </Link>
+            <Link
+              href="/pricing"
+              className="inline-flex items-center justify-center border border-border bg-surface/40 hover:bg-surface-2/80 backdrop-blur-xs text-main font-semibold px-8 py-4 rounded-full transition-all duration-200 text-base text-center cursor-pointer"
+            >
+              Explore Plans
             </Link>
           </motion.div>
         </div>
@@ -682,10 +542,10 @@ export default function IndustryPageContent({
                   </span>
                 </div>
                 <h4 className="text-xl md:text-3xl font-serif italic text-main">
-                  &ldquo;{useCase.title}&rdquo;
+                  &ldquo;{industry.useCaseTitle}&rdquo;
                 </h4>
                 <p className="text-sm md:text-base text-muted leading-relaxed font-medium">
-                  {useCase.story}
+                  {industry.useCaseStory}
                 </p>
               </div>
             </AnimatedSection>

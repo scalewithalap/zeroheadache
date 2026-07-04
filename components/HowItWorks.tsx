@@ -14,7 +14,7 @@ import {
   AnswerAndQualifyVisual,
   BookAndSyncVisual,
   ProveAndProtectVisual,
-} from "./HowItWorksVisuals";
+} from "./ui/HowItWorksVisuals";
 
 interface StepItem {
   num: string;
@@ -120,19 +120,20 @@ export default function HowItWorks() {
             transition={{ duration: 0.5, delay: 0.15 }}
             className="italic text-4xl md:text-6xl font-serif text-main mb-3 leading-16"
           >
-            From First Ring to
-            <span className="text-gradient-underline"> Booked Job.</span>
+            From First Ring to Booked Job.{" "}
+            <span className="text-gradient-underline">Fully Automated.</span>
           </motion.h2>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="text-base md:text-lg text-muted max-w-3xl leading-snug font-medium mx-auto"
+            className="text-base md:text-lg text-muted max-w-6xl leading-snug font-medium mx-auto md:px-4"
           >
-            Here's exactly what happens after you sign up — no vague promises,
-            no manual busywork left for you. Most businesses go live within
-            days, using the number, calendar, and CRM they already have.
+            Zero guesswork. Zero manual setup — 100% done-for-you. We integrate
+            your AI agent directly with your existing channels, calendar & CRM,
+            transforming your lead flow into a fully automated revenue engine in
+            just days.
           </motion.p>
         </div>
 

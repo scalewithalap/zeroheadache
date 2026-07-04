@@ -6,10 +6,7 @@ import { TrendingUp, Zap } from "lucide-react";
 
 export default function FounderNote() {
   return (
-    <section
-      className="py-24 bg-transparent text-main relative"
-      id="founder-note"
-    >
+    <section className="py-18 bg-surface text-main relative" id="founder-note">
       {/* Background decoration */}
       <div className="absolute inset-0 z-0 pointer-events-none opacity-30">
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] rounded-full bg-accent-2/15 filter blur-3xl animate-pulse" />

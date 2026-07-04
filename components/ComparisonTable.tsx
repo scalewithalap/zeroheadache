@@ -125,10 +125,10 @@ export default function ComparisonTable() {
 
   return (
     <section
-      className="py-24 bg-bg text-main relative overflow-hidden"
+      className="py-18 bg-surface text-main relative overflow-hidden"
       id="comparison"
     >
-      <div className="mx-auto max-w-7xl px-4 w-full">
+      <div className="mx-auto max-w-7xl w-full">
         {/* Section Header */}
         <div className="text-center mb-10 relative z-10">
           <motion.div
@@ -149,10 +149,10 @@ export default function ComparisonTable() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.5, delay: 0.15 }}
-            className="italic text-4xl md:text-5xl lg:text-6xl mb-3 font-serif text-main leading-16"
+            className="italic text-4xl md:text-6xl font-serif text-main mb-3 leading-16"
           >
-            The Old Way is Broken.
-            <span className="text-gradient-underline"> See Why We Win!</span>
+            The Old Way is Broken.{" "}
+            <span className="text-gradient-underline">See Why We Win!</span>
           </motion.h2>
           <motion.p
             initial={{ opacity: 0, y: 20 }}

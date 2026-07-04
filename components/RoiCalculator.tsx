@@ -115,23 +115,24 @@ export default function RoiCalculator() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.5, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl text-main mb-3 leading-16"
+            className="italic text-4xl md:text-6xl font-serif text-main mb-3 leading-16"
           >
-            What Unanswered Leads
-            <span className="text-gradient-underline pr-[2px]"> Cost You?</span>
+            How much Unanswered Leads{" "}
+            <span className="text-gradient-underline">Really Cost You?</span>
           </motion.h2>
 
-          <motion.div
+          <motion.p
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="text-base md:text-lg text-main leading-snug px-6 font-medium mx-auto max-w-4xl"
+            className="text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-6xl md:px-4"
           >
-            Adjust the sliders below based on your current business metrics.
-            Watch how fast missed phone calls and unread messages compound into
-            lost revenue, and see what you recover.
-          </motion.div>
+            Every missed call is a missed paycheck! Adjust the sliders below to
+            see approximately how much revenue is bleeding out of your business
+            every month, and how quickly your AI employee turns lost leads into
+            booked revenue.
+          </motion.p>
         </div>
 
         {/* Calculator Grid */}
@@ -475,7 +476,7 @@ export default function RoiCalculator() {
 
                   <div className="relative w-full sm:w-auto text-center sm:text-right">
                     <p className="text-sm text-white/80 font-semibold mb-1">
-                      Projected ROI
+                      Potential ROI
                     </p>
                     <div className="flex items-baseline justify-center sm:justify-end gap-1.5 py-1">
                       <div className="text-2xl font-serif text-success font-bold leading-none flex items-center gap-1.5 justify-center sm:justify-end">

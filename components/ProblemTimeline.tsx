@@ -108,29 +108,26 @@ export default function ProblemTimeline() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.5, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl text-main mb-3 leading-16"
+            className="italic text-4xl md:text-6xl font-serif text-main mb-3 leading-16"
           >
-            Your Best Leads Call while
+            Your Best Leads Call while{" "}
             <span className="text-gradient-underline">
-              {" "}
               Your Hands are Full.
             </span>
           </motion.h2>
 
-          <motion.div
+          <motion.p
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="text-base md:text-lg text-main leading-snug px-2 font-medium mx-auto"
+            className="text-base md:text-lg text-muted leading-snug px-2 font-medium mx-auto"
           >
-            <p>
-              Under the hood, mid-treatment, on a roof, with a client — that's
-              when the phone rings, and rolls to voicemail. Most of the cases 8
-              out of 10 callers never leave any voicemail. They hang up, tap the
-              next name on Google, and book with whoever picks up first.
-            </p>
-          </motion.div>
+            Under the hood, mid-treatment, on a roof, with a client — that's
+            when the phone rings, and rolls to voicemail. Most of the cases 8
+            out of 10 callers never leave any voicemail. They hang up, tap the
+            next name on Google, and book with whoever picks up first.
+          </motion.p>
         </div>
 
         {/* ─── SINGLE ROW FOR VISUAL CARD & REFRAME CARD ─── */}

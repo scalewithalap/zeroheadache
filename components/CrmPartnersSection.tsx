@@ -61,7 +61,7 @@ export default function CrmPartnersSection() {
   return (
     <section
       ref={containerRef}
-      className="relative py-18 overflow-hidden bg-surface"
+      className="relative py-18 overflow-hidden bg-bg"
     >
       {/* Header */}
       <div className="text-center mb-8 relative z-10">
@@ -82,21 +82,21 @@ export default function CrmPartnersSection() {
           initial={{ opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
           transition={{ duration: 0.5, delay: 0.15 }}
-          className="italic text-4xl md:text-5xl lg:text-6xl mb-2 font-serif text-main leading-tight"
+          className="italic text-4xl md:text-5xl lg:text-6xl mb-3 font-serif text-main leading-16"
         >
-          Instantly Synced with
-          <span className="text-gradient-underline"> Your CRM.</span>
+          Your Existing CRM.{" "}
+          <span className="text-gradient-underline">Synced in Seconds.</span>
         </motion.h3>
 
         <motion.p
           initial={{ opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
           transition={{ duration: 0.5, delay: 0.2 }}
-          className="text-base md:text-lg text-muted max-w-4xl mx-auto leading-snug font-medium px-6"
+          className="text-base md:text-lg text-muted max-w-5xl mx-auto leading-snug font-medium"
         >
-          Every lead our AI captures & qualifies, syncs straight into the CRM
-          you already use. No setup headaches, no switching tools — it just
-          connects seemlessly & securely.
+          Every lead your AI employee qualifies drops instantly into your
+          existing CRM. No manual data entry, no setup headaches, and no new
+          tools to learn — just a seamless, automated flow of booked revenue.
         </motion.p>
       </div>
 

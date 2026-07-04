@@ -96,10 +96,10 @@ export default function Footer() {
           </span>
 
           <div className="relative max-w-3xl mx-auto mb-2">
-            <h2 className="text-5xl md:text-6xl lg:text-7xl font-serif">
+            <h2 className="italic text-5xl md:text-6xl lg:text-7xl font-serif">
               Fill Your Calendar.
               <br />
-              <span className="italic text-gradient">Don't Add Headcount.</span>
+              <span className="text-gradient">Don't Add Headcount.</span>
             </h2>
           </div>
 
