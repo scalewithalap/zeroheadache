@@ -2,7 +2,7 @@ import React from "react";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { channelPages, allChannelSlugs } from "@/lib/channels";
-import ChannelPageContent from "@/components/ui/ChannelPageContent";
+import ChannelPageContent from "@/components/channels/details-page";
 
 // ─────────────────────────────────────────────────────────────────────────────
 // Static generation — pre-render all 10 channel pages at build time

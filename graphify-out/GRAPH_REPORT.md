@@ -1,7 +1,7 @@
 # Graph Report - scalewithalap  (2026-07-05)
 
 ## Corpus Check
-- 54 files · ~91,089 words
+- 54 files · ~112,598 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
@@ -35,7 +35,7 @@ Nodes (2): getRotationTransition(), getTransition()
 ## Knowledge Gaps
 - **Thin community `Community 1`** (6 nodes): `page.tsx`, `page.tsx`, `ChannelPage()`, `generateMetadata()`, `generateStaticParams()`, `IndustryPage()`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 4`** (4 nodes): `CircularText.tsx`, `CircularText()`, `getRotationTransition()`, `getTransition()`
+- **Thin community `Community 4`** (4 nodes): `circular-text.tsx`, `CircularText()`, `getRotationTransition()`, `getTransition()`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
 
 ## Suggested Questions

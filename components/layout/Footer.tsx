@@ -10,6 +10,7 @@ import {
   Calendar,
   CircleDollarSign,
 } from "lucide-react";
+import { LogoMarquee } from "../shared/logo-marquee";
 
 export default function Footer() {
   const schemaMarkup = {
@@ -17,14 +18,14 @@ export default function Footer() {
     "@graph": [
       {
         "@type": "Service",
-        "@id": "https://scalewithalap.com/#service",
+        "@id": "https://scalewithalap.com/pricing",
         name: "Scale with Alap",
         serviceType: "Managed Lead Capture, Qualification, and Booking Service",
         provider: {
           "@type": "Organization",
           name: "Scale with Alap",
           url: "https://scalewithalap.com",
-          logo: "https://scalewithalap.com/alap.webp",
+          logo: "https://scalewithalap.com/logo.webp",
         },
         description:
           "AI-native managed service that answers, qualifies, and books every inbound lead across 10 channels 24/7/365, then syncs each booking to your CRM.",
@@ -82,7 +83,7 @@ export default function Footer() {
       />
 
       {/* FINAL CTA SECTION */}
-      <section className="cta-gradient py-24 text-main relative overflow-hidden text-center border-t border-border">
+      <section className="cta-gradient pt-18 pb-8 text-main relative overflow-hidden text-center">
         {/* Background animation blobs */}
         <div className="absolute inset-0 z-0 pointer-events-none opacity-80">
           <div className="absolute opacity-70 top-[10%] left-[25%] w-[350px] h-[350px] rounded-full bg-accent/15 filter blur-3xl animate-glow-1" />
@@ -114,7 +115,7 @@ export default function Footer() {
               className="w-full sm:w-auto inline-flex items-center hover:scale-105 justify-center gap-1.5 bg-brand text-white font-semibold px-8 py-4 rounded-full transition-all duration-200 shadow-md group cursor-pointer"
             >
               <Clock className="w-4 h-4" />
-              Book a 30-min Call
+              Book a Call
             </a>
             <a
               href="/pricing"
@@ -148,6 +149,8 @@ export default function Footer() {
             </span>
           </div>
         </div>
+
+        <LogoMarquee />
       </section>
 
       {/* FOOTER */}

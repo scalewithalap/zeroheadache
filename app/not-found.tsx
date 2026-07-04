@@ -10,7 +10,6 @@ export const metadata = {
 export default function NotFound() {
   return (
     <main className="flex-1 flex flex-col w-full relative pt-28 items-center justify-center min-h-[60vh]">
-
       <section className="relative z-10 py-16 px-4 text-center max-w-lg space-y-6">
         <div className="bg-accent/5 p-4 rounded-full w-fit mx-auto border border-accent/10">
           <AlertCircle className="w-12 h-12 text-accent" />
@@ -39,7 +38,7 @@ export default function NotFound() {
             href="/book-a-call"
             className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brand text-white font-semibold px-6 py-3.5 rounded-full hover:bg-brand/90 transition-all duration-200 cursor-pointer shadow-xs"
           >
-            Book a 30-min call
+            Book a Call
             <ArrowRight className="w-4 h-4" />
           </a>
         </div>

@@ -16,7 +16,7 @@ import {
 } from "lucide-react";
 import { motion } from "motion/react";
 import { faqSections } from "@/lib/faqs";
-import FaqAccordion from "@/components/ui/FaqAccordion";
+import FaqAccordion from "@/components/faq/accordion";
 import Link from "next/link";
 
 // Helper to render the section icon dynamically
@@ -72,7 +72,9 @@ export default function FAQPage() {
         if (matchIdx !== -1) {
           setActiveIdx(matchIdx);
           if (scrollRef.current) {
-            const activeTab = scrollRef.current.children[matchIdx] as HTMLElement;
+            const activeTab = scrollRef.current.children[
+              matchIdx
+            ] as HTMLElement;
             if (activeTab) {
               activeTab.scrollIntoView({
                 behavior: "smooth",
@@ -114,7 +116,9 @@ export default function FAQPage() {
           setActiveIdx(matchIdx);
           // Scroll tab into view
           if (scrollRef.current) {
-            const activeTab = scrollRef.current.children[matchIdx] as HTMLElement;
+            const activeTab = scrollRef.current.children[
+              matchIdx
+            ] as HTMLElement;
             if (activeTab) {
               activeTab.scrollIntoView({
                 behavior: "smooth",
@@ -127,7 +131,10 @@ export default function FAQPage() {
       }
     };
 
-    const observer = new IntersectionObserver(observerCallback, observerOptions);
+    const observer = new IntersectionObserver(
+      observerCallback,
+      observerOptions,
+    );
 
     // Observe each section
     faqSections.forEach((section) => {
@@ -385,7 +392,7 @@ export default function FAQPage() {
               href="/book-a-call"
               className="inline-flex items-center justify-center gap-2 bg-brand text-white font-semibold px-7 py-3.5 rounded-full hover:bg-brand/90 hover:scale-102 shadow-md hover:shadow-lg transition-all duration-200"
             >
-              Book a 30-min Call
+              Book a Call
               <ArrowRight className="w-4 h-4" />
             </Link>
             <Link

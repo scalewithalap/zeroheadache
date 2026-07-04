@@ -17,7 +17,7 @@ import {
 } from "lucide-react";
 import { IndustryItem, industries } from "@/lib/industries";
 import { homeFaqs } from "@/lib/faqs";
-import { TechStack } from "@/components/ui/TechStack";
+import { LogoMarquee } from "@/components/shared/logo-marquee";
 
 // ─────────────────────────────────────────────────────────────────────────────
 // Gradient color helpers — extract the primary accent from Tailwind gradient
@@ -329,7 +329,7 @@ export default function IndustryPageContent({
               href="/book-a-call"
               className="inline-flex items-center justify-center gap-2 bg-brand text-white font-semibold px-8 py-4 rounded-full hover:bg-brand/90 transition-all duration-200 shadow-md hover:shadow-lg group text-base text-center cursor-pointer"
             >
-              Book a 30-min Call
+              Book a Call
               <ArrowRight className="w-5 h-5 transition-transform duration-200 group-hover:translate-x-1" />
             </Link>
             <Link
@@ -373,9 +373,9 @@ export default function IndustryPageContent({
         </section>
       </div>
 
-      {/* TechStack Component full width */}
+      {/* LogoMarquee Component full width */}
       <div className="w-full border-y border-border/40 bg-surface-2/20 py-8 mb-16">
-        <TechStack />
+        <LogoMarquee />
       </div>
 
       <div className="relative z-10 w-full max-w-7xl mx-auto px-4">

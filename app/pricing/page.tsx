@@ -9,8 +9,9 @@ import {
   ArrowRight,
   ShieldCheck,
   Star,
+  ArrowDown,
 } from "lucide-react";
-import Pricing from "@/components/Pricing";
+import Pricing from "@/components/pricing/Pricing";
 import { motion, AnimatePresence } from "motion/react";
 import Link from "next/link";
 import { pricingFaqs } from "@/lib/faqs";
@@ -26,7 +27,7 @@ export default function PricingPage() {
   );
 
   return (
-    <main className="flex-1 flex flex-col w-full relative bg-bg overflow-hidden">
+    <main className="flex-1 flex flex-col w-full relative overflow-hidden">
       {/* Hero Section */}
       <section className="relative min-h-screen flex items-center pt-24 overflow-hidden bg-bg">
         {/* Background Gradients & Grid */}
@@ -84,7 +85,7 @@ export default function PricingPage() {
                 className="inline-flex items-center justify-center gap-2 bg-brand text-white font-semibold px-8 py-4 rounded-full hover:bg-brand/90 transition-all duration-200 shadow-md hover:shadow-lg group text-base text-center cursor-pointer"
               >
                 View Plans
-                <ArrowRight className="w-4 h-4 text-white group-hover:translate-x-1 transition-transform" />
+                <ArrowDown className="w-4 h-4 text-white group-hover:translate-x-1 transition-transform" />
               </a>
             </div>
 
@@ -136,7 +137,7 @@ export default function PricingPage() {
       <Pricing hideHeader={true} />
 
       {/* FAQs Accordion Section */}
-      <section className="relative z-10 py-12 max-w-7xl mx-auto w-full">
+      <section className="relative bg-surface z-10 py-12 max-w-7xl mx-auto w-full">
         <div className="max-w-4xl mx-auto mb-16" id="pricing-faq">
           <div className="text-center max-w-4xl mx-auto mb-8">
             <motion.div

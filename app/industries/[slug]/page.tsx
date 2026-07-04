@@ -2,7 +2,7 @@ import React from "react";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { industries } from "@/lib/industries";
-import IndustryPageContent from "@/components/ui/IndustryPageContent";
+import IndustryPageContent from "@/components/industries/details-page";
 
 export function generateStaticParams() {
   return industries.map((ind) => ({ slug: ind.id }));

@@ -2,18 +2,19 @@
 
 import React, { useState, useEffect } from "react";
 import {
-  ArrowRight,
   CheckCircle2,
   MessageSquare,
   Phone,
   Calendar,
   Zap,
   Star,
+  BotMessageSquare,
+  ExternalLink,
 } from "lucide-react";
 import { motion, AnimatePresence } from "motion/react";
-import CircularText from "@/components/ui/CircularText";
-import { TechStack } from "./ui/TechStack";
+import CircularText from "@/components/shared/circular-text";
 import Link from "next/link";
+import { TestimonialMarquee } from "../shared/testimonials-marquee";
 
 interface ChatMessage {
   sender: "user" | "ai" | "system";
@@ -138,16 +139,16 @@ export default function Hero() {
   return (
     <section className="relative min-h-screen flex items-center pt-24 overflow-hidden bg-bg">
       {/* Background Gradients */}
-      <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
+      <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden opacity-50">
         <div className="absolute top-[-40%] left-[-20%] w-[80%] h-[80%] rounded-full bg-accent-3/40 filter blur-[150px] animate-glow-1" />
         <div className="absolute top-[20%] right-[-30%] w-[85%] h-[85%] rounded-full bg-accent-2/30 filter blur-[150px] animate-glow-2" />
         <div className="absolute bottom-[-20%] left-[0%] w-[60%] h-[60%] rounded-full bg-accent-3/20 filter blur-[150px] animate-glow-3" />
       </div>
 
-      <div className="mx-auto px-2 w-full z-10 flex flex-col items-center justify-center gap-16 py-12">
-        {/* Left Column: Typography & Conversion Copy */}
+      <div className="mx-auto px-2 w-full z-10 flex flex-col items-center justify-center gap-16 py-8">
+        {/* Typography & Conversion Copy */}
         <div className="w-full flex flex-col items-center text-center max-w-6xl">
-          <div className="text-muted flex items-center animate-fade-in-up mb-14 max-w-fit mx-auto">
+          <div className="text-muted flex items-center animate-fade-in-up mb-12 max-w-fit mx-auto">
             <svg
               xmlns="http://www.w3.org/2000/svg"
               fill="none"
@@ -194,16 +195,17 @@ export default function Hero() {
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4 w-full sm:w-auto mb-6 mx-auto">
             <Link
               href="/book-a-call"
-              className="inline-flex items-center justify-center gap-2 bg-brand text-white font-semibold px-8 py-4 rounded-full hover:bg-brand/90 transition-all duration-200 shadow-md hover:shadow-lg group text-base text-center cursor-pointer"
+              className="inline-flex items-center justify-center gap-2 bg-brand hover:bg-accent text-white font-semibold px-8 py-3 rounded-full transition-all duration-200 shadow-md hover:shadow-lg group text-lg text-center cursor-pointer"
             >
-              Book a 30-min Call
-              <ArrowRight className="w-5 h-5 transition-transform duration-200 group-hover:translate-x-1" />
+              Book a Call
+              <ExternalLink className="w-4.5 h-4.5" />
             </Link>
             <Link
               href="/pricing"
-              className="inline-flex items-center justify-center border border-border bg-surface/40 hover:bg-surface-2/80 backdrop-blur-xs text-main font-semibold px-8 py-4 rounded-full transition-all duration-200 text-base text-center cursor-pointer"
+              className="inline-flex items-center justify-center gap-1.5 border border-border bg-surface hover:bg-bg backdrop-blur-xs text-main font-semibold px-8 py-3 rounded-full transition-all duration-200 text-lg text-center cursor-pointer"
             >
-              Explore Plans
+              <BotMessageSquare className="w-5 h-5" />
+              Try Live Demo
             </Link>
           </div>
 
@@ -362,7 +364,7 @@ export default function Hero() {
           </div>
         </div>
 
-        <TechStack />
+        <TestimonialMarquee />
       </div>
     </section>
   );

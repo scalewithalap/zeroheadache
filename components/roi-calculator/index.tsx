@@ -10,7 +10,7 @@ import {
   TrendingDown,
   CircleCheckBig,
 } from "lucide-react";
-import CurvedLoop from "./ui/CurvedLoop";
+import CurvedLoop from "@/components/shared/curved-loop";
 import Link from "next/link";
 
 export default function RoiCalculator() {

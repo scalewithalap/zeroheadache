@@ -14,7 +14,7 @@ import {
   AnswerAndQualifyVisual,
   BookAndSyncVisual,
   ProveAndProtectVisual,
-} from "./ui/HowItWorksVisuals";
+} from "./steps-visuals";
 
 interface StepItem {
   num: string;

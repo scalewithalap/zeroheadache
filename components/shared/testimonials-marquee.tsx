@@ -165,7 +165,7 @@ export const TestimonialMarquee = memo(function TestimonialMarquee() {
 
   return (
     <section
-      className="relative w-full py-4 md:py-6 overflow-hidden"
+      className="relative w-full pt-2 md:pt-4 overflow-hidden"
       style={{
         maskImage:
           "linear-gradient(to right, transparent, black 10%, black 90%, transparent)",

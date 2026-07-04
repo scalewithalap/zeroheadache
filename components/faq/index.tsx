@@ -3,7 +3,7 @@
 import React, { useState } from "react";
 import { Search, HelpCircle, ArrowRight } from "lucide-react";
 import { motion } from "motion/react";
-import FaqAccordion from "./ui/FaqAccordion";
+import FaqAccordion from "./accordion";
 import { homeFaqs } from "@/lib/faqs";
 import Link from "next/link";
 

@@ -1,6 +1,6 @@
 import React from "react";
 import { Check, Info, ArrowRight, Star } from "lucide-react";
-import CalEmbed from "@/components/ui/CalEmbed";
+import CalEmbed from "@/components/shared/cal-com";
 import Image from "next/image";
 
 export const metadata = {

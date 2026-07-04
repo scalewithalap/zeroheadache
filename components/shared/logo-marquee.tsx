@@ -135,16 +135,9 @@ function LogoSet() {
   );
 }
 
-export const TechStack = memo(function TechStack() {
+export const LogoMarquee = memo(function LogoMarquee() {
   return (
-    <div className="w-full flex flex-col items-center justify-center pb-6 md:pb-12 pt-2 md:pt-4">
-      {/* Editorial eyebrow with subtle visual pulses */}
-      <div className="flex items-center justify-center gap-3 mb-12">
-        <p className="text-md tracking-tight text-muted/90 font-sans font-medium select-none">
-          We have partnered with the best & they trust us
-        </p>
-      </div>
-
+    <div className="w-full flex flex-col items-center justify-center pt-8 md:pt-16 pb-4">
       {/* Structured horizontal band with soft top and bottom borders */}
       <div className="w-full">
         <div

@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import { Instrument_Serif, Bricolage_Grotesque } from "next/font/google";
 import "./globals.css";
-import Navbar from "../components/layout/Header";
-import Footer from "../components/layout/Footer";
-import ScrollToTop from "../components/ui/ScrollToTop";
+import Navbar from "../components/layout/header";
+import Footer from "../components/layout/footer";
+import ScrollToTop from "../components/shared/scroll-to-top";
 
 const instrumentSerif = Instrument_Serif({
   variable: "--font-instrument-serif",

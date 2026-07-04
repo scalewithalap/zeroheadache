@@ -1,15 +1,15 @@
 import React from "react";
-import SmoothScroll from "../components/ui/SmoothScroll";
-import Hero from "../components/Hero";
-import ChannelsGrid from "../components/ChannelsGrid";
-import ProblemTimeline from "../components/ProblemTimeline";
-import HowItWorks from "../components/HowItWorks";
-import RoiCalculator from "../components/RoiCalculator";
-import IndustryCarousel from "../components/IndustryCarousel";
-import ComparisonTable from "../components/ComparisonTable";
-import FounderNote from "../components/FounderNote";
-import Faq from "../components/Faq";
-import CrmPartnersSection from "@/components/CrmPartnersSection";
+import SmoothScroll from "../components/shared/smooth-scroll";
+import Hero from "../components/hero";
+import ChannelsGrid from "../components/channels";
+import ProblemTimeline from "../components/problem";
+import HowItWorks from "../components/how-it-works";
+import RoiCalculator from "../components/roi-calculator";
+import IndustryCarousel from "../components/industries";
+import ComparisonTable from "../components/comparison";
+import Faq from "../components/faq";
+import CrmPartnersSection from "@/components/crms";
+import FounderNote from "@/components/founder";
 
 export default function Home() {
   return (
@@ -42,7 +42,6 @@ export default function Home() {
         {/* Interactive FAQs Accordion */}
         <Faq />
 
-        {/* Founders letter */}
         <FounderNote />
       </main>
     </SmoothScroll>
