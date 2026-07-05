@@ -211,7 +211,7 @@ export default function ChannelsGrid() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
-            transition={{ duration: 0.5, delay: 0.1 }}
+            transition={{ duration: 0.25, delay: 0.1 }}
             className="flex items-center justify-center gap-3 mb-4"
           >
             <div className="h-px w-8 bg-brand/30" />
@@ -224,7 +224,7 @@ export default function ChannelsGrid() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
-            transition={{ duration: 0.5, delay: 0.15 }}
+            transition={{ duration: 0.25, delay: 0.15 }}
             className="italic text-4xl md:text-6xl font-serif text-main mb-3 leading-16"
           >
             Any Channel. Any Time.{" "}
@@ -234,7 +234,7 @@ export default function ChannelsGrid() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
-            transition={{ duration: 0.5, delay: 0.2 }}
+            transition={{ duration: 0.25, delay: 0.2 }}
             className="text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-5xl"
           >
             We cover all the major channels where customers reach you — phone
@@ -246,9 +246,17 @@ export default function ChannelsGrid() {
 
         {/* 10 Channels Bento Grid */}
         <div className="grid grid-flow-row-dense grid-cols-1 md:grid-cols-2 lg:grid-cols-4 auto-rows-[280px] gap-4 md:gap-6">
-          {channels.map((channel) => (
-            <div
+          {channels.map((channel, idx) => (
+            <motion.div
               key={channel.name}
+              initial={{ opacity: 0, y: 80 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-100px" }}
+              transition={{
+                duration: 0.5,
+                delay: idx * 0.05,
+                ease: "easeOut",
+              }}
               className={`relative rounded-3xl overflow-hidden group cursor-pointer border border-border shadow-md hover:shadow-xl transition-all duration-300 ${channel.colSpan} ${channel.rowSpan}`}
             >
               {/* Background Image */}
@@ -298,7 +306,7 @@ export default function ChannelsGrid() {
                   </Link>
                 </div>
               </div>
-            </div>
+            </motion.div>
           ))}
         </div>
       </div>

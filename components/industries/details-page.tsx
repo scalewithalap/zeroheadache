@@ -299,7 +299,7 @@ export default function IndustryPageContent({
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: 0.1 }}
+            transition={{ duration: 0.25, delay: 0.1 }}
             className="text-4xl md:text-6xl font-serif italic text-main tracking-tight leading-[1.15] max-w-5xl mx-auto"
           >
             {industry.headlinePrefix}{" "}
@@ -312,7 +312,7 @@ export default function IndustryPageContent({
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: 0.15 }}
+            transition={{ duration: 0.25, delay: 0.15 }}
             className="text-lg md:text-xl text-muted leading-relaxed font-medium max-w-5xl mx-auto mt-6"
           >
             {industry.subtitle}
@@ -322,7 +322,7 @@ export default function IndustryPageContent({
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: 0.2 }}
+            transition={{ duration: 0.25, delay: 0.2 }}
             className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4 w-full sm:w-auto mx-auto my-6"
           >
             <Link

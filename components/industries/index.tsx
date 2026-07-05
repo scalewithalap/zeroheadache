@@ -36,7 +36,7 @@ export default function IndustryCarousel() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: 0.1 }}
+            transition={{ duration: 0.25, delay: 0.1 }}
             className="flex items-center justify-center gap-3 mb-4"
           >
             <div className="h-px w-8 bg-brand/30" />
@@ -49,7 +49,7 @@ export default function IndustryCarousel() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: 0.15 }}
+            transition={{ duration: 0.25, delay: 0.15 }}
             className="italic text-4xl md:text-6xl text-main mb-3 leading-16"
           >
             Your Revenue Engine.{" "}
@@ -59,7 +59,7 @@ export default function IndustryCarousel() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: 0.2 }}
+            transition={{ duration: 0.25, delay: 0.2 }}
             className="text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-5xl"
           >
             Your business isn't generic, and your AI employee shouldn't be
@@ -71,7 +71,13 @@ export default function IndustryCarousel() {
         </div>
 
         {/* Horizontal Tabs Selector Wrapper */}
-        <div className="relative max-w-7xl mx-auto mb-4 px-10">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5, delay: 0.1 }}
+          className="relative max-w-7xl mx-auto mb-4 px-10"
+        >
           {/* Left Arrow Button */}
           <button
             onClick={() => scroll("left")}
@@ -116,10 +122,16 @@ export default function IndustryCarousel() {
           >
             <ChevronRight className="w-4.5 h-4.5" />
           </button>
-        </div>
+        </motion.div>
 
         {/* Detailed Showcase Card */}
-        <div className="max-w-7xl mx-auto w-full">
+        <motion.div
+          initial={{ opacity: 0, y: 50 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-100px" }}
+          transition={{ duration: 0.5, delay: 0.2 }}
+          className="max-w-7xl mx-auto w-full"
+        >
           <AnimatePresence mode="wait">
             <motion.div
               key={activeIdx}
@@ -213,7 +225,7 @@ export default function IndustryCarousel() {
               </div>
             </motion.div>
           </AnimatePresence>
-        </div>
+        </motion.div>
       </div>
     </section>
   );

@@ -218,7 +218,7 @@ export default function FAQPage() {
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.1 }}
+            transition={{ duration: 0.25, delay: 0.1 }}
             className="flex items-center justify-center gap-3 mb-4"
           >
             <div className="h-px w-8 bg-brand/30" />
@@ -231,7 +231,7 @@ export default function FAQPage() {
           <motion.h1
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.15 }}
+            transition={{ duration: 0.25, delay: 0.15 }}
             className="italic text-5xl md:text-7xl font-serif text-main mb-5 leading-16"
           >
             Help Center &<span className="text-gradient-underline"> FAQs.</span>
@@ -240,7 +240,7 @@ export default function FAQPage() {
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.2 }}
+            transition={{ duration: 0.25, delay: 0.2 }}
             className="text-base md:text-lg text-muted max-w-2xl mx-auto mb-6 font-medium leading-snug px-2 md:px-6"
           >
             Find detailed answers to questions about onboarding, integrations,

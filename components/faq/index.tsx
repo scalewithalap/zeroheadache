@@ -31,20 +31,20 @@ export default function Faq() {
   };
 
   return (
-    <section className="py-18 bg-bg" id="faq">
+    <section className="pb-18 bg-surface z-10" id="faq">
       {/* Inject JSON-LD Schema */}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
-      <div className="mx-auto max-w-5xl w-full">
+      <div className="mx-auto max-w-5xl w-full -mt-36">
         {/* Header */}
         <div className="text-center max-w-4xl mx-auto mb-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
-            transition={{ duration: 0.5, delay: 0.1 }}
+            transition={{ duration: 0.25, delay: 0.1 }}
             className="flex items-center justify-center gap-3 mb-4"
           >
             <div className="h-px w-8 bg-brand/30" />
@@ -57,7 +57,7 @@ export default function Faq() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
-            transition={{ duration: 0.5, delay: 0.15 }}
+            transition={{ duration: 0.25, delay: 0.15 }}
             className="italic text-4xl md:text-6xl font-serif text-main mb-3 leading-16"
           >
             No Secrets Kept.{" "}
@@ -69,7 +69,7 @@ export default function Faq() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
-            transition={{ duration: 0.5, delay: 0.2 }}
+            transition={{ duration: 0.25, delay: 0.2 }}
             className="text-base md:text-lg text-muted leading-snug font-medium mx-auto"
           >
             Got questions? We've got answers. Explore everything from
@@ -78,7 +78,13 @@ export default function Faq() {
           </motion.p>
 
           {/* Search bar */}
-          <div className="relative mt-5 max-w-xl mx-auto">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.5, delay: 0.1 }}
+            className="relative mt-5 max-w-xl mx-auto"
+          >
             <div className="absolute inset-y-0 left-5 flex items-center pointer-events-none text-muted">
               <Search className="w-4.5 h-4.5" />
             </div>
@@ -89,7 +95,7 @@ export default function Faq() {
               onChange={(e) => setSearchQuery(e.target.value)}
               className="w-full pl-12.5 pr-4 py-3 bg-surface border border-border rounded-full text-md text-main placeholder-muted focus:outline-hidden focus:border-brand transition-colors duration-200"
             />
-          </div>
+          </motion.div>
         </div>
 
         {/* FAQ Accordion List */}

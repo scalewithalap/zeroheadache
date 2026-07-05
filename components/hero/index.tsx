@@ -1,141 +1,11 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
-import {
-  CheckCircle2,
-  MessageSquare,
-  Phone,
-  Calendar,
-  Zap,
-  Star,
-  BotMessageSquare,
-  ExternalLink,
-} from "lucide-react";
-import { motion, AnimatePresence } from "motion/react";
-import CircularText from "@/components/shared/circular-text";
+import { Zap, Star, BotMessageSquare, CalendarCheck2 } from "lucide-react";
 import Link from "next/link";
 import { TestimonialMarquee } from "../shared/testimonials-marquee";
-
-interface ChatMessage {
-  sender: "user" | "ai" | "system";
-  text: string;
-  delay: number;
-}
-
-interface Scenario {
-  channel: string;
-  icon: React.ReactNode;
-  industry: string;
-  value: string;
-  messages: ChatMessage[];
-}
-
-const scenarios: Scenario[] = [
-  {
-    channel: "SMS / Text",
-    icon: <MessageSquare className="w-4 h-4 text-accent" />,
-    industry: "HVAC Services",
-    value: "$450 Value",
-    messages: [
-      {
-        sender: "user",
-        text: "Hey, my AC stopped blowing cold air. Can someone come out today?",
-        delay: 800,
-      },
-      {
-        sender: "ai",
-        text: "Oh no, we can definitely help with that. Are you the homeowner at this address?",
-        delay: 1800,
-      },
-      {
-        sender: "user",
-        text: "Yes, I am. Located in North End.",
-        delay: 1000,
-      },
-      {
-        sender: "ai",
-        text: "Great. I have an opening at 2:00 PM today with our lead technician. Does that work?",
-        delay: 1800,
-      },
-      { sender: "user", text: "Yes, that works perfect.", delay: 900 },
-      {
-        sender: "system",
-        text: "✓ Appointment Booked! Pushing to CRM & dispatched.",
-        delay: 1200,
-      },
-    ],
-  },
-  {
-    channel: "Web Chat",
-    icon: <Zap className="w-4 h-4 text-brand" />,
-    industry: "EV Charger Installation",
-    value: "$1,800 Value",
-    messages: [
-      {
-        sender: "user",
-        text: "Hi, I just bought a Tesla and need a Level 2 charger installed at my home.",
-        delay: 800,
-      },
-      {
-        sender: "ai",
-        text: "Congratulations on the new car! Do you already have the charger unit, or would you like us to provide one?",
-        delay: 1800,
-      },
-      {
-        sender: "user",
-        text: "I have the Tesla Wall Connector already.",
-        delay: 1000,
-      },
-      {
-        sender: "ai",
-        text: "Perfect. We can send an electrician tomorrow at 10:00 AM for a site assessment and installation quote. Does that work?",
-        delay: 2000,
-      },
-      { sender: "user", text: "Yes, 10 AM is great.", delay: 900 },
-      {
-        sender: "system",
-        text: "✓ Appointment Booked! Synced to ServiceTitan.",
-        delay: 1200,
-      },
-    ],
-  },
-];
+import { LogoMarquee } from "../shared/logo-marquee";
 
 export default function Hero() {
-  const [currentScenario, setCurrentScenario] = useState(0);
-  const [activeStep, setActiveStep] = useState(0);
-  const [visibleMessages, setVisibleMessages] = useState<ChatMessage[]>([]);
-
-  // Logic to simulate chat writing
-  useEffect(() => {
-    setVisibleMessages([]);
-    let messageIndex = 0;
-    const currentScenarioData = scenarios[currentScenario];
-    let timeoutId: NodeJS.Timeout;
-
-    const showNextMessage = () => {
-      if (messageIndex < currentScenarioData.messages.length) {
-        const nextMessage = currentScenarioData.messages[messageIndex];
-        timeoutId = setTimeout(() => {
-          setVisibleMessages((prev) => [...prev, nextMessage]);
-          messageIndex++;
-          setActiveStep(Math.min(messageIndex, 4));
-          showNextMessage();
-        }, nextMessage.delay);
-      } else {
-        // Wait and reset/go to next scenario
-        timeoutId = setTimeout(() => {
-          setCurrentScenario((prev) => (prev + 1) % scenarios.length);
-        }, 5000);
-      }
-    };
-
-    // Start typing
-    showNextMessage();
-
-    return () => clearTimeout(timeoutId);
-  }, [currentScenario]);
-
   return (
     <section className="relative min-h-screen flex items-center pt-24 overflow-hidden bg-bg">
       {/* Background Gradients */}
@@ -145,7 +15,7 @@ export default function Hero() {
         <div className="absolute bottom-[-20%] left-[0%] w-[60%] h-[60%] rounded-full bg-accent-3/20 filter blur-[150px] animate-glow-3" />
       </div>
 
-      <div className="mx-auto px-2 w-full z-10 flex flex-col items-center justify-center gap-16 py-8">
+      <div className="mx-auto px-2 w-full z-10 flex flex-col items-center justify-center py-8">
         {/* Typography & Conversion Copy */}
         <div className="w-full flex flex-col items-center text-center max-w-6xl">
           <div className="text-muted flex items-center animate-fade-in-up mb-12 max-w-fit mx-auto">
@@ -180,9 +50,9 @@ export default function Hero() {
             </svg>
           </div>
 
-          <h1 className="text-5xl md:text-7xl lg:text-8xl font-serif text-main leading-[1.08] tracking-tight mb-6">
+          <h1 className="text-5xl md:text-7xl lg:text-8xl font-serif text-main leading-none tracking-tight mb-6 italic">
             You Didn't Build Your Business to{" "}
-            <span className="italic text-gradient">Babysit Your Phone.</span>
+            <span className="text-gradient">Babysit Your Phone.</span>
           </h1>
 
           <p className="text-lg md:text-xl text-muted leading-relaxed mb-6 font-medium mx-auto">
@@ -198,7 +68,7 @@ export default function Hero() {
               className="inline-flex items-center justify-center gap-2 bg-brand hover:bg-accent text-white font-semibold px-8 py-3 rounded-full transition-all duration-200 shadow-md hover:shadow-lg group text-lg text-center cursor-pointer"
             >
               Book a Call
-              <ExternalLink className="w-4.5 h-4.5" />
+              <CalendarCheck2 className="w-4.5 h-4.5" />
             </Link>
             <Link
               href="/pricing"
@@ -251,120 +121,26 @@ export default function Hero() {
             </div>
           </div>
         </div>
+        <TestimonialMarquee className="py-6 md:py-12" />
 
-        {/* Right Column: Live Mock Lead Simulator */}
+        {/* Right Column: Live Mock Lead Simulator 
         <div className="w-full flex justify-center items-center relative mt-8 max-w-6xl">
-          <div className="absolute -top-20.5 right-50.5 z-9 scale-75 hidden md:block">
-            <CircularText
-              text="BOOK A CALL NOW • GROW YOUR BUSINESS • "
-              onHover="speedUp"
-              spinDuration={20}
-              className="text-accent"
-            />
-          </div>
-
           <div className="relative z-10 w-full max-w-xl bg-surface border border-border rounded-[32px] shadow-2xl p-4 overflow-hidden">
-            {/* Top Bar of Mobile Device Mockup */}
             <div className="flex justify-between items-center px-4 pb-4 border-b border-border">
               <div className="flex items-center gap-2">
                 <div className="w-3 h-3 rounded-full bg-red-500" />
-                <div className="w-3 h-3 rounded-full bg-yellow-400" />
+                <div className="w-3 h-3 rounded-full bg-yellow-500" />
                 <div className="w-3 h-3 rounded-full bg-green-500" />
               </div>
               <div className="text-sm font-sans text-muted bg-surface-2 px-2.5 py-0.5 rounded-full flex items-center gap-2 border border-border">
                 <span className="w-1.5 h-1.5 rounded-full bg-success animate-ping" />
-                Live AI Agent
-              </div>
-            </div>
-
-            {/* Simulated Window Info */}
-            <div className="py-3 px-2 flex justify-between items-center">
-              <div className="flex items-center gap-2">
-                <div className="p-1.5 bg-brand/10 rounded-lg">
-                  {scenarios[currentScenario].icon}
-                </div>
-                <div>
-                  <div className="text-sm font-semibold text-main">
-                    {scenarios[currentScenario].channel}
-                  </div>
-                  <div className="text-sm text-muted">
-                    {scenarios[currentScenario].industry}
-                  </div>
-                </div>
-              </div>
-              <div className="text-sm font-semibold text-success bg-success/10 px-2.5 py-1 rounded-full">
-                {scenarios[currentScenario].value}
-              </div>
-            </div>
-
-            {/* Chat Body */}
-            <div className="h-[290px] overflow-y-auto px-2 py-3 bg-surface-2/40 rounded-2xl flex flex-col gap-3 scrollbar-none">
-              <AnimatePresence>
-                {visibleMessages.map((msg, i) => {
-                  if (msg.sender === "user") {
-                    return (
-                      <motion.div
-                        key={i}
-                        initial={{ opacity: 0, y: 10, scale: 0.95 }}
-                        animate={{ opacity: 1, y: 0, scale: 1 }}
-                        className="self-end max-w-[85%] bg-surface-2 border border-border rounded-2xl rounded-tr-none px-4 py-2.5 text-sm text-main shadow-xs"
-                      >
-                        {msg.text}
-                      </motion.div>
-                    );
-                  } else if (msg.sender === "ai") {
-                    return (
-                      <motion.div
-                        key={i}
-                        initial={{ opacity: 0, y: 10, scale: 0.95 }}
-                        animate={{ opacity: 1, y: 0, scale: 1 }}
-                        className="self-start max-w-[85%] bg-brand text-white rounded-2xl rounded-tl-none px-4 py-2.5 text-sm font-medium shadow-md"
-                      >
-                        {msg.text}
-                      </motion.div>
-                    );
-                  } else {
-                    return (
-                      <motion.div
-                        key={i}
-                        initial={{ opacity: 0, scale: 0.9 }}
-                        animate={{ opacity: 1, scale: 1 }}
-                        className="self-center w-full max-w-[90%] bg-success/10 border border-success/20 text-success rounded-xl py-2 px-3 text-sm font-sans flex items-center gap-2 mt-1"
-                      >
-                        <CheckCircle2 className="w-3.5 h-3.5 shrink-0" />
-                        <span>{msg.text}</span>
-                      </motion.div>
-                    );
-                  }
-                })}
-              </AnimatePresence>
-            </div>
-
-            {/* Simulated Live Action Indicators */}
-            <div className="mt-4 pt-3 border-t border-border grid grid-cols-3 gap-2 text-center">
-              <div
-                className={`p-2 rounded-xl border transition-all duration-300 ${activeStep >= 1 ? "bg-brand/10 border-brand/20 text-brand" : "bg-transparent border-border/40 text-muted"}`}
-              >
-                <Phone className="w-4 h-4 mx-auto mb-1" />
-                <div className="text-[10px] font-semibold">1. Capture</div>
-              </div>
-              <div
-                className={`p-2 rounded-xl border transition-all duration-300 ${activeStep >= 2 ? "bg-brand/10 border-brand/20 text-brand" : "bg-transparent border-border/40 text-muted"}`}
-              >
-                <MessageSquare className="w-4 h-4 mx-auto mb-1" />
-                <div className="text-[10px] font-semibold">2. Qualify</div>
-              </div>
-              <div
-                className={`p-2 rounded-xl border transition-all duration-300 ${activeStep >= 4 ? "bg-brand/10 border-brand/20 text-brand" : "bg-transparent border-border/40 text-muted"}`}
-              >
-                <Calendar className="w-4 h-4 mx-auto mb-1" />
-                <div className="text-[10px] font-semibold">3. Book</div>
+                Live AI Receptionist
               </div>
             </div>
           </div>
-        </div>
+        </div>*/}
 
-        <TestimonialMarquee />
+        <LogoMarquee className="py-2" />
       </div>
     </section>
   );

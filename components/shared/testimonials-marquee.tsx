@@ -158,14 +158,20 @@ function TestimonialCard({
   );
 }
 
-export const TestimonialMarquee = memo(function TestimonialMarquee() {
+interface TestimonialMarqueeProps {
+  className?: string;
+}
+
+export const TestimonialMarquee = memo(function TestimonialMarquee({
+  className,
+}: TestimonialMarqueeProps) {
   // Split testimonials into two rows
   const row1 = TESTIMONIALS.slice(0, 5);
   const row2 = TESTIMONIALS.slice(5, 10);
 
   return (
     <section
-      className="relative w-full pt-2 md:pt-4 overflow-hidden"
+      className={`relative w-full overflow-hidden ${className || "py-2 md:py-4"}`}
       style={{
         maskImage:
           "linear-gradient(to right, transparent, black 10%, black 90%, transparent)",
@@ -174,10 +180,10 @@ export const TestimonialMarquee = memo(function TestimonialMarquee() {
       }}
     >
       {/* Row 1 — scrolls left */}
-      <div className="testimonial-marquee-shell mb-3 md:mb-4">
-        <div className="testimonial-track-left flex w-max gap-3 md:gap-4">
+      <div className="testimonial-marquee-shell mb-2 md:mb-4">
+        <div className="testimonial-track-left flex w-max gap-2 md:gap-4">
           {[0, 1].map((copy) => (
-            <div key={copy} className="flex gap-3 md:gap-4">
+            <div key={copy} className="flex gap-2 md:gap-4">
               {row1.map((t, i) => (
                 <TestimonialCard
                   key={`${copy}-${i}`}
@@ -192,9 +198,9 @@ export const TestimonialMarquee = memo(function TestimonialMarquee() {
 
       {/* Row 2 — scrolls right */}
       <div className="testimonial-marquee-shell">
-        <div className="testimonial-track-right flex w-max gap-3 md:gap-4">
+        <div className="testimonial-track-right flex w-max gap-2 md:gap-4">
           {[0, 1].map((copy) => (
-            <div key={copy} className="flex gap-3 md:gap-4">
+            <div key={copy} className="flex gap-2 md:gap-4">
               {row2.map((t, i) => (
                 <TestimonialCard
                   key={`${copy}-${i}`}

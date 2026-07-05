@@ -2,8 +2,9 @@
 
 import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "motion/react";
-import { CheckCircle, Phone, PhoneOff, Zap } from "lucide-react";
+import { CheckCircle, LogOut, Phone, PhoneOff, Zap } from "lucide-react";
 import Image from "next/image";
+import CircularText from "../shared/circular-text";
 
 /* ─── Trades & Background Config ───────────────────────────────────────── */
 interface TradeOption {
@@ -83,7 +84,7 @@ export default function ProblemTimeline() {
 
   return (
     <section
-      className="pt-24 pb-12 bg-bg text-main relative overflow-hidden"
+      className="pt-18 pb-10 bg-bg text-main relative overflow-hidden"
       id="problem"
     >
       <div className="mx-auto max-w-7xl px-2 w-full relative z-10 flex flex-col">
@@ -93,7 +94,7 @@ export default function ProblemTimeline() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
-            transition={{ duration: 0.5, delay: 0.1 }}
+            transition={{ duration: 0.25, delay: 0.1 }}
             className="flex items-center justify-center gap-3 mb-4"
           >
             <div className="h-px w-8 bg-brand/30" />
@@ -107,7 +108,7 @@ export default function ProblemTimeline() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
-            transition={{ duration: 0.5, delay: 0.15 }}
+            transition={{ duration: 0.25, delay: 0.15 }}
             className="italic text-4xl md:text-6xl font-serif text-main mb-3 leading-16"
           >
             Your Best Leads Call while{" "}
@@ -120,7 +121,7 @@ export default function ProblemTimeline() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
-            transition={{ duration: 0.5, delay: 0.2 }}
+            transition={{ duration: 0.25, delay: 0.2 }}
             className="text-base md:text-lg text-muted leading-snug px-2 font-medium mx-auto"
           >
             Under the hood, mid-treatment, on a roof, with a client — that's
@@ -133,7 +134,13 @@ export default function ProblemTimeline() {
         {/* ─── SINGLE ROW FOR VISUAL CARD & REFRAME CARD ─── */}
         <div className="flex flex-col lg:flex-row gap-6 items-stretch w-full">
           {/* Left Column: DYNAMIC VISUAL DASHBOARD CARD (Framed Visuals + Notification) */}
-          <div className="w-full lg:w-[420px] lg:shrink-0 bg-surface border border-border rounded-3xl p-4 shadow-lg flex flex-col gap-4 relative justify-between ring-1 ring-black/5">
+          <motion.div
+            initial={{ opacity: 0, x: -100 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true, margin: "-100px" }}
+            transition={{ duration: 0.5, delay: 0.1 }}
+            className="w-full lg:w-[420px] lg:shrink-0 bg-surface border border-border rounded-3xl p-4 shadow-lg flex flex-col gap-4 relative justify-between ring-1 ring-black/5"
+          >
             {/* Framed Image Container */}
             <div className="relative h-60 w-full rounded-2xl overflow-hidden bg-surface-2 flex-1 min-h-[220px] shadow-inner">
               {TRADES.map((trade, idx) => (
@@ -218,7 +225,7 @@ export default function ProblemTimeline() {
                     className="bg-white border border-accent/10 rounded-2xl p-4 shadow-[0_8px_30px_rgb(220,38,38,0.08)] w-full flex items-center gap-4 relative ring-1 ring-accent/10"
                   >
                     <div className="shrink-0 w-12 h-12 rounded-full bg-accent/5 flex items-center justify-center text-accent border border-accent/20">
-                      <PhoneOff className="w-5 h-5" />
+                      <PhoneOff className="w-5 h-5 animate-pulse" />
                     </div>
                     <div className="flex-1 min-w-0">
                       <div className="text-[11px] font-bold uppercase tracking-wider text-accent mb-0.5">
@@ -246,24 +253,24 @@ export default function ProblemTimeline() {
                     animate={{ opacity: 1, scale: 1, y: 0 }}
                     exit={{ opacity: 0, scale: 0.95, y: -10 }}
                     transition={{ duration: 0.3 }}
-                    className="bg-white border border-success/10 rounded-2xl p-4 shadow-[0_8px_30px_rgba(152,131,255,0.08)] w-full flex items-center gap-4 relative ring-1 ring-success/5"
+                    className="bg-white border border-brand/10 rounded-2xl p-4 shadow-[0_8px_30px_rgba(152,131,255,0.08)] w-full flex items-center gap-4 relative ring-1 ring-brand/5"
                   >
-                    <div className="shrink-0 w-12 h-12 rounded-full bg-success/5 flex items-center justify-center text-success border border-success/20">
-                      <CheckCircle className="w-5 h-5" />
+                    <div className="w-12 h-12 rounded-full bg-brand flex items-center justify-center text-white relative z-10 shadow-md">
+                      <LogOut className="w-5 h-5" />
                     </div>
                     <div className="flex-1 min-w-0">
-                      <div className="text-[11px] font-bold uppercase tracking-wider text-success mb-0.5 flex items-center gap-1.5">
+                      <div className="text-[11px] font-bold uppercase tracking-wider text-brand mb-0.5 flex items-center gap-1.5">
                         Customer calls competitor
                       </div>
                       <div className="text-sm font-bold text-main truncate">
-                        Competitor answered in 35s.
+                        Competitor answered in 25s.
                       </div>
                       <div className="text-xs text-muted font-medium mt-0.5">
                         Appointment confirmed & booked
                       </div>
                     </div>
                     <div className="shrink-0 text-right">
-                      <span className="text-xs text-success font-black uppercase tracking-wider bg-success/5 px-2.5 py-1 rounded-md border border-success/20">
+                      <span className="text-xs text-accent font-black uppercase tracking-wider bg-accent/5 px-2.5 py-1 rounded-md border border-accent/20">
                         -{TRADES[activeIdx].value}
                       </span>
                     </div>
@@ -271,10 +278,31 @@ export default function ProblemTimeline() {
                 )}
               </AnimatePresence>
             </div>
-          </div>
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0 }}
+            whileInView={{ opacity: 1 }}
+            viewport={{ once: true, margin: "-100px" }}
+            transition={{ duration: 0.5, delay: 0.15 }}
+            className="absolute top-26.5 -right-19.5 z-5 scale-75 hidden md:block"
+          >
+            <CircularText
+              text="STOP LOSING LEADS • START BOOKING JOBS • "
+              onHover="speedUp"
+              spinDuration={20}
+              className="text-accent"
+            />
+          </motion.div>
 
           {/* Right Column: THE REFRAME CALLOUT */}
-          <div className="flex-1 w-full relative p-6 md:p-8 rounded-3xl bg-zinc-950 text-white border border-zinc-800 shadow-xl overflow-hidden flex flex-col justify-between h-full">
+          <motion.div
+            initial={{ opacity: 0, x: 100 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true, margin: "-100px" }}
+            transition={{ duration: 0.5, delay: 0.1 }}
+            className="z-10 flex-1 w-full relative p-6 md:p-8 rounded-3xl bg-zinc-950 text-white border border-zinc-800 shadow-xl overflow-hidden flex flex-col justify-between h-full"
+          >
             {/* Mesh glowing accents */}
             <div className="absolute -bottom-20 -right-20 w-64 h-64 bg-brand/35 rounded-full blur-[90px] pointer-events-none" />
             <div className="absolute -top-20 -left-20 w-64 h-64 bg-accent/20 rounded-full blur-[90px] pointer-events-none" />
@@ -323,10 +351,12 @@ export default function ProblemTimeline() {
                         The Reality
                       </div>
                       <p className="text-md font-medium leading-relaxed text-white/80">
-                        You already paid to generate leads. When you miss their
-                        calls, a competitor down the road instantly turns your{" "}
+                        You're already spending thousands to generate
+                        high-intent leads. But when you miss their calls or
+                        reply an hour too late, a competitor down the road steps
+                        in and instantly turns your{" "}
                         <span className="text-accent-2 font-semibold">
-                          ad spend into their booked revenue
+                          hard-earned ad spend into their booked revenue
                         </span>
                         .
                       </p>
@@ -343,56 +373,70 @@ export default function ProblemTimeline() {
                         </span>
                       </div>
                       <p className="text-md font-medium leading-relaxed text-white/80">
-                        Our AI agent integrates with your existing channels,
-                        ensuring every qualified lead is instantly{" "}
+                        We build & manage your complete AI speed-to-lead & AI
+                        receptionist system. It connects seamlessly to your
+                        existing channels, calendar & CRM, guaranteeing every
+                        inbound lead is{" "}
                         <span className="text-success/90 font-semibold">
-                          answered, booked, and logged
-                        </span>{" "}
-                        into your CRM.
+                          answered, qualified, booked & logged
+                        </span>
+                        .
                       </p>
                     </div>
                   </div>
                 </div>
               </div>
             </div>
-          </div>
+          </motion.div>
         </div>
 
         {/* Horizontal Bullets */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
           {/* Bullet 1 */}
-          <div className="flex items-start gap-4 p-6 rounded-3xl bg-surface border border-border shadow-lg transition-all duration-300">
+          <motion.div
+            initial={{ opacity: 0, y: 50 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-80px" }}
+            transition={{ duration: 0.5, delay: 0.15 }}
+            className="flex items-start gap-4 p-6 rounded-3xl bg-surface border border-border shadow-lg transition-all duration-300"
+          >
             <div className="shrink-0 p-2.5 rounded-xl bg-brand/5 border border-brand/10 text-brand">
               <CheckCircle className="w-5 h-5" />
             </div>
             <div>
-              <h4 className="text-2xl font-semibold text-brand">
-                Keep Your Existing Marketing
+              <h4 className="text-3xl font-bold text-brand">
+                Supercharge Your Existing Marketing.
               </h4>
               <p className="text-md font-medium text-muted leading-snug mt-1.5">
-                We don't modify your ads, website, content or SEO. We simply
-                connect our AI agent to your existing channels to capture and
-                secure the high-value leads you have already paid for.
+                Keep your ads, website, and SEO exactly as they are. Our AI
+                plugs directly into your current setup, seemlessly converting
+                the costly leads you're already generating every day.
               </p>
             </div>
-          </div>
+          </motion.div>
 
           {/* Bullet 2 */}
-          <div className="flex items-start gap-4 p-6 rounded-3xl bg-surface border border-border shadow-lg transition-all duration-300">
+          <motion.div
+            initial={{ opacity: 0, y: 50 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-80px" }}
+            transition={{ duration: 0.5, delay: 0.15 }}
+            className="flex items-start gap-4 p-6 rounded-3xl bg-surface border border-border shadow-lg transition-all duration-300"
+          >
             <div className="shrink-0 p-2.5 rounded-xl bg-brand/5 border border-brand/10 text-brand">
               <Zap className="w-5 h-5" />
             </div>
             <div>
-              <h4 className="text-2xl font-semibold text-brand">
-                Outcome-Driven Pricing
+              <h4 className="text-3xl font-bold text-brand">
+                Pay For Results, Not Minutes.
               </h4>
               <p className="text-md font-medium text-muted leading-snug mt-1.5">
-                Monthly tiers scaled directly to your booked appointments. Pay
-                only for the results we deliver, with zero per-minute,
-                per-message, or hidden API connection charges.
+                Predictable monthly tiers based purely on booked appointments.
+                No sneaky API fees, zero per-minute charges, and no paying for
+                missed calls — you only pay for the actual conversations.
               </p>
             </div>
-          </div>
+          </motion.div>
         </div>
       </div>
     </section>

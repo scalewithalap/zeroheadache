@@ -135,9 +135,17 @@ function LogoSet() {
   );
 }
 
-export const LogoMarquee = memo(function LogoMarquee() {
+interface LogoMarqueeProps {
+  className?: string;
+}
+
+export const LogoMarquee = memo(function LogoMarquee({
+  className,
+}: LogoMarqueeProps) {
   return (
-    <div className="w-full flex flex-col items-center justify-center pt-8 md:pt-16 pb-4">
+    <div
+      className={`w-full flex flex-col items-center justify-center ${className || "md:py-4 py-2"}`}
+    >
       {/* Structured horizontal band with soft top and bottom borders */}
       <div className="w-full">
         <div

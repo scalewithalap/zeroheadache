@@ -68,7 +68,7 @@ export default function CrmPartnersSection() {
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
-          transition={{ duration: 0.5, delay: 0.1 }}
+          transition={{ duration: 0.25, delay: 0.1 }}
           className="flex items-center justify-center gap-3 mb-4"
         >
           <div className="h-px w-8 bg-brand/30" />
@@ -81,7 +81,7 @@ export default function CrmPartnersSection() {
         <motion.h3
           initial={{ opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
-          transition={{ duration: 0.5, delay: 0.15 }}
+          transition={{ duration: 0.25, delay: 0.15 }}
           className="italic text-4xl md:text-5xl lg:text-6xl mb-3 font-serif text-main leading-16"
         >
           Your Existing CRM.{" "}
@@ -91,7 +91,7 @@ export default function CrmPartnersSection() {
         <motion.p
           initial={{ opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
-          transition={{ duration: 0.5, delay: 0.2 }}
+          transition={{ duration: 0.25, delay: 0.2 }}
           className="text-base md:text-lg text-muted max-w-5xl mx-auto leading-snug font-medium"
         >
           Every lead your AI employee qualifies drops instantly into your
@@ -110,7 +110,7 @@ export default function CrmPartnersSection() {
             visible: {
               opacity: 1,
               transition: {
-                staggerChildren: 0.03,
+                staggerChildren: 0.08,
               },
             },
           }}

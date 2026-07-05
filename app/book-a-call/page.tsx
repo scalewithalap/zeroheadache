@@ -139,7 +139,7 @@ export default function BookCallPage() {
       {/* Grid & Calendar Section */}
       <section
         id="calendar-section"
-        className="relative z-10 py-16 md:py-24 border-t border-border/50 max-w-7xl mx-auto px-4 w-full space-y-16"
+        className="relative z-10 py-9 md:py-18 border-t border-border/50 max-w-7xl mx-auto px-4 w-full space-y-16"
       >
         {/* Bullets Grid */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-left">

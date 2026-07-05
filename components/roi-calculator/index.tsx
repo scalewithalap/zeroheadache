@@ -10,7 +10,7 @@ import {
   TrendingDown,
   CircleCheckBig,
 } from "lucide-react";
-import CurvedLoop from "@/components/shared/curved-loop";
+import CurvedLoop from "@/components/shared/curved-text-marquee";
 import Link from "next/link";
 
 export default function RoiCalculator() {
@@ -80,27 +80,21 @@ export default function RoiCalculator() {
       id="roi-calculator"
     >
       <CurvedLoop
-        marqueeText="BOOK APPOINTMENTS 24/7 WITH AI ✦ CAPTURE EVERY SINGLE CALL ✦ STOP BLEEDING LEADS TO COMPETITORS ✦ TURN MISSED CALLS INTO REVENUE ✦ "
+        marqueeText="STOP LOSING REVENUE TO COMPETITORS ✦ NEVER MISS ANOTHER LEAD ✦ BOOK APPOINTMENTS 24/7 WITH AI ✦ TURN MISSED CALLS INTO REVENUE ✦ "
         speed={1}
         curveAmount={500}
         interactive={false}
         className="text-brand font-sans tracking-tight"
       />
 
-      {/* Background blobs */}
-      <div className="absolute inset-0 z-0 pointer-events-none opacity-40">
-        <div className="absolute top-[20%] left-[30%] w-[400px] h-[400px] rounded-full bg-brand/10 filter blur-3xl" />
-        <div className="absolute bottom-[20%] right-[10%] w-[400px] h-[400px] rounded-full bg-accent-2/20 filter blur-3xl" />
-      </div>
-
-      <div className="mx-auto max-w-7xl px-2 w-full relative -mt-36">
+      <div className="mx-auto max-w-7xl px-2 w-full relative -mt-40">
         {/* Header */}
         <div className="text-center max-w-6xl mx-auto mb-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
-            transition={{ duration: 0.5, delay: 0.1 }}
+            transition={{ duration: 0.25, delay: 0.1 }}
             className="flex items-center justify-center gap-3 mb-4"
           >
             <div className="h-px w-8 bg-brand/30" />
@@ -114,7 +108,7 @@ export default function RoiCalculator() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
-            transition={{ duration: 0.5, delay: 0.15 }}
+            transition={{ duration: 0.25, delay: 0.15 }}
             className="italic text-4xl md:text-6xl font-serif text-main mb-3 leading-16"
           >
             How much Unanswered Leads{" "}
@@ -125,20 +119,26 @@ export default function RoiCalculator() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
-            transition={{ duration: 0.5, delay: 0.2 }}
+            transition={{ duration: 0.25, delay: 0.2 }}
             className="text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-6xl md:px-4"
           >
-            Every missed call is a missed paycheck! Adjust the sliders below to
+            Every missed call is a missed paycheck. Adjust the sliders below to
             see approximately how much revenue is bleeding out of your business
-            every month, and how quickly your AI employee turns lost leads into
-            booked revenue.
+            every month! The good news? AI systems are recovering $42,000+ in
+            lost jobs annually for businesses like yours.
           </motion.p>
         </div>
 
         {/* Calculator Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
           {/* Sliders (Left Column) */}
-          <div className="lg:col-span-7 bg-surface border border-border rounded-3xl p-8 shadow-xs flex flex-col justify-between">
+          <motion.div
+            initial={{ opacity: 0, x: -100 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true, margin: "-100px" }}
+            transition={{ duration: 0.25, delay: 0.1 }}
+            className="lg:col-span-7 bg-surface border border-border rounded-3xl p-8 shadow-xs flex flex-col justify-between"
+          >
             <div className="space-y-8">
               {/* Slider 1: Average Job Value */}
               <div>
@@ -320,10 +320,16 @@ export default function RoiCalculator() {
                 </div>
               </div>
             </div>
-          </div>
+          </motion.div>
 
           {/* Results Display (Right Column) */}
-          <div className="lg:col-span-5 bg-zinc-950 text-white border border-zinc-800 rounded-3xl p-6 shadow-2xl flex flex-col relative overflow-hidden group">
+          <motion.div
+            initial={{ opacity: 0, x: 100 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true, margin: "-100px" }}
+            transition={{ duration: 0.25, delay: 0.1 }}
+            className="lg:col-span-5 bg-zinc-950 text-white border border-zinc-800 rounded-3xl p-6 shadow-2xl flex flex-col relative overflow-hidden group"
+          >
             {/* Animated Mesh glowing accents */}
             <div className="absolute -bottom-32 -right-32 w-96 h-96 bg-brand/20 rounded-full blur-[100px] pointer-events-none group-hover:bg-brand/30 transition-colors duration-1000" />
             <div className="absolute -top-32 -left-32 w-96 h-96 bg-accent/10 rounded-full blur-[100px] pointer-events-none group-hover:bg-accent/20 transition-colors duration-1000" />
@@ -419,29 +425,25 @@ export default function RoiCalculator() {
 
                 {/* Scale with Alap Advantages Checklist */}
                 <div className="pt-3.5 space-y-2.5">
-                  <p className="text-white/80 text-xl font-semibold mb-3">
+                  <p className="text-accent-3 text-xl font-semibold mb-3">
                     Included on all plans
                   </p>
-                  <div className="grid grid-cols-2 gap-x-4 gap-y-2 text-lg text-accent-3">
+                  <div className="grid grid-cols-2 gap-x-4 gap-y-2 text-lg text-white/85">
                     <div className="flex items-center gap-2">
-                      <CircleCheckBig className="w-4 h-4 text-accent-3 shrink-0" />
-                      <span className="text-accent-3">24/7 Availability</span>
+                      <CircleCheckBig className="w-4 h-4 text-white/85 shrink-0" />
+                      <span>24/7 Availability</span>
                     </div>
                     <div className="flex items-center gap-2">
-                      <CircleCheckBig className="w-4 h-4 text-accent-3 shrink-0" />
-                      <span className="text-accent-3">
-                        &lt;60s response SLA
-                      </span>
+                      <CircleCheckBig className="w-4 h-4 text-white/85 shrink-0" />
+                      <span>&lt;60s response SLA</span>
                     </div>
                     <div className="flex items-center gap-2">
-                      <CircleCheckBig className="w-4 h-4 text-accent-3 shrink-0" />
-                      <span className="text-accent-3">Instant CRM Sync</span>
+                      <CircleCheckBig className="w-4 h-4 text-white/85 shrink-0" />
+                      <span>Instant CRM Sync</span>
                     </div>
                     <div className="flex items-center gap-2">
-                      <CircleCheckBig className="w-4 h-4 text-accent-3 shrink-0" />
-                      <span className="text-accent-3">
-                        Auto Booking with AI
-                      </span>
+                      <CircleCheckBig className="w-4 h-4 text-white/85 shrink-0" />
+                      <span>Auto Booking with AI</span>
                     </div>
                   </div>
                 </div>
@@ -509,7 +511,7 @@ export default function RoiCalculator() {
                 </div>
               </div>
             </div>
-          </div>
+          </motion.div>
         </div>
       </div>
     </section>

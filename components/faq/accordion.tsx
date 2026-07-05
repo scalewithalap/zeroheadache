@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import { Plus, Minus } from "lucide-react";
+import { motion } from "motion/react";
 
 interface FaqItem {
   question: string;
@@ -16,8 +17,16 @@ export default function FaqAccordion({ faqs }: { faqs: FaqItem[] }) {
       {faqs.map((faq, idx) => {
         const isOpen = openIdx === idx;
         return (
-          <div
+          <motion.div
             key={idx}
+            initial={{ opacity: 0, y: 50 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-50px" }}
+            transition={{
+              duration: 0.5,
+              delay: idx * 0.02,
+              ease: "easeOut",
+            }}
             className="border border-border rounded-2xl bg-surface overflow-hidden transition-all duration-200"
           >
             <button
@@ -42,7 +51,7 @@ export default function FaqAccordion({ faqs }: { faqs: FaqItem[] }) {
                 {faq.answer}
               </div>
             )}
-          </div>
+          </motion.div>
         );
       })}
     </div>

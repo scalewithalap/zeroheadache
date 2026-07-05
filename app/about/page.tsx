@@ -138,7 +138,8 @@ export default function AboutPage() {
                     </span>
                   </div>
                   <p className="text-md text-muted font-medium max-w-xs">
-                    Building robust, production-grade LLM and semantic search architecture.
+                    Building robust, production-grade LLM and semantic search
+                    architecture.
                   </p>
                 </div>
 
@@ -153,7 +154,8 @@ export default function AboutPage() {
                     </span>
                   </div>
                   <p className="text-md text-muted font-medium max-w-xs">
-                    Recognized among top AI engineers in Hyperagent's cohort (June 2026).
+                    Recognized among top AI engineers in Hyperagent's cohort
+                    (June 2026).
                   </p>
                 </div>
 
@@ -180,7 +182,7 @@ export default function AboutPage() {
       {/* Narrative Section */}
       <section
         id="story-section"
-        className="relative z-10 py-16 md:py-24 border-t border-border/50 max-w-7xl mx-auto px-4 w-full"
+        className="relative z-10 py-9 md:py-18 border-t border-border/50 max-w-7xl mx-auto px-4 w-full"
       >
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start text-left">
           {/* Left Narrative Column */}
@@ -286,7 +288,7 @@ export default function AboutPage() {
       </section>
 
       {/* Security, Trust & Data Protection Section */}
-      <section className="relative z-10 py-16 md:py-24 border-t border-border/50 max-w-7xl mx-auto px-4 w-full">
+      <section className="relative z-10 py-9 md:py-18 border-t border-border/50 max-w-7xl mx-auto px-4 w-full">
         <div className="text-center max-w-3xl mx-auto mb-16">
           <span className="inline-flex items-center gap-1.5 bg-brand/5 px-3 py-1 rounded-full text-xs font-sans font-semibold uppercase tracking-widest text-brand border border-brand/10">
             Enterprise Grade Security

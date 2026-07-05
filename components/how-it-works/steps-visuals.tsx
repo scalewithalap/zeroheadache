@@ -765,21 +765,21 @@ export function BookAndSyncVisual() {
               </div>
             </div>
 
-            <div className="text-xs text-muted/80 font-semibold bg-slate-50 border border-border rounded-lg py-2 px-3 flex items-center justify-between">
+            <div className="text-sm text-muted/80 font-semibold bg-slate-50 border border-border rounded-lg py-2 px-3 flex items-center justify-between">
               <span>Status:</span>
               <span
-                className={`font-semibold flex items-center gap-1.25 ${
+                className={`font-semibold flex items-center gap-1 ${
                   bookingState === 2 ? "text-brand" : "text-accent"
                 }`}
               >
                 {bookingState === 2 ? (
                   <>
-                    <CircleCheckBig className="size-3" />
+                    <CircleCheckBig className="size-3.25" />
                     <span>Synced</span>
                   </>
                 ) : (
                   <>
-                    <Clock className="size-3" />
+                    <Clock className="size-3.25" />
                     <span>Waiting...</span>
                   </>
                 )}

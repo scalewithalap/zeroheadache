@@ -11,6 +11,7 @@ import {
   MessageCircle,
   Bot,
 } from "lucide-react";
+import CurvedLoop from "../shared/curved-text-marquee";
 
 interface CompareRow {
   feature: string;
@@ -125,17 +126,17 @@ export default function ComparisonTable() {
 
   return (
     <section
-      className="py-18 bg-surface text-main relative overflow-hidden"
+      className="pt-18 bg-surface text-main relative overflow-hidden"
       id="comparison"
     >
-      <div className="mx-auto max-w-7xl w-full">
+      <div className="mx-auto max-w-7xl w-full pb-6">
         {/* Section Header */}
         <div className="text-center mb-10 relative z-10">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
-            transition={{ duration: 0.5, delay: 0.1 }}
+            transition={{ duration: 0.25, delay: 0.1 }}
             className="flex items-center justify-center gap-3 mb-4"
           >
             <div className="h-px w-8 bg-brand/20" />
@@ -148,7 +149,7 @@ export default function ComparisonTable() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
-            transition={{ duration: 0.5, delay: 0.15 }}
+            transition={{ duration: 0.25, delay: 0.15 }}
             className="italic text-4xl md:text-6xl font-serif text-main mb-3 leading-16"
           >
             The Old Way is Broken.{" "}
@@ -158,7 +159,7 @@ export default function ComparisonTable() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
-            transition={{ duration: 0.5, delay: 0.2 }}
+            transition={{ duration: 0.25, delay: 0.2 }}
             className="text-base md:text-lg text-muted max-w-5xl mx-auto leading-snug font-medium px-4"
           >
             Most solutions drain your budget by charging for minutes answered,
@@ -373,6 +374,14 @@ export default function ComparisonTable() {
           </div>
         </div>
       </div>
+
+      <CurvedLoop
+        marqueeText="10X YOUR LEAD CONVERSION ✦ FASTER THAN CALL CENTERS ✦ SMARTER THAN AUTORESPONDERS ✦ THE FUTURE OF INBOUND LEAD CAPTURE WITH AI ✦ "
+        speed={1}
+        curveAmount={500}
+        interactive={false}
+        className="text-brand font-sans tracking-tight"
+      />
     </section>
   );
 }
