@@ -1,9 +1,9 @@
 import React from "react";
 
 export const metadata = {
-  title: "Acceptable Use Policy (AUP) — Scale with Alap",
+  title: "Acceptable Use Policy (AUP) — Zero Headache",
   description:
-    "Guidelines and restrictions on how the Scale with Alap platform may be used.",
+    "Guidelines and restrictions on how the Zero Headache platform may be used.",
 };
 
 export default function AcceptableUsePage() {
@@ -19,7 +19,7 @@ export default function AcceptableUsePage() {
       <div className="space-y-6 leading-relaxed font-medium text-muted text-base">
         <p>
           To protect our platform, our clients, and their consumers, you agree{" "}
-          <strong>not</strong> to use the Scale with Alap Service to:
+          <strong>not</strong> to use the Zero Headache Service to:
         </p>
 
         <ul className="list-disc pl-5 space-y-3.5 text-sm">

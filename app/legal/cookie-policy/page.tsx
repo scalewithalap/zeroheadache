@@ -1,15 +1,15 @@
 import React from "react";
 
 export const metadata = {
-  title: "Cookie Policy — Scale with Alap",
-  description: "Understand the cookies and tracking technologies used on Scale with Alap.",
+  title: "Cookie Policy — Zero Headache",
+  description: "Understand the cookies and tracking technologies used on Zero Headache.",
 };
 
 export default function CookiesPage() {
   const cookies = [
-    { name: "swa_session", purpose: "Keep you signed into the client dashboard", type: "Necessary", duration: "Session" },
-    { name: "swa_csrf", purpose: "Security protection against Cross-Site Request Forgery", type: "Necessary", duration: "Session" },
-    { name: "swa_analytics", purpose: "Usage statistics gathered via anonymous metrics", type: "Optional (Consent-based)", duration: "13 Months" },
+    { name: "zh_session", purpose: "Keep you signed into the client dashboard", type: "Necessary", duration: "Session" },
+    { name: "zh_csrf", purpose: "Security protection against Cross-Site Request Forgery", type: "Necessary", duration: "Session" },
+    { name: "zh_analytics", purpose: "Usage statistics gathered via anonymous metrics", type: "Optional (Consent-based)", duration: "13 Months" },
   ];
 
   return (

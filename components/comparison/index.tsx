@@ -185,7 +185,7 @@ export default function ComparisonTable() {
                       <Sparkles className="w-6 h-6 fill-brand/10 text-brand" />
                     </div>
                     <span className="font-sans font-extrabold text-brand tracking-tight text-base md:text-lg">
-                      Scale with Alap
+                      Zero Headache
                     </span>
                   </div>
                 </th>
@@ -348,10 +348,10 @@ export default function ComparisonTable() {
                       VS
                     </div>
 
-                    {/* Scale with Alap */}
+                    {/* Zero Headache */}
                     <div className="p-3 bg-brand/2 border border-brand/15 rounded-xl flex flex-col justify-center items-center text-center gap-1.5">
                       <span className="text-[10px] font-sans font-bold uppercase tracking-wider text-brand">
-                        Scale with Alap
+                        Zero Headache
                       </span>
                       <div className="w-full flex justify-center">
                         {renderCell(row.alap, true)}

@@ -423,7 +423,7 @@ export default function RoiCalculator() {
                   </div>
                 </div>
 
-                {/* Scale with Alap Advantages Checklist */}
+                {/* Zero Headache Advantages Checklist */}
                 <div className="pt-3.5 space-y-2.5">
                   <p className="text-accent-3 text-xl font-semibold mb-3">
                     Included on all plans

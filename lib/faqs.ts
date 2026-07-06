@@ -20,19 +20,19 @@ export const faqSections: FaqSection[] = [
     icon: "HelpCircle",
     faqs: [
       {
-        question: "What exactly does Scale with Alap do?",
+        question: "What exactly does Zero Headache do?",
         answer:
-          "Scale with Alap is a fully managed, AI-native service that answers every inbound lead — phone calls, texts, emails, web chat, lead forms, social DMs — qualifies them against your custom business rules, and books confirmed appointments directly onto your calendar. Every booking, transcript, and customer detail then syncs straight into your CRM. We operate 24/7/365 so you never miss a lead, even at 9 PM on a Sunday.",
+          "Zero Headache is a fully managed, AI-native service that answers every inbound lead — phone calls, texts, emails, web chat, lead forms, social DMs — qualifies them against your custom business rules, and books confirmed appointments directly onto your calendar. Every booking, transcript, and customer detail then syncs straight into your CRM. We operate 24/7/365 so you never miss a lead, even at 9 PM on a Sunday.",
       },
       {
-        question: "Is Scale with Alap a marketing or lead-generation agency?",
+        question: "Is Zero Headache a marketing or lead-generation agency?",
         answer:
           "No. We do not run ads, manage SEO campaigns, build websites, or promise new clicks. We are strictly a managed lead capture, qualification, and calendar booking service. Our job is to make sure the leads you already pay to generate actually get answered, qualified, and converted into booked jobs — instead of bouncing to voicemail.",
       },
       {
         question: "Who is this service designed for?",
         answer:
-          "Scale with Alap is built for service-based businesses that depend on inbound leads — HVAC contractors, plumbers, roofers, dental practices, law firms, med spas, real estate agents, insurance agencies, and similar verticals. If your revenue depends on answering the phone and booking appointments, and you are losing leads to missed calls or slow follow-ups, this service is built for you.",
+          "Zero Headache is built for service-based businesses that depend on inbound leads — HVAC contractors, plumbers, roofers, dental practices, law firms, med spas, real estate agents, insurance agencies, and similar verticals. If your revenue depends on answering the phone and booking appointments, and you are losing leads to missed calls or slow follow-ups, this service is built for you.",
       },
       {
         question: "Will this replace my receptionist or existing office staff?",
@@ -56,7 +56,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "How does the outcome-based pricing model work?",
         answer:
-          "Instead of charging for raw AI tokens, per-minute call durations, SMS segments, or software seats, Scale with Alap uses a pure outcome-based model. You pay a flat monthly subscription that includes a generous allocation of conversations and booked appointments. You are only billed for qualified engagements — never for empty minutes or failed connections.",
+          "Instead of charging for raw AI tokens, per-minute call durations, SMS segments, or software seats, Zero Headache uses a pure outcome-based model. You pay a flat monthly subscription that includes a generous allocation of conversations and booked appointments. You are only billed for qualified engagements — never for empty minutes or failed connections.",
       },
       {
         question:
@@ -97,7 +97,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "Do I need to change my phone number or existing software?",
         answer:
-          "No. Scale with Alap plugs directly into your existing phone numbers, lead channels, and CRM platforms. There is nothing to rip out, migrate, or replace. You keep the number your customers already know and the tools your team already uses.",
+          "No. Zero Headache plugs directly into your existing phone numbers, lead channels, and CRM platforms. There is nothing to rip out, migrate, or replace. You keep the number your customers already know and the tools your team already uses.",
       },
       {
         question: "What do you actually build during the onboarding process?",
@@ -160,7 +160,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "Does the AI sound robotic or artificial on phone calls?",
         answer:
-          "No. Scale with Alap uses warm, natural, human-like voice synthesis. The AI speaks with the cadence, warmth, and friendly tone of a trained in-house receptionist. Most callers have no idea they are speaking to an AI — it sounds like a real person who knows your business.",
+          "No. Zero Headache uses warm, natural, human-like voice synthesis. The AI speaks with the cadence, warmth, and friendly tone of a trained in-house receptionist. Most callers have no idea they are speaking to an AI — it sounds like a real person who knows your business.",
       },
       {
         question: "How many languages does the AI support?",
@@ -194,7 +194,7 @@ export const faqSections: FaqSection[] = [
     faqs: [
       {
         question:
-          "Can Scale with Alap operate in HIPAA-regulated environments?",
+          "Can Zero Headache operate in HIPAA-regulated environments?",
         answer:
           "Yes. We offer HIPAA business associate agreements (BAAs) and zero-data-retention options for healthcare practices. The AI agent qualifies and books appointments based strictly on rules you approve — it never advises, prescribes, or freelances on medical subject matter. If a caller asks for medical advice, the system routes them to a human immediately.",
       },
@@ -212,7 +212,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "Who owns the data captured during conversations?",
         answer:
-          "You do. All lead data, conversation transcripts, booking records, and customer details captured through Scale with Alap are your business data. They sync to your CRM and remain fully under your control. We do not sell, share, or repurpose your customer data.",
+          "You do. All lead data, conversation transcripts, booking records, and customer details captured through Zero Headache are your business data. They sync to your CRM and remain fully under your control. We do not sell, share, or repurpose your customer data.",
       },
       {
         question:
@@ -230,7 +230,7 @@ export const faqSections: FaqSection[] = [
     icon: "Globe",
     faqs: [
       {
-        question: "Which communication channels does Scale with Alap cover?",
+        question: "Which communication channels does Zero Headache cover?",
         answer:
           "We cover 10+ inbound channels: phone calls, SMS/text messages, email, web chat, website lead forms, WhatsApp, Facebook Messenger, Instagram DMs, Google Business Messages, and more. Every channel is answered instantly by the same AI agent with the same qualification logic and booking flow — so no lead falls through the cracks regardless of how they reach out.",
       },
@@ -242,7 +242,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "How do concurrent call lines work?",
         answer:
-          "Concurrency is the number of active phone calls Scale with Alap can process at the exact same second. The Launch plan includes 5 concurrent lines, Scale includes 10, and Growth includes 20. If all your contracted lines are busy simultaneously, additional callers are queued or captured via voicemail/callback. You can add more lines anytime for $15 per line per month.",
+          "Concurrency is the number of active phone calls Zero Headache can process at the exact same second. The Launch plan includes 5 concurrent lines, Scale includes 10, and Growth includes 20. If all your contracted lines are busy simultaneously, additional callers are queued or captured via voicemail/callback. You can add more lines anytime for $15 per line per month.",
       },
       {
         question:

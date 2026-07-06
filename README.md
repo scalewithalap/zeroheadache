@@ -1,6 +1,6 @@
-# Scale with Alap — Marketing Site
+# Zero Headache — Marketing Site
 
-A single-page, conversion-first marketing site for **Scale with Alap** — an AI-native managed service that captures, qualifies, and books every inbound lead for high-ticket local-service businesses, 24/7, across 9 channels.
+A single-page, conversion-first marketing site for **Zero Headache** — an AI-native managed service that captures, qualifies, and books every inbound lead for high-ticket local-service businesses, 24/7, across 9 channels.
 
 ## Tech Stack
 

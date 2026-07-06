@@ -19,22 +19,22 @@ const bricolageGrotesque = Bricolage_Grotesque({
 });
 
 export const metadata: Metadata = {
-  title: "Scale with Alap | 24/7 AI-Native Lead Capture, Qualify & Book",
+  title: "Zero Headache | 24/7 AI-Native Lead Capture, Qualify & Book",
   description:
-    "You didn't build your business to babysit a phone. Scale with Alap answers, qualifies, and books every lead across 10 channels — 24/7/365 — and syncs each booking to your CRM.",
-  metadataBase: new URL("https://scalewithalap.com"),
+    "You didn't build your business to babysit a phone. Zero Headache answers, qualifies, and books every lead across 10 channels — 24/7/365 — and syncs each booking to your CRM.",
+  metadataBase: new URL("https://zeroheadache.co"),
   openGraph: {
-    title: "Scale with Alap | 24/7 AI-Native Lead Capture, Qualify & Book",
+    title: "Zero Headache | 24/7 AI-Native Lead Capture, Qualify & Book",
     description:
-      "Stop losing leads to voicemail. Scale with Alap captures, qualifies, and books leads 24/7/365 across 10 channels.",
-    url: "https://scalewithalap.com",
-    siteName: "Scale with Alap",
+      "Stop losing leads to voicemail. Zero Headache captures, qualifies, and books leads 24/7/365 across 10 channels.",
+    url: "https://zeroheadache.co",
+    siteName: "Zero Headache",
     images: [
       {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "Scale with Alap - 24/7 AI-Native Lead Capture & Booking",
+        alt: "Zero Headache - 24/7 AI-Native Lead Capture & Booking",
       },
     ],
     locale: "en_US",
@@ -42,9 +42,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Scale with Alap | 24/7 AI-Native Lead Capture, Qualify & Book",
+    title: "Zero Headache | 24/7 AI-Native Lead Capture, Qualify & Book",
     description:
-      "Stop losing leads to voicemail. Scale with Alap captures, qualifies, and books leads 24/7/365 across 10 channels.",
+      "Stop losing leads to voicemail. Zero Headache captures, qualifies, and books leads 24/7/365 across 10 channels.",
     images: ["/og-image.jpg"],
   },
 };

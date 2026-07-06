@@ -18,14 +18,14 @@ export default function Footer() {
     "@graph": [
       {
         "@type": "Service",
-        "@id": "https://scalewithalap.com/pricing",
-        name: "Scale with Alap",
+        "@id": "https://zeroheadache.co/pricing",
+        name: "Zero Headache",
         serviceType: "Managed Lead Capture, Qualification, and Booking Service",
         provider: {
           "@type": "Organization",
-          name: "Scale with Alap",
-          url: "https://scalewithalap.com",
-          logo: "https://scalewithalap.com/logo.webp",
+          name: "Zero Headache",
+          url: "https://zeroheadache.co",
+          logo: "https://zeroheadache.co/logo.webp",
         },
         description:
           "AI-native managed service that answers, qualifies, and books every inbound lead across 10 channels 24/7/365, then syncs each booking to your CRM.",
@@ -432,13 +432,13 @@ export default function Footer() {
           {/* Bottom copyright */}
           <div className="border-t flex justify-center sm:justify-between items-center border-white/10 pt-8 text-center sm:text-left text-md text-white/70 font-medium">
             <div>
-              Copyright © {new Date().getFullYear()} Scale with Alap. All rights
+              Copyright © {new Date().getFullYear()} Zero Headache. All rights
               reserved.
             </div>
             <div className="flex items-center gap-1.5 hover:text-accent transition-colors cursor-pointer">
               <Mail className="w-4 h-4" />
-              <a href="mailto:hi@scalewithalap.com" className="">
-                hi@scalewithalap.com
+              <a href="mailto:contact@zeroheadache.co" className="">
+                contact@zeroheadache.co
               </a>
             </div>
           </div>

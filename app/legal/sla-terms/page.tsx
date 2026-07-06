@@ -1,9 +1,9 @@
 import React from "react";
 
 export const metadata = {
-  title: "Guarantee & SLA Terms — Scale with Alap",
+  title: "Guarantee & SLA Terms — Zero Headache",
   description:
-    "Official Service Level Agreement (SLA) and response time guarantees for Scale with Alap.",
+    "Official Service Level Agreement (SLA) and response time guarantees for Zero Headache.",
 };
 
 export default function SlaPage() {
@@ -21,7 +21,7 @@ export default function SlaPage() {
           <h3 className="font-bold text-success mb-2">The Promise:</h3>
           <p className="text-sm">
             Across your <strong>connected channels</strong>, and while a
-            contracted call line is available, Scale with Alap will (a){" "}
+            contracted call line is available, Zero Headache will (a){" "}
             <strong>
               acknowledge/answer at least 99% of inbound leads within 60
               seconds, 24/7
@@ -115,7 +115,7 @@ export default function SlaPage() {
           <p>
             SLA credits are automatically calculated and applied upon confirming
             an SLA breach. If you believe your account qualifies for a credit,
-            please notify <code>legal@scalewithalap.com</code> within{" "}
+            please notify <code>legal@zeroheadache.co</code> within{" "}
             <strong>15 days</strong> of the month-end.
           </p>
         </div>

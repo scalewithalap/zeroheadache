@@ -1,9 +1,9 @@
 import React from "react";
 
 export const metadata = {
-  title: "Sub-processor List — Scale with Alap",
+  title: "Sub-processor List — Zero Headache",
   description:
-    "Official list of sub-processors engaged by Scale with Alap to process data.",
+    "Official list of sub-processors engaged by Zero Headache to process data.",
 };
 
 export default function SubprocessorsPage() {
@@ -97,7 +97,7 @@ export default function SubprocessorsPage() {
 
       <div className="space-y-6 leading-relaxed font-medium text-muted text-base">
         <p>
-          Scale with Alap engages the following sub-processors to deliver our
+          Zero Headache engages the following sub-processors to deliver our
           services and capture, qualify, and book leads. Each sub-processor is
           contractually bound under a Data Processing Agreement to protect
           personal data and comply with strict confidentiality obligations.

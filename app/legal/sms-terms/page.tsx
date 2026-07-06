@@ -1,7 +1,7 @@
 import React from "react";
 
 export const metadata = {
-  title: "SMS / Messaging Terms — Scale with Alap",
+  title: "SMS / Messaging Terms — Zero Headache",
   description:
     "Terms and options for SMS messaging campaigns and opt-out requests.",
 };
@@ -19,7 +19,7 @@ export default function SmsTermsPage() {
       <div className="space-y-6 leading-relaxed font-medium text-muted text-base">
         <p>
           These terms apply to all SMS/text messages and messaging interactions
-          conducted by Scale with Alap on behalf of a business you have
+          conducted by Zero Headache on behalf of a business you have
           contacted or engaged.
         </p>
 

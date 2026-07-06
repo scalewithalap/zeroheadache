@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { industries } from "@/lib/industries";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://scalewithalap.com";
+  const baseUrl = "https://zeroheadache.co";
   const currentDate = new Date();
 
   const industryRoutes = industries.map((ind) => ({

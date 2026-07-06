@@ -4,7 +4,7 @@ import CalEmbed from "@/components/shared/cal-com";
 import Image from "next/image";
 
 export const metadata = {
-  title: "Book a Strategy Call — Scale with Alap",
+  title: "Book a Strategy Call — Zero Headache",
   description:
     "Schedule your 30-minute missed-lead analysis. See your math, map leaks, and get a custom plan.",
 };
@@ -199,10 +199,10 @@ export default function BookCallPage() {
           <span>
             Prefer email instead? Reach us directly at{" "}
             <a
-              href="mailto:hi@scalewithalap.com"
+              href="mailto:contact@zeroheadache.co"
               className="font-bold underline hover:text-brand transition-colors"
             >
-              hi@scalewithalap.com
+              contact@zeroheadache.co
             </a>
             .
           </span>

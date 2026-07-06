@@ -1,9 +1,9 @@
 import React from "react";
 
 export const metadata = {
-  title: "Terms of Service — Scale with Alap",
+  title: "Terms of Service — Zero Headache",
   description:
-    "Terms and conditions governing the use of Scale with Alap services.",
+    "Terms and conditions governing the use of Zero Headache services.",
 };
 
 export default function TermsOfServicePage() {
@@ -17,8 +17,8 @@ export default function TermsOfServicePage() {
       <div className="space-y-6 leading-relaxed font-medium text-muted text-base">
         <p>
           These Terms of Service (&quot;<strong>Terms</strong>&quot;) are a
-          binding agreement between Scale with Alap (&quot;
-          <strong>Scale with Alap</strong>&quot;, &quot;<strong>we</strong>
+          binding agreement between Zero Headache (&quot;
+          <strong>Zero Headache</strong>&quot;, &quot;<strong>we</strong>
           &quot;, &quot;<strong>us</strong>&quot;) and the individual or entity
           that signs up, purchases, or uses the Service (&quot;
           <strong>Client</strong>,&quot; &quot;<strong>you</strong>&quot;). By
@@ -30,10 +30,10 @@ export default function TermsOfServicePage() {
         <div className="space-y-4">
           <h2 className="text-2xl font-serif text-main">1. The Service</h2>
           <p>
-            Scale with Alap provides a managed AI service that captures,
+            Zero Headache provides a managed AI service that captures,
             qualifies, books, and syncs inbound leads across connected channels
             on your behalf, configured to rules you approve. The Service is
-            provided as described on <code>scalewithalap.com</code> and your
+            provided as described on <code>zeroheadache.co</code> and your
             selected plan.
           </p>
         </div>
@@ -210,7 +210,7 @@ export default function TermsOfServicePage() {
 
         <div className="space-y-4 pt-4">
           <p>
-            Questions? Contact us at: <code>legal@scalewithalap.com</code>.
+            Questions? Contact us at: <code>legal@zeroheadache.co</code>.
           </p>
         </div>
       </div>

@@ -19,10 +19,10 @@ export async function generateMetadata({
   const industry = industries.find((ind) => ind.id === slug);
 
   if (!industry) {
-    return { title: "Industry Not Found — Scale with Alap" };
+    return { title: "Industry Not Found — Zero Headache" };
   }
 
-  const title = `${industry.name} — AI Voice Solutions - Scale with Alap`;
+  const title = `${industry.name} — AI Voice Solutions - Zero Headache`;
   const description = industry.tagline;
 
   return {
@@ -31,14 +31,14 @@ export async function generateMetadata({
     openGraph: {
       title,
       description,
-      url: `https://scalewithalap.com/industries/${slug}`,
-      siteName: "Scale with Alap",
+      url: `https://zeroheadache.co/industries/${slug}`,
+      siteName: "Zero Headache",
       images: [
         {
           url: industry.image || "/og-image.jpg",
           width: 1200,
           height: 630,
-          alt: `${industry.name} — Scale with Alap`,
+          alt: `${industry.name} — Zero Headache`,
         },
       ],
       locale: "en_US",

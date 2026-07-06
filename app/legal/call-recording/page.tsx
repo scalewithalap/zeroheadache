@@ -1,9 +1,9 @@
 import React from "react";
 
 export const metadata = {
-  title: "Call Recording & Consent Policy — Scale with Alap",
+  title: "Call Recording & Consent Policy — Zero Headache",
   description:
-    "Guidelines and regulations on call recording and user consent at Scale with Alap.",
+    "Guidelines and regulations on call recording and user consent at Zero Headache.",
 };
 
 export default function CallRecordingPage() {
@@ -19,7 +19,7 @@ export default function CallRecordingPage() {
       <div className="space-y-6 leading-relaxed font-medium text-muted text-base">
         <p>
           To provide our service and ensure accuracy in lead booking, calls and
-          messages handled by Scale with Alap may be{" "}
+          messages handled by Zero Headache may be{" "}
           <strong>recorded and transcribed</strong>.
         </p>
 
@@ -47,14 +47,14 @@ export default function CallRecordingPage() {
             <strong>Your choices:</strong> You may request access to, correction
             of, or deletion of a call recording by contacting the business you
             reached out to, or us directly at{" "}
-            <code>legal@scalewithalap.com</code>.
+            <code>legal@zeroheadache.co</code>.
           </li>
         </ul>
 
         <div className="p-5 bg-surface-2/40 border border-border rounded-2xl">
           <h4 className="font-bold text-main mb-2">Client responsibility:</h4>
           <p className="text-sm">
-            Clients of Scale with Alap are responsible for ensuring that all
+            Clients of Zero Headache are responsible for ensuring that all
             call-recording disclosures and caller contact scripts comply with
             the regulations in the jurisdictions where they operate.
           </p>

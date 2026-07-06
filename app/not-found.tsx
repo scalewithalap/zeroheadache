@@ -3,7 +3,7 @@ import { AlertCircle, ArrowRight } from "lucide-react";
 import Link from "next/link";
 
 export const metadata = {
-  title: "404 Page Not Found — Scale with Alap",
+  title: "404 Page Not Found — Zero Headache",
   description: "This page went unanswered. Let's get you back on track.",
 };
 

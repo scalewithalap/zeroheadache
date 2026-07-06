@@ -17,7 +17,7 @@ import {
 export const metadata = {
   title: "Alap Putatunda — Founding AI Engineer & Full-Stack AI Developer",
   description:
-    "Founding AI Engineer with 6+ years shipping production AI — RAG, multi-agent systems, voice AI, and the billing & observability that keep them reliable at scale. Founder of Scale with Alap.",
+    "Founding AI Engineer with 6+ years shipping production AI — RAG, multi-agent systems, voice AI, and the billing & observability that keep them reliable at scale. Founder of Zero Headache.",
 };
 
 export default function MePage() {
@@ -62,7 +62,7 @@ export default function MePage() {
 
   const works = [
     {
-      title: "Scale with Alap — Flagship: 24/7 Omnichannel AI Lead Platform",
+      title: "Zero Headache — Flagship: 24/7 Omnichannel AI Lead Platform",
       status: "Building",
       description:
         "An AI-native service company: a 24/7 AI platform that captures, qualifies, and books leads across 9 channels — directly aligned with Y Combinator's Summer 2026 Request for Startups call to build AI-Native Service Companies.",
@@ -73,7 +73,7 @@ export default function MePage() {
       ],
       stack:
         "Next.js · Supabase/pgvector · Vapi · Deepgram · ElevenLabs · Claude · Trigger.dev · Sentry",
-      link: "https://scalewithalap.com",
+      link: "https://zeroheadache.co",
     },
     {
       title: "Vibe44 — AI-Native Next.js SaaS Starter Kit",
@@ -98,7 +98,7 @@ export default function MePage() {
         "Designed to work entirely in local environments with local models or serverless API keys.",
       ],
       stack: "Next.js 16 · React 19 · Prisma 7 · Tailwind v4 · GitHub",
-      link: "https://github.com/scalewithalap/openui",
+      link: "https://github.com/zeroheadache/openui",
     },
     {
       title: "Make Me Sound — AI Communication Copilot",
@@ -154,22 +154,49 @@ export default function MePage() {
         <div className="mx-auto px-2 w-full z-10 flex flex-col items-center justify-center gap-16 py-12">
           <div className="w-full flex flex-col items-center text-center max-w-6xl">
             <div className="text-muted flex items-center animate-fade-in-up mb-14 max-w-fit mx-auto">
-              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 23 37" className="-mr-2 size-10 stroke-1 md:-mr-3 md:size-13"><path fill="#B6B7BA" d="M17.047 36.286c4.22 1.634 5.936.086 5.936-.891-1.495-.126-5.067-.331-5.936.891M11.69 34.95a5.485 5.485 0 0 0 7.083-.497c-1.44-.4-5.372-.874-7.083.497m7.139-3.176c-.16 2.033 1.922 3.176 4.17 3.341-.41-2.045-2.509-2.958-4.17-3.341M14.798 29.9c-.238.869.089 3.228 3.323 4.164-.139-1.593-.986-3.667-3.323-4.164m-6.413 2.365a5.005 5.005 0 0 0 6.385.571c-1.296-.668-4.408-1.57-6.385-.571m3.417-4.706c-.443.856-.537 3.295 2.326 4.763.166-1.57-.465-4.255-2.326-4.763m-7.083.948a4.4 4.4 0 0 0 2.657 2.217 4.24 4.24 0 0 0 3.39-.44c-1.805-1.697-4.685-2.348-6.047-1.777m4.28-4.547c-1.284 2.24.073 4.798 1.485 5.849.628-2.082.052-4.351-1.484-5.849zm-6.662-.097c-.155 3.479 3.478 3.29 5.184 3.313-.537-.731-3.522-3.381-5.184-3.313m4.48-3.25c-.675.743-1.688 3.599.555 5.929.703-1.685.857-4.272-.555-5.929M.433 19.071c-.116 2.81 2.249 4.232 4.53 4.21-.686-1.354-2.52-3.964-4.53-4.21m4.785-1.936c-1.512.89-1.34 3.764-.448 5.26 1.002-1.393 1.75-3.124.448-5.26M.333 14.502c-.748 2.559 1.45 4.29 2.769 4.438-.338-1.222-.781-3.387-2.77-4.438zm4.607-.851c-1.667.835-2.457 2.832-1.833 4.632 1.163-.937 2.564-2.919 1.833-4.632M.255 10.555c-1.03 3.113 1.335 4.13 2.215 4.38-.105-1.324-.947-3.963-2.215-4.38m4.619-.817c-.676.195-2.603 1.777-2.254 4.61 1.268-.714 2.808-2.074 2.254-4.61m-3.921-3.9c-1.152 3.826.77 5.397 1.401 5.71-.1-1.21-.222-4.037-1.401-5.71m4.264.096c-1.207.337-2.73 2.553-2.658 4.684 1.196-.548 2.985-2.827 2.658-4.684M4.857 0C2.055 2.896 1.662 5.18 2.481 7.996 3.75 6.854 4.763 3.427 4.857 0" /></svg>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 23 37"
+                className="-mr-2 size-10 stroke-1 md:-mr-3 md:size-13"
+              >
+                <path
+                  fill="#B6B7BA"
+                  d="M17.047 36.286c4.22 1.634 5.936.086 5.936-.891-1.495-.126-5.067-.331-5.936.891M11.69 34.95a5.485 5.485 0 0 0 7.083-.497c-1.44-.4-5.372-.874-7.083.497m7.139-3.176c-.16 2.033 1.922 3.176 4.17 3.341-.41-2.045-2.509-2.958-4.17-3.341M14.798 29.9c-.238.869.089 3.228 3.323 4.164-.139-1.593-.986-3.667-3.323-4.164m-6.413 2.365a5.005 5.005 0 0 0 6.385.571c-1.296-.668-4.408-1.57-6.385-.571m3.417-4.706c-.443.856-.537 3.295 2.326 4.763.166-1.57-.465-4.255-2.326-4.763m-7.083.948a4.4 4.4 0 0 0 2.657 2.217 4.24 4.24 0 0 0 3.39-.44c-1.805-1.697-4.685-2.348-6.047-1.777m4.28-4.547c-1.284 2.24.073 4.798 1.485 5.849.628-2.082.052-4.351-1.484-5.849zm-6.662-.097c-.155 3.479 3.478 3.29 5.184 3.313-.537-.731-3.522-3.381-5.184-3.313m4.48-3.25c-.675.743-1.688 3.599.555 5.929.703-1.685.857-4.272-.555-5.929M.433 19.071c-.116 2.81 2.249 4.232 4.53 4.21-.686-1.354-2.52-3.964-4.53-4.21m4.785-1.936c-1.512.89-1.34 3.764-.448 5.26 1.002-1.393 1.75-3.124.448-5.26M.333 14.502c-.748 2.559 1.45 4.29 2.769 4.438-.338-1.222-.781-3.387-2.77-4.438zm4.607-.851c-1.667.835-2.457 2.832-1.833 4.632 1.163-.937 2.564-2.919 1.833-4.632M.255 10.555c-1.03 3.113 1.335 4.13 2.215 4.38-.105-1.324-.947-3.963-2.215-4.38m4.619-.817c-.676.195-2.603 1.777-2.254 4.61 1.268-.714 2.808-2.074 2.254-4.61m-3.921-3.9c-1.152 3.826.77 5.397 1.401 5.71-.1-1.21-.222-4.037-1.401-5.71m4.264.096c-1.207.337-2.73 2.553-2.658 4.684 1.196-.548 2.985-2.827 2.658-4.684M4.857 0C2.055 2.896 1.662 5.18 2.481 7.996 3.75 6.854 4.763 3.427 4.857 0"
+                />
+              </svg>
               <h3 className="text-sm leading-tight font-semibold md:text-3xl font-serif">
                 <span className="text-main">Founding AI Engineer</span>
                 <br />
-                <span className="hidden md:inline text-main text-sm">Full-Stack AI Developer</span>
+                <span className="hidden md:inline text-main text-sm">
+                  Full-Stack AI Developer
+                </span>
               </h3>
-              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 23 37" className="-ml-2 size-10 stroke-1 md:-mr-3 md:size-13"><path fill="#B6B7BA" d="M5.953 36.286c-4.22 1.634-5.936.086-5.936-.891 1.495-.126 5.067-.331 5.936.891m5.356-1.336a5.485 5.485 0 0 1-7.083-.497c1.44-.4 5.372-.874 7.083.497M4.17 31.774c.16 2.033-1.922 3.176-4.17 3.341.41-2.045 2.509-2.958 4.17-3.341M8.202 29.9c.238.869-.089 3.228-3.323 4.164.139-1.593.986-3.667 3.323-4.164m6.413 2.365a5.005 5.005 0 0 1-6.385.571c1.296-.668 4.408-1.57 6.385-.571m-3.417-4.706c.443.856.537 3.295-2.326 4.763-.166-1.57.465-4.255 2.326-4.763m7.083.948a4.39 4.39 0 0 1-2.657 2.217 4.24 4.24 0 0 1-3.39-.44c1.805-1.697 4.685-2.348 6.047-1.777m-4.28-4.547c1.284 2.24-.073 4.798-1.485 5.849-.628-2.082-.051-4.351 1.485-5.849m6.662-.097c.155 3.479-3.478 3.29-5.184 3.313.537-.731 3.522-3.381 5.184-3.313m-4.48-3.25c.675.743 1.688 3.599-.555 5.929-.703-1.685-.857-4.272.555-5.929m6.385-1.542c.116 2.81-2.249 4.232-4.53 4.21.686-1.354 2.52-3.964 4.53-4.21m-4.785-1.936c1.512.89 1.34 3.764.448 5.26-1.002-1.393-1.75-3.124-.448-5.26m4.884-2.633c.748 2.559-1.45 4.29-2.769 4.438.338-1.222.78-3.387 2.769-4.438m-4.607-.851c1.667.835 2.457 2.832 1.833 4.632-1.163-.937-2.564-2.919-1.833-4.632m4.685-3.096c1.03 3.113-1.335 4.13-2.215 4.38.105-1.324.947-3.963 2.215-4.38m-4.619-.817c.676.195 2.603 1.777 2.254 4.61-1.268-.714-2.808-2.074-2.254-4.61m3.921-3.9c1.152 3.826-.77 5.397-1.401 5.71-.1-1.21-.222-4.037 1.401-5.71m-4.264.096c1.207.337 2.73 2.553 2.658 4.684-1.196-.548-2.985-2.827-2.658-4.684M18.143 0c2.802 2.896 3.195 5.18 2.376 7.996C19.25 6.854 18.237 3.427 18.143 0" /></svg>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 23 37"
+                className="-ml-2 size-10 stroke-1 md:-mr-3 md:size-13"
+              >
+                <path
+                  fill="#B6B7BA"
+                  d="M5.953 36.286c-4.22 1.634-5.936.086-5.936-.891 1.495-.126 5.067-.331 5.936.891m5.356-1.336a5.485 5.485 0 0 1-7.083-.497c1.44-.4 5.372-.874 7.083.497M4.17 31.774c.16 2.033-1.922 3.176-4.17 3.341.41-2.045 2.509-2.958 4.17-3.341M8.202 29.9c.238.869-.089 3.228-3.323 4.164.139-1.593.986-3.667 3.323-4.164m6.413 2.365a5.005 5.005 0 0 1-6.385.571c1.296-.668 4.408-1.57 6.385-.571m-3.417-4.706c.443.856.537 3.295-2.326 4.763-.166-1.57.465-4.255 2.326-4.763m7.083.948a4.39 4.39 0 0 1-2.657 2.217 4.24 4.24 0 0 1-3.39-.44c1.805-1.697 4.685-2.348 6.047-1.777m-4.28-4.547c1.284 2.24-.073 4.798-1.485 5.849-.628-2.082-.051-4.351 1.485-5.849m6.662-.097c.155 3.479-3.478 3.29-5.184 3.313.537-.731 3.522-3.381 5.184-3.313m-4.48-3.25c.675.743 1.688 3.599-.555 5.929-.703-1.685-.857-4.272.555-5.929m6.385-1.542c.116 2.81-2.249 4.232-4.53 4.21.686-1.354 2.52-3.964 4.53-4.21m-4.785-1.936c1.512.89 1.34 3.764.448 5.26-1.002-1.393-1.75-3.124-.448-5.26m4.884-2.633c.748 2.559-1.45 4.29-2.769 4.438.338-1.222.78-3.387 2.769-4.438m-4.607-.851c1.667.835 2.457 2.832 1.833 4.632-1.163-.937-2.564-2.919-1.833-4.632m4.685-3.096c1.03 3.113-1.335 4.13-2.215 4.38.105-1.324.947-3.963 2.215-4.38m-4.619-.817c.676.195 2.603 1.777 2.254 4.61-1.268-.714-2.808-2.074-2.254-4.61m3.921-3.9c1.152 3.826-.77 5.397-1.401 5.71-.1-1.21-.222-4.037 1.401-5.71m-4.264.096c1.207.337 2.73 2.553 2.658 4.684-1.196-.548-2.985-2.827-2.658-4.684M18.143 0c2.802 2.896 3.195 5.18 2.376 7.996C19.25 6.854 18.237 3.427 18.143 0"
+                />
+              </svg>
             </div>
-            
+
             <h1 className="text-5xl md:text-7xl lg:text-8xl font-serif text-main leading-[1.08] tracking-tight mb-6">
               I take AI products from an <br />
-              <span className="italic text-gradient">empty repo</span> to deployed, monitored production.
+              <span className="italic text-gradient">empty repo</span> to
+              deployed, monitored production.
             </h1>
 
             <p className="text-lg md:text-xl text-muted leading-relaxed mb-6 font-medium mx-auto">
-              6+ years turning complex, ambiguous problems into reliable software — RAG and semantic search over vector stores, multi-provider LLM orchestration, autonomous multi-agent systems, voice AI, and the backend, billing, and observability that keep them fast and cost-efficient at scale.
+              6+ years turning complex, ambiguous problems into reliable
+              software — RAG and semantic search over vector stores,
+              multi-provider LLM orchestration, autonomous multi-agent systems,
+              voice AI, and the backend, billing, and observability that keep
+              them fast and cost-efficient at scale.
             </p>
 
             {/* Proof line */}
@@ -178,7 +205,9 @@ export default function MePage() {
                 Founding 500
               </span>
               <span className="text-sm font-medium text-main text-left">
-                Founder of <strong>Scale with Alap</strong> (the AI-native venture behind Vibe44 & OpenUI) · Selected to Hyperagent's <strong>"Founding 500"</strong> (June 2026).
+                Founder of <strong>Zero Headache</strong> (the AI-native venture
+                behind Vibe44 & OpenUI) · Selected to Hyperagent's{" "}
+                <strong>"Founding 500"</strong> (June 2026).
               </span>
             </div>
 
@@ -198,18 +227,19 @@ export default function MePage() {
                 See Selected Work
               </a>
               <a
-                href="mailto:hi@scalewithalap.com?subject=CV Request"
+                href="mailto:contact@zeroheadache.co?subject=CV Request"
                 className="inline-flex items-center justify-center gap-1.5 border border-border bg-surface/50 hover:bg-surface-2 text-main font-semibold px-8 py-4 rounded-full transition-all duration-200 cursor-pointer shadow-xs text-base"
               >
                 <Download className="w-4 h-4" />
                 Download CV
               </a>
             </div>
-            
+
             {/* Availability strip */}
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-success/5 border border-success/10 text-success text-xs font-semibold uppercase tracking-wider mt-4">
               <span className="w-2 h-2 rounded-full bg-success animate-pulse" />
-              Open to senior / founding AI engineering roles & select engagements
+              Open to senior / founding AI engineering roles & select
+              engagements
             </div>
           </div>
         </div>
@@ -354,8 +384,8 @@ export default function MePage() {
               AI Products Shipped & In Flight
             </h2>
             <p className="text-base text-muted mt-3 font-medium">
-              Built under Scale with Alap, my AI-native venture. Live
-              walkthroughs available on request.
+              Built under Zero Headache, my AI-native venture. Live walkthroughs
+              available on request.
             </p>
           </div>
 
@@ -414,7 +444,7 @@ export default function MePage() {
                       Repository Owner
                     </span>
                     <span className="text-sm font-bold text-main block">
-                      Scale with Alap
+                      Zero Headache
                     </span>
                   </div>
                   {work.link !== "#" && (
@@ -458,7 +488,7 @@ export default function MePage() {
                 May 2026 – Present
               </span>
               <h3 className="text-xl font-serif font-bold text-main">
-                Founder & AI Engineer — Scale with Alap (AI-Native Venture)
+                Founder & AI Engineer — Zero Headache (AI-Native Venture)
               </h3>
               <ul className="mt-3 space-y-2 text-sm md:text-base text-muted font-medium">
                 <li className="flex items-start gap-2">
@@ -731,7 +761,7 @@ export default function MePage() {
                   Book a Call
                 </a>
                 <a
-                  href="mailto:hi@scalewithalap.com?subject=CV Request"
+                  href="mailto:contact@zeroheadache.co?subject=CV Request"
                   className="inline-flex items-center gap-1.5 border border-border text-xs text-main font-bold px-4 py-2.5 rounded-full hover:bg-surface-2 transition-colors cursor-pointer"
                 >
                   Download CV
@@ -769,15 +799,15 @@ export default function MePage() {
             <p className="text-md text-muted font-medium">
               Reach me directly:{" "}
               <a
-                href="mailto:hi@scalewithalap.com"
+                href="mailto:contact@zeroheadache.co"
                 className="text-brand font-bold underline hover:text-accent"
               >
-                hi@scalewithalap.com
+                contact@zeroheadache.co
               </a>
             </p>
             <div className="flex justify-center gap-4 text-xs font-semibold text-muted">
               <a
-                href="https://linkedin.com/in/scalewithalap"
+                href="https://linkedin.com/in/zeroheadache"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-brand"
@@ -786,7 +816,7 @@ export default function MePage() {
               </a>
               <span>•</span>
               <a
-                href="https://github.com/scalewithalap"
+                href="https://github.com/zeroheadache"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-brand"

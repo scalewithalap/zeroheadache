@@ -17,9 +17,9 @@ import {
 } from "lucide-react";
 
 export const metadata = {
-  title: "About Scale with Alap — Founder Story & Security",
+  title: "About Zero Headache — Founder Story & Security",
   description:
-    "Learn about the mission, founder, and security protocols behind Scale with Alap — built by operators to recover missed lead revenue securely.",
+    "Learn about the mission, founder, and security protocols behind Zero Headache — built by operators to recover missed lead revenue securely.",
 };
 
 export default function AboutPage() {
@@ -109,7 +109,7 @@ export default function AboutPage() {
             </h1>
 
             <p className="text-lg md:text-xl text-muted leading-relaxed mb-6 font-medium mx-auto">
-              Scale with Alap was built by operators to fix the single most
+              Zero Headache was built by operators to fix the single most
               expensive, most ignored leak in local service: leads that ring
               through to no one.
             </p>
@@ -196,15 +196,15 @@ export default function AboutPage() {
 
             <div className="prose text-base md:text-lg text-muted space-y-5 leading-relaxed font-medium">
               <p>
-                Scale with Alap was founded by <strong>Alap Putatunda</strong>.
+                Zero Headache was founded by <strong>Alap Putatunda</strong>.
                 Before this, Alap ran an operating business for six years and
                 exited it — and felt firsthand what a missed call actually
                 costs.
               </p>
               <p>
                 He has since built AI systems, custom automations, and
-                full-stack software for businesses, and started Scale with Alap
-                to fix the single most expensive, most ignored leak in local
+                full-stack software for businesses, and started Zero Headache to
+                fix the single most expensive, most ignored leak in local
                 service: <strong>leads that ring through to no one</strong>.
               </p>
               <p>
@@ -259,7 +259,7 @@ export default function AboutPage() {
                   Alap Putatunda
                 </h3>
                 <p className="text-sm font-sans uppercase tracking-widest text-brand font-semibold">
-                  Founder, Scale with Alap
+                  Founder, Zero Headache
                 </p>
                 <p className="text-xs text-muted font-medium mt-1">
                   Based in Remote (India) · Open to relocation & roles
@@ -268,7 +268,7 @@ export default function AboutPage() {
 
               <div className="border-t border-border mt-6 pt-6 space-y-4">
                 <a
-                  href="mailto:hi@scalewithalap.com"
+                  href="mailto:contact@zeroheadache.co"
                   className="flex items-center justify-between p-3 rounded-xl hover:bg-surface-2 transition-colors border border-transparent hover:border-border text-sm font-medium text-muted hover:text-main"
                 >
                   <span>Contact via Email</span>
@@ -339,12 +339,15 @@ export default function AboutPage() {
             <p className="text-sm md:text-base text-muted leading-relaxed font-medium">
               We welcome reports from security researchers. If you identify a
               potential security issue in our platform, please report it
-              privately to <strong>hi@scalewithalap.com</strong>. We will
+              privately to <strong>contact@zeroheadache.co</strong>. We will
               acknowledge receipt within 24 hours.
             </p>
             <div className="flex items-center gap-2 pt-1.5 text-brand hover:text-accent transition-colors font-semibold text-sm">
               <Mail className="w-4 h-4" />
-              <a href="mailto:hi@scalewithalap.com" className="hover:underline">
+              <a
+                href="mailto:contact@zeroheadache.co"
+                className="hover:underline"
+              >
                 Report a vulnerability
               </a>
             </div>

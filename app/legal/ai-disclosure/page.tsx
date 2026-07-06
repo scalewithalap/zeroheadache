@@ -1,7 +1,7 @@
 import React from "react";
 
 export const metadata = {
-  title: "AI Disclosure Statement — Scale with Alap",
+  title: "AI Disclosure Statement — Zero Headache",
   description:
     "Transparency disclosure regarding the use of AI agents for business communications.",
 };
@@ -18,7 +18,7 @@ export default function AiDisclosurePage() {
 
       <div className="space-y-6 leading-relaxed font-medium text-muted text-base">
         <p>
-          Scale with Alap uses <strong>artificial intelligence</strong> to
+          Zero Headache uses <strong>artificial intelligence</strong> to
           answer, qualify, and book communications on behalf of the businesses
           we serve. We believe in transparency and public trust in AI
           operations.
@@ -26,7 +26,7 @@ export default function AiDisclosurePage() {
 
         <ul className="list-disc pl-5 space-y-3.5 text-sm">
           <li>
-            When you contact a business that integrates Scale with Alap, you may
+            When you contact a business that integrates Zero Headache, you may
             be interacting with an <strong>automated AI assistant</strong>{" "}
             rather than a human representative.
           </li>
@@ -60,7 +60,7 @@ export default function AiDisclosurePage() {
 
         <p className="border-t border-border pt-6 mt-6">
           If you have questions about how our AI agents process your requests,
-          contact us at: <code>legal@scalewithalap.com</code>.
+          contact us at: <code>legal@zeroheadache.co</code>.
         </p>
       </div>
     </div>

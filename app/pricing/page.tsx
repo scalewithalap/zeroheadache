@@ -75,7 +75,7 @@ export default function PricingPage() {
 
             <p className="text-lg md:text-xl text-muted leading-relaxed mb-6 font-medium mx-auto">
               Instead of charging for raw usage, token consumption, or software
-              seats, Scale with Alap operates purely on an outcome-based model.
+              seats, Zero Headache operates purely on an outcome-based model.
               You pay for qualified engagements.
             </p>
 

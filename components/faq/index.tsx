@@ -19,7 +19,7 @@ export default function Faq() {
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "@id": "https://scalewithalap.com/#faq-schema",
+    "@id": "https://zeroheadache.co/#schema",
     mainEntity: homeFaqs.map((faq) => ({
       "@type": "Question",
       name: faq.question,

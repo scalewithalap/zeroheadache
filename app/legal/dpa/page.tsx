@@ -1,9 +1,9 @@
 import React from "react";
 
 export const metadata = {
-  title: "Data Processing Agreement (DPA) — Scale with Alap",
+  title: "Data Processing Agreement (DPA) — Zero Headache",
   description:
-    "DPA governing the processing of end-customer data by Scale with Alap on behalf of clients.",
+    "DPA governing the processing of end-customer data by Zero Headache on behalf of clients.",
 };
 
 export default function DpaPage() {
@@ -22,7 +22,7 @@ export default function DpaPage() {
           governs our processing of <strong>end-customer personal data</strong>{" "}
           that we process <strong>on your behalf</strong> when providing the
           Service. In this DPA, you are the &quot;<strong>Controller</strong>
-          &quot; and Scale with Alap is the &quot;<strong>Processor</strong>
+          &quot; and Zero Headache is the &quot;<strong>Processor</strong>
           .&quot;
         </p>
 
@@ -137,7 +137,7 @@ export default function DpaPage() {
           <div>
             <p className="font-bold text-main">Processor:</p>
             <p className="text-main mt-4 border-b border-border pb-1 w-48 font-serif">
-              Scale with Alap
+              Zero Headache
             </p>
           </div>
         </div>

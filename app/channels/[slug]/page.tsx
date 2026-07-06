@@ -25,10 +25,10 @@ export async function generateMetadata({
   const channel = channelPages[slug];
 
   if (!channel) {
-    return { title: "Channel Not Found — Scale with Alap" };
+    return { title: "Channel Not Found — Zero Headache" };
   }
 
-  const title = `${channel.name} — AI Lead Capture & Booking - Scale with Alap`;
+  const title = `${channel.name} — AI Lead Capture & Booking - Zero Headache`;
   const description = channel.tagline;
 
   return {
@@ -37,14 +37,14 @@ export async function generateMetadata({
     openGraph: {
       title,
       description,
-      url: `https://scalewithalap.com/channels/${slug}`,
-      siteName: "Scale with Alap",
+      url: `https://zeroheadache.co/channels/${slug}`,
+      siteName: "Zero Headache",
       images: [
         {
           url: "/og-image.jpg",
           width: 1200,
           height: 630,
-          alt: `${channel.name} — Scale with Alap`,
+          alt: `${channel.name} — Zero Headache`,
         },
       ],
       locale: "en_US",

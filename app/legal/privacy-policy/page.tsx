@@ -1,9 +1,9 @@
 import React from "react";
 
 export const metadata = {
-  title: "Privacy Policy — Scale with Alap",
+  title: "Privacy Policy — Zero Headache",
   description:
-    "Learn how Scale with Alap collects, uses, and safeguards personal data.",
+    "Learn how Zero Headache collects, uses, and safeguards personal data.",
 };
 
 export default function PrivacyPolicyPage() {
@@ -16,9 +16,9 @@ export default function PrivacyPolicyPage() {
 
       <div className="space-y-6 leading-relaxed font-medium text-muted text-base">
         <p>
-          Scale with Alap (&quot;<strong>Scale with Alap</strong>,&quot; &quot;
+          Zero Headache (&quot;<strong>Zero Headache</strong>,&quot; &quot;
           <strong>we</strong>,&quot; &quot;<strong>us</strong>&quot;) operates
-          the website <code>scalewithalap.com</code> and provides an AI-native,
+          the website <code>zeroheadache.co</code> and provides an AI-native,
           managed lead-capture, qualification, and booking service (the &quot;
           <strong>Service</strong>&quot;). This Privacy Policy explains how we
           handle personal information.
@@ -142,7 +142,7 @@ export default function PrivacyPolicyPage() {
             Depending on your location (GDPR/UK GDPR, CCPA/CPRA, others), you
             may have rights to access, correct, delete, port, or restrict your
             data, and to opt out of certain processing. Exercise them at{" "}
-            <code>legal@scalewithalap.com</code>. You may also complain to your
+            <code>legal@zeroheadache.co</code>. You may also complain to your
             local authority. We honor browser opt-out signals where required.
           </p>
         </div>
@@ -161,8 +161,8 @@ export default function PrivacyPolicyPage() {
           </h2>
           <p>
             We may update this policy; material changes will be posted with a
-            new effective date. Questions: <code>legal@scalewithalap.com</code>{" "}
-            · Scale with Alap, Kolkata, West Bengal, India.
+            new effective date. Questions: <code>legal@zeroheadache.co</code>{" "}
+            · Zero Headache, Kolkata, West Bengal, India.
           </p>
         </div>
       </div>

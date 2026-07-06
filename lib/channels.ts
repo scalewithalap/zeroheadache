@@ -128,13 +128,13 @@ export const channelPages: Record<string, ChannelPageData> = {
     useCase: {
       title: "9:00 AM — HVAC contractor on a job site",
       story:
-        "You're in a crawl space replacing ductwork. The phone rings — a homeowner with a broken AC, ready to book a $1,500 emergency repair. You can't answer. It goes to voicemail. They don't leave a message — they just dial the next contractor on Google. With Scale with Alap, our AI answers in under 60 seconds, confirms the homeowner owns the property, checks your service area, and books a 2:00 PM slot with your lead technician. The appointment appears in your CRM before you've left the crawl space.",
+        "You're in a crawl space replacing ductwork. The phone rings — a homeowner with a broken AC, ready to book a $1,500 emergency repair. You can't answer. It goes to voicemail. They don't leave a message — they just dial the next contractor on Google. With Zero Headache, our AI answers in under 60 seconds, confirms the homeowner owns the property, checks your service area, and books a 2:00 PM slot with your lead technician. The appointment appears in your CRM before you've left the crawl space.",
     },
     faqs: [
       {
         question: "Is this a robotic or artificial-sounding voice?",
         answer:
-          "No. Scale with Alap uses warm, natural, human-like voice synthesis. It speaks with the cadence, warmth, and friendly tone of an in-house receptionist. Most callers have no idea they are speaking to an AI.",
+          "No. Zero Headache uses warm, natural, human-like voice synthesis. It speaks with the cadence, warmth, and friendly tone of an in-house receptionist. Most callers have no idea they are speaking to an AI.",
       },
       {
         question: "Will this replace my front desk staff?",
@@ -222,7 +222,7 @@ export const channelPages: Record<string, ChannelPageData> = {
     useCase: {
       title: "1:30 PM — Driving between service calls",
       story:
-        "A text lead comes through from a Google Ad asking for a quote on a water heater replacement. You're driving between calls and can't respond. By the time you reply 45 minutes later, they've already booked with a competitor who answered in 2 minutes. With Scale with Alap, our AI responds in seconds, confirms the homeowner is in your service area, asks about the current unit's age and brand, and books a 4:30 PM evaluation — all before you arrive at your next job. The appointment syncs to your CRM and dispatches a notification to your team.",
+        "A text lead comes through from a Google Ad asking for a quote on a water heater replacement. You're driving between calls and can't respond. By the time you reply 45 minutes later, they've already booked with a competitor who answered in 2 minutes. With Zero Headache, our AI responds in seconds, confirms the homeowner is in your service area, asks about the current unit's age and brand, and books a 4:30 PM evaluation — all before you arrive at your next job. The appointment syncs to your CRM and dispatches a notification to your team.",
     },
     faqs: [
       {
@@ -311,7 +311,7 @@ export const channelPages: Record<string, ChannelPageData> = {
     useCase: {
       title: "10:30 PM — A homeowner sends an email about a roof leak",
       story:
-        "A homeowner discovers water stains on their ceiling and emails three local roofing companies from Google. You're asleep. By morning, the other two companies have already responded and one has booked an inspection. With Scale with Alap, our AI responds in seconds — asks about the roof material and whether they've filed an insurance claim — then sends a booking link for a free inspection the next morning. The appointment is in your CRM before you wake up.",
+        "A homeowner discovers water stains on their ceiling and emails three local roofing companies from Google. You're asleep. By morning, the other two companies have already responded and one has booked an inspection. With Zero Headache, our AI responds in seconds — asks about the roof material and whether they've filed an insurance claim — then sends a booking link for a free inspection the next morning. The appointment is in your CRM before you wake up.",
     },
     faqs: [
       {
@@ -407,7 +407,7 @@ export const channelPages: Record<string, ChannelPageData> = {
     useCase: {
       title: "11:45 PM — A family searches for overnight home care on Google",
       story:
-        "A family realizes their elderly mother needs immediate overnight assistance after a fall, and they search 'emergency home caregivers near me' on Google. They click through to your website. No phone number is obvious, and your office is closed. With Scale with Alap's chatbot, the AI greets them instantly: 'So sorry to hear that. What type of in-home care is required, and is this for a senior or post-surgery?' After qualifying them, it offers an 8:30 AM assessment slot the next morning. The booking syncs to your ClearCare system. By the time you arrive at the office, the family is already confirmed on your schedule.",
+        "A family realizes their elderly mother needs immediate overnight assistance after a fall, and they search 'emergency home caregivers near me' on Google. They click through to your website. No phone number is obvious, and your office is closed. With Zero Headache's chatbot, the AI greets them instantly: 'So sorry to hear that. What type of in-home care is required, and is this for a senior or post-surgery?' After qualifying them, it offers an 8:30 AM assessment slot the next morning. The booking syncs to your ClearCare system. By the time you arrive at the office, the family is already confirmed on your schedule.",
     },
     faqs: [
       {
@@ -496,7 +496,7 @@ export const channelPages: Record<string, ChannelPageData> = {
     useCase: {
       title: "7:15 PM — A homeowner fills out a contact form for a roof quote",
       story:
-        "A homeowner discovers a leak during a rainstorm and fills out your website's 'Request a Quote' form. Your office is closed for the evening. Without follow-up, this lead will fill out two more competitor forms and book with whoever responds first. With Scale with Alap, our AI sends a text within seconds: 'Hi, thanks for reaching out. Is there active water damage inside your home right now?' After qualifying the lead, it books a free inspection for 8:30 AM the next morning. The appointment lands in your CRM and dispatches a notification to your inspection crew.",
+        "A homeowner discovers a leak during a rainstorm and fills out your website's 'Request a Quote' form. Your office is closed for the evening. Without follow-up, this lead will fill out two more competitor forms and book with whoever responds first. With Zero Headache, our AI sends a text within seconds: 'Hi, thanks for reaching out. Is there active water damage inside your home right now?' After qualifying the lead, it books a free inspection for 8:30 AM the next morning. The appointment lands in your CRM and dispatches a notification to your inspection crew.",
     },
     faqs: [
       {
@@ -586,7 +586,7 @@ export const channelPages: Record<string, ChannelPageData> = {
       title:
         "Saturday 9:30 PM — A homeowner clicks a Facebook ad for AC repair",
       story:
-        "You're running a Meta ad campaign targeting homeowners with AC issues. A lead clicks the ad and fills out the Facebook lead form at 9:30 PM on Saturday. Your office is closed. Without follow-up, this lead goes cold by Monday. With Scale with Alap, our AI sends a text within seconds: 'Hey, thanks for reaching out. Is the AC completely out, or is it just not blowing cold?' After qualifying the lead, it books a Monday 9 AM emergency diagnostic. The appointment is in your CRM before you check your phone on Sunday morning.",
+        "You're running a Meta ad campaign targeting homeowners with AC issues. A lead clicks the ad and fills out the Facebook lead form at 9:30 PM on Saturday. Your office is closed. Without follow-up, this lead goes cold by Monday. With Zero Headache, our AI sends a text within seconds: 'Hey, thanks for reaching out. Is the AC completely out, or is it just not blowing cold?' After qualifying the lead, it books a Monday 9 AM emergency diagnostic. The appointment is in your CRM before you check your phone on Sunday morning.",
     },
     faqs: [
       {
@@ -675,7 +675,7 @@ export const channelPages: Record<string, ChannelPageData> = {
     useCase: {
       title: "3:00 PM — A customer DMs your Facebook page about a cleaning",
       story:
-        "A potential customer sees your Facebook business page while browsing reviews. They send a DM: 'Hi, how much for a deep carpet cleaning for a 3-bedroom house?' You're on a job site and don't see the message for 3 hours. By then, they've already booked with someone else. With Scale with Alap, the AI responds in seconds, asks about the address and preferred timing, and books a 10 AM slot for the next morning — all within Messenger. You get a notification when the appointment hits your CRM.",
+        "A potential customer sees your Facebook business page while browsing reviews. They send a DM: 'Hi, how much for a deep carpet cleaning for a 3-bedroom house?' You're on a job site and don't see the message for 3 hours. By then, they've already booked with someone else. With Zero Headache, the AI responds in seconds, asks about the address and preferred timing, and books a 10 AM slot for the next morning — all within Messenger. You get a notification when the appointment hits your CRM.",
     },
     faqs: [
       {
@@ -765,7 +765,7 @@ export const channelPages: Record<string, ChannelPageData> = {
       title:
         "Sunday 8:00 PM — A med-spa prospect taps an Instagram ad for Botox",
       story:
-        "You're running Instagram ads promoting a Botox consultation special. A prospect taps the ad and fills out the lead form at 8 PM on Sunday night. Your office opens Monday at 9 AM. Without follow-up, this lead has scrolled past 10 more ads by then. With Scale with Alap, our AI texts the lead within seconds: 'Thanks for your interest in our Botox consultation. Are you a new patient or returning?' After qualifying, it books a Tuesday 2 PM consultation. The appointment is in your CRM Monday morning.",
+        "You're running Instagram ads promoting a Botox consultation special. A prospect taps the ad and fills out the lead form at 8 PM on Sunday night. Your office opens Monday at 9 AM. Without follow-up, this lead has scrolled past 10 more ads by then. With Zero Headache, our AI texts the lead within seconds: 'Thanks for your interest in our Botox consultation. Are you a new patient or returning?' After qualifying, it books a Tuesday 2 PM consultation. The appointment is in your CRM Monday morning.",
     },
     faqs: [
       {
@@ -854,7 +854,7 @@ export const channelPages: Record<string, ChannelPageData> = {
     useCase: {
       title: "7:15 PM — A potential client DMs your Instagram about a service",
       story:
-        "A potential client sees your Instagram post showing a recent bathroom renovation and sends a DM: 'This looks amazing. Do you do full bathroom remodels? What's the process?' You're having dinner with family and want to disconnect. The message stays unread. By morning, they've already contacted two other contractors. With Scale with Alap, the AI responds in seconds, asks about the scope of work and their location, and books a free consultation for the next afternoon. You see the confirmed appointment in your CRM the next morning.",
+        "A potential client sees your Instagram post showing a recent bathroom renovation and sends a DM: 'This looks amazing. Do you do full bathroom remodels? What's the process?' You're having dinner with family and want to disconnect. The message stays unread. By morning, they've already contacted two other contractors. With Zero Headache, the AI responds in seconds, asks about the scope of work and their location, and books a free consultation for the next afternoon. You see the confirmed appointment in your CRM the next morning.",
     },
     faqs: [
       {
@@ -948,7 +948,7 @@ export const channelPages: Record<string, ChannelPageData> = {
     useCase: {
       title: "2:00 AM — A homeowner WhatsApps about a plumbing emergency",
       story:
-        "A homeowner messages your plumbing business on WhatsApp in Spanish: 'Tengo una fuga de agua muy grande. ¿Tienen servicio de emergencia?' Your office is closed and no one speaks Spanish on staff. With Scale with Alap, the AI responds in Spanish within seconds, confirms the address, and books a 3:00 AM emergency dispatch. The appointment and translated conversation appear in your ServiceTitan system before the tech even wakes up.",
+        "A homeowner messages your plumbing business on WhatsApp in Spanish: 'Tengo una fuga de agua muy grande. ¿Tienen servicio de emergencia?' Your office is closed and no one speaks Spanish on staff. With Zero Headache, the AI responds in Spanish within seconds, confirms the address, and books a 3:00 AM emergency dispatch. The appointment and translated conversation appear in your ServiceTitan system before the tech even wakes up.",
     },
     faqs: [
       {

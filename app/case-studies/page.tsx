@@ -11,7 +11,7 @@ import {
 } from "lucide-react";
 
 export const metadata = {
-  title: "Client Results & Case Studies — Scale with Alap",
+  title: "Client Results & Case Studies — Zero Headache",
   description:
     "Read case studies of real local service businesses recovering thousands in revenue using our AI booking agent.",
 };
@@ -33,7 +33,7 @@ export default function ResultsPage() {
         recoveredRevenue: "$31,000 est.",
       },
       quote:
-        "Before Scale with Alap, we were burning marketing money on Google Ads only for calls to go to voicemail. Now every caller is instantly qualified and booked on the spot.",
+        "Before Zero Headache, we were burning marketing money on Google Ads only for calls to go to voicemail. Now every caller is instantly qualified and booked on the spot.",
       author: "John D., Owner",
     },
     {
@@ -51,7 +51,7 @@ export default function ResultsPage() {
         recoveredRevenue: "$52,000 est.",
       },
       quote:
-        "Our dispatchers were overwhelmed. Putting Scale with Alap on our lines was like having an infinite front-desk team that never sleeps and logs everything straight into Housecall.",
+        "Our dispatchers were overwhelmed. Putting Zero Headache on our lines was like having an infinite front-desk team that never sleeps and logs everything straight into Housecall.",
       author: "Sarah M., Operations Director",
     },
   ];
