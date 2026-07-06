@@ -32,79 +32,79 @@ function VerifiedBadge() {
 
 const TESTIMONIALS: Testimonial[] = [
   {
-    name: "Marcus",
-    handle: "@itsmarcus",
+    name: "Marcus Antonius",
+    handle: "Owner, Wellness Clinics",
     avatar: "/testimonials/1.webp",
-    text: "Ok so I literally went from an empty repo to live users paying me in 4 days. Auth, payments, admin panel — it was all just… there. I only had to build my actual idea. Insane.",
+    text: "Look I'm not a tech person at all. My front desk girl quit and I was answering phones between patients. Set this up on a Saturday and by Monday it was picking up calls, booking appointments, the whole thing. I still don't fully understand how it works but my schedule's been full ever since.",
     rating: 5,
     verified: true,
   },
   {
-    name: "Sarah",
-    handle: "@sarah.thomas",
+    name: "Sarah Jennings",
+    handle: "Office Manager, Plumbing & HVAC",
     avatar: "/testimonials/2.webp",
-    text: "Bought like 6 different boilerplates over the past year. Vibe44 is the first one where I didn't hit a wall after a week. The architecture actually scales. Not going back.",
+    text: "We were losing jobs because nobody could answer the phone fast enough. Tried a couple answering services — they were either too expensive or they'd mess up the details. This one actually gets it right. Customers don't even know it's not a real person half the time.",
     rating: 5,
   },
   {
-    name: "David",
-    handle: "@dliutech_",
+    name: "David Okafor",
+    handle: "Founder, Roofing Services",
     avatar: "/testimonials/3.webp",
-    text: "We needed multi-tenant + role-based access + AI agent infra. Was about to spend 2 months building it. Then found Vibe44 and had it running in a weekend. Genuinely saved our runway.",
+    text: "I'll be honest I almost didn't try it because I've been burned before. But we had it running in like 3 days and it connected straight to our CRM. My guys get the lead info on their phone before the customer even hangs up. That alone changed everything for us.",
     rating: 5,
     verified: true,
   },
   {
-    name: "James",
-    handle: "@jamesships",
-    avatar: "/testimonials/4.webp",
-    text: "The code quality is ridiculous. Every single pattern I normally waste days wiring up from scratch — auth flows, API routes, DB schema — all done, all documented. Just chef's kiss.",
-    rating: 5,
-    verified: true,
-  },
-  {
-    name: "Jason",
-    handle: "@jwagency",
-    avatar: "/testimonials/5.webp",
-    text: "We use Vibe44 as the base for every client project now. 3-4 launches a month. The white-label setup alone paid for the license probably 10x over at this point lol.",
-    rating: 5,
-    verified: true,
-  },
-  {
-    name: "Michael",
-    handle: "@mikexr",
+    name: "Michael Reeves",
+    handle: "Owner, Landscaping Company",
     avatar: "/testimonials/6.webp",
-    text: "My team used to do 6-week sprints to ship an MVP. Bought Vibe44, and we had a working product in front of investors in 5 days. The before/after is actually embarrassing.",
+    text: "I run a crew of 12 guys. I'm on job sites all day — I can't be answering the phone. Used to just let it go to voicemail and hope people called back. Most didn't. Now every call gets handled and I get a text with the details. Simple as that. Really love this company. Would recommend.",
     rating: 5,
   },
   {
-    name: "Alex",
-    handle: "@alexanderai",
+    name: "James Whitfield",
+    handle: "GM, Auto Repair Shops",
+    avatar: "/testimonials/4.webp",
+    text: "People call us all day long — oil changes, tire stuff, estimates. We used to miss maybe 30% of calls during rush hours. Now every single one gets answered and most of them get booked right on the call. My service advisors can actually focus on the cars in front of them.",
+    rating: 5,
+    verified: true,
+  },
+  {
+    name: "Alex Drummond",
+    handle: "Operations Head, Dental Practice",
     avatar: "/testimonials/7.webp",
-    text: "Finally a Next.js boilerplate that doesn't treat AI like an afterthought. Agent tooling, vector search, streaming — it's all first-class. This is what I was looking for.",
+    text: "What sold me is that it doesn't sound like one of those awful robot menus. Patients actually talk to it normally and it books them in. We had an older patient call and she thought it was our new receptionist. That told me everything I needed to know.",
     rating: 5,
     verified: true,
   },
   {
-    name: "Nina",
-    handle: "@ninamathews",
+    name: "Nina Vasquez",
+    handle: "Owner, Cleaning Services",
     avatar: "/testimonials/8.webp",
-    text: "My clients think I have a whole team behind me. What used to be a 2-month project I now finish over a weekend. Vibe44 is genuinely my secret weapon and I almost don't want to share it.",
+    text: "I started my cleaning business out of my apartment and I still can't afford a full-time receptionist. This handles my calls, sends quotes, books the walkthrough — all while I'm out actually cleaning houses. Best money I spend every month, hands down.",
     rating: 5,
   },
   {
-    name: "Ryan",
-    handle: "@ryanmd",
-    avatar: "/testimonials/9.webp",
-    text: "Got stuck on a Supabase edge case at 2am and posted in the Discord. Alap responded within 20 mins and walked me through it. I've never seen support like that for a paid product, let alone a boilerplate.",
+    name: "Jason Caldwell",
+    handle: "Director, Property Management",
+    avatar: "/testimonials/5.webp",
+    text: "We manage about 200 units across 4 properties. Maintenance requests alone were drowning our office staff. Now tenants call, the AI logs everything, creates the ticket, and we just dispatch. Cut our response time in half without hiring anyone new.",
     rating: 5,
     verified: true,
   },
   {
-    name: "Chloe",
-    handle: "@chloe_p",
+    name: "Ryan Gallagher",
+    handle: "Owner, Electrical Contracting",
+    avatar: "/testimonials/9.webp",
+    text: "Had a weird issue with how it was syncing to our calendar at like 11 at night. Shot a message to support not expecting anything till morning. Alap himself got back to me in maybe 20 minutes and sorted it out. That kind of support doesn't exist anymore but apparently it does here.",
+    rating: 5,
+    verified: true,
+  },
+  {
+    name: "Chloe Patterson",
+    handle: "VP Operations, Med Spa Group",
     avatar: "/testimonials/10.webp",
-    text: "I review boilerplates professionally. Most of them are glued together with duct tape. Vibe44 is genuinely well-engineered — clean abstractions, zero tech debt, real docs. Best I've seen this year.",
+    text: "I've evaluated a lot of these AI phone tools for our locations. Most of them fall apart the second a caller goes off-script. This is the first one where I actually trust it with our patients. Bookings are up, no-shows are down, and my front desk team isn't burned out anymore.",
     rating: 5,
     verified: true,
   },
@@ -117,39 +117,36 @@ function TestimonialCard({
   index: number;
 }) {
   return (
-    <div className="testimonial-card shrink-0 w-[240px] sm:w-[280px] md:w-[360px] p-3 sm:p-4 md:p-5 rounded-2xl bg-accent/5 border border-border/80 hover:border-accent/30 transition-all duration-300 group/card hover:bg-foreground/4">
+    <div className="testimonial-card shrink-0 w-[300px] sm:w-[400px] md:w-[500px] p-4 sm:p-5 md:p-6 rounded-2xl bg-surface backdrop-blur-md border border-border/50 hover:border-brand/25 transition-all duration-300 shadow-sm hover:shadow-md hover:-translate-y-1">
       {/* Stars */}
       <div className="flex gap-0.5 mb-2 md:mb-3">
         {Array.from({ length: testimonial.rating }).map((_, i) => (
-          <Star
-            key={i}
-            className="w-3 h-3 md:w-3.5 md:h-3.5 fill-amber-400 text-amber-400"
-          />
+          <Star key={i} className="w-3.5 h-3.5 fill-amber-400 text-amber-400" />
         ))}
       </div>
 
       {/* Quote */}
-      <p className="text-xs md:text-sm text-foreground/80 font-body leading-relaxed mb-3 md:mb-4 line-clamp-4">
-        &ldquo;{testimonial.text}&rdquo;
+      <p className="text-sm md:text-base text-main font-body leading-normal mb-4 md:mb-5 wrap-break-word">
+        "{testimonial.text}"
       </p>
 
       {/* Author */}
-      <div className="flex items-center gap-2 md:gap-3">
-        <div className="relative w-8 h-8 sm:w-9 sm:h-9 md:w-10 md:h-10 shrink-0 rounded-full overflow-hidden border border-accent/50 shadow-sm">
+      <div className="flex items-center gap-2.5 md:gap-3">
+        <div className="relative w-9 h-9 sm:w-10 sm:h-10 md:w-11 md:h-11 shrink-0 rounded-full overflow-hidden border border-brand/80 shadow-sm">
           <Image
             src={testimonial.avatar}
             alt={testimonial.name}
             fill
-            sizes="40px"
+            sizes="50px"
             className="object-cover"
           />
         </div>
         <div className="min-w-0">
-          <div className="flex items-center gap-0.5 text-[11px] md:text-xs font-heading font-semibold text-foreground">
+          <div className="flex items-center gap-0.5 text-sm md:text-base font-heading font-semibold text-main">
             {testimonial.name}
             {testimonial.verified && <VerifiedBadge />}
           </div>
-          <div className="text-[10px] md:text-[11px] text-muted font-body">
+          <div className="text-sm text-muted font-body">
             {testimonial.handle}
           </div>
         </div>
@@ -171,13 +168,7 @@ export const TestimonialMarquee = memo(function TestimonialMarquee({
 
   return (
     <section
-      className={`relative w-full overflow-hidden ${className || "py-2 md:py-4"}`}
-      style={{
-        maskImage:
-          "linear-gradient(to right, transparent, black 10%, black 90%, transparent)",
-        WebkitMaskImage:
-          "linear-gradient(to right, transparent, black 10%, black 90%, transparent)",
-      }}
+      className={`relative w-full overflow-hidden ${className || "bg-surface py-2 md:py-4"}`}
     >
       {/* Row 1 — scrolls left */}
       <div className="testimonial-marquee-shell mb-2 md:mb-4">

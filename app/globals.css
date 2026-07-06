@@ -14,6 +14,7 @@
   --color-accent-2: var(--accent-2);
   --color-accent-3: var(--accent-3);
   --color-success: var(--success);
+  --color-success-dark: var(--success-dark);
   --color-border: var(--border);
 
   --animate-shine: shine 3s linear infinite;
@@ -38,7 +39,8 @@
   --accent: #ff5623;
   --accent-2: #b3a3ff;
   --accent-3: #bfe3ff;
-  --success: #12d600;
+  --success: #13e800;
+  --success-dark: #13c300;
   --border: rgba(20, 20, 30, 0.1);
 }
 
@@ -271,3 +273,4 @@ h6 {
   -ms-overflow-style: none; /* IE and Edge */
   scrollbar-width: none; /* Firefox */
 }
+

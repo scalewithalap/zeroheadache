@@ -97,6 +97,7 @@ export default function ChannelsGrid() {
             src="/logos/facebook.svg"
             alt="Facebook"
             fill
+            sizes="20px"
             className="object-contain brightness-0 invert"
           />
         </div>
@@ -119,6 +120,7 @@ export default function ChannelsGrid() {
             src="/logos/messenger.svg"
             alt="Messenger"
             fill
+            sizes="20px"
             className="object-contain brightness-0 invert"
           />
         </div>
@@ -141,6 +143,7 @@ export default function ChannelsGrid() {
             src="/logos/instagram.svg"
             alt="Instagram"
             fill
+            sizes="20px"
             className="object-contain brightness-0 invert"
           />
         </div>
@@ -163,6 +166,7 @@ export default function ChannelsGrid() {
             src="/logos/instagram.svg"
             alt="Instagram"
             fill
+            sizes="20px"
             className="object-contain brightness-0 invert"
           />
         </div>
@@ -185,6 +189,7 @@ export default function ChannelsGrid() {
             src="/logos/whatsapp.svg"
             alt="WhatsApp"
             fill
+            sizes="20px"
             className="object-contain brightness-0 invert"
           />
         </div>

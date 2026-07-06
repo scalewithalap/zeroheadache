@@ -123,9 +123,13 @@ export default function RoiCalculator() {
             className="text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-6xl md:px-4"
           >
             Every missed call is a missed paycheck. Adjust the sliders below to
-            see approximately how much revenue is bleeding out of your business
-            every month! The good news? AI systems are recovering $42,000+ in
-            lost jobs annually for businesses like yours.
+            uncover the revenue quietly bleeding from your business each month.
+            The upside?{" "}
+            <span className="text-main font-semibold">
+              AI speed-to-lead systems & AI receptionists have already reclaimed
+              $42,000+ in lost revenue annually
+            </span>{" "}
+            for businesses just like yours.
           </motion.p>
         </div>
 

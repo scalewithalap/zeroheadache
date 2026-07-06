@@ -442,7 +442,7 @@ export default function ChannelPageContent({
                   </span>
                 </div>
                 <h4 className="text-lg md:text-xl font-serif italic text-main">
-                  &ldquo;{channel.useCase.title}&rdquo;
+                  "{channel.useCase.title}"
                 </h4>
                 <p className="text-sm md:text-base text-muted leading-relaxed font-medium">
                   {channel.useCase.story}

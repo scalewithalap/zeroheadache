@@ -663,7 +663,7 @@ export function BookAndSyncVisual() {
             </div>
 
             <div className="text-xs text-muted/80 font-semibold bg-slate-50 border border-border rounded-lg p-2 flex items-center gap-1">
-              <span className="h-1.5 w-1.5 rounded-full bg-success shrink-0 animate-pulse" />
+              <span className="h-1.5 w-1.5 rounded-full bg-success-dark shrink-0 animate-pulse" />
               <span>Checking technician availability</span>
             </div>
           </div>
@@ -703,7 +703,7 @@ export function BookAndSyncVisual() {
                       </div>
                     </div>
                   </div>
-                  <CircleCheckBig className="size-4 text-success" />
+                  <CircleCheckBig className="size-4 text-success-dark" />
                 </div>
 
                 <motion.div
@@ -854,7 +854,7 @@ export function ProveAndProtectVisual() {
                 <span className="text-xs font-bold uppercase tracking-wide text-muted/80">
                   Lead Conversion Rate
                 </span>
-                <span className="text-xs bg-success/5 text-success px-1.5 py-0.5 rounded-sm font-bold border border-success/15">
+                <span className="text-xs bg-success-dark/5 text-success-dark px-1.5 py-0.5 rounded-sm font-bold border border-success-dark/15">
                   Live
                 </span>
               </div>
@@ -1066,7 +1066,7 @@ export function ProveAndProtectVisual() {
                 <span className="text-xs font-bold uppercase tracking-wide text-muted/80">
                   Target SLA Hit
                 </span>
-                <div className="text-md font-black text-success leading-tight">
+                <div className="text-md font-black text-success-dark leading-tight">
                   100%
                 </div>
               </div>
@@ -1118,7 +1118,7 @@ export function ProveAndProtectVisual() {
 
             <div className="text-2xl font-black text-brand mb-1 flex items-center justify-between">
               $42,500
-              <div className="text-xs font-bold text-success bg-success/5 px-2 py-1 rounded-md flex items-center gap-1 border border-success/15">
+              <div className="text-xs font-bold text-success-dark bg-success-dark/5 px-2 py-1 rounded-md flex items-center gap-1 border border-success-dark/15">
                 <TrendingUp className="size-4" />
                 <span>+34% YoY</span>
               </div>

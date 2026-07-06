@@ -542,7 +542,7 @@ export default function IndustryPageContent({
                   </span>
                 </div>
                 <h4 className="text-xl md:text-3xl font-serif italic text-main">
-                  &ldquo;{industry.useCaseTitle}&rdquo;
+                  "{industry.useCaseTitle}"
                 </h4>
                 <p className="text-sm md:text-base text-muted leading-relaxed font-medium">
                   {industry.useCaseStory}

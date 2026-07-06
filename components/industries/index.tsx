@@ -147,6 +147,7 @@ export default function IndustryCarousel() {
                   src={industries[activeIdx].image}
                   alt={industries[activeIdx].name}
                   fill
+                  sizes="(max-width: 768px) 100vw, 50vw"
                   className="object-cover"
                   priority
                 />

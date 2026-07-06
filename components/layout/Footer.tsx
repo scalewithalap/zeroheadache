@@ -130,7 +130,7 @@ export default function Footer() {
           <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-md text-muted font-sans mt-8 border-t border-border pt-6">
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-brand" />
-              60s Answer SLA
+              &lt;60s Response SLA
             </span>
             <span className="text-black/50">•</span>
             <span className="flex items-center gap-1.5">
@@ -150,7 +150,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <LogoMarquee />
+        <LogoMarquee className="pt-16 pb-2" />
       </section>
 
       {/* FOOTER */}
