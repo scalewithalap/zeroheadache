@@ -6,7 +6,7 @@ import { Star } from "lucide-react";
 
 interface Testimonial {
   name: string;
-  handle: string;
+  designation: string;
   avatar: string;
   text: string;
   rating: number;
@@ -33,77 +33,77 @@ function VerifiedBadge() {
 const TESTIMONIALS: Testimonial[] = [
   {
     name: "Marcus Antonius",
-    handle: "Owner, Wellness Clinics",
-    avatar: "/testimonials/1.webp",
+    designation: "Owner, Wellness Clinics",
+    avatar: "/testimonials/marcus.webp",
     text: "Look I'm not a tech person at all. My front desk girl quit and I was answering phones between patients. Set this up on a Saturday and by Monday it was picking up calls, booking appointments, the whole thing. I still don't fully understand how it works but my schedule's been full ever since.",
     rating: 5,
     verified: true,
   },
   {
     name: "Sarah Jennings",
-    handle: "Office Manager, Plumbing & HVAC",
-    avatar: "/testimonials/2.webp",
+    designation: "Office Manager, Plumbing & HVAC",
+    avatar: "/testimonials/sarah.webp",
     text: "We were losing jobs because nobody could answer the phone fast enough. Tried a couple answering services — they were either too expensive or they'd mess up the details. This one actually gets it right. Customers don't even know it's not a real person half the time.",
     rating: 5,
   },
   {
     name: "David Okafor",
-    handle: "Founder, Roofing Services",
-    avatar: "/testimonials/3.webp",
+    designation: "Founder, Roofing Services",
+    avatar: "/testimonials/david.webp",
     text: "I'll be honest I almost didn't try it because I've been burned before. But we had it running in like 3 days and it connected straight to our CRM. My guys get the lead info on their phone before the customer even hangs up. That alone changed everything for us.",
     rating: 5,
     verified: true,
   },
   {
     name: "Michael Reeves",
-    handle: "Owner, Landscaping Company",
-    avatar: "/testimonials/6.webp",
-    text: "I run a crew of 12 guys. I'm on job sites all day — I can't be answering the phone. Used to just let it go to voicemail and hope people called back. Most didn't. Now every call gets handled and I get a text with the details. Simple as that. Really love this company. Would recommend.",
+    designation: "Owner, Landscaping Company",
+    avatar: "/testimonials/michael.webp",
+    text: "I run a crew of 12 guys. I'm on job sites all day — I can't be answering the phone. Used to just let it go to voicemail and hope people called back. Most didn't. Now every call gets designationd and I get a text with the details. Simple as that. Really love this company. Would recommend.",
     rating: 5,
   },
   {
     name: "James Whitfield",
-    handle: "GM, Auto Repair Shops",
-    avatar: "/testimonials/4.webp",
+    designation: "GM, Auto Repair Shops",
+    avatar: "/testimonials/james.webp",
     text: "People call us all day long — oil changes, tire stuff, estimates. We used to miss maybe 30% of calls during rush hours. Now every single one gets answered and most of them get booked right on the call. My service advisors can actually focus on the cars in front of them.",
     rating: 5,
     verified: true,
   },
   {
+    name: "Nina Vasquez",
+    designation: "Owner, Cleaning Services",
+    avatar: "/testimonials/nina.webp",
+    text: "I started my cleaning business out of my apartment and I still can't afford a full-time receptionist. This designations my calls, sends quotes, books the walkthrough — all while I'm out actually cleaning houses. Best money I spend every month, hands down.",
+    rating: 5,
+  },
+  {
     name: "Alex Drummond",
-    handle: "Operations Head, Dental Practice",
-    avatar: "/testimonials/7.webp",
+    designation: "Operations Head, Dental Practice",
+    avatar: "/testimonials/alex.webp",
     text: "What sold me is that it doesn't sound like one of those awful robot menus. Patients actually talk to it normally and it books them in. We had an older patient call and she thought it was our new receptionist. That told me everything I needed to know.",
     rating: 5,
     verified: true,
   },
   {
-    name: "Nina Vasquez",
-    handle: "Owner, Cleaning Services",
-    avatar: "/testimonials/8.webp",
-    text: "I started my cleaning business out of my apartment and I still can't afford a full-time receptionist. This handles my calls, sends quotes, books the walkthrough — all while I'm out actually cleaning houses. Best money I spend every month, hands down.",
-    rating: 5,
-  },
-  {
     name: "Jason Caldwell",
-    handle: "Director, Property Management",
-    avatar: "/testimonials/5.webp",
+    designation: "Director, Property Management",
+    avatar: "/testimonials/jason.webp",
     text: "We manage about 200 units across 4 properties. Maintenance requests alone were drowning our office staff. Now tenants call, the AI logs everything, creates the ticket, and we just dispatch. Cut our response time in half without hiring anyone new.",
     rating: 5,
     verified: true,
   },
   {
     name: "Ryan Gallagher",
-    handle: "Owner, Electrical Contracting",
-    avatar: "/testimonials/9.webp",
+    designation: "Owner, Electrical Contracting",
+    avatar: "/testimonials/ryan.webp",
     text: "Had a weird issue with how it was syncing to our calendar at like 11 at night. Shot a message to support not expecting anything till morning. Alap himself got back to me in maybe 20 minutes and sorted it out. That kind of support doesn't exist anymore but apparently it does here.",
     rating: 5,
     verified: true,
   },
   {
     name: "Chloe Patterson",
-    handle: "VP Operations, Med Spa Group",
-    avatar: "/testimonials/10.webp",
+    designation: "VP Operations, Med Spa Group",
+    avatar: "/testimonials/chloe.webp",
     text: "I've evaluated a lot of these AI phone tools for our locations. Most of them fall apart the second a caller goes off-script. This is the first one where I actually trust it with our patients. Bookings are up, no-shows are down, and my front desk team isn't burned out anymore.",
     rating: 5,
     verified: true,
@@ -147,7 +147,7 @@ function TestimonialCard({
             {testimonial.verified && <VerifiedBadge />}
           </div>
           <div className="text-sm text-muted font-body">
-            {testimonial.handle}
+            {testimonial.designation}
           </div>
         </div>
       </div>

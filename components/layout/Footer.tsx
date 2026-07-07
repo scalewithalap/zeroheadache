@@ -11,6 +11,8 @@ import {
   CircleDollarSign,
 } from "lucide-react";
 import { LogoMarquee } from "../shared/logo-marquee";
+import Link from "next/link";
+import Image from "next/image";
 
 export default function Footer() {
   const schemaMarkup = {
@@ -159,16 +161,15 @@ export default function Footer() {
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 items-start mb-12">
             {/* Column 1: Brand Wordmark */}
             <div className="md:col-span-4 space-y-2">
-              <a
-                href="#"
-                className="flex items-center gap-1 text-2xl font-serif tracking-tight text-white"
-              >
-                <span className="font-bold">Scale</span>
-                <span className="text-white/70">with</span>
-                <span className="font-serif italic text-indigo-400 font-bold">
-                  Alap
-                </span>
-              </a>
+              <Link href="#" className="flex items-center">
+                <Image
+                  src="/logo-light.webp"
+                  alt="Zero Headache Logo"
+                  width={140}
+                  height={42}
+                  className="h-8 sm:h-9 w-auto object-contain"
+                />
+              </Link>
               <p className="text-md text-white/70 leading-relaxed font-medium max-w-sm">
                 Every inbound lead — answered, qualified, and booked while you
                 sleep. Please note: we capture your leads, we don't generate
