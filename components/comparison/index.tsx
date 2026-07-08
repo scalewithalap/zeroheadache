@@ -193,7 +193,7 @@ export default function ComparisonTable() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl font-serif text-main mb-3 leading-16"
+            className="italic text-4xl md:text-6xl font-serif text-main mb-2 md:mb-4 leading-none"
           >
             The Old Way is Broken.{" "}
             <span className="text-gradient-underline">See Why We Win!</span>

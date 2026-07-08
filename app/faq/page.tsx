@@ -232,7 +232,7 @@ export default function FAQPage() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-5xl md:text-7xl font-serif text-main mb-5 leading-16"
+            className="italic text-5xl md:text-7xl font-serif text-main mb-2 md:mb-4 leading-none"
           >
             Help Center &<span className="text-gradient-underline"> FAQs.</span>
           </motion.h1>

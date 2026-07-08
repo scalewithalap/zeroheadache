@@ -50,7 +50,7 @@ export default function IndustryCarousel() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl text-main mb-3 leading-16"
+            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none"
           >
             Your Revenue Engine.{" "}
             <span className="text-gradient-underline">Supercharged by AI.</span>

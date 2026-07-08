@@ -7,7 +7,11 @@ import FaqAccordion from "./accordion";
 import { homeFaqs } from "@/lib/faqs";
 import Link from "next/link";
 
-export default function Faq() {
+interface FaqProps {
+  className?: string;
+}
+
+export default function Faq({ className }: FaqProps) {
   const [searchQuery, setSearchQuery] = useState("");
 
   const filteredFaqs = homeFaqs.filter(
@@ -31,13 +35,13 @@ export default function Faq() {
   };
 
   return (
-    <section className="pb-18 bg-surface z-10" id="faq">
+    <section className={`py-18 bg-bg z-10 ${className || "-mt-54"}`} id="faq">
       {/* Inject JSON-LD Schema */}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
-      <div className="mx-auto max-w-5xl w-full -mt-36">
+      <div className="mx-auto max-w-5xl w-full">
         {/* Header */}
         <div className="text-center max-w-4xl mx-auto mb-8">
           <motion.div
@@ -58,7 +62,7 @@ export default function Faq() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl font-serif text-main mb-3 leading-16"
+            className="italic text-4xl md:text-6xl font-serif text-main mb-2 md:mb-4 leading-none"
           >
             No Secrets Kept.{" "}
             <span className="text-gradient-underline">
@@ -73,7 +77,7 @@ export default function Faq() {
             className="text-base md:text-lg text-muted leading-snug font-medium mx-auto"
           >
             Got questions? We've got answers. Explore everything from
-            lightning-fast setup to how your AI employee captures & books leads
+            lightning-fast setup to how our AI agent captures & books leads
             straight into your calendar.
           </motion.p>
 
@@ -116,7 +120,7 @@ export default function Faq() {
           <div className="text-center py-18 border border-dashed border-border rounded-2xl">
             <HelpCircle className="w-8 h-8 text-muted mx-auto mb-3" />
             <p className="text-sm text-muted">
-              Nothing found for "{searchQuery}"!
+              Nothing found for "{searchQuery}".
             </p>
           </div>
         )}

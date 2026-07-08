@@ -83,7 +83,7 @@ export default function CrmPartnersSection() {
           initial={{ opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
           transition={{ duration: 0.25, delay: 0.15 }}
-          className="italic text-4xl md:text-5xl lg:text-6xl mb-3 font-serif text-main leading-16"
+          className="italic text-4xl md:text-5xl lg:text-6xl font-serif text-main mb-2 md:mb-4 leading-none"
         >
           Your Existing CRM.{" "}
           <span className="text-gradient-underline">Synced in Seconds.</span>

@@ -1,6 +1,5 @@
 "use client";
 
-import { motion } from "motion/react";
 import {
   ArrowRight,
   ShieldCheck,
@@ -23,11 +22,7 @@ interface Plan {
   popular: boolean;
 }
 
-export default function Pricing({
-  hideHeader = false,
-}: {
-  hideHeader?: boolean;
-}) {
+export default function Pricing() {
   const plans: Plan[] = [
     {
       name: "Launch",
@@ -69,48 +64,6 @@ export default function Pricing({
 
   return (
     <section className="py-18 overflow-hidden relative" id="pricing">
-      {/* Header */}
-      {!hideHeader && (
-        <div className="text-center mb-14 relative z-10">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-100px" }}
-            transition={{ duration: 0.25, delay: 0.1 }}
-            className="flex items-center justify-center gap-3 mb-4"
-          >
-            <div className="h-px w-8 bg-brand/30" />
-            <p className="text-sm font-sans font-medium uppercase tracking-widest text-brand">
-              Transparent Pricing & No Undisclosed Fees
-            </p>
-            <div className="h-px w-8 bg-brand/30" />
-          </motion.div>
-
-          <motion.h3
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-100px" }}
-            transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl md:text-5xl lg:text-6xl mb-3 font-serif text-main leading-16"
-          >
-            Outcome-based Pricing.{" "}
-            <span className="text-gradient-underline">Built for ROI.</span>
-          </motion.h3>
-
-          <motion.p
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-100px" }}
-            transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-base md:text-lg text-muted max-w-4xl mx-auto leading-snug font-medium"
-          >
-            You pay only for the conversations we handle and the booked
-            appointments we place on your calendar. Never per minute, per text
-            message, or per API call.
-          </motion.p>
-        </div>
-      )}
-
       <div className="mx-auto max-w-7xl px-2 w-full z-10">
         {/* Pricing Cards Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch mb-12">
@@ -119,7 +72,7 @@ export default function Pricing({
               key={plan.name}
               className={`rounded-3xl p-8 flex flex-col justify-between relative transition-all duration-300 ${
                 plan.popular
-                  ? "bg-bg/50 shadow-xl ring-1 ring-brand -mt-4 mb-4"
+                  ? "bg-bg/70 shadow-xl ring-1 ring-brand -mt-4 mb-4"
                   : "bg-surface border border-border shadow-lg"
               }`}
             >
@@ -234,7 +187,7 @@ export default function Pricing({
         </div>
 
         {/* Footnote explanations */}
-        <div className="text-sm text-muted text-left leading-relaxed font-medium mb-12 max-w-7xl mx-auto p-4 bg-surface-2/40 border border-border rounded-2xl flex flex-col gap-2">
+        <div className="text-sm text-muted text-left leading-relaxed font-medium mb-12 max-w-7xl mx-auto p-4 bg-bg/70 border border-border rounded-2xl flex flex-col gap-2">
           <p>
             * A{" "}
             <span className="font-semibold text-main underline">
@@ -285,7 +238,7 @@ export default function Pricing({
               signing) & Overages
             </h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
-              <div className="p-4 bg-bg border border-border/60 rounded-xl">
+              <div className="p-4 bg-bg/70 border border-border/60 rounded-xl">
                 <div className="font-semibold text-main">Extra Location</div>
                 <div className="text-brand font-sans font-bold mt-1">
                   $995{" "}
@@ -294,7 +247,7 @@ export default function Pricing({
                   </span>
                 </div>
               </div>
-              <div className="p-4 bg-bg border border-border/60 rounded-xl">
+              <div className="p-4 bg-bg/70 border border-border/60 rounded-xl">
                 <div className="font-semibold text-main">Extra Lead Source</div>
                 <div className="text-brand font-sans font-bold mt-1">
                   $195{" "}
@@ -303,7 +256,7 @@ export default function Pricing({
                   </span>
                 </div>
               </div>
-              <div className="p-4 bg-bg border border-border/60 rounded-xl">
+              <div className="p-4 bg-bg/70 border border-border/60 rounded-xl">
                 <div className="font-semibold text-main">
                   Extra CRM Integration
                 </div>
@@ -312,7 +265,7 @@ export default function Pricing({
                   <span className="text-sm text-muted">per CRM (one-time)</span>
                 </div>
               </div>
-              <div className="p-4 bg-bg border border-border/60 rounded-xl">
+              <div className="p-4 bg-bg/70 border border-border/60 rounded-xl">
                 <div className="font-semibold text-main">
                   Concurrent Call Line
                 </div>
@@ -320,7 +273,7 @@ export default function Pricing({
                   $15 <span className="text-sm text-muted">/ line / mo</span>
                 </div>
               </div>
-              <div className="p-4 bg-bg border border-border/60 rounded-xl">
+              <div className="p-4 bg-bg/70 border border-border/60 rounded-xl">
                 <div className="font-semibold text-main">
                   Extra Booked Appointments
                 </div>
@@ -329,7 +282,7 @@ export default function Pricing({
                   <span className="text-sm text-muted">per appointment</span>
                 </div>
               </div>
-              <div className="p-4 bg-bg border border-border/60 rounded-xl">
+              <div className="p-4 bg-bg/70 border border-border/60 rounded-xl">
                 <div className="font-semibold text-main">
                   Extra Conversations
                 </div>

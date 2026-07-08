@@ -157,15 +157,16 @@ h6 {
 }
 
 .text-gradient {
-  background: linear-gradient(160deg, var(--brand) 0%, var(--accent) 100%);
+  background: linear-gradient(145deg, #0400ff 0%, #ff2a00 100%);
   -webkit-background-clip: text;
   color: transparent;
   -webkit-text-fill-color: transparent;
+  text-shadow: none !important;
 }
 
 .text-gradient-underline {
   --edge-buffer-start: 0.05em; /* leading italic overshoot (A, B, W, etc.) */
-  --edge-buffer-end: 0.14em; /* trailing italic overshoot (e, y, descenders) */
+  --edge-buffer-end: 0.15em; /* trailing italic overshoot (e, y, descenders) */
 
   display: inline;
   box-decoration-break: clone;
@@ -175,23 +176,21 @@ h6 {
   padding-right: var(--edge-buffer-end);
 
   background-image:
-    linear-gradient(160deg, var(--brand) 0%, var(--accent) 100%),
-    linear-gradient(160deg, var(--brand) 0%, var(--accent) 100%);
+    linear-gradient(145deg, var(--brand) 0%, var(--accent) 100%),
+    linear-gradient(145deg, var(--brand) 0%, var(--accent) 100%);
 
-  /* Layer 1: fills the ENTIRE padded box — no math needed, since padding
-     already expanded the box to include both overshoot zones. */
+  /* Layer 1: fills the ENTIRE padded box.
+     Layer 2 (underline): starts at 0 (left padding boundary) and extends to the right edge of the text + tail. */
   background-size:
     100% 100%,
-    calc(100% - var(--edge-buffer-start) - var(--edge-buffer-end)) 2.75px;
+    calc(100% - var(--edge-buffer-end) + 4px) 2.75px;
 
-  /* Layer 1 starts at the true box edge (0,0) — covers left overshoot.
-     Layer 2 (underline) starts exactly at the visible text's left edge
-     (edge-buffer-start), not inside the buffer zone, then extends
-     +4px past the text's right edge for the tail. */
+  /* Layer 1 starts at (0,0).
+     Layer 2 (underline) starts at 0 horizontally, positioning it exactly
+     --edge-buffer-start to the left of the text baseline. */
   background-position:
     0 0,
-    calc((100% + var(--edge-buffer-start)) - var(--edge-buffer-end) - 8px)
-      calc(100% - 10px);
+    calc(100% - 12px) calc(100% - 10px);
 
   background-repeat: no-repeat;
   -webkit-background-clip: text, border-box;

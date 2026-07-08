@@ -118,7 +118,7 @@ export default function HowItWorks() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl font-serif text-main mb-3 leading-16"
+            className="italic text-4xl md:text-6xl font-serif text-main mx-auto mb-2 md:mb-4 leading-none"
           >
             From First Ring to Booked Job.{" "}
             <span className="text-gradient-underline">Fully Automated.</span>

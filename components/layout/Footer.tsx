@@ -85,7 +85,7 @@ export default function Footer() {
       />
 
       {/* FINAL CTA SECTION */}
-      <section className="cta-gradient pt-18 pb-10 text-main relative overflow-hidden text-center">
+      <section className="cta-gradient pt-18 pb-10 text-main relative overflow-hidden text-center border-t border-border/80">
         {/* Background animation blobs */}
         <div className="absolute inset-0 z-0 pointer-events-none opacity-80">
           <div className="absolute opacity-70 top-[10%] left-[25%] w-[350px] h-[350px] rounded-full bg-accent/15 filter blur-3xl animate-glow-1" />
@@ -106,7 +106,7 @@ export default function Footer() {
             </h2>
           </div>
 
-          <p className="text-lg md:text-xl leading-relaxed font-medium max-w-2xl mx-auto mb-6 text-muted">
+          <p className="text-lg md:text-xl font-medium max-w-2xl mx-auto mb-6 text-muted">
             Secure your lead pipeline 24/7/365. Stop sending callers to
             voicemail. Start locking in high-value bookings automatically.
           </p>

@@ -2,8 +2,6 @@
 
 import React, { useState } from "react";
 import {
-  Plus,
-  Minus,
   Search,
   HelpCircle,
   ArrowRight,
@@ -11,13 +9,14 @@ import {
   Star,
   ArrowDown,
 } from "lucide-react";
-import Pricing from "@/components/pricing/Pricing";
-import { motion, AnimatePresence } from "motion/react";
+import Pricing from "@/components/pricing";
+import { motion } from "motion/react";
 import Link from "next/link";
 import { pricingFaqs } from "@/lib/faqs";
+import TestimonialsSection from "@/components/testimonials";
+import FaqAccordion from "@/components/faq/accordion";
 
 export default function PricingPage() {
-  const [openFaqIdx, setOpenFaqIdx] = useState<number | null>(null);
   const [faqSearchQuery, setFaqSearchQuery] = useState("");
 
   const filteredFaqs = pricingFaqs.filter(
@@ -134,11 +133,15 @@ export default function PricingPage() {
         </div>
       </section>
 
-      <Pricing hideHeader={true} />
+      {/* Pricing Section */}
+      <Pricing />
 
-      {/* FAQs Accordion Section */}
+      {/* ─── Testimonials Section ─── */}
+      <TestimonialsSection />
+
+      {/* FAQs Section */}
       <section className="relative bg-surface z-10 py-12 max-w-7xl mx-auto w-full">
-        <div className="max-w-4xl mx-auto mb-16" id="pricing-faq">
+        <div className="max-w-4xl mx-auto mb-6" id="pricing-faq">
           <div className="text-center max-w-4xl mx-auto mb-8">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -158,20 +161,23 @@ export default function PricingPage() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.25, delay: 0.15 }}
-              className="italic text-4xl md:text-6xl font-serif text-main mb-3 leading-16"
+              className="italic text-4xl md:text-6xl font-serif text-main mb-2 md:mb-4 leading-none"
             >
-              Pricing & Contract
-              <span className="text-gradient-underline"> Questions.</span>
+              Questions regarding{" "}
+              <span className="text-gradient-underline">
+                Pricing & Billing.
+              </span>
             </motion.h2>
             <motion.p
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.25, delay: 0.2 }}
-              className="text-base md:text-lg text-muted leading-snug font-medium mx-auto px-4"
+              className="text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-5xl"
             >
               Everything you need to know about limits, extra volumes, billing,
-              and setup fees.
+              and setup fees. We explain exactly how we calculate your bill so
+              you never see a surprise charge.
             </motion.p>
 
             {/* Search bar */}
@@ -181,59 +187,17 @@ export default function PricingPage() {
               </div>
               <input
                 type="text"
-                placeholder="Search pricing questions..."
+                placeholder="Search pricing & billing related questions..."
                 value={faqSearchQuery}
                 onChange={(e) => setFaqSearchQuery(e.target.value)}
-                className="w-full pl-11 pr-4 py-3 bg-surface-2/40 border border-border rounded-full text-sm text-main placeholder-muted focus:outline-hidden focus:border-brand transition-colors duration-200"
+                className="w-full pl-11 pr-4 py-3 bg-bg/70 border border-border rounded-full text-sm text-main placeholder-muted focus:outline-hidden focus:border-brand transition-colors duration-200"
               />
             </div>
           </div>
 
           {filteredFaqs.length > 0 ? (
             <div className="space-y-6">
-              <div className="space-y-4 text-left">
-                {filteredFaqs.map((faq, idx) => {
-                  const isOpen = openFaqIdx === idx;
-                  return (
-                    <div
-                      key={idx}
-                      className="border border-border rounded-xl bg-surface overflow-hidden transition-all duration-200"
-                    >
-                      <button
-                        onClick={() => setOpenFaqIdx(isOpen ? null : idx)}
-                        className="w-full flex justify-between items-center p-5 text-left cursor-pointer group"
-                        aria-expanded={isOpen}
-                      >
-                        <span className="text-base font-semibold text-main group-hover:text-brand transition-colors duration-200">
-                          {faq.question}
-                        </span>
-                        <div className="p-1 rounded-full bg-surface-2 border border-border ml-4 shrink-0 text-main">
-                          {isOpen ? (
-                            <Minus className="w-3.5 h-3.5" />
-                          ) : (
-                            <Plus className="w-3.5 h-3.5" />
-                          )}
-                        </div>
-                      </button>
-
-                      <AnimatePresence initial={false}>
-                        {isOpen && (
-                          <motion.div
-                            initial={{ height: 0 }}
-                            animate={{ height: "auto" }}
-                            exit={{ height: 0 }}
-                            transition={{ duration: 0.2, ease: "easeInOut" }}
-                          >
-                            <div className="px-5 pb-5 text-sm text-muted leading-relaxed font-medium border-t border-border/60 pt-3">
-                              {faq.answer}
-                            </div>
-                          </motion.div>
-                        )}
-                      </AnimatePresence>
-                    </div>
-                  );
-                })}
-              </div>
+              <FaqAccordion faqs={filteredFaqs} />
               <div className="text-center mt-8">
                 <Link
                   href="/faq#pricing-billing"
@@ -252,11 +216,6 @@ export default function PricingPage() {
               </p>
             </div>
           )}
-        </div>
-
-        <div className="text-center text-xs text-muted mb-16 italic border-t border-border/50 pt-6">
-          *All allotments are shared dynamically across active locations.
-          Platform setup requires 3-7 days.
         </div>
       </section>
     </main>

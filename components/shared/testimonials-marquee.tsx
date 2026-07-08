@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { memo } from "react";
 import { BadgeCheck, Star } from "lucide-react";
+import { motion } from "motion/react";
 
 interface Testimonial {
   name: string;
@@ -161,7 +162,11 @@ export const TestimonialMarquee = memo(function TestimonialMarquee({
   className,
 }: TestimonialMarqueeProps) {
   return (
-    <section
+    <motion.section
+      initial={{ opacity: 0, y: 20 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, margin: "-100px" }}
+      transition={{ duration: 0.5, ease: "easeOut" }}
       className={`relative w-full overflow-hidden ${className || "bg-surface py-2 md:py-4"}`}
     >
       <div className="testimonial-marquee-shell mb-2 md:mb-4">
@@ -179,6 +184,6 @@ export const TestimonialMarquee = memo(function TestimonialMarquee({
           ))}
         </div>
       </div>
-    </section>
+    </motion.section>
   );
 });
