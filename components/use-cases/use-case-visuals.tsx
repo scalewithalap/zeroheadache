@@ -136,7 +136,7 @@ export function SpeedToLeadMock() {
                   </div>
                 </motion.div>
               ))}
-              <div className="text-center mt-2">
+              <div className="text-center mt-4">
                 <span className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-brand bg-brand/5 px-3 py-1.5 rounded-full border border-brand/15">
                   <span className="relative flex size-1.5">
                     <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand opacity-75" />
@@ -416,7 +416,7 @@ export function ReceptionistMock() {
               {/* Checking availability */}
               <div className="bg-surface-2/50 rounded-xl p-3 border border-border">
                 <div className="flex items-center gap-1 mb-2">
-                  <CalendarClock className="w-4 h-4 text-accent" />
+                  <CalendarClock className="w-3.5 h-3.5 text-accent" />
                   <span className="text-sm font-semibold text-muted">
                     Checking Availability
                   </span>

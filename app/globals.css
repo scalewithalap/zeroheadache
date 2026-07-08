@@ -233,18 +233,10 @@ h6 {
 }
 
 .testimonial-track-left {
-  animation: marquee-scroll-left 40s linear infinite;
+  animation: marquee-scroll-left 100s linear infinite;
 }
 
 .testimonial-track-left:hover {
-  animation-play-state: paused;
-}
-
-.testimonial-track-right {
-  animation: marquee-scroll-right 40s linear infinite;
-}
-
-.testimonial-track-right:hover {
   animation-play-state: paused;
 }
 

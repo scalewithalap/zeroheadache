@@ -85,7 +85,7 @@ export default function Footer() {
       />
 
       {/* FINAL CTA SECTION */}
-      <section className="cta-gradient pt-18 pb-8 text-main relative overflow-hidden text-center">
+      <section className="cta-gradient pt-18 pb-10 text-main relative overflow-hidden text-center">
         {/* Background animation blobs */}
         <div className="absolute inset-0 z-0 pointer-events-none opacity-80">
           <div className="absolute opacity-70 top-[10%] left-[25%] w-[350px] h-[350px] rounded-full bg-accent/15 filter blur-3xl animate-glow-1" />
@@ -99,10 +99,10 @@ export default function Footer() {
           </span>
 
           <div className="relative max-w-3xl mx-auto mb-2">
-            <h2 className="italic text-5xl md:text-6xl lg:text-7xl font-serif">
-              Fill Your Calendar.
+            <h2 className="italic text-5xl md:text-6xl lg:text-7xl font-serif text-main leading-none tracking-tight mb-6">
+              Get Fully Booked
               <br />
-              <span className="text-gradient">Don't Add Headcount.</span>
+              <span className="text-gradient">With Zero Headache.</span>
             </h2>
           </div>
 
@@ -152,7 +152,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <LogoMarquee className="pt-16 pb-2" />
+        <LogoMarquee className="pt-16" />
       </section>
 
       {/* FOOTER */}

@@ -203,16 +203,16 @@ export default function UseCases() {
                   <div className="border-t border-border pt-5 flex flex-wrap items-center gap-3">
                     <Link
                       href="/book-a-call"
-                      className="inline-flex items-center gap-1.5 bg-brand hover:bg-accent text-white font-semibold px-6 py-2.5 rounded-full transition-all duration-200 shadow-md hover:shadow-lg text-md cursor-pointer"
+                      className="inline-flex items-center justify-center gap-1.5 bg-brand text-white font-semibold text-lg px-6 py-1.75 rounded-full hover:bg-transparent hover:text-brand border-2 border-brand transition-color duration-200 shadow-md cursor-pointer"
                     >
                       Book a Call
                       <CalendarPlus className="w-4 h-4" />
                     </Link>
                     <Link
-                      href={USE_CASES[activeIdx].ctaHref}
-                      className="inline-flex items-center gap-1.5 border border-border bg-surface hover:bg-surface-2/50 text-main font-semibold px-6 py-2.5 rounded-full transition-all duration-200 text-md cursor-pointer"
+                      href="/#roi-calculator"
+                      className="inline-flex items-center justify-center gap-1.5 hover:bg-brand hover:text-white font-semibold text-lg px-6 py-1.75 rounded-full bg-transparent text-brand border-2 border-brand transition-color duration-200 shadow-md cursor-pointer"
                     >
-                      {USE_CASES[activeIdx].ctaLabel}
+                      Calculate Your ROI
                       <Calculator className="w-4 h-4" />
                     </Link>
                   </div>

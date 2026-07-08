@@ -65,9 +65,7 @@ export default function Hero() {
             <h3 className="text-sm leading-tight font-semibold md:text-3xl font-serif">
               <span className="text-main">Turn Missed Leads into Revenue.</span>
               <br />
-              <span className="text-gradient font-bold italic">
-                Qualify & Book with AI.
-              </span>
+              <span className="font-bold italic">Qualify & Book with AI.</span>
             </h3>
             <svg
               xmlns="http://www.w3.org/2000/svg"
@@ -97,7 +95,7 @@ export default function Hero() {
           {/* Hero Pill CTA */}
           <div className="w-full flex flex-col items-center justify-center mb-8">
             <motion.a
-              href="tel:+18885550199"
+              href="tel:+14244607084"
               onMouseEnter={() => setIsHovered(true)}
               onMouseLeave={() => setIsHovered(false)}
               whileHover={{ scale: 1.03, y: -2 }}
@@ -144,11 +142,11 @@ export default function Hero() {
 
               {/* Typography */}
               <div className="flex flex-col py-1 justify-center items-start">
-                <span className="text-sm font-sans font-bold uppercase text-white mb-1">
-                  Hear The AI In Action
+                <span className="text-base md:text-lg font-sans font-bold uppercase text-white mb-1">
+                  Speak with Zeha AI
                 </span>
-                <span className="text-2xl sm:text-3xl font-serif font-medium text-transparent bg-clip-text bg-linear-to-b from-white to-white/70 tracking-tight leading-none drop-shadow-sm group-hover:from-white group-hover:to-accent-2/80 transition-all duration-300">
-                  (888) 555-0199
+                <span className="text-2xl sm:text-3xl font-serif font-bold text-accent leading-none drop-shadow-sm group-hover:from-white group-hover:to-accent-2/80 transition-all duration-300">
+                  +1 (424) 460 7084
                 </span>
               </div>
             </motion.a>
