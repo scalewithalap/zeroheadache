@@ -4,11 +4,11 @@ import React from "react";
 import {
   ShieldCheck,
   Mail,
-  Clock,
   Zap,
   Database,
   Calendar,
   CircleDollarSign,
+  CalendarClock,
 } from "lucide-react";
 import { LogoMarquee } from "../shared/logo-marquee";
 import Link from "next/link";
@@ -85,7 +85,7 @@ export default function Footer() {
       />
 
       {/* FINAL CTA SECTION */}
-      <section className="cta-gradient pt-18 pb-10 text-main relative overflow-hidden text-center border-t border-border/80">
+      <section className="cta-gradient pt-18 pb-10 text-main relative overflow-hidden text-center">
         {/* Background animation blobs */}
         <div className="absolute inset-0 z-0 pointer-events-none opacity-80">
           <div className="absolute opacity-70 top-[10%] left-[25%] w-[350px] h-[350px] rounded-full bg-accent/15 filter blur-3xl animate-glow-1" />
@@ -114,14 +114,14 @@ export default function Footer() {
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 max-w-lg mx-auto mb-8">
             <a
               href="/book-a-call"
-              className="w-full sm:w-auto inline-flex items-center hover:scale-105 justify-center gap-1.5 bg-brand text-white font-semibold px-8 py-4 rounded-full transition-all duration-200 shadow-md group cursor-pointer"
+              className="w-full sm:w-auto inline-flex items-center hover:scale-105 justify-center gap-1.5 bg-brand text-white font-semibold px-6 py-3 rounded-full transition-all duration-200 shadow-md group cursor-pointer"
             >
-              <Clock className="w-4 h-4" />
+              <CalendarClock className="w-4 h-4" />
               Book a Call
             </a>
             <a
               href="/pricing"
-              className="w-full gap-1.5 sm:w-auto inline-flex items-center hover:scale-105 justify-center border border-border bg-surface/50 hover:bg-surface-2 text-main font-semibold px-8 py-4 rounded-full transition-all duration-200 cursor-pointer"
+              className="w-full gap-1.5 sm:w-auto inline-flex items-center hover:scale-105 justify-center border border-border bg-surface hover:bg-bg text-main font-semibold px-6 py-3 rounded-full transition-all duration-200 cursor-pointer"
             >
               <Zap className="w-4 h-4" />
               Get Started Now

@@ -190,7 +190,7 @@ h6 {
      --edge-buffer-start to the left of the text baseline. */
   background-position:
     0 0,
-    calc(100% - 12px) calc(100% - 10px);
+    calc(100% - 12px) calc(100% - 12.5px);
 
   background-repeat: no-repeat;
   -webkit-background-clip: text, border-box;

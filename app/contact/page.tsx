@@ -5,14 +5,16 @@ import { motion } from "framer-motion";
 import TestimonialsSection from "@/components/testimonials";
 import CircularText from "@/components/shared/circular-text";
 import Faq from "@/components/faq";
+import FounderNote from "@/components/founder";
+import Link from "next/link";
 
 export default function ContactPage() {
   return (
     <main className="min-h-screen bg-bg relative overflow-hidden">
-      <section className="relative z-10 pt-28 pb-12 sm:pb-20 sm:pt-36">
+      <section className="relative z-10 pt-25 pb-10 md:pb-20 md:pt-30">
         <div className="mx-auto max-w-7xl">
           {/* Header Section */}
-          <div className="text-center mx-auto mb-8 md:mb-12">
+          <div className="text-center mx-auto mb-6 md:mb-12">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
@@ -20,7 +22,7 @@ export default function ContactPage() {
               className="flex items-center justify-center gap-3 mb-4 md:mb-6"
             >
               <div className="h-px w-8 bg-brand/30" />
-              <p className="text-sm font-sans font-semibold uppercase tracking-[0.2em] text-brand">
+              <p className="text-sm font-sans font-medium uppercase tracking-widest text-brand">
                 Talk to us
               </p>
               <div className="h-px w-8 bg-brand/30" />
@@ -29,20 +31,20 @@ export default function ContactPage() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.25, delay: 0.15 }}
-              className="italic text-4xl sm:text-5xl md:text-7xl font-serif text-main mx-auto mb-4 md:mb-6 leading-none tracking-tight"
+              className="italic text-4xl sm:text-5xl md:text-7xl font-serif text-main mx-auto mb-2 md:mb-4 leading-none tracking-tight"
             >
               Got Questions?{" "}
               <span className="text-gradient-underline">
-                We're Here to Help!
+                We're Here to Help.
               </span>
             </motion.h1>
             <motion.p
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.25, delay: 0.2 }}
-              className="text-lg md:text-xl text-main mb-6 font-medium mx-auto max-w-5xl md:px-6"
+              className="text-lg md:text-xl text-main font-medium mx-auto max-w-4xl"
             >
-              Call the number below. Our AI receptionist answers in under 5
+              Call the number below. Our AI receptionist answers in &lt;5
               seconds. Test the voice quality & latency yourself. Need a human
               to talk with? Email us and we'll reply within 24 business hours.
             </motion.p>
@@ -57,19 +59,19 @@ export default function ContactPage() {
               transition={{ duration: 0.5, delay: 0.25 }}
               className="flex flex-col items-center text-center p-10 md:p-18 rounded-4xl border border-border bg-surface shadow-sm"
             >
-              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-sans tracking-tight mb-4 text-main">
-                AI Sales & Support
+              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-sans tracking-tight mb-4 text-brand">
+                Zeha AI
               </h2>
-              <p className="text-base md:text-lg text-muted mb-8 max-w-sm leading-snug">
-                Call or text our AI agent directly from your mobile. Zeha picks
-                up in under 5 seconds.
+              <p className="text-base md:text-lg text-muted font-medium mb-6 max-w-md leading-snug">
+                Call our AI receptionist Zeha directly from your mobile. She
+                picks up in under 5 seconds.
               </p>
-              <a
+              <Link
                 href="tel:+14244607084"
-                className="inline-block px-6 py-4 rounded-xl bg-main text-surface font-sans text-sm tracking-wider font-medium hover:bg-main/90 transition-colors"
+                className="inline-block px-6 py-3 rounded-xl bg-brand text-white hover:text-brand border border-brand/50 font-sans text-md tracking-wider font-medium hover:bg-transparent transition-colors"
               >
                 +1 (424) 460-7084
-              </a>
+              </Link>
             </motion.div>
 
             {/* Sales Card Wrapper */}
@@ -100,19 +102,28 @@ export default function ContactPage() {
                 <div className="absolute -top-20 -left-20 w-64 h-64 bg-accent/20 rounded-full blur-[90px] pointer-events-none z-0" />
 
                 <div className="relative z-10 flex flex-col items-center">
-                  <h2 className="text-3xl sm:text-4xl lg:text-5xl font-sans tracking-tight mb-4">
+                  <h2 className="text-3xl sm:text-4xl lg:text-5xl font-sans text-accent tracking-tight mb-4">
                     Sales & Support
                   </h2>
-                  <p className="text-base md:text-lg text-white/70 mb-8 max-w-sm leading-snug">
-                    Current and new clients can reach our human team directly
-                    via email.
+                  <p className="text-base md:text-lg text-white/90 mb-6 max-w-md leading-snug">
+                    Our current & new clients can reach our human team directly
+                    via email or WhatsApp.
                   </p>
-                  <a
-                    href="mailto:contact@zeroheadache.co"
-                    className="inline-block px-6 py-4 rounded-xl border border-white/20 bg-transparent text-white font-sans text-sm tracking-widest uppercase font-medium hover:bg-white/10 transition-colors"
-                  >
-                    contact@zeroheadache.co
-                  </a>
+                  <div className="flex flex-col md:flex-row md:items-center gap-2.5 md:gap-4">
+                    <Link
+                      href="mailto: contact@zeroheadache.co"
+                      className="inline-block px-6 py-3 rounded-xl border border-success/50 bg-transparent text-success hover:text-main font-sans text-md tracking-wider hover:font-semibold uppercase font-medium hover:bg-success transition-colors"
+                    >
+                      contact@zeroheadache.co
+                    </Link>
+                    <Link
+                      href="https://wa.me/917980301128"
+                      target="_blank"
+                      className="inline-block px-6 py-3 rounded-xl border border-accent-3/50 bg-transparent text-accent-3 hover:text-main font-sans text-md tracking-wider hover:font-semibold uppercase font-medium hover:bg-accent-3 transition-colors"
+                    >
+                      WhatsApp
+                    </Link>
+                  </div>
                 </div>
               </motion.div>
             </div>
@@ -165,7 +176,8 @@ export default function ContactPage() {
       {/* Interactive FAQs Accordion */}
       <Faq className="mt-0" />
 
-      {/* Add a founder note on bg-surface*/}
+      {/* ─── Founder Note Section ─── */}
+      <FounderNote />
     </main>
   );
 }

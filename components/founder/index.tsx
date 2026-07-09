@@ -1,0 +1,190 @@
+"use client";
+
+import React from "react";
+import Image from "next/image";
+import { TrendingUp, Zap, ExternalLink } from "lucide-react";
+import Link from "next/link";
+import { motion } from "framer-motion";
+
+export default function FounderNote() {
+  return (
+    <section
+      className="py-18 bg-surface relative overflow-hidden w-full"
+      id="founder-note"
+    >
+      <section className="mx-auto max-w-7xl">
+        <div className="text-center mx-auto mb-4 md:mb-8">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-100px" }}
+            transition={{ duration: 0.25, delay: 0.1 }}
+            className="flex items-center justify-center gap-3 mb-4"
+          >
+            <div className="h-px w-8 bg-brand/30" />
+            <p className="text-sm font-sans font-medium uppercase tracking-widest text-brand">
+              A Message From the Founder.
+            </p>
+            <div className="h-px w-8 bg-brand/30" />
+          </motion.div>
+          <motion.h2
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-100px" }}
+            transition={{ duration: 0.25, delay: 0.15 }}
+            className="italic text-4xl md:text-6xl font-serif text-main mb-2 md:mb-4 leading-none"
+          >
+            Missed Calls are Costing You{" "}
+            <span className="text-gradient-underline">Thousands.</span>
+          </motion.h2>
+          <motion.p
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-100px" }}
+            transition={{ duration: 0.25, delay: 0.2 }}
+            className="text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-5xl md:px-4"
+          >
+            You shouldn't lose money just because you couldn't get to the phone.
+            We built Zero Headache to turn those missed calls into booked jobs.
+          </motion.p>
+        </div>
+
+        <div className="relative">
+          <motion.div
+            initial={{ opacity: 0, y: 35 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-100px" }}
+            transition={{ duration: 0.6, ease: "easeOut" }}
+            className="bg-bg border border-border rounded-4xl shadow-xl overflow-hidden grid grid-cols-1 md:grid-cols-12 items-stretch"
+          >
+            {/* Text Half */}
+            <div className="p-8 md:p-12 md:col-span-7 flex flex-col justify-center text-left relative">
+              {/* Relative quote block with overlapping background quotation mark */}
+              <motion.div
+                initial={{ opacity: 0, y: 15 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "-100px" }}
+                transition={{ duration: 0.4, delay: 0.2 }}
+                className="relative mb-6 flex items-start gap-0.75"
+              >
+                <span className="text-[8.5rem] mt-0.25 font-serif text-accent select-none pointer-events-none leading-none">
+                  “
+                </span>
+                <blockquote className="relative z-10 text-2xl md:text-3xl lg:text-4xl font-serif text-main leading-snug italic font-medium">
+                  I saw local service businesses lose thousands in booked jobs
+                  simply because they were busy working when the phone rang.
+                  When a client calls, they need an answer right then. That's
+                  why I built Zero Headache.
+                </blockquote>
+              </motion.div>
+
+              <motion.ul
+                initial={{ opacity: 0, y: 15 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "-100px" }}
+                transition={{ duration: 0.4, delay: 0.3 }}
+                className="text-lg md:text-xl text-muted font-medium leading-relaxed mb-8 space-y-1.5 list-disc pl-6 marker:text-brand/80"
+              >
+                <li>
+                  We build, deploy & actively manage your custom AI agents.
+                </li>
+                <li>
+                  First it learns, then it books jobs into your calendar & CRM,
+                  24/7.
+                </li>
+                <li>
+                  You do what you do best, the jobs. We handle the incoming
+                  leads.
+                </li>
+              </motion.ul>
+
+              <motion.div
+                initial={{ opacity: 0, y: 15 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "-100px" }}
+                transition={{ duration: 0.4, delay: 0.4 }}
+                className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-6 border-t border-border w-full"
+              >
+                <div className="flex flex-col items-start justify-center gap-1">
+                  <div className="font-serif italic text-3xl text-main font-semibold leading-normal">
+                    Alap Putatunda
+                  </div>
+                  <div className="text-sm uppercase tracking-wider text-muted font-sans font-medium -ml-0.75 leading-none">
+                    Founder, Zero Headache
+                  </div>
+                </div>
+                <div className="flex flex-col items-start sm:items-end justify-center gap-1 md:pt-1.25">
+                  <div className="text-xs uppercase tracking-wider text-muted font-sans font-medium leading-none">
+                    To Learn More Visit
+                  </div>
+                  <Link
+                    href="https://scalewithalap.com"
+                    target="_blank"
+                    className="inline-flex items-center gap-1 text-lg text-brand font-sans font-bold hover:text-accent leading-none"
+                  >
+                    scalewithalap.com
+                    <ExternalLink strokeWidth={2.75} className="w-4 h-4" />
+                  </Link>
+                </div>
+              </motion.div>
+            </div>
+
+            {/* Image Half */}
+            <motion.div
+              initial={{ opacity: 0, scale: 0.97 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              viewport={{ once: true, margin: "-100px" }}
+              transition={{ duration: 0.6, delay: 0.15 }}
+              className="md:col-span-5 relative w-full h-[350px] md:h-full min-h-[400px]"
+            >
+              <Image
+                src="/alap.webp"
+                alt="Alap Putatunda"
+                fill
+                sizes="(max-w-768px) 100vw, 40vw"
+                className="object-cover object-[center_10%]"
+                priority
+              />
+            </motion.div>
+          </motion.div>
+        </div>
+
+        {/* Stat Callouts Row */}
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-3 mt-4 md:mt-8">
+          <motion.div
+            initial={{ opacity: 0, y: 15 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-100px" }}
+            transition={{ duration: 0.4, delay: 0.3 }}
+            className="flex items-center gap-1.5 bg-brand/5 border border-brand/15 text-brand px-4 py-2.5 rounded-xl w-full sm:w-auto"
+          >
+            <TrendingUp className="w-4 h-4 shrink-0" />
+            <span className="text-base font-semibold font-sans">
+              AI front-desk agents have recovered approximately{" "}
+              <span className="underline underline-offset-4 decoration-1">
+                $42K+ annually
+              </span>{" "}
+              for service businesses like yours.
+            </span>
+          </motion.div>
+          <motion.div
+            initial={{ opacity: 0, y: 15 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-100px" }}
+            transition={{ duration: 0.4, delay: 0.4 }}
+            className="flex items-center gap-1.5 bg-accent/5 border border-accent/15 text-accent px-4 py-2.5 rounded-xl w-full sm:w-auto"
+          >
+            <Zap className="w-4 h-4 shrink-0" />
+            <span className="text-base font-semibold font-sans">
+              Answers every lead in{" "}
+              <span className="underline underline-offset-2 decoration-1">
+                &lt;60 seconds
+              </span>
+              . Guaranteed!
+            </span>
+          </motion.div>
+        </div>
+      </section>
+    </section>
+  );
+}

@@ -295,12 +295,23 @@ export default function IndustryPageContent({
       <div className="relative z-10 w-full max-w-7xl mx-auto px-4">
         {/* Header Intro Section */}
         <div className="text-center mb-12 relative max-w-5xl mx-auto flex flex-col items-center">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.25, delay: 0.1 }}
+            className="flex items-center justify-center gap-3 mb-4 md:mb-6"
+          >
+            <div className="h-px w-8 bg-brand/30" />
+            <p className="text-sm font-sans font-semibold uppercase tracking-[0.2em] text-brand">
+              {industry.name} Solutions
+            </p>
+            <div className="h-px w-8 bg-brand/30" />
+          </motion.div>
           <motion.h1
             initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.25, delay: 0.1 }}
-            className="text-4xl md:text-6xl font-serif italic text-main tracking-tight leading-[1.15] max-w-5xl mx-auto"
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.25, delay: 0.15 }}
+            className="italic text-4xl sm:text-5xl md:text-7xl font-serif text-main mx-auto mb-2 md:mb-4 leading-none tracking-tight text-center"
           >
             {industry.headlinePrefix}{" "}
             <span className="text-gradient-underline">
@@ -310,19 +321,17 @@ export default function IndustryPageContent({
 
           <motion.p
             initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.25, delay: 0.15 }}
-            className="text-lg md:text-xl text-muted leading-relaxed font-medium max-w-5xl mx-auto mt-6"
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.25, delay: 0.2 }}
+            className="text-lg md:text-xl text-muted mb-6 font-medium mx-auto max-w-4xl mt-6 text-center"
           >
             {industry.subtitle}
           </motion.p>
 
           <motion.div
             initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.25, delay: 0.2 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.25, delay: 0.25 }}
             className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4 w-full sm:w-auto mx-auto my-6"
           >
             <Link

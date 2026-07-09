@@ -43,7 +43,7 @@ export default function Faq({ className }: FaqProps) {
       />
       <div className="mx-auto max-w-5xl w-full">
         {/* Header */}
-        <div className="text-center max-w-4xl mx-auto mb-8">
+        <div className="text-center mx-auto mb-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -74,10 +74,10 @@ export default function Faq({ className }: FaqProps) {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-base md:text-lg text-muted leading-snug font-medium mx-auto"
+            className="text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-5xl md:px-10"
           >
             Got questions? We've got answers. Explore everything from
-            lightning-fast setup to how our AI agent captures & books leads
+            lightning-fast setup to how our AI agent answers & books leads
             straight into your calendar.
           </motion.p>
 
