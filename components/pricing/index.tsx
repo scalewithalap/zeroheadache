@@ -33,7 +33,7 @@ export default function Pricing() {
       locations: "1",
       sources: "3",
       crms: "1",
-      calls: "5",
+      calls: "10",
       popular: false,
     },
     {
@@ -45,7 +45,7 @@ export default function Pricing() {
       locations: "3",
       sources: "6",
       crms: "2",
-      calls: "10",
+      calls: "20",
       popular: true,
     },
     {
@@ -57,13 +57,16 @@ export default function Pricing() {
       locations: "6",
       sources: "10",
       crms: "3",
-      calls: "20",
+      calls: "30",
       popular: false,
     },
   ];
 
   return (
-    <section className="py-18 overflow-hidden relative" id="pricing">
+    <section
+      className="pt-16 md:pt-22 pb-5 md:pb-10 overflow-hidden relative"
+      id="pricing"
+    >
       <div className="mx-auto max-w-7xl px-2 w-full z-10">
         {/* Pricing Cards Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch mb-12">
@@ -72,13 +75,13 @@ export default function Pricing() {
               key={plan.name}
               className={`rounded-3xl p-8 flex flex-col justify-between relative transition-all duration-300 ${
                 plan.popular
-                  ? "bg-bg/70 shadow-xl ring-1 ring-brand -mt-4 mb-4"
+                  ? "bg-bg/70 shadow-xl ring-1 ring-success-dark -mt-4 mb-4"
                   : "bg-surface border border-border shadow-lg"
               }`}
             >
               {/* Popular flag */}
               {plan.popular && (
-                <span className="mt-0.25 absolute -top-3.5 left-1/2 -translate-x-1/2 bg-brand text-white text-xs font-sans font-bold tracking-wider uppercase px-4 py-1 rounded-full shadow-sm">
+                <span className="mt-0.25 absolute -top-3.5 left-1/2 -translate-x-1/2 bg-success-dark text-white text-xs font-sans font-bold tracking-wider uppercase px-4 py-1 rounded-full shadow-sm">
                   ★ Most popular
                 </span>
               )}
@@ -90,11 +93,7 @@ export default function Pricing() {
                     {plan.name}
                   </h3>
                   <div className="flex items-baseline gap-1 mt-3">
-                    <span
-                      className={`text-4xl md:text-5xl font-serif font-bold ${
-                        plan.popular ? "text-brand" : "text-main"
-                      }`}
-                    >
+                    <span className="text-4xl md:text-5xl font-serif font-bold text-main">
                       {plan.price}
                     </span>
                     <span className="text-sm text-muted">/ month</span>
@@ -168,7 +167,7 @@ export default function Pricing() {
                   href={`/pricing?plan=${plan.name.toLowerCase()}`}
                   className={`w-full inline-flex items-center justify-center hover:scale-102 gap-2 font-semibold text-lg px-6 py-3 rounded-full transition-all duration-200 text-center cursor-pointer ${
                     plan.popular
-                      ? "bg-brand hover:bg-brand/90 text-white shadow-lg"
+                      ? "bg-brand hover:bg-transparent text-white hover:text-brand border border-brand shadow-lg"
                       : "bg-surface border border-border text-main hover:text-white hover:bg-brand"
                   }`}
                 >
@@ -179,7 +178,7 @@ export default function Pricing() {
                   href="/book-a-call"
                   className={`w-full inline-flex items-center font-semibold justify-center text-sm underline underline-offset-2 hover:text-brand text-main transition-colors py-2 text-center cursor-pointer`}
                 >
-                  Book a 30-min Discovery Call
+                  Book a Discovery Call
                 </Link>
               </div>
             </div>
@@ -187,7 +186,7 @@ export default function Pricing() {
         </div>
 
         {/* Footnote explanations */}
-        <div className="text-sm text-muted text-left leading-relaxed font-medium mb-12 max-w-7xl mx-auto p-4 bg-bg/70 border border-border rounded-2xl flex flex-col gap-2">
+        <div className="text-base text-muted text-left leading-relaxed font-medium mb-12 max-w-7xl mx-auto p-4 bg-surface border border-border rounded-2xl flex flex-col gap-2">
           <p>
             * A{" "}
             <span className="font-semibold text-main underline">

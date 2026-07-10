@@ -105,7 +105,12 @@ export default function Hero() {
           <motion.p
             initial={{ opacity: 0, y: 20, filter: "blur(10px)" }}
             animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
-            transition={{ duration: 0.8, delay: 0.4, ease: "easeOut" }}
+            transition={{
+              duration: 1,
+              delay: 0.2,
+              type: "spring",
+              bounce: 0.3,
+            }}
             className="text-lg md:text-xl text-main mb-6 font-medium mx-auto max-w-4xl"
           >
             That missed call at 8 PM? Your competitor answered it. Our AI agent

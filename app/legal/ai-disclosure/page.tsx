@@ -13,15 +13,13 @@ export default function AiDisclosurePage() {
         AI Disclosure Statement
       </h1>
       <p className="text-sm text-muted font-semibold mb-8">
-        Published: June 25, 2026
+        Published: July 15, 2026
       </p>
 
       <div className="space-y-6 leading-relaxed font-medium text-muted text-base">
         <p>
-          Zero Headache uses <strong>artificial intelligence</strong> to
-          answer, qualify, and book communications on behalf of the businesses
-          we serve. We believe in transparency and public trust in AI
-          operations.
+          Zero Headache uses <strong>artificial intelligence</strong> to answer,
+          qualify, and book communications on behalf of the businesses we serve.
         </p>
 
         <ul className="list-disc pl-5 space-y-3.5 text-sm">
@@ -31,10 +29,9 @@ export default function AiDisclosurePage() {
             rather than a human representative.
           </li>
           <li>
-            The AI assistant is designed specifically to help you with{" "}
+            The AI assistant handles{" "}
             <strong>
-              scheduling appointments, answering questions, and qualifying your
-              request
+              scheduling, answers questions, and qualifies requests
             </strong>
             . It is <strong>not</strong> programmed or authorized to provide
             professional advice (such as legal, medical, or financial advice).
@@ -60,7 +57,7 @@ export default function AiDisclosurePage() {
 
         <p className="border-t border-border pt-6 mt-6">
           If you have questions about how our AI agents process your requests,
-          contact us at: <code>legal@zeroheadache.co</code>.
+          contact us at: <code>contact@zeroheadache.co</code>.
         </p>
       </div>
     </div>

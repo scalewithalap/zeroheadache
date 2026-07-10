@@ -13,13 +13,12 @@ export default function AcceptableUsePage() {
         Acceptable Use Policy (AUP)
       </h1>
       <p className="text-sm text-muted font-semibold mb-8">
-        Effective date: June 25, 2026
+        Effective date: July 15, 2026
       </p>
 
       <div className="space-y-6 leading-relaxed font-medium text-muted text-base">
         <p>
-          To protect our platform, our clients, and their consumers, you agree{" "}
-          <strong>not</strong> to use the Zero Headache Service to:
+          You agree <strong>not</strong> to use the Zero Headache Service to:
         </p>
 
         <ul className="list-disc pl-5 space-y-3.5 text-sm">

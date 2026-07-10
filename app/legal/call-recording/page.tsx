@@ -13,13 +13,12 @@ export default function CallRecordingPage() {
         Call Recording & Consent Policy
       </h1>
       <p className="text-sm text-muted font-semibold mb-8">
-        Effective date: June 25, 2026
+        Effective date: July 15, 2026
       </p>
 
       <div className="space-y-6 leading-relaxed font-medium text-muted text-base">
         <p>
-          To provide our service and ensure accuracy in lead booking, calls and
-          messages handled by Zero Headache may be{" "}
+          Calls and messages handled by Zero Headache may be{" "}
           <strong>recorded and transcribed</strong>.
         </p>
 
@@ -33,9 +32,8 @@ export default function CallRecordingPage() {
             with a human.
           </li>
           <li>
-            <strong>Why we record:</strong> Recordings help us verify lead
-            details, qualify prospects accurately, keep records for our clients,
-            maintain service quality, and debug NLP/speech conversion models.
+            <strong>Why we record:</strong> Recordings are used to verify lead
+            details, maintain service quality, and debug speech models.
           </li>
           <li>
             <strong>Storage & access:</strong> All voice recordings and text
@@ -47,7 +45,7 @@ export default function CallRecordingPage() {
             <strong>Your choices:</strong> You may request access to, correction
             of, or deletion of a call recording by contacting the business you
             reached out to, or us directly at{" "}
-            <code>legal@zeroheadache.co</code>.
+            <code>contact@zeroheadache.co</code>.
           </li>
         </ul>
 

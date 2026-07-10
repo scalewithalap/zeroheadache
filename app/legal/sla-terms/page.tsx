@@ -13,7 +13,7 @@ export default function SlaPage() {
         Guarantee / SLA Terms
       </h1>
       <p className="text-sm text-muted font-semibold mb-8">
-        Effective date: June 25, 2026 · Part of the Terms of Service.
+        Effective date: July 15, 2026 · Part of the Terms of Service.
       </p>
 
       <div className="space-y-6 leading-relaxed font-medium text-muted text-base">
@@ -115,7 +115,7 @@ export default function SlaPage() {
           <p>
             SLA credits are automatically calculated and applied upon confirming
             an SLA breach. If you believe your account qualifies for a credit,
-            please notify <code>legal@zeroheadache.co</code> within{" "}
+            please notify <code>contact@zeroheadache.co</code> within{" "}
             <strong>15 days</strong> of the month-end.
           </p>
         </div>

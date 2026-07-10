@@ -11,7 +11,7 @@ export default function PrivacyPolicyPage() {
     <div className="prose prose-slate max-w-none font-sans text-main">
       <h1 className="text-4xl font-serif text-main mb-2">Privacy Policy</h1>
       <p className="text-sm text-muted font-semibold mb-8">
-        Effective date: June 25, 2026
+        Effective date: July 15, 2026
       </p>
 
       <div className="space-y-6 leading-relaxed font-medium text-muted text-base">
@@ -62,7 +62,7 @@ export default function PrivacyPolicyPage() {
               caller/messager name and contact details, message and call
               content, call audio and transcripts, appointment details, and lead
               source — collected across connected channels (phone, SMS, web,
-              WhatsApp, Meta DMs, Google Business Profile, email, third-party
+              WhatsApp, Messenger DMs, Instagram DMs, email, third-party
               platforms).
             </li>
             <li>
@@ -77,11 +77,9 @@ export default function PrivacyPolicyPage() {
             2. How we use information
           </h2>
           <p>
-            To provide, operate, secure, and improve the Service; to answer,
-            qualify, book, and sync leads on our clients' instructions; to
-            process payments; to communicate with you; to meet legal
-            obligations; and to detect fraud and abuse. We{" "}
-            <strong>do not sell</strong> personal information.
+            We use information to operate the Service, process leads on our
+            clients' instructions, process payments, and meet legal obligations.
+            We <strong>do not sell</strong> personal information.
           </p>
         </div>
 
@@ -142,7 +140,7 @@ export default function PrivacyPolicyPage() {
             Depending on your location (GDPR/UK GDPR, CCPA/CPRA, others), you
             may have rights to access, correct, delete, port, or restrict your
             data, and to opt out of certain processing. Exercise them at{" "}
-            <code>legal@zeroheadache.co</code>. You may also complain to your
+            <code>contact@zeroheadache.co</code>. You may also complain to your
             local authority. We honor browser opt-out signals where required.
           </p>
         </div>
@@ -161,8 +159,8 @@ export default function PrivacyPolicyPage() {
           </h2>
           <p>
             We may update this policy; material changes will be posted with a
-            new effective date. Questions: <code>legal@zeroheadache.co</code>{" "}
-            · Zero Headache, Kolkata, West Bengal, India.
+            new effective date. Questions: <code>contact@zeroheadache.co</code>{" "}
+            · Zero Headache, Kolkata, India.
           </p>
         </div>
       </div>

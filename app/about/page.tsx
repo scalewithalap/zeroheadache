@@ -1,86 +1,29 @@
 "use client";
 
-import React, { useState } from "react";
 import Image from "next/image";
-import Link from "next/link";
 import { motion } from "framer-motion";
-import {
-  ArrowRight,
-  Clock,
-  Briefcase,
-  TrendingUp,
-  Activity,
-} from "lucide-react";
-import FaqAccordion from "@/components/faq/accordion";
-import { homeFaqs } from "@/lib/faqs";
-
-// Sample timeline data
-const timelineData = [
-  {
-    year: "2018",
-    title: "Operating Business",
-    description: "Started our first local service business and felt firsthand what a missed call actually costs when paying for inbound marketing.",
-    badge: "The Problem",
-    image: "https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg?auto=compress&cs=tinysrgb&w=800",
-  },
-  {
-    year: "2023",
-    title: "AI & Automation",
-    description: "Built custom AI systems and automations for regional service businesses, noticing the same universal leak: leads that ring through to no one.",
-    badge: "The Insight",
-    image: "https://images.pexels.com/photos/1181406/pexels-photo-1181406.jpeg?auto=compress&cs=tinysrgb&w=800",
-  },
-  {
-    year: "2024",
-    title: "Zero Headache",
-    description: "Founded Zero Headache to fix this exact issue. We built a system to ensure every single ring gets answered, qualified, booked, and logged — 24/7.",
-    badge: "The Solution",
-    image: "https://images.pexels.com/photos/3182812/pexels-photo-3182812.jpeg?auto=compress&cs=tinysrgb&w=800",
-  },
-];
-
-// Visual Journey Images
-const galleryImages = [
-  "https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&cs=tinysrgb&w=800",
-  "https://images.pexels.com/photos/3184287/pexels-photo-3184287.jpeg?auto=compress&cs=tinysrgb&w=800",
-  "https://images.pexels.com/photos/3184325/pexels-photo-3184325.jpeg?auto=compress&cs=tinysrgb&w=800",
-  "https://images.pexels.com/photos/3184423/pexels-photo-3184423.jpeg?auto=compress&cs=tinysrgb&w=800",
-];
-
-// Team Members
-const teamMembers = [
-  {
-    name: "Alap Putatunda",
-    role: "Founder, Zero Headache",
-    image: "/alap.webp",
-    bgColor: "bg-purple-900/40",
-  },
-  {
-    name: "Sarah Chen",
-    role: "Head of Engineering",
-    image: "https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=600",
-    bgColor: "bg-amber-700/40",
-  },
-  {
-    name: "Marcus Johnson",
-    role: "Head of Operations",
-    image: "https://images.pexels.com/photos/91227/pexels-photo-91227.jpeg?auto=compress&cs=tinysrgb&w=600",
-    bgColor: "bg-teal-900/40",
-  },
-];
+import FounderNote from "@/components/founder";
+import Faq from "@/components/faq";
+import { aboutFaqs } from "@/lib/faqs";
+import TestimonialsSection from "@/components/testimonials";
+import Link from "next/link";
+import CircularText from "@/components/shared/circular-text";
+import { CalendarClock, Star } from "lucide-react";
 
 export default function AboutPage() {
-  const [activeYear, setActiveYear] = useState("2024");
-  const activeTimelineItem = timelineData.find((t) => t.year === activeYear) || timelineData[2];
-
   return (
-    <main className="min-h-screen bg-bg relative overflow-hidden flex flex-col pt-32 pb-24">
-      {/* SECTION 1: Hero with Stats Strip */}
-      <section className="relative z-10 pt-10 md:pt-20 pb-16">
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[80%] h-[400px] rounded-full bg-brand/10 filter blur-[120px] pointer-events-none" />
-        
-        <div className="mx-auto max-w-7xl px-4 relative z-10">
-          <div className="text-center mx-auto mb-16 max-w-4xl">
+    <main className="min-h-screen bg-bg relative overflow-hidden">
+      <section className="relative z-10 pt-22 pb-10 md:pb-20 md:pt-32">
+        {/* Background Gradients */}
+        <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
+          <div className="absolute top-[-20%] left-[-10%] w-[60%] h-[60%] rounded-full bg-accent-3/30 filter blur-[150px] animate-glow-1" />
+          <div className="absolute top-[30%] right-[-20%] w-[70%] h-[70%] rounded-full bg-accent-2/20 filter blur-[150px] animate-glow-2" />
+          <div className="absolute bottom-[-10%] left-[10%] w-[50%] h-[50%] rounded-full bg-accent-3/15 filter blur-[150px] animate-glow-3" />
+        </div>
+
+        <div className="mx-auto max-w-7xl relative z-10">
+          {/* Header Section */}
+          <div className="text-center mx-auto mb-6 md:mb-12">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
@@ -97,320 +40,227 @@ export default function AboutPage() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.25, delay: 0.15 }}
-              className="italic text-4xl sm:text-5xl md:text-7xl font-serif text-main mx-auto mb-4 leading-none tracking-tight"
+              className="italic text-4xl sm:text-5xl md:text-7xl font-serif text-main mx-auto mb-2 md:mb-4 leading-none tracking-tight"
             >
-              We ran local service businesses. <br />
-              <span className="text-gradient-underline">
-                Now we fix their biggest leak.
-              </span>
+              We Hated Missed Calls.{" "}
+              <span className="text-gradient-underline">So We Fixed Them.</span>
             </motion.h1>
             <motion.p
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.25, delay: 0.2 }}
-              className="text-lg md:text-xl text-muted font-medium mx-auto max-w-4xl"
+              className="text-lg md:text-xl text-main font-medium mx-auto max-w-6xl md:px-8"
             >
-              We built Zero Headache because we were tired of paying for leads
-              that went straight to voicemail. We answer your phones the second
-              they ring and put the job directly on your calendar.
+              As former operators in a local service business, we were tired of
+              paying for leads that went straight to voicemail. We built Zero
+              Headache to answer your phones the second they ring and put the
+              job directly on your calendar.
             </motion.p>
-          </div>
 
-          {/* Stats Strip */}
-          <motion.div 
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.3, delay: 0.3 }}
-            className="grid grid-cols-2 md:grid-cols-4 border-y border-border/60 py-8 gap-y-8"
-          >
-            <div className="text-center md:border-r border-border/60 px-4">
-              <div className="text-3xl md:text-4xl font-serif font-bold text-main mb-1">
-                $4.2M+
-              </div>
-              <p className="text-sm text-muted font-medium uppercase tracking-wider">
-                Recovered Revenue
-              </p>
-            </div>
-            <div className="text-center md:border-r border-border/60 px-4">
-              <div className="text-3xl md:text-4xl font-serif font-bold text-main mb-1">
-                15,000+
-              </div>
-              <p className="text-sm text-muted font-medium uppercase tracking-wider">
-                Calls Answered
-              </p>
-            </div>
-            <div className="text-center md:border-r border-border/60 px-4">
-              <div className="text-3xl md:text-4xl font-serif font-bold text-main mb-1">
-                99.9%
-              </div>
-              <p className="text-sm text-muted font-medium uppercase tracking-wider">
-                Uptime SLA
-              </p>
-            </div>
-            <div className="text-center px-4">
-              <div className="text-3xl md:text-4xl font-serif font-bold text-main mb-1">
-                6+ Yrs
-              </div>
-              <p className="text-sm text-muted font-medium uppercase tracking-wider">
-                Operating Exp
-              </p>
-            </div>
-          </motion.div>
-        </div>
-      </section>
-
-      {/* SECTION 2: Features 4-card grid */}
-      <section className="relative z-10 py-16 bg-surface-2/20 border-y border-border/40">
-        <div className="mx-auto max-w-7xl px-4">
-          <div className="text-center mb-12">
-            <span className="text-brand font-semibold text-sm uppercase tracking-wider block mb-2">
-              Capabilities
-            </span>
-            <h2 className="text-3xl md:text-4xl font-serif text-main leading-tight">
-              We help local service businesses grow with intelligent innovation
-            </h2>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            <div className="bg-surface/50 border border-border/80 rounded-3xl p-6 text-center hover:border-brand/40 transition-all duration-300 shadow-sm flex flex-col items-center">
-              <div className="bg-brand/10 w-12 h-12 rounded-xl flex items-center justify-center text-brand mb-4">
-                <Clock className="w-6 h-6" />
-              </div>
-              <h3 className="font-serif font-bold text-xl text-main mb-2">Persistent Coverage</h3>
-              <p className="text-sm text-muted font-medium leading-relaxed">
-                24/7/365 active monitoring ensuring your inbound lines are never down.
-              </p>
-            </div>
-            <div className="bg-surface/50 border border-border/80 rounded-3xl p-6 text-center hover:border-brand/40 transition-all duration-300 shadow-sm flex flex-col items-center">
-              <div className="bg-brand/10 w-12 h-12 rounded-xl flex items-center justify-center text-brand mb-4">
-                <Briefcase className="w-6 h-6" />
-              </div>
-              <h3 className="font-serif font-bold text-xl text-main mb-2">CRM Integration</h3>
-              <p className="text-sm text-muted font-medium leading-relaxed">
-                Direct syncing with your booking software and customer databases.
-              </p>
-            </div>
-            <div className="bg-surface/50 border border-border/80 rounded-3xl p-6 text-center hover:border-brand/40 transition-all duration-300 shadow-sm flex flex-col items-center">
-              <div className="bg-brand/10 w-12 h-12 rounded-xl flex items-center justify-center text-brand mb-4">
-                <TrendingUp className="w-6 h-6" />
-              </div>
-              <h3 className="font-serif font-bold text-xl text-main mb-2">Outcome Aligned</h3>
-              <p className="text-sm text-muted font-medium leading-relaxed">
-                Pricing directly tied to successfully booked appointments.
-              </p>
-            </div>
-            <div className="bg-surface/50 border border-border/80 rounded-3xl p-6 text-center hover:border-brand/40 transition-all duration-300 shadow-sm flex flex-col items-center">
-              <div className="bg-brand/10 w-12 h-12 rounded-xl flex items-center justify-center text-brand mb-4">
-                <Activity className="w-6 h-6" />
-              </div>
-              <h3 className="font-serif font-bold text-xl text-main mb-2">Strict SLAs</h3>
-              <p className="text-sm text-muted font-medium leading-relaxed">
-                Our AI receptionist answers and qualifies every lead in under 60 seconds.
-              </p>
-            </div>
-          </div>
-          
-          <div className="mt-12 text-center">
-            <Link
-              href="/pricing"
-              className="inline-flex items-center justify-center gap-2 border border-border bg-surface/40 hover:bg-surface-2/80 text-main font-semibold px-8 py-3 rounded-full transition-all duration-200"
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.5, delay: 0.25 }}
+              className="flex flex-col sm:flex-row items-center justify-center gap-4 text-center sm:text-left py-6 md:py-8"
             >
-              View our pricing & integrations
-              <ArrowRight className="w-4 h-4" />
-            </Link>
-          </div>
-        </div>
-      </section>
-
-      {/* SECTION 3: Large Quote & Team Photo */}
-      <section className="relative z-10 py-20 bg-surface-2/10">
-        <div className="mx-auto max-w-5xl px-4 text-center">
-          <h2 className="text-3xl md:text-5xl font-serif text-main leading-tight italic mb-8 max-w-3xl mx-auto">
-            "Our greatest goal is to see local service businesses capture every dollar they deserve."
-          </h2>
-          <p className="text-sm font-semibold uppercase tracking-widest text-muted mb-12">
-            The Zero Headache Team
-          </p>
-          
-          <div className="relative w-full aspect-21/9 rounded-4xl overflow-hidden shadow-lg border border-border/50">
-            <Image
-              src="https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
-              alt="Team Meeting"
-              fill
-              className="object-cover"
-            />
-          </div>
-        </div>
-      </section>
-
-      {/* SECTION 4: Timeline Story Section */}
-      <section className="relative z-10 py-24 bg-bg border-t border-border/40">
-        <div className="mx-auto max-w-7xl px-4">
-          <div className="grid grid-cols-1 md:grid-cols-12 gap-12 items-start">
-            {/* Left side timeline navigation */}
-            <div className="md:col-span-3 space-y-2 relative border-l-2 border-border ml-2 md:ml-0 md:sticky md:top-32">
-              <div className="mb-6 pl-6">
-                <span className="text-brand font-semibold text-sm uppercase tracking-wider block mb-2">
-                  Our Story
-                </span>
-                <h2 className="text-3xl font-serif text-main leading-tight">
-                  The passion behind our solutions
-                </h2>
-              </div>
-              
-              {timelineData.map((item) => (
-                <button
-                  key={item.year}
-                  onClick={() => setActiveYear(item.year)}
-                  className={`w-full text-left pl-6 py-3 relative transition-colors ${
-                    activeYear === item.year ? "text-brand font-bold" : "text-muted hover:text-main font-medium"
-                  }`}
-                >
-                  {/* Indicator dot */}
-                  <span 
-                    className={`absolute left-[-5px] top-1/2 -translate-y-1/2 w-2 h-2 rounded-full transition-colors ${
-                      activeYear === item.year ? "bg-brand" : "bg-border"
-                    }`}
+              {/* Avatar Stack */}
+              <div className="flex -space-x-3 overflow-hidden">
+                {[
+                  "/testimonials/alex.webp",
+                  "/testimonials/chloe.webp",
+                  "/testimonials/david.webp",
+                  "/testimonials/james.webp",
+                  "/testimonials/nina.webp",
+                ].map((src, idx) => (
+                  <Image
+                    key={src}
+                    src={src}
+                    alt={`Client Avatar ${idx + 1}`}
+                    width={48}
+                    height={48}
+                    className="inline-block h-12 w-12 rounded-full border-brand/50 border-2 object-cover"
                   />
-                  <span className="text-xl font-serif">{item.year}</span>
-                </button>
-              ))}
-            </div>
-
-            {/* Right side content */}
-            <div className="md:col-span-9">
-              <motion.div
-                key={activeYear}
-                initial={{ opacity: 0, x: 20 }}
-                animate={{ opacity: 1, x: 0 }}
-                transition={{ duration: 0.3 }}
-                className="flex flex-col lg:flex-row gap-10 items-center bg-surface/30 p-8 md:p-12 rounded-4xl border border-border/60"
-              >
-                <div className="flex-1 space-y-6">
-                  <span className="inline-flex items-center gap-1.5 bg-brand/10 px-4 py-1.5 rounded-full text-xs font-sans font-bold uppercase tracking-widest text-brand border border-brand/20">
-                    {activeTimelineItem.badge}
+                ))}
+              </div>
+              {/* Trust Text & Stars */}
+              <div className="flex flex-col items-center sm:items-start gap-1">
+                <div className="flex items-center gap-0.5">
+                  {Array.from({ length: 5 }).map((_, i) => (
+                    <Star key={i} className="w-4 h-4 fill-accent text-accent" />
+                  ))}
+                  <span className="text-base font-sans font-bold text-muted ml-1.5">
+                    Rated 5.0 by the top founders
                   </span>
-                  <h3 className="text-4xl md:text-5xl font-serif text-main leading-none">
-                    {activeTimelineItem.title} <br/>
-                    <span className="text-brand">{activeTimelineItem.year}</span>
-                  </h3>
-                  <p className="text-lg text-muted font-medium leading-relaxed">
-                    {activeTimelineItem.description}
-                  </p>
                 </div>
-                <div className="flex-1 w-full">
-                  <div className="relative aspect-square md:aspect-4/5 rounded-3xl overflow-hidden shadow-md border border-border/40">
-                    <Image
-                      src={activeTimelineItem.image}
-                      alt={`${activeTimelineItem.title} in ${activeTimelineItem.year}`}
-                      fill
-                      className="object-cover"
-                    />
-                  </div>
+                <p className="text-sm font-sans font-semibold text-main leading-tight">
+                  Trusted by the{" "}
+                  <span className="text-brand font-bold">fastest growing</span>{" "}
+                  service businesses.
+                </p>
+              </div>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.25, delay: 0.3 }}
+              className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4 w-full sm:w-auto mx-auto"
+            >
+              <Link
+                href="/book-a-call"
+                className="inline-flex items-center justify-center gap-2 bg-brand text-white hover:text-brand font-semibold px-5 py-2.5 rounded-full hover:bg-transparent border-2 border-brand transition-all duration-200 shadow-md hover:shadow-lg group text-base text-center cursor-pointer"
+              >
+                Book a Call
+                <CalendarClock className="w-4 h-4" />
+              </Link>
+            </motion.div>
+          </div>
+
+          {/* Contact Cards Grid */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 mb-12 md:mb-16">
+            {/* AI Agent Card */}
+            <motion.div
+              initial={{ opacity: 0, y: 24 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.5, delay: 0.25 }}
+              className="flex flex-col items-center text-center p-10 md:p-16 rounded-4xl border border-border bg-surface shadow-sm"
+            >
+              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-sans tracking-tight mb-6 text-brand">
+                Our Mission
+              </h2>
+              <p className="text-lg md:text-xl text-muted font-medium mb-8 leading-normal">
+                Zero Headache stops missed calls for local service businesses.
+                We build AI agents that answer the phone and book the job.
+                Operators focus on the actual work instead of the phone lines.
+                This setup ensures every marketing dollar spent actually results
+                in a conversation.
+              </p>
+              <Link
+                href="/pricing"
+                className="inline-block px-6 py-3 rounded-xl bg-brand text-white hover:text-brand border border-brand/50 font-sans text-lg tracking-wide font-medium hover:bg-transparent transition-colors"
+              >
+                Explore Pricing
+              </Link>
+            </motion.div>
+
+            {/* Sales Card Wrapper */}
+            <div className="relative h-full">
+              <motion.div
+                initial={{ opacity: 0 }}
+                whileInView={{ opacity: 1 }}
+                viewport={{ once: true, margin: "-100px" }}
+                transition={{ duration: 0.5, delay: 0.15 }}
+                className="absolute -top-21 -right-21 z-10 scale-75 hidden md:block pointer-events-none"
+              >
+                <CircularText
+                  text="OUR VISION • ZERO MISSED CALLS • "
+                  onHover="speedUp"
+                  spinDuration={20}
+                  className="text-accent"
+                />
+              </motion.div>
+
+              <motion.div
+                initial={{ opacity: 0, y: 24 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.5, delay: 0.35 }}
+                className="flex z-15 flex-col items-center text-center p-10 md:p-16 rounded-4xl bg-zinc-950 text-white border border-border shadow-xl relative overflow-hidden h-full"
+              >
+                {/* Mesh glowing accents */}
+                <div className="absolute -bottom-20 -right-20 w-64 h-64 bg-brand/35 rounded-full blur-[90px] pointer-events-none z-0" />
+                <div className="absolute -top-20 -left-20 w-64 h-64 bg-accent/20 rounded-full blur-[90px] pointer-events-none z-0" />
+
+                <div className="relative z-10 flex flex-col items-center">
+                  <h2 className="text-3xl sm:text-4xl lg:text-5xl font-sans text-accent tracking-tight mb-6">
+                    Our Vision
+                  </h2>
+                  <p className="text-lg md:text-xl text-white/85 font-medium mb-8 leading-normal">
+                    Consumers expect immediate answers. We are building
+                    infrastructure so local businesses can answer every call and
+                    schedule every job 24 hours a day. This eliminates the need
+                    for human dispatchers and ensures no lead is lost to
+                    voicemail.
+                  </p>
+                  <Link
+                    href="/book-a-call"
+                    className="inline-block px-6 py-3 rounded-xl border border-success/50 hover:bg-transparent hover:text-success text-main font-sans text-lg font-semibold bg-success transition-colors"
+                  >
+                    Book a Call
+                  </Link>
                 </div>
               </motion.div>
             </div>
           </div>
-        </div>
-      </section>
 
-      {/* SECTION 5: Visual Journey Image Gallery */}
-      <section className="relative z-10 py-24 bg-surface-2/30 border-y border-border/40 overflow-hidden">
-        <div className="mx-auto max-w-7xl px-4 mb-12">
-          <span className="text-brand font-semibold text-sm uppercase tracking-wider block mb-2">
-            Inside Look
-          </span>
-          <h2 className="text-3xl md:text-4xl font-serif text-main leading-tight max-w-xl">
-            Visual journey through our innovation and creations
-          </h2>
-        </div>
-
-        {/* Horizontal scroll container */}
-        <div className="flex gap-6 overflow-x-auto pb-8 px-4 md:px-8 snap-x snap-mandatory w-full" style={{ scrollbarWidth: "none", msOverflowStyle: "none" }}>
-          {galleryImages.map((src, idx) => (
-            <div key={idx} className="relative w-[300px] md:w-[400px] lg:w-[450px] aspect-4/5 shrink-0 rounded-3xl overflow-hidden snap-center border border-border/60 shadow-sm">
-              <Image
-                src={src}
-                alt={`Gallery image ${idx + 1}`}
-                fill
-                className="object-cover hover:scale-105 transition-transform duration-500"
-              />
-            </div>
-          ))}
-        </div>
-        <div className="flex justify-center gap-2 mt-4">
-          {galleryImages.map((_, idx) => (
-            <div key={idx} className={`h-1.5 rounded-full transition-all ${idx === 0 ? "w-8 bg-brand" : "w-2 bg-border"}`} />
-          ))}
-        </div>
-      </section>
-
-      {/* SECTION 6: Team Grid */}
-      <section className="relative z-10 py-24 bg-bg">
-        <div className="mx-auto max-w-7xl px-4">
-          <div className="mb-12 max-w-2xl">
-            <span className="text-brand font-semibold text-sm uppercase tracking-wider block mb-2">
-              Our People
-            </span>
-            <h2 className="text-3xl md:text-4xl font-serif text-main leading-tight">
-              The team behind our intelligent solutions and vision
-            </h2>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            {teamMembers.map((member, idx) => (
-              <div key={idx} className="group relative rounded-3xl overflow-hidden aspect-4/5 shadow-sm border border-border/60">
-                <Image
-                  src={member.image}
-                  alt={member.name}
-                  fill
-                  className="object-cover group-hover:scale-105 transition-transform duration-500"
-                />
-                {/* Gradient overlay mimicking the reference */}
-                <div className={`absolute inset-0 bg-linear-to-t from-bg via-transparent to-transparent opacity-90`} />
-                <div className={`absolute inset-0 ${member.bgColor} mix-blend-multiply opacity-50`} />
-                
-                <div className="absolute inset-0 p-8 flex flex-col justify-end text-white">
-                  <h3 className="font-serif text-2xl font-bold mb-1 drop-shadow-md">{member.name}</h3>
-                  <p className="text-sm font-semibold uppercase tracking-wider opacity-90 drop-shadow-md">{member.role}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* SECTION 7: FAQ Integration */}
-      <section className="relative z-10 py-24 bg-surface-2/20 border-t border-border/40" id="faq">
-        <div className="mx-auto max-w-7xl px-4">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
-            <div className="lg:col-span-4 lg:sticky lg:top-32">
-              <span className="text-brand font-semibold text-sm uppercase tracking-wider block mb-2">
-                FAQs
-              </span>
-              <h2 className="text-3xl md:text-4xl font-serif text-main leading-tight mb-4">
-                Frequently asked questions
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 pt-8 md:pt-12 border-t border-border items-stretch">
+            <div className="lg:col-span-5 flex flex-col h-full">
+              <h2 className="text-3xl md:text-5xl font-serif text-main font-semibold mb-4 md:mb-6 leading-13.5 tracking-tight italic">
+                Three things we know to be true about local businesses.
               </h2>
-              <p className="text-muted font-medium mb-6">
-                Can't find the answer you're looking for?
-              </p>
-              <Link
-                href="/contact"
-                className="inline-flex items-center justify-center gap-2 bg-brand text-white font-semibold px-6 py-3 rounded-full hover:bg-brand/90 transition-all duration-200 text-sm"
+              <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "-100px" }}
+                transition={{ duration: 0.4, delay: 0.2 }}
+                className="relative w-full flex-1 aspect-4/3 lg:aspect-auto rounded-3xl overflow-hidden border border-border/60 shadow-sm"
               >
-                Contact Us
-              </Link>
+                <Image
+                  src="https://images.pexels.com/photos/37704240/pexels-photo-37704240.jpeg?auto=compress&cs=tinysrgb&w=800"
+                  alt="Woodworker workshop"
+                  fill
+                  className="object-cover object-[center_60%] scale-150"
+                />
+              </motion.div>
             </div>
-            
-            <div className="lg:col-span-8">
-              <div className="bg-surface/50 border border-border rounded-3xl p-6 md:p-8 shadow-sm">
-                <FaqAccordion faqs={homeFaqs.slice(0, 5)} />
+
+            <div className="lg:col-span-7 space-y-10">
+              <div className="border-l-3 border-accent pl-6 md:pl-8 space-y-3 py-2 md:py-4">
+                <h3 className="text-2xl md:text-3xl font-serif font-semibold text-brand italic">
+                  1. Operators should focus on the work, not the phone.
+                </h3>
+                <p className="text-muted leading-relaxed font-medium text-lg">
+                  Running a local service business requires direct attention to
+                  the job at hand. Answering incoming calls interrupts the
+                  workflow. Relying on technicians to double as dispatchers
+                  slows down operations and introduces scheduling errors.
+                </p>
+              </div>
+
+              <div className="border-l-3 border-accent pl-6 md:pl-8 space-y-3 py-2 md:py-4">
+                <h3 className="text-2xl md:text-3xl font-serif font-semibold text-brand italic">
+                  2. Marketing is useless if nobody answers.
+                </h3>
+                <p className="text-muted leading-relaxed font-medium text-lg">
+                  Businesses pay to drive traffic to their websites and phone
+                  numbers. When a lead reaches voicemail, they usually hang up
+                  and call a competitor. A lead answered within five minutes has
+                  a 10x higher booking rate than one answered in thirty minutes.
+                </p>
+              </div>
+
+              <div className="border-l-3 border-accent pl-6 md:pl-8 space-y-3 py-2 md:py-4">
+                <h3 className="text-2xl md:text-3xl font-serif font-semibold text-brand italic">
+                  3. Response time determines who gets the job.
+                </h3>
+                <p className="text-muted leading-relaxed font-medium text-lg">
+                  Customers prioritize immediate communication when hiring local
+                  services. The first business to answer the phone and schedule
+                  the job wins the contract 80% of the time.
+                </p>
               </div>
             </div>
           </div>
         </div>
       </section>
 
+      {/* ─── Testimonials Section ─── */}
+      <TestimonialsSection className="bg-surface" />
+
+      {/* ─── Founder Note Section ─── */}
+      <FounderNote />
+
+      {/* Interactive FAQs Accordion */}
+      <Faq faqs={aboutFaqs} className="bg-surface mt-0" />
     </main>
   );
 }

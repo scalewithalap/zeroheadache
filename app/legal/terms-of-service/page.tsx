@@ -11,7 +11,7 @@ export default function TermsOfServicePage() {
     <div className="prose prose-slate max-w-none font-sans text-main">
       <h1 className="text-4xl font-serif text-main mb-2">Terms of Service</h1>
       <p className="text-sm text-muted font-semibold mb-8">
-        Effective date: June 25, 2026
+        Effective date: July 15, 2026
       </p>
 
       <div className="space-y-6 leading-relaxed font-medium text-muted text-base">
@@ -30,10 +30,9 @@ export default function TermsOfServicePage() {
         <div className="space-y-4">
           <h2 className="text-2xl font-serif text-main">1. The Service</h2>
           <p>
-            Zero Headache provides a managed AI service that captures,
-            qualifies, books, and syncs inbound leads across connected channels
-            on your behalf, configured to rules you approve. The Service is
-            provided as described on <code>zeroheadache.co</code> and your
+            Zero Headache provides a managed AI service that processes inbound
+            leads on your behalf, configured to rules you approve. The Service
+            is provided as described on <code>zeroheadache.co</code> and your
             selected plan.
           </p>
         </div>
@@ -210,7 +209,7 @@ export default function TermsOfServicePage() {
 
         <div className="space-y-4 pt-4">
           <p>
-            Questions? Contact us at: <code>legal@zeroheadache.co</code>.
+            Questions? Contact us at: <code>contact@zeroheadache.co</code>.
           </p>
         </div>
       </div>

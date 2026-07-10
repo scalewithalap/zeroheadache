@@ -9,7 +9,7 @@ import { motion } from "framer-motion";
 export default function FounderNote() {
   return (
     <section
-      className="py-18 bg-surface relative overflow-hidden w-full"
+      className="py-18 bg-bg relative overflow-hidden w-full"
       id="founder-note"
     >
       <section className="mx-auto max-w-7xl">
@@ -34,7 +34,7 @@ export default function FounderNote() {
             transition={{ duration: 0.25, delay: 0.15 }}
             className="italic text-4xl md:text-6xl font-serif text-main mb-2 md:mb-4 leading-none"
           >
-            Missed Calls are Costing You{" "}
+            Missed Leads are Costing You{" "}
             <span className="text-gradient-underline">Thousands.</span>
           </motion.h2>
           <motion.p
@@ -55,7 +55,7 @@ export default function FounderNote() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.6, ease: "easeOut" }}
-            className="bg-bg border border-border rounded-4xl shadow-xl overflow-hidden grid grid-cols-1 md:grid-cols-12 items-stretch"
+            className="bg-surface border border-border rounded-4xl shadow-xl overflow-hidden grid grid-cols-1 md:grid-cols-12 items-stretch"
           >
             {/* Text Half */}
             <div className="p-8 md:p-12 md:col-span-7 flex flex-col justify-center text-left relative">

@@ -7,12 +7,21 @@ import CircularText from "@/components/shared/circular-text";
 import Faq from "@/components/faq";
 import FounderNote from "@/components/founder";
 import Link from "next/link";
+import { contactFaqs } from "@/lib/faqs";
+import Image from "next/image";
+import { CalendarClock, Star } from "lucide-react";
 
 export default function ContactPage() {
   return (
     <main className="min-h-screen bg-bg relative overflow-hidden">
-      <section className="relative z-10 pt-25 pb-10 md:pb-20 md:pt-30">
-        <div className="mx-auto max-w-7xl">
+      <section className="relative z-10 pt-22 pb-10 md:pb-20 md:pt-32">
+        {/* Background Gradients */}
+        <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
+          <div className="absolute top-[-20%] left-[-10%] w-[60%] h-[60%] rounded-full bg-accent-3/30 filter blur-[150px] animate-glow-1" />
+          <div className="absolute top-[30%] right-[-20%] w-[70%] h-[70%] rounded-full bg-accent-2/20 filter blur-[150px] animate-glow-2" />
+          <div className="absolute bottom-[-10%] left-[10%] w-[50%] h-[50%] rounded-full bg-accent-3/15 filter blur-[150px] animate-glow-3" />
+        </div>
+        <div className="mx-auto max-w-7xl relative z-10">
           {/* Header Section */}
           <div className="text-center mx-auto mb-6 md:mb-12">
             <motion.div
@@ -48,6 +57,64 @@ export default function ContactPage() {
               seconds. Test the voice quality & latency yourself. Need a human
               to talk with? Email us and we'll reply within 24 business hours.
             </motion.p>
+
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.5, delay: 0.25 }}
+              className="flex flex-col sm:flex-row items-center justify-center gap-4 text-center sm:text-left py-6 md:py-8"
+            >
+              {/* Avatar Stack */}
+              <div className="flex -space-x-3 overflow-hidden">
+                {[
+                  "/testimonials/alex.webp",
+                  "/testimonials/chloe.webp",
+                  "/testimonials/david.webp",
+                  "/testimonials/james.webp",
+                  "/testimonials/nina.webp",
+                ].map((src, idx) => (
+                  <Image
+                    key={src}
+                    src={src}
+                    alt={`Client Avatar ${idx + 1}`}
+                    width={48}
+                    height={48}
+                    className="inline-block h-12 w-12 rounded-full border-brand/50 border-2 object-cover"
+                  />
+                ))}
+              </div>
+              {/* Trust Text & Stars */}
+              <div className="flex flex-col items-center sm:items-start gap-1">
+                <div className="flex items-center gap-0.5">
+                  {Array.from({ length: 5 }).map((_, i) => (
+                    <Star key={i} className="w-4 h-4 fill-accent text-accent" />
+                  ))}
+                  <span className="text-base font-sans font-bold text-muted ml-1.5">
+                    Rated 5.0 by the top founders
+                  </span>
+                </div>
+                <p className="text-sm font-sans font-semibold text-main leading-tight">
+                  Trusted by the{" "}
+                  <span className="text-brand font-bold">fastest growing</span>{" "}
+                  service businesses.
+                </p>
+              </div>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.25, delay: 0.3 }}
+              className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4 w-full sm:w-auto mx-auto"
+            >
+              <Link
+                href="/book-a-call"
+                className="inline-flex items-center justify-center gap-2 bg-brand text-white hover:text-brand font-semibold px-5 py-2.5 rounded-full hover:bg-transparent border-2 border-brand transition-all duration-200 shadow-md hover:shadow-lg group text-base text-center cursor-pointer"
+              >
+                Book a Call
+                <CalendarClock className="w-4 h-4" />
+              </Link>
+            </motion.div>
           </div>
 
           {/* Contact Cards Grid */}
@@ -95,7 +162,7 @@ export default function ContactPage() {
                 initial={{ opacity: 0, y: 24 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: 0.35 }}
-                className="flex z-15 flex-col items-center text-center p-10 md:p-18 rounded-4xl bg-zinc-950 text-white border border-zinc-800 shadow-xl relative overflow-hidden h-full"
+                className="flex z-15 flex-col items-center text-center p-10 md:p-18 rounded-4xl bg-zinc-950 text-white border border-border shadow-xl relative overflow-hidden h-full"
               >
                 {/* Mesh glowing accents */}
                 <div className="absolute -bottom-20 -right-20 w-64 h-64 bg-brand/35 rounded-full blur-[90px] pointer-events-none z-0" />
@@ -173,11 +240,11 @@ export default function ContactPage() {
       {/* ─── Testimonials Section ─── */}
       <TestimonialsSection className="bg-surface" />
 
-      {/* Interactive FAQs Accordion */}
-      <Faq className="mt-0" />
-
       {/* ─── Founder Note Section ─── */}
       <FounderNote />
+
+      {/* Interactive FAQs Accordion */}
+      <Faq faqs={contactFaqs} className="bg-surface mt-0" />
     </main>
   );
 }

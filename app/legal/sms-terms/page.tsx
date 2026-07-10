@@ -13,14 +13,14 @@ export default function SmsTermsPage() {
         SMS / Messaging Terms & Opt-Out
       </h1>
       <p className="text-sm text-muted font-semibold mb-8">
-        Effective date: June 25, 2026
+        Effective date: July 15, 2026
       </p>
 
       <div className="space-y-6 leading-relaxed font-medium text-muted text-base">
         <p>
           These terms apply to all SMS/text messages and messaging interactions
-          conducted by Zero Headache on behalf of a business you have
-          contacted or engaged.
+          conducted by Zero Headache on behalf of a business you have contacted
+          or engaged.
         </p>
 
         <ul className="list-disc pl-5 space-y-3.5 text-sm">

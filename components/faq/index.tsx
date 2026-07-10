@@ -1,20 +1,79 @@
 "use client";
 
 import React, { useState } from "react";
-import { Search, HelpCircle, ArrowRight } from "lucide-react";
+import {
+  Search,
+  HelpCircle,
+  ArrowRight,
+  Plus,
+  Minus,
+  HelpCircle as HelpCircleIcon,
+} from "lucide-react";
 import { motion } from "motion/react";
-import FaqAccordion from "./accordion";
-import { homeFaqs } from "@/lib/faqs";
+import { homeFaqs, FaqItem } from "@/lib/faqs";
 import Link from "next/link";
 
 interface FaqProps {
   className?: string;
+  faqs?: FaqItem[];
 }
 
-export default function Faq({ className }: FaqProps) {
+export function FaqAccordion({ faqs }: { faqs: FaqItem[] }) {
+  const [openIdx, setOpenIdx] = useState<number | null>(0);
+
+  return (
+    <div className="space-y-4 max-w-5xl mx-auto">
+      {faqs.map((faq, idx) => {
+        const isOpen = openIdx === idx;
+        return (
+          <motion.div
+            key={idx}
+            initial={{ opacity: 0, y: 50 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-50px" }}
+            transition={{
+              duration: 0.5,
+              delay: idx * 0.02,
+              ease: "easeOut",
+            }}
+            className="border border-border rounded-2xl bg-surface overflow-hidden transition-all duration-200"
+          >
+            <button
+              onClick={() => setOpenIdx(isOpen ? null : idx)}
+              className="w-full flex justify-between items-center p-6 text-left cursor-pointer group"
+              aria-expanded={isOpen}
+            >
+              <span
+                className={`text-lg font-semibold group-hover:text-brand ${isOpen ? "text-accent" : "text-main"} transition-colors duration-200 flex items-center gap-1.5`}
+              >
+                <HelpCircleIcon className="w-4.25 h-4.25" />
+                {faq.question}
+              </span>
+              <div className="p-1 rounded-full bg-bg border border-border ml-4 shrink-0 text-main">
+                {isOpen ? (
+                  <Minus className="w-4 h-4" />
+                ) : (
+                  <Plus className="w-4 h-4" />
+                )}
+              </div>
+            </button>
+
+            {isOpen && (
+              <div className="px-6 pb-6 text-md text-muted leading-relaxed font-medium border-t border-border pt-4 animate-fade-in-up">
+                {faq.answer}
+              </div>
+            )}
+          </motion.div>
+        );
+      })}
+    </div>
+  );
+}
+
+export default function Faq({ className, faqs = homeFaqs }: FaqProps) {
   const [searchQuery, setSearchQuery] = useState("");
 
-  const filteredFaqs = homeFaqs.filter(
+  const filteredFaqs = faqs.filter(
     (faq) =>
       faq.question.toLowerCase().includes(searchQuery.toLowerCase()) ||
       faq.answer.toLowerCase().includes(searchQuery.toLowerCase()),
@@ -24,7 +83,7 @@ export default function Faq({ className }: FaqProps) {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "@id": "https://zeroheadache.co/#schema",
-    mainEntity: homeFaqs.map((faq) => ({
+    mainEntity: faqs.map((faq) => ({
       "@type": "Question",
       name: faq.question,
       acceptedAnswer: {
@@ -35,7 +94,7 @@ export default function Faq({ className }: FaqProps) {
   };
 
   return (
-    <section className={`py-18 bg-bg z-10 ${className || "-mt-54"}`} id="faq">
+    <section className={`py-18 z-10 ${className || "bg-bg -mt-54"}`} id="faq">
       {/* Inject JSON-LD Schema */}
       <script
         type="application/ld+json"
@@ -43,7 +102,7 @@ export default function Faq({ className }: FaqProps) {
       />
       <div className="mx-auto max-w-5xl w-full">
         {/* Header */}
-        <div className="text-center mx-auto mb-8">
+        <div className="text-center mx-auto mb-4 md:mb-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -111,7 +170,7 @@ export default function Faq({ className }: FaqProps) {
                 href="/faq"
                 className="inline-flex items-center gap-2 text-brand font-semibold hover:underline"
               >
-                View all FAQs
+                Explore all FAQs
                 <ArrowRight className="w-4 h-4" />
               </Link>
             </div>

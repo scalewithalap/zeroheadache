@@ -13,11 +13,14 @@ import {
   ArrowRight,
   ChevronLeft,
   ChevronRight,
+  Star,
 } from "lucide-react";
 import { motion } from "motion/react";
 import { faqSections } from "@/lib/faqs";
-import FaqAccordion from "@/components/faq/accordion";
+import { FaqAccordion } from "@/components/faq";
 import Link from "next/link";
+import Image from "next/image";
+import TestimonialsSection from "@/components/testimonials";
 
 // Helper to render the section icon dynamically
 function SectionIcon({
@@ -198,23 +201,23 @@ export default function FAQPage() {
   };
 
   return (
-    <main className="flex-1 flex flex-col w-full relative bg-bg pt-24">
+    <main className="flex-1 flex flex-col w-full relative bg-bg pt-16 md:pt-22">
       {/* Inject JSON-LD Schema */}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
 
-      {/* Background Gradients & Grid */}
+      {/* Background Gradients */}
       <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
         <div className="absolute top-[-20%] left-[-10%] w-[60%] h-[60%] rounded-full bg-accent-3/30 filter blur-[150px] animate-glow-1" />
         <div className="absolute top-[30%] right-[-20%] w-[70%] h-[70%] rounded-full bg-accent-2/20 filter blur-[150px] animate-glow-2" />
         <div className="absolute bottom-[-10%] left-[10%] w-[50%] h-[50%] rounded-full bg-accent-3/15 filter blur-[150px] animate-glow-3" />
       </div>
 
-      <div className="mx-auto max-w-7xl px-4 md:px-8 w-full z-10 py-12 flex-1">
+      <div className="mx-auto max-w-7xl w-full z-10 py-12 flex-1 relative">
         {/* Header / Hero */}
-        <div className="text-center max-w-4xl mx-auto mb-8">
+        <div className="text-center mx-auto mb-8 md:mb-12">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -223,7 +226,7 @@ export default function FAQPage() {
           >
             <div className="h-px w-8 bg-brand/30" />
             <p className="text-sm font-sans font-medium uppercase tracking-widest text-brand">
-              Knowledge Base
+              Help Center & FAQs
             </p>
             <div className="h-px w-8 bg-brand/30" />
           </motion.div>
@@ -232,27 +235,75 @@ export default function FAQPage() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-5xl md:text-7xl font-serif text-main mb-2 md:mb-4 leading-none"
+            className="italic text-5xl md:text-7xl font-serif text-main mb-2 md:mb-4 leading-none ml-3.25"
           >
-            Help Center &<span className="text-gradient-underline"> FAQs.</span>
+            No Secrets Kept.{" "}
+            <span className="text-gradient-underline">
+              Crystal Clear Answers.
+            </span>
           </motion.h1>
 
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-base md:text-lg text-muted max-w-2xl mx-auto mb-6 font-medium leading-snug px-2 md:px-6"
+            className="text-lg md:text-xl text-main font-medium mx-auto max-w-6xl"
           >
-            Find detailed answers to questions about onboarding, integrations,
-            CRM sync, compliance, 10-channel coverage, and billing.
+            Got questions? Find answers to the most common ones regarding how
+            Zero Headache operates. This section covers system setup, the
+            automated lead-booking process, CRM integrations, account billing,
+            etc.
           </motion.p>
+
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: 0.25 }}
+            className="flex flex-col sm:flex-row items-center justify-center gap-4 text-center sm:text-left py-6 md:py-8"
+          >
+            {/* Avatar Stack */}
+            <div className="flex -space-x-3 overflow-hidden">
+              {[
+                "/testimonials/alex.webp",
+                "/testimonials/chloe.webp",
+                "/testimonials/david.webp",
+                "/testimonials/james.webp",
+                "/testimonials/nina.webp",
+              ].map((src, idx) => (
+                <Image
+                  key={src}
+                  src={src}
+                  alt={`Client Avatar ${idx + 1}`}
+                  width={48}
+                  height={48}
+                  className="inline-block h-12 w-12 rounded-full border-brand/50 border-2 object-cover"
+                />
+              ))}
+            </div>
+            {/* Trust Text & Stars */}
+            <div className="flex flex-col items-center sm:items-start gap-1">
+              <div className="flex items-center gap-0.5">
+                {Array.from({ length: 5 }).map((_, i) => (
+                  <Star key={i} className="w-4 h-4 fill-accent text-accent" />
+                ))}
+                <span className="text-base font-sans font-bold text-muted ml-1.5">
+                  Rated 5.0 by the top founders
+                </span>
+              </div>
+              <p className="text-sm font-sans font-semibold text-main leading-tight">
+                Trusted by the{" "}
+                <span className="text-brand font-bold">fastest growing</span>{" "}
+                service businesses.
+              </p>
+            </div>
+          </motion.div>
 
           {/* Search bar */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.25 }}
-            className="relative max-w-2xl mx-auto"
+            transition={{ duration: 0.5, delay: 0.3 }}
+            className="relative max-w-xl mx-auto"
           >
             <div className="absolute inset-y-0 left-5 flex items-center pointer-events-none text-muted">
               <Search className="w-5 h-5" />
@@ -367,43 +418,9 @@ export default function FAQPage() {
             </div>
           )}
         </div>
-
-        {/* Bottom CTA Block */}
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5 }}
-          className="max-w-4xl mx-auto border border-border bg-surface rounded-3xl p-8 md:p-12 text-center relative overflow-hidden shadow-lg"
-        >
-          <div className="absolute -right-16 -top-16 w-48 h-48 rounded-full bg-brand/5 filter blur-2xl" />
-          <div className="absolute -left-16 -bottom-16 w-48 h-48 rounded-full bg-accent/5 filter blur-2xl" />
-
-          <h3 className="text-3xl md:text-4xl font-serif text-main mb-4">
-            Still Have Questions?
-          </h3>
-          <p className="text-base text-muted max-w-xl mx-auto mb-8 font-medium">
-            We are completely transparent about our technology, integrations,
-            SLAs, and performance. Book a discovery call to review custom
-            qualification rules for your business.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center items-stretch sm:items-center">
-            <Link
-              href="/book-a-call"
-              className="inline-flex items-center justify-center gap-2 bg-brand text-white font-semibold px-7 py-3.5 rounded-full hover:bg-brand/90 hover:scale-102 shadow-md hover:shadow-lg transition-all duration-200"
-            >
-              Book a Call
-              <ArrowRight className="w-4 h-4" />
-            </Link>
-            <Link
-              href="/pricing"
-              className="inline-flex items-center justify-center gap-2 border border-border bg-surface text-main font-semibold px-7 py-3.5 rounded-full hover:bg-brand/5 hover:border-brand/30 hover:scale-102 transition-all duration-200"
-            >
-              View Pricing Plans
-            </Link>
-          </div>
-        </motion.div>
       </div>
+
+      <TestimonialsSection className="bg-surface" />
     </main>
   );
 }

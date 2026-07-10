@@ -92,7 +92,7 @@ export default function SubprocessorsPage() {
     <div className="prose prose-slate max-w-none font-sans text-main">
       <h1 className="text-4xl font-serif text-main mb-2">Sub-processor List</h1>
       <p className="text-sm text-muted font-semibold mb-8">
-        Last updated: June 25, 2026
+        Last updated: July 15, 2026
       </p>
 
       <div className="space-y-6 leading-relaxed font-medium text-muted text-base">
@@ -120,7 +120,7 @@ export default function SubprocessorsPage() {
                     {sub.name}
                   </td>
                   <td className="px-6 py-4 text-muted">{sub.purpose}</td>
-                  <td className="px-6 py-4 text-muted text-xs font-mono">
+                  <td className="px-6 py-4 text-muted text-xs">
                     {sub.data}
                   </td>
                   <td className="px-6 py-4 text-muted font-semibold">

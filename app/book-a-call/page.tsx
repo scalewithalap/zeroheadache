@@ -39,9 +39,7 @@ export default function BookCallPage() {
               className="italic text-4xl sm:text-5xl md:text-7xl font-serif text-main mx-auto mb-2 md:mb-4 leading-none tracking-tight"
             >
               Book your 30-minute <br />
-              <span className="text-gradient-underline">
-                strategy call.
-              </span>
+              <span className="text-gradient-underline">strategy call.</span>
             </motion.h1>
             <motion.p
               initial={{ opacity: 0, y: 20 }}
@@ -73,41 +71,22 @@ export default function BookCallPage() {
               <div className="flex flex-col sm:flex-row items-center justify-center gap-4 text-center sm:text-left">
                 {/* Avatar Stack */}
                 <div className="flex -space-x-3 overflow-hidden">
-                  <Image
-                    src="https://i.pravatar.cc/100?img=33"
-                    alt="Client Avatar 1"
-                    width={32}
-                    height={32}
-                    className="inline-block h-8 w-8 rounded-full ring-2 ring-bg object-cover"
-                  />
-                  <Image
-                    src="https://i.pravatar.cc/100?img=12"
-                    alt="Client Avatar 2"
-                    width={32}
-                    height={32}
-                    className="inline-block h-8 w-8 rounded-full ring-2 ring-bg object-cover"
-                  />
-                  <Image
-                    src="https://i.pravatar.cc/100?img=47"
-                    alt="Client Avatar 3"
-                    width={32}
-                    height={32}
-                    className="inline-block h-8 w-8 rounded-full ring-2 ring-bg object-cover"
-                  />
-                  <Image
-                    src="https://i.pravatar.cc/100?img=60"
-                    alt="Client Avatar 4"
-                    width={32}
-                    height={32}
-                    className="inline-block h-8 w-8 rounded-full ring-2 ring-bg object-cover"
-                  />
-                  <Image
-                    src="https://i.pravatar.cc/100?img=65"
-                    alt="Client Avatar 5"
-                    width={32}
-                    height={32}
-                    className="inline-block h-8 w-8 rounded-full ring-2 ring-bg object-cover"
-                  />
+                  {[
+                    "/testimonials/alex.webp",
+                    "/testimonials/chloe.webp",
+                    "/testimonials/david.webp",
+                    "/testimonials/james.webp",
+                    "/testimonials/nina.webp",
+                  ].map((src, idx) => (
+                    <Image
+                      key={src}
+                      src={src}
+                      alt={`Client Avatar ${idx + 1}`}
+                      width={48}
+                      height={48}
+                      className="inline-block h-12 w-12 rounded-full border-brand/50 border-2 object-cover"
+                    />
+                  ))}
                 </div>
                 {/* Trust Text & Stars */}
                 <div className="flex flex-col items-center sm:items-start gap-1">
@@ -115,16 +94,19 @@ export default function BookCallPage() {
                     {Array.from({ length: 5 }).map((_, i) => (
                       <Star
                         key={i}
-                        className="w-3.5 h-3.5 fill-amber-500 text-amber-500"
+                        className="w-4 h-4 fill-accent text-accent"
                       />
                     ))}
-                    <span className="text-xs font-sans font-bold text-main ml-1.5">
-                      5.0 Rating
+                    <span className="text-base font-sans font-bold text-muted ml-1.5">
+                      Rated 5.0 by the top founders
                     </span>
                   </div>
-                  <p className="text-sm font-sans font-semibold text-muted leading-tight">
-                    Trusted by <span className="text-brand font-bold">50+</span>{" "}
-                    home service businesses across the US & Canada
+                  <p className="text-sm font-sans font-semibold text-main leading-tight">
+                    Trusted by the{" "}
+                    <span className="text-brand font-bold">
+                      fastest growing
+                    </span>{" "}
+                    service businesses.
                   </p>
                 </div>
               </div>
