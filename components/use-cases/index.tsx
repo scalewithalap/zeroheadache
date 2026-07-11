@@ -24,8 +24,6 @@ interface UseCase {
   name: string;
   pitch: string;
   bullets: { icon: React.ReactNode; text: string }[];
-  ctaLabel: string;
-  ctaHref: string;
 }
 
 const USE_CASES: UseCase[] = [
@@ -48,12 +46,10 @@ const USE_CASES: UseCase[] = [
         text: "Pushes leads and conversation to your CRM",
       },
     ],
-    ctaLabel: "Calculate Your ROI",
-    ctaHref: "#roi-calculator",
   },
   {
     id: "ai-receptionist",
-    name: "AI Receptionist",
+    name: "AI CSR/Receptionist",
     pitch:
       "Answers every inbound call like your best employee. Handles scheduling, rescheduling, and customer inquiries with natural voice AI — no hold music, no missed calls.",
     bullets: [
@@ -70,8 +66,6 @@ const USE_CASES: UseCase[] = [
         text: "Books, reschedules & confirms appointments",
       },
     ],
-    ctaLabel: "Calculate Your ROI",
-    ctaHref: "#roi-calculator",
   },
 ];
 

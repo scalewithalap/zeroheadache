@@ -5,7 +5,7 @@ import { channelPages, allChannelSlugs } from "@/lib/channels";
 import ChannelPageContent from "@/components/channels/details-page";
 
 // ─────────────────────────────────────────────────────────────────────────────
-// Static generation — pre-render all 10 channel pages at build time
+// Static generation — pre-render all 12 channel pages at build time
 // ─────────────────────────────────────────────────────────────────────────────
 export function generateStaticParams() {
   return allChannelSlugs.map((slug) => ({ slug }));
@@ -29,7 +29,7 @@ export async function generateMetadata({
   }
 
   const title = `${channel.name} — AI Lead Capture & Booking - Zero Headache`;
-  const description = channel.tagline;
+  const description = channel.subheadline;
 
   return {
     title,

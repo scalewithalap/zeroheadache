@@ -1,38 +1,13 @@
 // ─────────────────────────────────────────────────────────────────────────────
-// lib/channels-data.ts
+// lib/channels.ts
 //
-// Centralized data for the 10 channel detail pages.
-//
-// CONTENT SOURCING — every claim in this file is derived from verified content
-// already present in the codebase:
-//   • Hero.tsx          — taglines, 60s SLA, 10-channel coverage, CRM sync
-//   • HowItWorks.tsx    — Connect → Capture & Qualify → Book & Sync workflow
-//   • Pricing.tsx       — outcome-based pricing, plan tiers, overage rates
-//   • Faq.tsx           — voice quality, team augmentation, CRM list, language
-//                         support, HIPAA, SLA guarantee, not a lead-gen agency
-//   • ComparisonTable.tsx— 24/7 coverage, all 10 channels, calendar booking,
-//                         custom qualification rules, CRM auto-sync
-//   • ProblemTimeline   — missed calls, unanswered DMs, after-hours inquiries
-//   • IndustryCarousel  — HVAC, roofing, med-spa, home healthcare verticals
-//   • CrmPartners       — 27+ CRM integrations, Google Sheets fallback
-//   • FounderNote       — $42k+ recovered annually, under-60s SLA
-//   • About page        — operator-founded, not a lead-gen/SEO/ads agency
+// Centralized data for the 12 channel detail pages.
 // ─────────────────────────────────────────────────────────────────────────────
 
-export interface ChannelHowItWorksStep {
-  step: string;
-  title: string;
-  description: string;
-}
-
-export interface ChannelFeature {
-  title: string;
-  description: string;
-}
-
-export interface ChannelUseCase {
-  title: string;
-  story: string;
+export interface ChannelWorkflowStep {
+  label: string; // e.g., "Lead arrives"
+  heading: string; // e.g., "A customer calls your number at 9 PM"
+  description: string; // 2-3 sentences, specific to this channel
 }
 
 export interface ChannelFaq {
@@ -45,13 +20,9 @@ export interface ChannelPageData {
   name: string;
   eyebrow: string;
   iconName: string; // lucide icon name or path to custom logo in /logos/
-  tagline: string;
-  description: string;
-  bgImage: string;
-  gradient: string;
-  howItWorks: ChannelHowItWorksStep[];
-  features: ChannelFeature[];
-  useCase: ChannelUseCase;
+  headline: string;
+  subheadline: string;
+  workflowSteps: ChannelWorkflowStep[];
   faqs: ChannelFaq[];
 }
 
@@ -60,922 +31,656 @@ export interface ChannelPageData {
 // ─────────────────────────────────────────────────────────────────────────────
 
 export const channelPages: Record<string, ChannelPageData> = {
-  // ───────────────────────── 1. Phone / Voice ─────────────────────────────
   "phone-voice": {
     slug: "phone-voice",
     name: "Phone/Voice",
     eyebrow: "VOICE",
     iconName: "Phone",
-    tagline:
-      "Every call answered in under 60 seconds — with a warm, natural AI voice.",
-    description:
-      "Over 62% of calls to small businesses go unanswered. Out of those missed calls, 85% of callers will not call back or leave a message — they choose a competitor immediately. Our AI voice agent answers every inbound call in under 60 seconds, qualifies the caller on rules you approve, and books a confirmed appointment on your calendar — then syncs the full conversation transcript to your CRM.",
-    bgImage:
-      "https://images.pexels.com/photos/23496956/pexels-photo-23496956.jpeg",
-    gradient: "from-teal-900/95 via-teal-900/60 to-teal-500/20",
-    howItWorks: [
+    headline: "Your phone rings. Nobody answers. That customer is gone.",
+    subheadline:
+      "Missed calls cost you revenue. Our AI voice agent answers every call in under 60 seconds, qualifies the caller based on your rules, and books the appointment directly into your calendar.",
+    workflowSteps: [
       {
-        step: "01",
-        title: "Call Comes In",
+        label: "Lead arrives",
+        heading: "A customer calls your number at 9 PM",
         description:
-          "A lead calls your existing business phone number. If your team is unavailable, busy, or off-hours, our AI picks up in under 60 seconds. Nothing changes for the caller — it's your number, your brand.",
+          "The call rings to your existing business line. If your team is busy or off the clock, the AI answers before it goes to voicemail. Nothing changes for the caller.",
       },
       {
-        step: "02",
-        title: "AI Qualifies the Lead",
+        label: "AI qualifies",
+        heading: "The AI checks service area and urgency",
         description:
-          "Using qualification rules you approve — address, service type, urgency, home ownership — the AI conversationally qualifies the caller. It never freelances or advises; out-of-scope queries are routed to a human.",
+          "Using your approved rules, the system asks the caller about their location and the specific issue. It does not offer advice or diagnose problems. Out-of-scope calls route to a human.",
       },
       {
-        step: "03",
-        title: "Appointment Booked & Synced",
+        label: "Booking confirmed",
+        heading: "The caller picks an open slot",
         description:
-          "Qualified callers choose an open slot from your live schedule. The booking, contact details, and full call transcript are pushed directly into your CRM — ServiceTitan, Jobber, HubSpot, or 27+ others.",
-      },
-    ],
-    features: [
-      {
-        title: "Natural, Human-Like Voice",
-        description:
-          "Warm, natural voice synthesis — most callers have no idea they are speaking to an AI. Speaks with the cadence and friendly tone of an in-house receptionist.",
+          "The AI reads your live schedule and offers available times. The caller confirms an appointment time that works for them.",
       },
       {
-        title: "Under 60-Second Response SLA",
+        label: "CRM synced",
+        heading: "The job appears in your dispatch board",
         description:
-          "Every lead is answered in under 60 seconds, 24/7/365. If we miss a lead qualification timeline, your next month is free.",
-      },
-      {
-        title: "75+ Languages Supported",
-        description:
-          "The AI detects the language the caller is using and responds in that same language instantly — no manual configuration required.",
-      },
-      {
-        title: "Backs Up Your Team, Not Replaces",
-        description:
-          "Catches overflow calls when your receptionist is busy, handles after-hours inquiries, and covers weekends — so your staff can focus on high-priority tasks.",
-      },
-      {
-        title: "Direct CRM Auto-Sync",
-        description:
-          "Full transcripts, contact details, and booked appointments are pushed to your CRM automatically. No manual double entry. Supports 27+ CRMs including ServiceTitan, Jobber, and ClearCare.",
-      },
-      {
-        title: "Custom Qualification Rules",
-        description:
-          "You define the qualification checklist — the AI follows it strictly. Homeowner status, service area, urgency, insurance, and more. Never prescribes or freelances on subject matter.",
+          "The appointment, contact details, and the full call transcript sync to your CRM immediately. Your team sees a dispatch-ready job in the morning.",
       },
     ],
-    useCase: {
-      title: "9:00 AM — HVAC contractor on a job site",
-      story:
-        "You're in a crawl space replacing ductwork. The phone rings — a homeowner with a broken AC, ready to book a $1,500 emergency repair. You can't answer. It goes to voicemail. They don't leave a message — they just dial the next contractor on Google. With Zero Headache, our AI answers in under 60 seconds, confirms the homeowner owns the property, checks your service area, and books a 2:00 PM slot with your lead technician. The appointment appears in your CRM before you've left the crawl space.",
-    },
     faqs: [
       {
         question: "Is this a robotic or artificial-sounding voice?",
         answer:
-          "No. Zero Headache uses warm, natural, human-like voice synthesis. It speaks with the cadence, warmth, and friendly tone of an in-house receptionist. Most callers have no idea they are speaking to an AI.",
+          "No. The system uses natural voice synthesis. It has the cadence and tone of an in-house receptionist.",
       },
       {
         question: "Will this replace my front desk staff?",
         answer:
-          "Absolutely not. Our system is designed to back up your team, not replace them. We catch the overflow calls when your receptionist is busy, answer after-hours inquiries at 9:00 PM, and handle weekends so your staff can rest.",
+          "No. The system catches overflow calls when your staff is busy, handles after-hours inquiries, and covers weekends.",
       },
       {
         question: "What happens if a caller asks for medical or legal advice?",
         answer:
-          "The AI never advises, prescribes, or freelances on subject matter. If a caller asks for medical, legal, or other professional advice, the system immediately routes them to a human.",
-      },
-      {
-        question: "What is the under-60-second SLA?",
-        answer:
-          "Every lead must be answered in under 60 seconds, 24/7/365, or your next month is free. The SLA applies while a concurrent call line is available. When all contracted lines are busy, callers are queued and the SLA does not apply during queue time.",
+          "The AI routes them to a human. It does not advise, prescribe, or deviate from the qualification script.",
       },
       {
         question: "Do I keep my existing phone number?",
-        answer:
-          "Yes. We connect to your existing phone lines. Nothing changes for your customers except that they now get a response in under 60 seconds instead of voicemail.",
+        answer: "Yes. We connect to your existing phone lines.",
       },
     ],
   },
 
-  // ───────────────────────── 2. SMS / Text ────────────────────────────────
   "sms-text": {
     slug: "sms-text",
     name: "SMS/Text",
     eyebrow: "TEXT",
     iconName: "MessageCircle",
-    tagline:
-      "Instant text responses that qualify and schedule leads in seconds.",
-    description:
-      "Text leads that go unanswered for more than 5 minutes are almost always lost — the customer has already messaged the next business on Google. Our AI responds to every inbound SMS in seconds, qualifies the lead conversationally, and books a confirmed appointment on your calendar.",
-    bgImage:
-      "https://images.pexels.com/photos/7968334/pexels-photo-7968334.jpeg",
-    gradient: "from-indigo-900/95 via-indigo-900/60 to-indigo-500/20",
-    howItWorks: [
+    headline:
+      "A text sits unread for 45 minutes. The job goes to someone else.",
+    subheadline:
+      "Text leads expect an immediate reply. Our AI responds to inbound SMS in seconds, asks your qualifying questions, and schedules the job while you drive to your next site.",
+    workflowSteps: [
       {
-        step: "01",
-        title: "Text Received",
+        label: "Lead arrives",
+        heading: "A lead texts your business number",
         description:
-          "A lead texts your business number — whether from a Google ad, website, or saved contact. Our AI reads the message and begins a natural, conversational exchange instantly.",
+          "A potential customer sends a text message to your business phone number requesting a quote or service. The AI detects the message instantly.",
       },
       {
-        step: "02",
-        title: "Conversational Qualification",
+        label: "AI qualifies",
+        heading: "The system asks qualifying questions via text",
         description:
-          "The AI asks pre-approved qualifying questions via text — service needed, location, urgency, homeowner status. Responses are interpreted conversationally, not through rigid flowcharts.",
+          "The AI replies and asks about the service needed, location, and homeowner status. It interprets answers conversationally rather than forcing the user through a rigid menu.",
       },
       {
-        step: "03",
-        title: "Calendar Slot Booked",
+        label: "Booking confirmed",
+        heading: "The lead selects a time",
         description:
-          "Once qualified, the lead selects an available time from your live calendar. The booking, conversation thread, and lead details sync directly to your CRM.",
-      },
-    ],
-    features: [
-      {
-        title: "Instant Response, 24/7",
-        description:
-          "Responds to every inbound text in seconds — including nights, weekends, and holidays. No lead waits for you to finish driving between jobs.",
+          "After verifying the lead meets your criteria, the AI offers available calendar slots. The customer replies to secure their appointment.",
       },
       {
-        title: "Natural Conversational Tone",
+        label: "CRM synced",
+        heading: "The text thread logs in your database",
         description:
-          "AI text responses read like a friendly, competent team member — not a bot with canned replies. Context-aware follow-ups keep the conversation flowing.",
-      },
-      {
-        title: "75+ Language Auto-Detection",
-        description:
-          "Detects the language the customer is texting in and responds in that same language instantly without any configuration.",
-      },
-      {
-        title: "Strict Qualification Parameters",
-        description:
-          "Qualifies on parameters you approve — address, service type, urgency, home ownership. Never advises or freelances on subject matter beyond your rules.",
-      },
-      {
-        title: "Full CRM Sync",
-        description:
-          "Every SMS thread is logged and synced to your CRM. Booked appointments appear in your calendar and dispatch system automatically.",
+          "The booking and the entire SMS conversation sync directly to your CRM. You have the full context before arriving at the job.",
       },
     ],
-    useCase: {
-      title: "1:30 PM — Driving between service calls",
-      story:
-        "A text lead comes through from a Google Ad asking for a quote on a water heater replacement. You're driving between calls and can't respond. By the time you reply 45 minutes later, they've already booked with a competitor who answered in 2 minutes. With Zero Headache, our AI responds in seconds, confirms the homeowner is in your service area, asks about the current unit's age and brand, and books a 4:30 PM evaluation — all before you arrive at your next job. The appointment syncs to your CRM and dispatches a notification to your team.",
-    },
     faqs: [
       {
         question: "Does the AI text from my business number?",
         answer:
-          "Yes. We connect to your existing business phone line so texts come from the same number your customers already know.",
+          "Yes. We connect to your existing business phone line so texts come from the number your customers know.",
       },
       {
         question: "Can it handle back-and-forth conversations?",
         answer:
-          "Absolutely. The AI carries on multi-message, context-aware conversations — not one-shot auto-replies. It asks follow-up questions and responds to answers naturally.",
+          "Yes. The AI manages multi-message conversations and asks context-aware follow-up questions.",
       },
       {
         question: "What if a text requires human judgment?",
         answer:
-          "If a message falls outside the qualification rules you approved — such as asking for pricing advice, technical troubleshooting, or legal questions — the system routes it to your team immediately.",
+          "If a message falls outside your approved rules, the system flags it and routes it to your team.",
       },
       {
         question: "What CRMs are supported?",
         answer:
-          "We support 27+ CRMs including ServiceTitan, Jobber, ClearCare, HubSpot, Salesforce, GoHighLevel, Pipedrive, AccuLynx, and more. Google Sheets is included as a free fallback with every plan.",
+          "We support 27+ CRMs including ServiceTitan, Jobber, and HubSpot. Google Sheets works as a free fallback.",
       },
     ],
   },
 
-  // ───────────────────────── 3. Email ─────────────────────────────────────
   email: {
     slug: "email",
     name: "Email",
     eyebrow: "EMAIL",
     iconName: "Mail",
-    tagline:
-      "Scan incoming emails and respond with appointment links immediately.",
-    description:
-      "Inbound emails from website forms, directory listings, and referrals pile up in inboxes for hours — sometimes days. Our AI scans incoming emails, identifies service inquiries, qualifies the lead, and responds with a booking link within seconds — all synced back to your CRM.",
-    bgImage:
-      "https://images.pexels.com/photos/8284724/pexels-photo-8284724.jpeg",
-    gradient: "from-purple-900/95 via-purple-900/60 to-purple-500/20",
-    howItWorks: [
+    headline: "Three roofers got the same email. One replied in 12 seconds.",
+    subheadline:
+      "Inbound emails pile up in your inbox while competitors respond faster. Our AI scans incoming service requests, identifies the need, and replies with a booking link instantly.",
+    workflowSteps: [
       {
-        step: "01",
-        title: "Email Received",
+        label: "Lead arrives",
+        heading: "An inquiry lands in your inbox",
         description:
-          "A lead emails your business — whether from an inquiry, Google listing, or a referral. The AI detects it's a service request and begins processing instantly.",
+          "A customer emails your business address requesting a service quote. The AI scans the inbox and identifies it as an actionable request.",
       },
       {
-        step: "02",
-        title: "Intent & Qualification",
+        label: "AI qualifies",
+        heading: "The AI extracts intent and follows up",
         description:
-          "The AI reads the email to identify the service type, urgency, and customer details. If additional information is needed, it sends a concise follow-up reply with qualifying questions.",
+          "The system reads the email to determine the service type and urgency. If details are missing, it sends a concise reply asking for the required information.",
       },
       {
-        step: "03",
-        title: "Booking Link Sent & Synced",
+        label: "Booking confirmed",
+        heading: "A booking link is sent",
         description:
-          "Once qualified, the AI replies with available appointment times or a direct booking link from your live calendar. The booked appointment and email thread sync to your CRM automatically.",
-      },
-    ],
-    features: [
-      {
-        title: "Instant Email Scanning",
-        description:
-          "Incoming service inquiry emails are identified and processed within seconds — not hours. Leads no longer sit unread in an inbox while competitors respond faster.",
+          "Once the requirements are clear, the AI replies with direct booking options from your live calendar. The customer clicks to confirm their slot.",
       },
       {
-        title: "Intelligent Reply Composition",
+        label: "CRM synced",
+        heading: "The thread pushes to your CRM",
         description:
-          "Replies are professional, contextual, and branded. The AI composes responses that read like a competent team member, not a template or auto-responder.",
-      },
-      {
-        title: "Multi-Turn Email Threads",
-        description:
-          "Handles back-and-forth email conversations to gather missing information — service area, homeowner status, preferred timing — before presenting booking options.",
-      },
-      {
-        title: "24/7/365 Coverage",
-        description:
-          "Emails sent at 11 PM on a Sunday are responded to within seconds. No lead waits until Monday morning for a reply.",
-      },
-      {
-        title: "CRM & Calendar Sync",
-        description:
-          "Booked appointments and full email threads are pushed into your CRM and calendar. Supports 27+ integrations including HubSpot, Salesforce, Zoho, and Google Sheets as a free fallback.",
+          "The scheduled appointment and the full email chain sync to your CRM automatically.",
       },
     ],
-    useCase: {
-      title: "10:30 PM — A homeowner sends an email about a roof leak",
-      story:
-        "A homeowner discovers water stains on their ceiling and emails three local roofing companies from Google. You're asleep. By morning, the other two companies have already responded and one has booked an inspection. With Zero Headache, our AI responds in seconds — asks about the roof material and whether they've filed an insurance claim — then sends a booking link for a free inspection the next morning. The appointment is in your CRM before you wake up.",
-    },
     faqs: [
       {
         question: "Does the AI respond from my business email address?",
         answer:
-          "Yes. Replies are sent from your business email address so the experience is seamless for the customer.",
+          "Yes. Replies are sent directly from your business email address.",
       },
       {
-        question:
-          "Can it distinguish service requests from spam or newsletters?",
+        question: "Can it distinguish service requests from spam?",
         answer:
-          "Yes. The AI identifies genuine service inquiries and ignores newsletters, marketing emails, and spam. Only actionable leads trigger a response.",
+          "Yes. The system filters out newsletters, marketing emails, and spam, only responding to genuine inquiries.",
       },
       {
         question:
           "What if the email is about something outside our service scope?",
         answer:
-          "If the email falls outside your pre-approved qualification rules, the AI routes it to your team for manual handling. It never attempts to advise on subjects outside its defined scope.",
-      },
-      {
-        question: "How fast does it respond?",
-        answer:
-          "Service inquiry emails are detected and responded to within seconds — 24/7/365. This is covered by our under-60-second response SLA.",
+          "The AI routes out-of-scope emails to your team for manual handling.",
       },
     ],
   },
 
-  // ───────────────────────── 4. AI Chatbot on Website ─────────────────────
   "ai-chatbot": {
     slug: "ai-chatbot",
     name: "AI Chatbot on Website",
     eyebrow: "CHATBOT",
     iconName: "Sparkles",
-    tagline:
-      "Engage website visitors immediately before they bounce to competitors.",
-    description:
-      "Most website visitors leave within 10 seconds if they don't get an immediate response. Our AI chatbot engages visitors the moment they land on your site — answering questions, qualifying them conversationally, and booking appointments directly from the chat widget.",
-    bgImage:
-      "https://cdn.dribbble.com/userupload/47520800/file/efab2740fcce00496bcc843c685fdb4a.png?resize=1504x1128&vertical=center",
-    gradient: "from-sky-900/95 via-sky-900/60 to-sky-500/20",
-    howItWorks: [
+    headline:
+      "Your website gets 200 visitors a day. How many leave without saying a word?",
+    subheadline:
+      "Most visitors bounce if they don't find answers quickly. The AI chatbot engages them immediately, answers questions, and books appointments directly inside the chat window.",
+    workflowSteps: [
       {
-        step: "01",
-        title: "Visitor Lands on Site",
+        label: "Lead arrives",
+        heading: "A visitor lands on your site",
         description:
-          "A potential customer visits your website from a Google search, ad click, or referral. The AI chatbot proactively initiates a friendly conversation within seconds.",
+          "A potential customer arrives on your website. The chat widget opens proactively and greets them with a relevant prompt.",
       },
       {
-        step: "02",
-        title: "Conversational Qualification",
+        label: "AI qualifies",
+        heading: "The bot asks about the project",
         description:
-          "The chatbot qualifies the visitor using your approved rules — service needed, location, urgency, insurance status. It responds naturally, not through rigid flowchart menus.",
+          "The visitor asks a question, and the AI answers it while seamlessly moving into your qualification questions, verifying location and service type.",
       },
       {
-        step: "03",
-        title: "Appointment Booked In-Chat",
+        label: "Booking confirmed",
+        heading: "The visitor books in-chat",
         description:
-          "Qualified visitors are presented available calendar slots directly within the chat interface. The booking and full conversation transcript sync to your CRM instantly.",
-      },
-    ],
-    features: [
-      {
-        title: "Proactive Visitor Engagement",
-        description:
-          "The chatbot initiates conversations with visitors before they bounce. Captures leads that would otherwise leave your site without taking action.",
+          "The AI presents available times inside the chat interface. The visitor selects a time without being redirected to another page.",
       },
       {
-        title: "Natural AI Conversations",
+        label: "CRM synced",
+        heading: "The chat transcript is saved",
         description:
-          "Not a rigid flowchart bot with pre-set menus. The AI handles freeform questions and responds conversationally, like a real team member would.",
-      },
-      {
-        title: "In-Chat Calendar Booking",
-        description:
-          "Visitors book appointments directly inside the chat widget — no redirects to external scheduling pages. Reduces drop-off and increases booking rates.",
-      },
-      {
-        title: "24/7/365 Availability",
-        description:
-          "Engages visitors at 3 AM or during lunch on Sunday. Never goes offline, never misses a visitor who's ready to book.",
-      },
-      {
-        title: "75+ Languages",
-        description:
-          "Automatically detects the visitor's language and responds in the same language. No manual configuration or separate chatbot versions needed.",
-      },
-      {
-        title: "Full Transcript Sync",
-        description:
-          "Every chat conversation, qualified lead, and booked appointment is pushed into your CRM. Supports 27+ integrations.",
+          "The appointment and the complete chat history sync to your CRM.",
       },
     ],
-    useCase: {
-      title: "11:45 PM — A family searches for overnight home care on Google",
-      story:
-        "A family realizes their elderly mother needs immediate overnight assistance after a fall, and they search 'emergency home caregivers near me' on Google. They click through to your website. No phone number is obvious, and your office is closed. With Zero Headache's chatbot, the AI greets them instantly: 'So sorry to hear that. What type of in-home care is required, and is this for a senior or post-surgery?' After qualifying them, it offers an 8:30 AM assessment slot the next morning. The booking syncs to your ClearCare system. By the time you arrive at the office, the family is already confirmed on your schedule.",
-    },
     faqs: [
       {
         question: "Is this a basic flowchart chatbot?",
         answer:
-          "No. Unlike DIY chatbots with pre-set menu options, our AI handles freeform, natural conversations. It understands context, asks follow-up questions, and qualifies leads conversationally.",
+          "No. It handles freeform conversations and understands context rather than forcing users through pre-set menus.",
       },
       {
         question: "Can it book appointments directly in the chat?",
         answer:
-          "Yes. Qualified visitors select available calendar slots directly within the chat widget. No redirects to external pages — this significantly reduces drop-off.",
+          "Yes. Qualified visitors select calendar slots within the chat widget.",
       },
       {
         question: "How does it integrate with my website?",
         answer:
-          "We embed a lightweight chat widget on your site. Our engineering team handles setup — typically completed within 3 to 7 days from the initial onboarding call.",
+          "We embed a lightweight chat script on your site. Setup typically takes 3 to 7 days.",
       },
       {
         question: "What if a visitor asks a question outside my service scope?",
-        answer:
-          "The AI follows strict qualification rules you approve. Questions outside scope — such as pricing advice, medical/legal questions, or technical troubleshooting — are routed to your team.",
+        answer: "Questions outside the defined scope are routed to your team.",
       },
     ],
   },
 
-  // ───────────────────────── 5. Contact Form on Website ───────────────────
   "contact-form": {
     slug: "contact-form",
     name: "Contact Form on Website",
     eyebrow: "FORM",
     iconName: "Form",
-    tagline:
-      "Auto-follow up via text or email within seconds of form submission.",
-    description:
-      "Most contact form submissions sit in an inbox for hours — sometimes days — before anyone follows up. By then, the lead has already moved on. Our AI triggers an instant follow-up via text or email within seconds of a form submission, qualifies the lead, and books an appointment before your competitors even see the notification.",
-    bgImage:
-      "https://images.unsplash.com/photo-1423666639041-f56000c27a9a?q=80&w=1174&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-    gradient: "from-rose-900/95 via-rose-900/60 to-rose-500/20",
-    howItWorks: [
+    headline: "A form submission is a race against your competitors.",
+    subheadline:
+      "Forms submitted on your website go to an inbox that gets checked hours later. Our system texts or emails the lead within seconds to qualify them and secure the booking.",
+    workflowSteps: [
       {
-        step: "01",
-        title: "Form Submitted",
+        label: "Lead arrives",
+        heading: "A form is submitted online",
         description:
-          "A visitor fills out your website's contact form with their name, phone, email, and service request. Our system detects the submission instantly.",
+          "A visitor fills out your website's contact form with their phone number and a brief message. The system detects the submission instantly.",
       },
       {
-        step: "02",
-        title: "Instant Follow-Up",
+        label: "AI qualifies",
+        heading: "The AI sends an immediate text",
         description:
-          "Within seconds, the AI sends a personalized text or email to the lead — acknowledging their request, asking qualifying questions, and beginning the booking conversation.",
+          "Within seconds, the AI sends an SMS to the lead acknowledging their request and asking the first qualifying question about their issue.",
       },
       {
-        step: "03",
-        title: "Qualified & Booked",
+        label: "Booking confirmed",
+        heading: "The lead secures a time via SMS",
         description:
-          "The AI qualifies the lead on your parameters (service area, homeowner status, urgency) and books an appointment from your live calendar. Everything syncs to your CRM.",
-      },
-    ],
-    features: [
-      {
-        title: "Seconds-Fast Follow-Up",
-        description:
-          "Form submissions trigger an AI follow-up via text or email within seconds — not hours or days. Speed-to-lead is the single biggest factor in conversion.",
+          "The lead answers the questions via text, and the AI offers calendar slots. They reply to confirm their appointment.",
       },
       {
-        title: "Multi-Channel Response",
+        label: "CRM synced",
+        heading: "The lead data moves to your CRM",
         description:
-          "The AI follows up via the channel most likely to get a response — text message, email, or both — based on the contact information the lead provided.",
-      },
-      {
-        title: "Custom Qualification Flow",
-        description:
-          "Qualification questions are tailored to your business rules. The AI asks about service type, location, urgency, and ownership status before presenting booking options.",
-      },
-      {
-        title: "24/7 Form Monitoring",
-        description:
-          "Forms submitted at midnight or on holidays trigger the same instant response. No lead waits for business hours to get a follow-up.",
-      },
-      {
-        title: "CRM & Calendar Integration",
-        description:
-          "Booked appointments, lead details, and conversation transcripts push directly to your CRM. Supports 27+ integrations with Google Sheets as a free fallback.",
+          "The data from the form, the SMS conversation, and the booked appointment all sync directly to your field service software.",
       },
     ],
-    useCase: {
-      title: "7:15 PM — A homeowner fills out a contact form for a roof quote",
-      story:
-        "A homeowner discovers a leak during a rainstorm and fills out your website's 'Request a Quote' form. Your office is closed for the evening. Without follow-up, this lead will fill out two more competitor forms and book with whoever responds first. With Zero Headache, our AI sends a text within seconds: 'Hi, thanks for reaching out. Is there active water damage inside your home right now?' After qualifying the lead, it books a free inspection for 8:30 AM the next morning. The appointment lands in your CRM and dispatches a notification to your inspection crew.",
-    },
     faqs: [
       {
         question: "Does it work with any contact form?",
         answer:
-          "Yes. We integrate with all major form builders and custom web forms. Our engineering team handles the connection during onboarding — typically within 3 to 7 days.",
+          "Yes. We integrate with major form builders and custom web forms.",
       },
       {
-        question: "Does the follow-up come from my business number and email?",
-        answer:
-          "Yes. Text follow-ups come from your business phone number and email responses come from your business email. The experience is seamless for the customer.",
-      },
-      {
-        question: "What if the form submission is spam?",
-        answer:
-          "The AI identifies spam and junk submissions and filters them out. Only genuine service inquiries trigger a follow-up conversation.",
+        question: "Does the follow-up come from my business number?",
+        answer: "Yes. Text follow-ups come from your business phone number.",
       },
       {
         question: "Can it follow up through both text and email?",
         answer:
-          "Yes. The AI can reach out via SMS, email, or both — depending on what contact information the lead provided and the channel most likely to get a response.",
+          "Yes. The AI can reach out via SMS, email, or both, depending on the contact information provided.",
       },
     ],
   },
 
-  // ───────────────────────── 6. Facebook Leads Form ───────────────────────
   "facebook-leads": {
     slug: "facebook-leads",
     name: "Facebook Leads Form",
     eyebrow: "SOCIAL",
     iconName: "/logos/facebook.svg",
-    tagline:
-      "Capture leads from Facebook ads and instantly trigger qualification workflows.",
-    description:
-      "You spend hundreds or thousands on Facebook and Meta ads to generate lead form submissions. But if nobody follows up within minutes, those leads go cold — and your ad spend is wasted. Our AI captures every Facebook lead form submission the moment it arrives, qualifies the lead, and books an appointment before competitors even check their notifications.",
-    bgImage:
-      "https://images.pexels.com/photos/3850254/pexels-photo-3850254.jpeg",
-    gradient: "from-blue-900/95 via-blue-900/60 to-blue-500/20",
-    howItWorks: [
+    headline:
+      "You spend thousands on Facebook ads to generate leads that go cold.",
+    subheadline:
+      "Facebook lead forms capture interest, but delays in follow-up kill the conversion. The AI captures the Meta lead instantly and texts them while they are still holding their phone.",
+    workflowSteps: [
       {
-        step: "01",
-        title: "Lead Form Submitted on Facebook",
+        label: "Lead arrives",
+        heading: "A user submits a Facebook Lead Ad",
         description:
-          "A potential customer taps your Facebook ad and submits the built-in lead form with their name, phone, and service request. Our system detects the submission instantly.",
+          "A prospect taps your Facebook ad and submits their information through Meta's built-in lead form.",
       },
       {
-        step: "02",
-        title: "AI Follow-Up in Seconds",
+        label: "AI qualifies",
+        heading: "The AI texts the lead instantly",
         description:
-          "Within seconds, the AI reaches out via text or email — acknowledging the inquiry, asking qualifying questions based on your rules, and beginning the booking conversation.",
+          "The AI pulls the phone number from the Meta API and sends a text within seconds, verifying their location and asking about the service they need.",
       },
       {
-        step: "03",
-        title: "Booked & Synced to CRM",
+        label: "Booking confirmed",
+        heading: "An appointment is locked in",
         description:
-          "Once qualified, the lead selects an available time from your calendar. The appointment, lead details, and full conversation thread sync directly to your CRM.",
-      },
-    ],
-    features: [
-      {
-        title: "Instant Lead Capture from Meta Ads",
-        description:
-          "Facebook lead form submissions are detected and followed up within seconds. No more leads sitting in a Meta dashboard unread for hours.",
+          "The lead selects a time slot via the text conversation. The appointment is confirmed.",
       },
       {
-        title: "Maximize Your Ad Spend ROI",
+        label: "CRM synced",
+        heading: "Ad attribution and booking are logged",
         description:
-          "You already pay to generate these leads. We make sure every single one gets answered, qualified, and booked — maximizing the return on every ad dollar.",
-      },
-      {
-        title: "Automated Qualification Workflow",
-        description:
-          "The AI qualifies leads on parameters you approve — service area, homeowner status, service type, urgency — through a natural conversational exchange.",
-      },
-      {
-        title: "24/7 Processing",
-        description:
-          "Ads run around the clock — and so does our AI. A lead that clicks your ad at 2 AM on a Sunday gets the same instant response as one at 10 AM on a Tuesday.",
-      },
-      {
-        title: "Direct CRM Integration",
-        description:
-          "Booked appointments and lead data push directly to your CRM. Supports 27+ integrations — HubSpot, Salesforce, GoHighLevel, Pipedrive, and more.",
+          "The lead details, the ad source, and the confirmed appointment sync to your CRM.",
       },
     ],
-    useCase: {
-      title:
-        "Saturday 9:30 PM — A homeowner clicks a Facebook ad for AC repair",
-      story:
-        "You're running a Meta ad campaign targeting homeowners with AC issues. A lead clicks the ad and fills out the Facebook lead form at 9:30 PM on Saturday. Your office is closed. Without follow-up, this lead goes cold by Monday. With Zero Headache, our AI sends a text within seconds: 'Hey, thanks for reaching out. Is the AC completely out, or is it just not blowing cold?' After qualifying the lead, it books a Monday 9 AM emergency diagnostic. The appointment is in your CRM before you check your phone on Sunday morning.",
-    },
     faqs: [
       {
         question: "Does it connect directly to Facebook Lead Ads?",
         answer:
-          "Yes. We integrate directly with Meta's Lead Ads API. Every lead form submission is captured and processed within seconds.",
+          "Yes. We integrate directly with Meta's Lead Ads API to capture submissions instantly.",
       },
       {
-        question: "How does this differ from just getting a lead notification?",
-        answer:
-          "Getting a notification is step one — but if no one follows up within minutes, that lead goes cold. Our AI follows up instantly, qualifies the lead, and books a confirmed appointment. You skip the manual follow-up entirely.",
-      },
-      {
-        question: "Can it handle leads from multiple Facebook ad campaigns?",
-        answer:
-          "Yes. Our system processes leads from all your active Facebook ad campaigns, regardless of how many you're running simultaneously.",
+        question: "Can it handle leads from multiple ad campaigns?",
+        answer: "Yes. The system processes leads from all active campaigns.",
       },
       {
         question: "What CRMs are supported?",
         answer:
-          "We support 27+ CRMs including HubSpot, Salesforce, GoHighLevel, Pipedrive, Zoho, Dynamics 365, and more. Google Sheets is included as a free fallback with every plan.",
+          "We support 27+ CRMs including HubSpot, Salesforce, and Pipedrive.",
       },
     ],
   },
 
-  // ───────────────────────── 7. Messenger DMs ─────────────────────────────
   "messenger-dms": {
     slug: "messenger-dms",
     name: "Messenger DMs",
     eyebrow: "CHAT",
     iconName: "/logos/messenger.svg",
-    tagline:
-      "Instantly handle chats from Facebook pages and Click-to-Messenger ads.",
-    description:
-      "When someone DMs your Facebook page or clicks a Click-to-Messenger ad, they expect an instant response. Hours-long reply times mean lost leads. Our AI responds to every Messenger conversation in seconds — qualifying the lead and booking an appointment before they message your competitor.",
-    bgImage:
-      "https://images.pexels.com/photos/5426409/pexels-photo-5426409.jpeg",
-    gradient: "from-cyan-900/95 via-cyan-900/60 to-cyan-500/20",
-    howItWorks: [
+    headline:
+      "A customer messages your Facebook page. Your team checks it tomorrow.",
+    subheadline:
+      "Direct messages on Facebook require fast answers. Our AI responds to every Messenger inquiry in seconds, qualifying the lead and booking the job before they message the next business.",
+    workflowSteps: [
       {
-        step: "01",
-        title: "DM Received on Messenger",
+        label: "Lead arrives",
+        heading: "A DM lands in your page inbox",
         description:
-          "A potential customer messages your Facebook Business page directly or via a Click-to-Messenger ad. The AI picks up the conversation instantly.",
+          "A user sends a direct message to your Facebook Business page asking for a quote or service availability.",
       },
       {
-        step: "02",
-        title: "Natural Conversation & Qualification",
+        label: "AI qualifies",
+        heading: "The AI replies in Messenger",
         description:
-          "The AI responds conversationally — not with canned auto-replies. It qualifies the lead on your approved parameters: service needed, location, urgency, and more.",
+          "The AI answers their question immediately and asks follow-up questions to determine their exact needs and service area.",
       },
       {
-        step: "03",
-        title: "Appointment Confirmed",
+        label: "Booking confirmed",
+        heading: "The user picks a time",
         description:
-          "Once qualified, the lead selects a time from your available calendar slots. The booking and complete Messenger thread sync to your CRM.",
-      },
-    ],
-    features: [
-      {
-        title: "Instant Messenger Responses",
-        description:
-          "Every DM is answered in seconds — 24/7/365. No more customers waiting hours for a reply on your Facebook page.",
+          "After qualification, the AI offers open calendar times. The user confirms their appointment inside the Messenger chat.",
       },
       {
-        title: "Click-to-Messenger Ad Support",
+        label: "CRM synced",
+        heading: "The thread pushes to the CRM",
         description:
-          "Capture and convert leads from Click-to-Messenger ad campaigns the moment they initiate contact. Maximize your ad spend ROI.",
-      },
-      {
-        title: "Conversational Qualification",
-        description:
-          "The AI holds natural, multi-turn conversations inside Messenger. It asks qualifying questions, handles follow-ups, and guides the lead to booking.",
-      },
-      {
-        title: "Supports 75+ Languages",
-        description:
-          "Detects the customer's language and responds in the same language automatically. No manual configuration required.",
-      },
-      {
-        title: "Complete CRM Sync",
-        description:
-          "Full Messenger conversation threads, qualified lead details, and booked appointments are synced directly to your CRM.",
+          "The appointment and the full Messenger conversation history sync to your CRM.",
       },
     ],
-    useCase: {
-      title: "3:00 PM — A customer DMs your Facebook page about a cleaning",
-      story:
-        "A potential customer sees your Facebook business page while browsing reviews. They send a DM: 'Hi, how much for a deep carpet cleaning for a 3-bedroom house?' You're on a job site and don't see the message for 3 hours. By then, they've already booked with someone else. With Zero Headache, the AI responds in seconds, asks about the address and preferred timing, and books a 10 AM slot for the next morning — all within Messenger. You get a notification when the appointment hits your CRM.",
-    },
     faqs: [
       {
         question: "Does it respond directly inside Facebook Messenger?",
-        answer:
-          "Yes. The AI handles the conversation entirely within Messenger. The customer never has to leave the platform or click an external link to get help.",
+        answer: "Yes. The entire conversation happens within Messenger.",
       },
       {
-        question: "Can it handle Messenger conversations from ads?",
+        question: "Can it handle Click-to-Messenger ads?",
         answer:
-          "Yes. Click-to-Messenger ads that initiate a DM conversation are handled the same way — instant response, qualification, and booking.",
+          "Yes. Messages initiated from ads are handled with the same instant response and qualification.",
       },
       {
         question: "What if the customer asks about pricing?",
         answer:
-          "The AI follows your rules. If you've defined standard pricing responses, it can share them. If pricing questions fall outside its scope, it routes the conversation to your team.",
-      },
-      {
-        question: "How quickly can this be set up?",
-        answer:
-          "Our engineering team designs, builds, and deploys your custom AI flow. Typically, we go live within 3 to 7 days from the initial onboarding call.",
+          "If you define standard pricing rules, the AI shares them. Otherwise, it routes the pricing question to your team.",
       },
     ],
   },
 
-  // ───────────────────────── 8. Instagram Lead Form ───────────────────────
   "instagram-leads": {
     slug: "instagram-leads",
     name: "Instagram Lead Form",
     eyebrow: "SOCIAL",
     iconName: "/logos/instagram.svg",
-    tagline:
-      "Synchronize Instagram ad leads to qualify and book automatically.",
-    description:
-      "Instagram ad leads arrive via Meta's Lead Ads system — but without instant follow-up, those leads go cold within minutes. Our AI captures every Instagram lead form submission the moment it arrives, qualifies the lead through a text or email conversation, and books a confirmed appointment on your calendar.",
-    bgImage:
-      "https://images.pexels.com/photos/27552013/pexels-photo-27552013.jpeg",
-    gradient: "from-fuchsia-900/95 via-fuchsia-900/60 to-fuchsia-500/20",
-    howItWorks: [
+    headline: "Instagram ad clicks don't pay the bills. Completed jobs do.",
+    subheadline:
+      "When users fill out your Instagram lead form, they are ready to buy. The AI captures the submission from Meta and texts the lead immediately to secure the booking.",
+    workflowSteps: [
       {
-        step: "01",
-        title: "Instagram Ad Lead Captured",
+        label: "Lead arrives",
+        heading: "An Instagram lead form is completed",
         description:
-          "A user taps your Instagram ad and submits the built-in lead form. Our system detects the submission through Meta's API and begins processing immediately.",
+          "A user clicks your Instagram ad and submits their details through the native lead form.",
       },
       {
-        step: "02",
-        title: "Instant Outreach & Qualification",
+        label: "AI qualifies",
+        heading: "The AI texts the prospect",
         description:
-          "The AI reaches out to the lead via text or email within seconds — asking qualifying questions about service type, location, urgency, and availability.",
+          "The system reads the submission and sends an SMS to the user within seconds, verifying their needs based on the ad they clicked.",
       },
       {
-        step: "03",
-        title: "Appointment Booked & Synced",
+        label: "Booking confirmed",
+        heading: "The prospect selects a time",
         description:
-          "Once qualified, the lead books a slot from your live calendar. The appointment, lead details, and conversation thread sync directly to your CRM.",
-      },
-    ],
-    features: [
-      {
-        title: "Meta Lead Ads Integration",
-        description:
-          "Direct API integration with Meta's Lead Ads system. Every Instagram lead form submission is captured and acted on within seconds.",
+          "The AI provides availability. The prospect texts back a preferred time to confirm the booking.",
       },
       {
-        title: "Protect Your Ad Investment",
+        label: "CRM synced",
+        heading: "Data flows to your software",
         description:
-          "You already pay for these clicks. We ensure every lead that fills out a form gets an instant, professional follow-up that converts to a booking.",
-      },
-      {
-        title: "Automated Qualification",
-        description:
-          "Leads are qualified on the parameters you define — service area, homeowner status, insurance, urgency. The AI follows your rules strictly.",
-      },
-      {
-        title: "Multi-Channel Follow-Up",
-        description:
-          "The AI follows up via SMS, email, or both — depending on the contact information captured in the lead form.",
-      },
-      {
-        title: "27+ CRM Integrations",
-        description:
-          "Booked appointments and lead data push directly to HubSpot, Salesforce, GoHighLevel, Pipedrive, and 23+ other CRMs. Google Sheets included free as a fallback.",
+          "The lead, conversation, and scheduled job sync directly to your CRM.",
       },
     ],
-    useCase: {
-      title:
-        "Sunday 8:00 PM — A med-spa prospect taps an Instagram ad for Botox",
-      story:
-        "You're running Instagram ads promoting a Botox consultation special. A prospect taps the ad and fills out the lead form at 8 PM on Sunday night. Your office opens Monday at 9 AM. Without follow-up, this lead has scrolled past 10 more ads by then. With Zero Headache, our AI texts the lead within seconds: 'Thanks for your interest in our Botox consultation. Are you a new patient or returning?' After qualifying, it books a Tuesday 2 PM consultation. The appointment is in your CRM Monday morning.",
-    },
     faqs: [
       {
         question: "Does it work with Instagram-specific lead ad formats?",
         answer:
-          "Yes. We integrate directly with Meta's Lead Ads API, which handles both Facebook and Instagram lead form submissions through the same system.",
+          "Yes. We integrate with Meta's Lead Ads API, which handles both Facebook and Instagram forms.",
       },
       {
-        question: "Can it handle high ad-volume lead flow?",
+        question: "What if a lead doesn't respond to the text?",
         answer:
-          "Yes. Our system processes leads from all your active Instagram ad campaigns simultaneously, regardless of volume. Every submission gets the same instant follow-up.",
+          "The AI can send configured follow-up reminders based on your rules.",
       },
       {
-        question:
-          "What if a lead doesn't respond to the initial follow-up text?",
+        question: "Is this different from the Facebook Leads channel?",
         answer:
-          "The AI can send a follow-up reminder based on rules you approve. The number and timing of follow-ups are configurable during onboarding.",
-      },
-      {
-        question: "Is this the same system as the Facebook Leads channel?",
-        answer:
-          "Both use Meta's Lead Ads API, so the integration is similar. However, each channel can be configured independently with separate qualification rules and follow-up messaging.",
+          "Both use the Meta API, but you can configure separate rules and messaging for Instagram leads.",
       },
     ],
   },
 
-  // ───────────────────────── 9. Instagram DMs ─────────────────────────────
   "instagram-dms": {
     slug: "instagram-dms",
     name: "Instagram DMs",
     eyebrow: "SOCIAL",
     iconName: "/logos/instagram.svg",
-    tagline: "Turn social media DMs and comments into booked calendar entries.",
-    description:
-      "Instagram DMs from potential customers often sit unread for hours — especially during evenings, weekends, and busy workdays. By the time you reply, the lead has moved on. Our AI responds to every Instagram DM in seconds, qualifies the lead through a natural conversation, and books a confirmed appointment.",
-    bgImage:
-      "https://images.pexels.com/photos/15189496/pexels-photo-15189496.jpeg",
-    gradient: "from-pink-900/95 via-pink-900/60 to-pink-500/20",
-    howItWorks: [
+    headline: "Someone DMs you about a service. They get silence.",
+    subheadline:
+      "Instagram direct messages often sit unread during busy workdays. Our AI answers every DM in seconds, runs through your qualification questions, and schedules the appointment.",
+    workflowSteps: [
       {
-        step: "01",
-        title: "DM Received on Instagram",
+        label: "Lead arrives",
+        heading: "A message hits your Instagram inbox",
         description:
-          "A potential customer sends a direct message to your Instagram business profile — asking about services, pricing, or availability.",
+          "A user sends a direct message to your Instagram business profile asking about services or pricing.",
       },
       {
-        step: "02",
-        title: "AI Responds & Qualifies",
+        label: "AI qualifies",
+        heading: "The AI replies in the DM thread",
         description:
-          "The AI responds instantly with a natural, conversational message. It qualifies the lead on your approved parameters — service type, location, urgency, and preferred scheduling.",
+          "The system answers instantly, handling the conversation within Instagram to determine what service they need and where they are located.",
       },
       {
-        step: "03",
-        title: "Booking Confirmed & Synced",
+        label: "Booking confirmed",
+        heading: "A calendar slot is secured",
         description:
-          "Once qualified, the lead books a slot from your available calendar. The appointment and full DM conversation sync to your CRM automatically.",
-      },
-    ],
-    features: [
-      {
-        title: "Instant DM Responses",
-        description:
-          "Every Instagram DM is answered in seconds — 24/7/365. No more customers waiting overnight for a reply on your business profile.",
+          "Once qualified, the AI offers open times. The user confirms their slot within the Instagram app.",
       },
       {
-        title: "Natural Conversation Handling",
+        label: "CRM synced",
+        heading: "The DM history logs in your CRM",
         description:
-          "The AI carries on multi-turn, context-aware conversations within Instagram DMs. It understands follow-up questions and responds naturally.",
-      },
-      {
-        title: "Comment-to-DM Workflows",
-        description:
-          "When users comment on your posts asking about services, the AI can initiate a DM conversation to qualify and book them — capturing leads directly from content engagement.",
-      },
-      {
-        title: "75+ Languages",
-        description:
-          "Automatically detects the customer's language and responds in the same language. Supports over 75 languages without any configuration.",
-      },
-      {
-        title: "CRM Auto-Sync",
-        description:
-          "Full DM threads, qualified lead details, and booked appointments sync directly to your CRM. No manual copy-pasting or double entry.",
+          "The new appointment and the full Instagram conversation sync to your CRM database.",
       },
     ],
-    useCase: {
-      title: "7:15 PM — A potential client DMs your Instagram about a service",
-      story:
-        "A potential client sees your Instagram post showing a recent bathroom renovation and sends a DM: 'This looks amazing. Do you do full bathroom remodels? What's the process?' You're having dinner with family and want to disconnect. The message stays unread. By morning, they've already contacted two other contractors. With Zero Headache, the AI responds in seconds, asks about the scope of work and their location, and books a free consultation for the next afternoon. You see the confirmed appointment in your CRM the next morning.",
-    },
     faqs: [
-      {
-        question: "Does the AI respond directly inside Instagram DMs?",
-        answer:
-          "Yes. The entire conversation happens within Instagram's direct messaging interface. The customer never has to leave the platform.",
-      },
       {
         question: "Can it handle DMs from Instagram Stories or Reels?",
         answer:
-          "Yes. DMs triggered from Stories, Reels, posts, or direct profile messages are all handled the same way — instant response, qualification, and booking.",
+          "Yes. DMs triggered from Stories, Reels, or posts receive the same instant response.",
       },
       {
         question: "What about comment replies?",
         answer:
-          "The AI can detect service-related comments on your posts and initiate a DM conversation with the commenter to qualify and book them.",
+          "The AI detects service-related comments on your posts and can initiate a DM to qualify them.",
       },
       {
-        question:
-          "Can I control what the AI says about pricing and availability?",
+        question: "Can I control what the AI says about availability?",
         answer:
-          "Absolutely. The AI follows qualification rules you approve. You control what it can and cannot discuss, including pricing, availability, and service scope.",
+          "Yes. The AI strictly follows the rules and availability parameters you set.",
       },
     ],
   },
 
-  // ───────────────────────── 10. WhatsApp DMs ─────────────────────────────
   "whatsapp-dms": {
     slug: "whatsapp-dms",
     name: "WhatsApp DMs",
     eyebrow: "CHAT",
     iconName: "/logos/whatsapp.svg",
-    tagline:
-      "Direct messaging for international or mobile-first customer demographics.",
-    description:
-      "WhatsApp is the primary communication channel for billions of people worldwide — especially in international and mobile-first markets. Our AI handles every inbound WhatsApp message in seconds, qualifies leads conversationally, and books confirmed appointments on your calendar. Ideal for businesses serving diverse, multilingual customer bases.",
-    bgImage: "https://images.pexels.com/photos/267392/pexels-photo-267392.jpeg",
-    gradient: "from-emerald-900/95 via-emerald-900/60 to-emerald-500/20",
-    howItWorks: [
+    headline: "Your WhatsApp is full of inquiries. You are too busy to reply.",
+    subheadline:
+      "For mobile-first customer bases, WhatsApp is the primary channel. Our AI manages every inbound WhatsApp message, qualifies the lead conversationally, and books the job.",
+    workflowSteps: [
       {
-        step: "01",
-        title: "WhatsApp Message Received",
+        label: "Lead arrives",
+        heading: "A WhatsApp message comes in",
         description:
-          "A customer messages your WhatsApp Business number — either directly or via a 'Click-to-WhatsApp' ad. The AI picks up the conversation instantly.",
+          "A customer messages your WhatsApp Business number directly or by clicking a WhatsApp ad.",
       },
       {
-        step: "02",
-        title: "Conversational Qualification",
+        label: "AI qualifies",
+        heading: "The AI replies in their language",
         description:
-          "The AI responds in the customer's language, qualifies them on your approved parameters — service type, location, urgency — and guides the conversation toward booking.",
+          "The system detects the language used, replies instantly, and asks the required qualification questions.",
       },
       {
-        step: "03",
-        title: "Appointment Booked & Synced",
+        label: "Booking confirmed",
+        heading: "A time is confirmed via chat",
         description:
-          "Once qualified, the customer selects an available time from your calendar. The booking, contact details, and full WhatsApp thread sync to your CRM.",
-      },
-    ],
-    features: [
-      {
-        title: "WhatsApp Business API Integration",
-        description:
-          "Direct integration with the WhatsApp Business API. Every message is captured and responded to within seconds — no third-party middleware.",
+          "The AI presents schedule options. The customer chooses a time and the booking is confirmed.",
       },
       {
-        title: "75+ Language Auto-Detection",
+        label: "CRM synced",
+        heading: "The chat syncs to the database",
         description:
-          "The AI detects the language the customer is messaging in and responds in that same language instantly. Critical for international and multilingual customer bases.",
-      },
-      {
-        title: "Click-to-WhatsApp Ad Support",
-        description:
-          "Capture and convert leads from Meta's Click-to-WhatsApp ad campaigns the moment they initiate contact. Maximize your cross-platform ad spend.",
-      },
-      {
-        title: "Rich Media Support",
-        description:
-          "Handle text, images, and location shares within WhatsApp conversations. Customers can send photos of damage or pin their location for service area verification.",
-      },
-      {
-        title: "24/7/365 Global Coverage",
-        description:
-          "WhatsApp messages arrive from every time zone. Our AI responds instantly regardless of when or where the message originates.",
-      },
-      {
-        title: "CRM & Calendar Sync",
-        description:
-          "Full WhatsApp conversation threads, qualified lead details, and booked appointments sync directly to your CRM. Supports 27+ integrations.",
+          "The appointment details and the translated WhatsApp thread sync to your CRM.",
       },
     ],
-    useCase: {
-      title: "2:00 AM — A homeowner WhatsApps about a plumbing emergency",
-      story:
-        "A homeowner messages your plumbing business on WhatsApp in Spanish: 'Tengo una fuga de agua muy grande. ¿Tienen servicio de emergencia?' Your office is closed and no one speaks Spanish on staff. With Zero Headache, the AI responds in Spanish within seconds, confirms the address, and books a 3:00 AM emergency dispatch. The appointment and translated conversation appear in your ServiceTitan system before the tech even wakes up.",
-    },
     faqs: [
       {
         question: "Does it work with WhatsApp Business?",
-        answer:
-          "Yes. We integrate directly with the WhatsApp Business API. Your customers message your official WhatsApp Business number and receive instant AI-powered responses.",
+        answer: "Yes. We integrate directly with the WhatsApp Business API.",
       },
       {
         question: "How does multilingual support work?",
         answer:
-          "The AI automatically detects the language the customer is messaging in and responds in that same language. Supports over 75 languages with no manual configuration.",
+          "The AI detects the customer's language and replies in that language automatically.",
       },
       {
         question: "Can it handle Click-to-WhatsApp ads?",
         answer:
-          "Yes. Leads from Meta's Click-to-WhatsApp ad campaigns are handled the same way — instant response, conversational qualification, and calendar booking.",
+          "Yes. Leads from Meta's Click-to-WhatsApp ads flow into the same qualification process.",
+      },
+    ],
+  },
+
+  "google-lsa": {
+    slug: "google-lsa",
+    name: "Google LSA",
+    eyebrow: "ADS",
+    iconName: "/logos/google.svg",
+    headline: "You pay $30 per Google lead. Most of them never hear back.",
+    subheadline:
+      "Google Local Services Ads generate high-intent leads, but speed is the only advantage. Our AI calls Google leads back within seconds of submission, qualifying them and booking the job while competitors are still checking their email.",
+    workflowSteps: [
+      {
+        label: "Lead arrives",
+        heading: "A homeowner submits a Google LSA request",
+        description:
+          "A customer searches for a local service, clicks your Google ad, and submits their contact information through Google's lead form.",
       },
       {
-        question: "Is WhatsApp data synced to my CRM?",
+        label: "AI qualifies",
+        heading: "The AI initiates an instant callback",
+        description:
+          "Within seconds, the AI calls the customer's number. It asks about the specific service needed and confirms they are the homeowner.",
+      },
+      {
+        label: "Booking confirmed",
+        heading: "A time slot is secured",
+        description:
+          "After qualification, the AI reads your calendar and offers open times. The customer agrees to a slot.",
+      },
+      {
+        label: "CRM synced",
+        heading: "The record updates in your CRM",
+        description:
+          "The new appointment and the call transcript are logged in your field service software.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Does it connect directly to Google LSA?",
         answer:
-          "Yes. Full WhatsApp conversation threads, contact details, and booked appointments are pushed directly to your CRM. Supports 27+ integrations including HubSpot, Salesforce, and Google Sheets as a free fallback.",
+          "Yes. The system detects incoming leads from your Google Local Services Ads immediately.",
+      },
+      {
+        question: "Does the AI call or text the lead?",
+        answer:
+          "You configure the preference. It can initiate an immediate phone call or send an SMS text message based on your strategy.",
+      },
+      {
+        question: "Will this improve my Google LSA ranking?",
+        answer:
+          "Google LSA rankings heavily factor in responsiveness. Instant follow-ups ensure your response metrics remain at the top tier.",
+      },
+    ],
+  },
+
+  "telegram-dms": {
+    slug: "telegram-dms",
+    name: "Telegram DMs",
+    eyebrow: "CHAT",
+    iconName: "/logos/telegram.svg",
+    headline:
+      "A customer messages you on Telegram. Your team checks it tomorrow.",
+    subheadline:
+      "For crypto, tech, and international audiences, Telegram is the standard. Our AI handles inbound Telegram messages instantly, qualifies users, and schedules calls or meetings.",
+    workflowSteps: [
+      {
+        label: "Lead arrives",
+        heading: "A message hits your Telegram bot",
+        description:
+          "A user starts a chat with your business's Telegram account or bot to ask about your services.",
+      },
+      {
+        label: "AI qualifies",
+        heading: "The AI replies in the chat",
+        description:
+          "The system answers immediately, handling the conversation inside Telegram to determine the user's needs and timeline.",
+      },
+      {
+        label: "Booking confirmed",
+        heading: "A meeting is scheduled",
+        description:
+          "Once qualified, the AI offers calendar slots. The user selects a time to book the call.",
+      },
+      {
+        label: "CRM synced",
+        heading: "The history logs in your system",
+        description:
+          "The scheduled meeting and the full Telegram conversation sync to your CRM or calendar tool.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Does this require a Telegram Bot account?",
+        answer:
+          "Yes. We connect the AI to your official Telegram Bot API token.",
+      },
+      {
+        question: "Can it handle multiple languages?",
+        answer:
+          "Yes. The AI detects the user's language and replies accordingly.",
+      },
+      {
+        question: "Can it share links or documents?",
+        answer:
+          "Yes. The AI can be configured to share intake forms, pricing PDFs, or specific links during the conversation.",
       },
     ],
   },
 };
 
-// ─────────────────────────────────────────────────────────────────────────────
-// Helper: get all slugs (for generateStaticParams, sitemap, etc.)
-// ─────────────────────────────────────────────────────────────────────────────
 export const allChannelSlugs = Object.keys(channelPages);

@@ -22,6 +22,7 @@ import { caseStudiesFaqs } from "@/lib/faqs";
 import { caseStudies } from "@/lib/case-studies";
 import UseCases from "@/components/use-cases";
 import CircularText from "@/components/shared/circular-text";
+import { LogoMarquee } from "@/components/shared/logo-marquee";
 
 export default function ResultsPage() {
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -61,7 +62,7 @@ export default function ResultsPage() {
         <div className="absolute bottom-[-10%] left-[10%] w-[50%] h-[50%] rounded-full bg-accent-3/15 filter blur-[150px] animate-glow-3" />
       </div>
       {/* Hero Section */}
-      <section className="relative flex items-center pt-22 pb-8 md:pb-16 md:pt-32 mx-auto max-w-7xl">
+      <section className="relative flex flex-col items-center pt-22 pb-8 md:pb-16 md:pt-32 mx-auto max-w-7xl w-full">
         <div className="relative flex flex-col items-center justify-center">
           <div className="w-full flex flex-col items-center text-center pb-6 md:pb-12">
             <motion.div
@@ -416,6 +417,17 @@ export default function ResultsPage() {
 
       {/* Use Cases (AI Systems) */}
       <UseCases />
+
+      {/* Partner Logos Marquee */}
+      <motion.div
+        initial={{ opacity: 0, y: 20 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true, margin: "-50px" }}
+        transition={{ duration: 0.5, delay: 0.05 }}
+        className="w-full relative z-10"
+      >
+        <LogoMarquee className="pb-8 md:pb-16 bg-surface" />
+      </motion.div>
 
       {/* ─── Testimonials Section ─── */}
       <TestimonialsSection className="bg-bg" />

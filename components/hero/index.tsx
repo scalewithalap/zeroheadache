@@ -113,9 +113,10 @@ export default function Hero() {
             }}
             className="text-lg md:text-xl text-main mb-6 font-medium mx-auto max-w-4xl"
           >
-            That missed call at 8 PM? Your competitor answered it. Our AI agent
-            picks up every lead on 10 channels, qualifies them, books the
-            appointment, and logs it in your CRM.
+            That missed call at 8 PM? Your competitor answered it. Our AI CSR
+            answers every lead on 10+ channels, qualifies them, books the
+            appointment, and syncs it in your CRM in real-time, 24/7. So that
+            you & your team can focus on the work that matters.
           </motion.p>
 
           {/* Hero Pill CTA */}
@@ -189,9 +190,8 @@ export default function Hero() {
 
             {/* Disclaimer Text */}
             <p className="mt-4 text-[10px] sm:text-xs text-main/85 max-w-md text-center font-medium leading-snug px-4">
-              Call the number from your mobile phone. Our AI receptionist Zeha
-              picks up in under 5 seconds. Judge the voice quality & latency
-              yourself.
+              Call the number from your mobile phone. Our AI CSR Zeha picks up
+              in &lt;5 seconds. Judge the voice quality & latency yourself.
             </p>
 
             {/* Secondary Action */}

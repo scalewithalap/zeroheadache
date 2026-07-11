@@ -9,6 +9,8 @@ import { pricingFaqs } from "@/lib/faqs";
 import TestimonialsSection from "@/components/testimonials";
 import Faq from "@/components/faq";
 import FounderNote from "@/components/founder";
+import RoiCalculator from "@/components/roi-calculator";
+import { LogoMarquee } from "@/components/shared/logo-marquee";
 
 export default function PricingPage() {
   return (
@@ -110,16 +112,26 @@ export default function PricingPage() {
                 href="/book-a-call"
                 className="inline-flex items-center justify-center gap-2 bg-brand text-white hover:text-brand font-semibold px-5 py-2.5 rounded-full hover:bg-transparent border-2 border-brand transition-all duration-200 shadow-md hover:shadow-lg group text-base text-center cursor-pointer"
               >
-                Book a Call
+                Talk to an AI Expert
                 <CalendarClock className="w-4 h-4" />
               </Link>
             </motion.div>
           </div>
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.25, delay: 0.35 }}
+          >
+            <LogoMarquee className="pt-7.5 md:pt-15 relative z-10" />
+          </motion.div>
 
           {/* Pricing Section */}
           <Pricing />
         </div>
       </section>
+
+      {/* Interactive ROI Calculator */}
+      <RoiCalculator className="bg-surface" showMarquee={false} />
 
       {/* ─── Testimonials Section ─── */}
       <TestimonialsSection className="bg-surface" />

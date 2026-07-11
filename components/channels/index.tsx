@@ -45,7 +45,7 @@ export default function ChannelsGrid() {
       bgImage:
         "https://images.pexels.com/photos/7968334/pexels-photo-7968334.jpeg",
       gradient: "from-indigo-900/95 via-indigo-900/60 to-indigo-500/20",
-      colSpan: "md:col-span-2 lg:col-span-1",
+      colSpan: "md:col-span-1 lg:col-span-1",
       rowSpan: "md:row-span-2 lg:row-span-2",
     },
     {
@@ -71,6 +71,29 @@ export default function ChannelsGrid() {
       bgImage:
         "https://cdn.dribbble.com/userupload/47520800/file/efab2740fcce00496bcc843c685fdb4a.png?resize=1504x1128&vertical=center",
       gradient: "from-sky-900/95 via-sky-900/60 to-sky-500/20",
+      colSpan: "md:col-span-2 lg:col-span-2",
+      rowSpan: "md:row-span-1 lg:row-span-1",
+    },
+    {
+      slug: "messenger-dms",
+      name: "Messenger DMs",
+      eyebrow: "CHAT",
+      icon: (
+        <div className="relative w-5 h-5 flex items-center justify-center">
+          <Image
+            src="/logos/messenger.svg"
+            alt="Messenger"
+            fill
+            sizes="20px"
+            className="object-contain brightness-0 invert"
+          />
+        </div>
+      ),
+      description:
+        "Instantly handle chats from Facebook pages and Click-to-Messenger ads.",
+      bgImage:
+        "https://images.pexels.com/photos/5426409/pexels-photo-5426409.jpeg",
+      gradient: "from-cyan-900/95 via-cyan-900/60 to-cyan-500/20",
       colSpan: "md:col-span-1 lg:col-span-1",
       rowSpan: "md:row-span-1 lg:row-span-1",
     },
@@ -111,14 +134,14 @@ export default function ChannelsGrid() {
       rowSpan: "md:row-span-2 lg:row-span-2",
     },
     {
-      slug: "messenger-dms",
-      name: "Messenger DMs",
-      eyebrow: "CHAT",
+      slug: "instagram-dms",
+      name: "Instagram DMs",
+      eyebrow: "SOCIAL",
       icon: (
         <div className="relative w-5 h-5 flex items-center justify-center">
           <Image
-            src="/logos/messenger.svg"
-            alt="Messenger"
+            src="/logos/instagram.svg"
+            alt="Instagram"
             fill
             sizes="20px"
             className="object-contain brightness-0 invert"
@@ -126,10 +149,56 @@ export default function ChannelsGrid() {
         </div>
       ),
       description:
-        "Instantly handle chats from Facebook pages and Click-to-Messenger ads.",
+        "Turn social media DMs and comments into booked calendar entries.",
       bgImage:
-        "https://images.pexels.com/photos/5426409/pexels-photo-5426409.jpeg",
-      gradient: "from-cyan-900/95 via-cyan-900/60 to-cyan-500/20",
+        "https://images.pexels.com/photos/15189496/pexels-photo-15189496.jpeg",
+      gradient: "from-pink-900/95 via-pink-900/60 to-pink-500/20",
+      colSpan: "md:col-span-1 lg:col-span-1",
+      rowSpan: "md:row-span-1 lg:row-span-1",
+    },
+    {
+      slug: "google-lsa",
+      name: "Google LSA",
+      eyebrow: "ADS",
+      icon: (
+        <div className="relative w-5 h-5 flex items-center justify-center">
+          <Image
+            src="/logos/google.svg"
+            alt="Google LSA"
+            fill
+            sizes="23px"
+            className="object-contain brightness-0 invert"
+          />
+        </div>
+      ),
+      description:
+        "Qualify and book Local Services Ads leads with immediate AI phone calls.",
+      bgImage:
+        "https://images.pexels.com/photos/4050291/pexels-photo-4050291.jpeg",
+      gradient: "from-amber-900/95 via-amber-900/60 to-amber-500/20",
+      colSpan: "md:col-span-2 lg:col-span-2",
+      rowSpan: "md:row-span-1 lg:row-span-1",
+    },
+    {
+      slug: "telegram-dms",
+      name: "Telegram DMs",
+      eyebrow: "CHAT",
+      icon: (
+        <div className="relative w-10 h-10 flex items-center justify-center">
+          <Image
+            src="/logos/telegram.svg"
+            alt="Telegram"
+            fill
+            sizes="30px"
+            className="object-contain brightness-0 invert"
+          />
+        </div>
+      ),
+      description:
+        "Automate lead capture and booking inside Telegram direct messages.",
+      bgImage:
+        "https://images.pexels.com/photos/16841808/pexels-photo-16841808.jpeg",
+      gradient: "from-sky-900/95 via-sky-900/60 to-sky-500/20",
       colSpan: "md:col-span-1 lg:col-span-1",
       rowSpan: "md:row-span-1 lg:row-span-1",
     },
@@ -157,29 +226,6 @@ export default function ChannelsGrid() {
       rowSpan: "md:row-span-1 lg:row-span-1",
     },
     {
-      slug: "instagram-dms",
-      name: "Instagram DMs",
-      eyebrow: "SOCIAL",
-      icon: (
-        <div className="relative w-5 h-5 flex items-center justify-center">
-          <Image
-            src="/logos/instagram.svg"
-            alt="Instagram"
-            fill
-            sizes="20px"
-            className="object-contain brightness-0 invert"
-          />
-        </div>
-      ),
-      description:
-        "Turn social media DMs and comments into booked calendar entries.",
-      bgImage:
-        "https://images.pexels.com/photos/15189496/pexels-photo-15189496.jpeg",
-      gradient: "from-pink-900/95 via-pink-900/60 to-pink-500/20",
-      colSpan: "md:col-span-1 lg:col-span-1",
-      rowSpan: "md:row-span-1 lg:row-span-1",
-    },
-    {
       slug: "whatsapp-dms",
       name: "WhatsApp DMs",
       eyebrow: "CHAT",
@@ -189,7 +235,7 @@ export default function ChannelsGrid() {
             src="/logos/whatsapp.svg"
             alt="WhatsApp"
             fill
-            sizes="20px"
+            sizes="30px"
             className="object-contain brightness-0 invert"
           />
         </div>
@@ -342,6 +388,10 @@ function getHoverClass(slug: string) {
       return "hover:bg-pink-600 hover:text-white hover:border-pink-600";
     case "whatsapp-dms":
       return "hover:bg-emerald-600 hover:text-white hover:border-emerald-600";
+    case "google-lsa":
+      return "hover:bg-amber-600 hover:text-white hover:border-amber-600";
+    case "telegram-dms":
+      return "hover:bg-sky-500 hover:text-white hover:border-sky-500";
     default:
       return "hover:bg-zinc-100 hover:text-zinc-900";
   }

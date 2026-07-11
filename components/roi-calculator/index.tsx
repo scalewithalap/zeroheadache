@@ -13,7 +13,13 @@ import {
 import CurvedLoop from "@/components/shared/curved-text-marquee";
 import Link from "next/link";
 
-export default function RoiCalculator() {
+export default function RoiCalculator({
+  className,
+  showMarquee = true,
+}: {
+  className?: string;
+  showMarquee?: boolean;
+}) {
   // Slider inputs
   const [avgValue, setAvgValue] = useState(1000); // $100 to $9,500, default $1000
   const [leadsPerMonth, setLeadsPerMonth] = useState(150); // 10 to 500, default 150 leads
@@ -76,18 +82,26 @@ export default function RoiCalculator() {
 
   return (
     <section
-      className="pb-18 bg-bg relative overflow-hidden w-full"
+      className={`relative z-10 w-full overflow-hidden ${
+        showMarquee ? "pb-9 md:pb-18" : "py-9 md:py-18"
+      } ${className || "bg-bg"}`}
       id="roi-calculator"
     >
-      <CurvedLoop
-        marqueeText="STOP LOSING REVENUE TO COMPETITORS ✦ NEVER MISS ANOTHER LEAD ✦ BOOK APPOINTMENTS 24/7 WITH AI ✦ TURN MISSED CALLS INTO REVENUE ✦ "
-        speed={1}
-        curveAmount={500}
-        interactive={false}
-        className="text-brand font-sans tracking-tight"
-      />
+      {showMarquee && (
+        <CurvedLoop
+          marqueeText="STOP LOSING REVENUE TO COMPETITORS ✦ NEVER MISS ANOTHER LEAD ✦ BOOK APPOINTMENTS 24/7 WITH AI ✦ TURN MISSED CALLS INTO REVENUE ✦ "
+          speed={1}
+          curveAmount={500}
+          interactive={false}
+          className="text-brand font-sans tracking-tight"
+        />
+      )}
 
-      <div className="mx-auto max-w-7xl px-2 w-full relative -mt-40">
+      <div
+        className={`mx-auto max-w-7xl px-2 w-full relative ${
+          showMarquee ? "-mt-40" : ""
+        }`}
+      >
         {/* Header */}
         <div className="text-center max-w-6xl mx-auto mb-8">
           <motion.div
@@ -111,7 +125,7 @@ export default function RoiCalculator() {
             transition={{ duration: 0.25, delay: 0.15 }}
             className="italic text-4xl md:text-6xl font-serif text-main mb-2 md:mb-4 leading-none"
           >
-            How much Unanswered Leads{" "}
+            How Much Unanswered Leads{" "}
             <span className="text-gradient-underline">Really Cost You?</span>
           </motion.h2>
 
@@ -140,7 +154,7 @@ export default function RoiCalculator() {
             initial={{ opacity: 0, x: -100 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: "-100px" }}
-            transition={{ duration: 0.25, delay: 0.1 }}
+            transition={{ duration: 0.5, delay: 0.15 }}
             className="lg:col-span-7 bg-surface border border-border rounded-3xl p-8 shadow-xs flex flex-col justify-between"
           >
             <div className="space-y-8">
@@ -331,7 +345,7 @@ export default function RoiCalculator() {
             initial={{ opacity: 0, x: 100 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: "-100px" }}
-            transition={{ duration: 0.25, delay: 0.1 }}
+            transition={{ duration: 0.5, delay: 0.15 }}
             className="lg:col-span-5 bg-zinc-950 text-white border border-zinc-800 rounded-3xl p-6 shadow-2xl flex flex-col relative overflow-hidden group"
           >
             {/* Animated Mesh glowing accents */}

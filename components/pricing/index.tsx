@@ -8,6 +8,7 @@ import {
   LayersPlus,
 } from "lucide-react";
 import Link from "next/link";
+import { motion } from "motion/react";
 
 interface Plan {
   name: string;
@@ -70,8 +71,16 @@ export default function Pricing() {
       <div className="mx-auto max-w-7xl px-2 w-full z-10">
         {/* Pricing Cards Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch mb-12">
-          {plans.map((plan) => (
-            <div
+          {plans.map((plan, index) => (
+            <motion.div
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{
+                duration: 0.5,
+                delay: index * 0.25,
+                ease: "easeOut",
+              }}
               key={plan.name}
               className={`rounded-3xl p-8 flex flex-col justify-between relative transition-all duration-300 ${
                 plan.popular
@@ -181,12 +190,18 @@ export default function Pricing() {
                   Book a Discovery Call
                 </Link>
               </div>
-            </div>
+            </motion.div>
           ))}
         </div>
 
         {/* Footnote explanations */}
-        <div className="text-base text-muted text-left leading-relaxed font-medium mb-12 max-w-7xl mx-auto p-4 bg-surface border border-border rounded-2xl flex flex-col gap-2">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-50px" }}
+          transition={{ duration: 0.5, ease: "easeOut" }}
+          className="text-base text-muted text-left leading-relaxed font-medium mb-12 max-w-7xl mx-auto p-4 bg-surface border border-border rounded-2xl flex flex-col gap-2"
+        >
           <p>
             * A{" "}
             <span className="font-semibold text-main underline">
@@ -226,12 +241,18 @@ export default function Pricing() {
             per your contract and does not auto-burst — add lines anytime at
             $15/line/month.
           </p>
-        </div>
+        </motion.div>
 
         {/* Add-ons & Special Request Box */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
           {/* Add-ons List */}
-          <div className="border border-border bg-surface p-8 rounded-3xl">
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-50px" }}
+            transition={{ duration: 0.5, ease: "easeOut" }}
+            className="border border-border bg-surface p-8 rounded-3xl"
+          >
             <h3 className="text-2xl font-serif text-brand font-bold mb-4 flex items-center gap-1.5">
               <LayersPlus className="w-5 h-5 text-brand" /> Add-ons (Set at
               signing) & Overages
@@ -291,10 +312,16 @@ export default function Pricing() {
                 </div>
               </div>
             </div>
-          </div>
+          </motion.div>
 
           {/* Special Requirements */}
-          <div className="border border-border bg-surface p-8 rounded-3xl flex flex-col justify-between">
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-50px" }}
+            transition={{ duration: 0.5, delay: 0.15, ease: "easeOut" }}
+            className="border border-border bg-surface p-8 rounded-3xl flex flex-col justify-between"
+          >
             <div>
               <h3 className="text-2xl font-serif text-brand font-bold mb-4 flex items-center gap-1.5">
                 <ShieldCheck className="w-5 h-5 text-brand" />
@@ -330,7 +357,7 @@ export default function Pricing() {
             <span className="inline-flex items-center justify-center gap-2 bg-main text-bg font-medium text-md px-6 py-3.5 rounded-xl hover:opacity-90 transition-all duration-200">
               Coming soon! We're working hard to serve you.
             </span>
-          </div>
+          </motion.div>
         </div>
       </div>
     </section>

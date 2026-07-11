@@ -35,7 +35,7 @@ export default function FounderNote() {
             className="italic text-4xl md:text-6xl font-serif text-main mb-2 md:mb-4 leading-none"
           >
             Missed Leads are Costing You{" "}
-            <span className="text-gradient-underline">Thousands.</span>
+            <span className="text-gradient-underline">Thousands!</span>
           </motion.h2>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -71,10 +71,10 @@ export default function FounderNote() {
                   “
                 </span>
                 <blockquote className="relative z-10 text-2xl md:text-3xl lg:text-4xl font-serif text-main leading-snug italic font-medium">
-                  I saw local service businesses lose thousands in booked jobs
-                  simply because they were busy working when the phone rang.
-                  When a client calls, they need an answer right then. That's
-                  why I built Zero Headache.
+                  I saw so many local service businesses lose thousands in
+                  booked jobs simply because they were busy working when the
+                  phone rang. When a client calls, they need an answer right
+                  then. To solve this I built Zero Headache.
                 </blockquote>
               </motion.div>
 
@@ -115,7 +115,7 @@ export default function FounderNote() {
                 </div>
                 <div className="flex flex-col items-start sm:items-end justify-center gap-1 md:pt-1.25">
                   <div className="text-xs uppercase tracking-wider text-muted font-sans font-medium leading-none">
-                    To Learn More Visit
+                    Know More About Me 👇
                   </div>
                   <Link
                     href="https://scalewithalap.com"

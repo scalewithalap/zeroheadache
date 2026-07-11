@@ -117,25 +117,25 @@
       "source_file": "app\\case-studies\\page.tsx",
       "source_location": "L1",
       "id": "app_case_studies_page_tsx",
-      "community": 5,
+      "community": 4,
       "norm_label": "page.tsx"
     },
     {
       "label": "handlePrev()",
       "file_type": "code",
       "source_file": "app\\case-studies\\page.tsx",
-      "source_location": "L30",
+      "source_location": "L31",
       "id": "case_studies_page_handleprev",
-      "community": 5,
+      "community": 4,
       "norm_label": "handleprev()"
     },
     {
       "label": "handleNext()",
       "file_type": "code",
       "source_file": "app\\case-studies\\page.tsx",
-      "source_location": "L35",
+      "source_location": "L36",
       "id": "case_studies_page_handlenext",
-      "community": 5,
+      "community": 4,
       "norm_label": "handlenext()"
     },
     {
@@ -486,7 +486,7 @@
       "source_file": "components\\channels\\details-page.tsx",
       "source_location": "L1",
       "id": "components_channels_details_page_tsx",
-      "community": 3,
+      "community": 5,
       "norm_label": "details-page.tsx"
     },
     {
@@ -495,26 +495,17 @@
       "source_file": "components\\channels\\details-page.tsx",
       "source_location": "L35",
       "id": "channels_details_page_channelicon",
-      "community": 3,
+      "community": 5,
       "norm_label": "channelicon()"
     },
     {
-      "label": "extractAccent()",
+      "label": "renderMockup()",
       "file_type": "code",
       "source_file": "components\\channels\\details-page.tsx",
-      "source_location": "L166",
-      "id": "channels_details_page_extractaccent",
-      "community": 3,
-      "norm_label": "extractaccent()"
-    },
-    {
-      "label": "AnimatedSection()",
-      "file_type": "code",
-      "source_file": "components\\channels\\details-page.tsx",
-      "source_location": "L175",
-      "id": "channels_details_page_animatedsection",
-      "community": 3,
-      "norm_label": "animatedsection()"
+      "source_location": "L301",
+      "id": "channels_details_page_rendermockup",
+      "community": 5,
+      "norm_label": "rendermockup()"
     },
     {
       "label": "index.tsx",
@@ -688,13 +679,13 @@
       "norm_label": "index.tsx"
     },
     {
-      "label": "formatCurrency()",
+      "label": "RoiCalculator()",
       "file_type": "code",
       "source_file": "components\\roi-calculator\\index.tsx",
-      "source_location": "L66",
-      "id": "roi_calculator_index_formatcurrency",
+      "source_location": "L16",
+      "id": "roi_calculator_index_roicalculator",
       "community": 25,
-      "norm_label": "formatcurrency()"
+      "norm_label": "roicalculator()"
     },
     {
       "label": "cal-com.tsx",
@@ -720,7 +711,7 @@
       "source_file": "components\\shared\\circular-text.tsx",
       "source_location": "L1",
       "id": "components_shared_circular_text_tsx",
-      "community": 4,
+      "community": 3,
       "norm_label": "circular-text.tsx"
     },
     {
@@ -729,7 +720,7 @@
       "source_file": "components\\shared\\circular-text.tsx",
       "source_location": "L18",
       "id": "shared_circular_text_getrotationtransition",
-      "community": 4,
+      "community": 3,
       "norm_label": "getrotationtransition()"
     },
     {
@@ -738,7 +729,7 @@
       "source_file": "components\\shared\\circular-text.tsx",
       "source_location": "L31",
       "id": "shared_circular_text_gettransition",
-      "community": 4,
+      "community": 3,
       "norm_label": "gettransition()"
     },
     {
@@ -747,7 +738,7 @@
       "source_file": "components\\shared\\circular-text.tsx",
       "source_location": "L40",
       "id": "shared_circular_text_circulartext",
-      "community": 4,
+      "community": 3,
       "norm_label": "circulartext()"
     },
     {
@@ -880,7 +871,7 @@
       "label": "goNext()",
       "file_type": "code",
       "source_file": "components\\use-cases\\index.tsx",
-      "source_location": "L83",
+      "source_location": "L77",
       "id": "use_cases_index_gonext",
       "community": 6,
       "norm_label": "gonext()"
@@ -889,7 +880,7 @@
       "label": "goPrev()",
       "file_type": "code",
       "source_file": "components\\use-cases\\index.tsx",
-      "source_location": "L84",
+      "source_location": "L78",
       "id": "use_cases_index_goprev",
       "community": 6,
       "norm_label": "goprev()"
@@ -981,7 +972,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app\\case-studies\\page.tsx",
-      "source_location": "L30",
+      "source_location": "L31",
       "weight": 1.0,
       "_src": "app_case_studies_page_tsx",
       "_tgt": "case_studies_page_handleprev",
@@ -993,7 +984,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app\\case-studies\\page.tsx",
-      "source_location": "L35",
+      "source_location": "L36",
       "weight": 1.0,
       "_src": "app_case_studies_page_tsx",
       "_tgt": "case_studies_page_handlenext",
@@ -1281,24 +1272,12 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "components\\channels\\details-page.tsx",
-      "source_location": "L166",
+      "source_location": "L301",
       "weight": 1.0,
       "_src": "components_channels_details_page_tsx",
-      "_tgt": "channels_details_page_extractaccent",
+      "_tgt": "channels_details_page_rendermockup",
       "source": "components_channels_details_page_tsx",
-      "target": "channels_details_page_extractaccent",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "components\\channels\\details-page.tsx",
-      "source_location": "L175",
-      "weight": 1.0,
-      "_src": "components_channels_details_page_tsx",
-      "_tgt": "channels_details_page_animatedsection",
-      "source": "components_channels_details_page_tsx",
-      "target": "channels_details_page_animatedsection",
+      "target": "channels_details_page_rendermockup",
       "confidence_score": 1.0
     },
     {
@@ -1353,12 +1332,12 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "components\\roi-calculator\\index.tsx",
-      "source_location": "L66",
+      "source_location": "L16",
       "weight": 1.0,
       "_src": "components_roi_calculator_index_tsx",
-      "_tgt": "roi_calculator_index_formatcurrency",
+      "_tgt": "roi_calculator_index_roicalculator",
       "source": "components_roi_calculator_index_tsx",
-      "target": "roi_calculator_index_formatcurrency",
+      "target": "roi_calculator_index_roicalculator",
       "confidence_score": 1.0
     },
     {
@@ -1509,7 +1488,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "components\\use-cases\\index.tsx",
-      "source_location": "L83",
+      "source_location": "L77",
       "weight": 1.0,
       "_src": "components_use_cases_index_tsx",
       "_tgt": "use_cases_index_gonext",
@@ -1521,7 +1500,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "components\\use-cases\\index.tsx",
-      "source_location": "L84",
+      "source_location": "L78",
       "weight": 1.0,
       "_src": "components_use_cases_index_tsx",
       "_tgt": "use_cases_index_goprev",
