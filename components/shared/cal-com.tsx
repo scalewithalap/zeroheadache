@@ -71,27 +71,23 @@ export default function CalEmbed() {
       if (nsCal) {
         nsCal("inline", {
           elementOrSelector: "#my-cal-inline-30-min-discovery-call",
-          config: {
-            layout: "month_view",
-            useSlotsViewOnSmallScreen: "true",
-            theme: "light",
-          },
+          config: { layout: "month_view", useSlotsViewOnSmallScreen: "true" },
           calLink: "scalewithalap/30-min-discovery-call",
         });
 
-        nsCal("ui", {
-          theme: "light",
-          cssVarsPerTheme: { light: { "cal-brand": "#0400ff" } },
-          hideEventTypeDetails: false,
-          layout: "month_view",
-        });
+        nsCal("ui", { hideEventTypeDetails: false, layout: "month_view" });
       }
     }
   }, []);
 
   return (
     <div
-      style={{ width: "100%", height: "100%", overflow: "scroll" }}
+      style={{
+        width: "100%",
+        height: "100%",
+        overflow: "scroll",
+        background: "transparent",
+      }}
       id="my-cal-inline-30-min-discovery-call"
     />
   );

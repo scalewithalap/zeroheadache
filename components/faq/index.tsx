@@ -94,7 +94,7 @@ export default function Faq({ className, faqs = homeFaqs }: FaqProps) {
   };
 
   return (
-    <section className={`py-18 z-10 ${className || "bg-bg -mt-54"}`} id="faq">
+    <section className={`py-18 z-10 w-full ${className || "bg-bg -mt-54"}`} id="faq">
       {/* Inject JSON-LD Schema */}
       <script
         type="application/ld+json"

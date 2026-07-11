@@ -1,5 +1,3 @@
-// ponytail: single source of truth for all FAQ content across the site
-
 export interface FaqItem {
   question: string;
   answer: string;
@@ -325,4 +323,31 @@ export const contactFaqs: FaqItem[] = [
   faqSections[2].faqs[1], // How fast can we go live after signing up?
   faqSections[2].faqs[5], // Do I need any technical knowledge to get started?
   faqSections[2].faqs[3], // What do you actually build during the onboarding process?
+];
+
+/** FAQs for the /book-a-call page */
+export const bookACallFaqs: FaqItem[] = [
+  faqSections[2].faqs[0], // How do I sign up for Zero Headache?
+  faqSections[2].faqs[1], // How fast can we go live after signing up?
+  faqSections[2].faqs[2], // Do I need to change my phone number or existing software?
+  faqSections[2].faqs[3], // What do you actually build during the onboarding process?
+  faqSections[2].faqs[5], // Do I need any technical knowledge to get started?
+];
+
+/** FAQs for the /case-studies page */
+export const caseStudiesFaqs: FaqItem[] = [
+  faqSections[0].faqs[0], // What exactly does ZH do?
+  faqSections[4].faqs[3], // How is the AI trained for my specific business?
+  faqSections[3].faqs[2], // How does the calendar booking integration work?
+  faqSections[5].faqs[2], // What is your SLA guarantee and how does it work?
+  faqSections[0].faqs[6], // Will my customers know they are talking to an AI?
+];
+
+/** FAQs for the /integrations page */
+export const integrationsFaqs: FaqItem[] = [
+  faqSections[3].faqs[0], // Which CRMs do you integrate with?
+  faqSections[3].faqs[1], // What if I use a CRM that is not on your supported list?
+  faqSections[3].faqs[2], // How does the calendar booking integration work?
+  faqSections[3].faqs[4], // Does the data sync happen in real time or in batches?
+  faqSections[2].faqs[2], // Do I need to change my phone number or existing software?
 ];

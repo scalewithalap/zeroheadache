@@ -19,7 +19,7 @@ const TRADES: TradeOption[] = [
   {
     label: "plumber",
     image:
-      "https://images.pexels.com/photos/32497161/pexels-photo-32497161.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/32497161/pexels-photo-32497161.jpeg?auto=compress&cs=tinysrgb&w=1000",
     activity: "Under the hood",
     leadType: "Main Line Clog (Emergency).",
     value: "$950",
@@ -27,7 +27,7 @@ const TRADES: TradeOption[] = [
   {
     label: "dentist",
     image:
-      "https://images.pexels.com/photos/5622241/pexels-photo-5622241.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/5622241/pexels-photo-5622241.jpeg?auto=compress&cs=tinysrgb&w=1000",
     activity: "Mid-treatment",
     leadType: "Invisalign Consultation.",
     value: "$3,500",
@@ -35,7 +35,7 @@ const TRADES: TradeOption[] = [
   {
     label: "roofer",
     image:
-      "https://images.pexels.com/photos/15964928/pexels-photo-15964928.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/15964928/pexels-photo-15964928.jpeg?auto=compress&cs=tinysrgb&w=1000",
     activity: "On a roof",
     leadType: "Storm Damage Roof Repair.",
     value: "$6,200",
@@ -43,7 +43,7 @@ const TRADES: TradeOption[] = [
   {
     label: "lawyer",
     image:
-      "https://images.pexels.com/photos/8112231/pexels-photo-8112231.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/8112231/pexels-photo-8112231.jpeg?auto=compress&cs=tinysrgb&w=1000",
     activity: "With a client",
     leadType: "Personal Injury Case.",
     value: "$4,500",
@@ -84,7 +84,7 @@ export default function ProblemTimeline() {
 
   return (
     <section
-      className="pt-18 pb-10 bg-bg text-main relative overflow-hidden"
+      className="pt-18 pb-10 bg-bg text-main relative overflow-hidden w-full"
       id="problem"
     >
       <div className="mx-auto max-w-7xl px-2 w-full relative z-10 flex flex-col">

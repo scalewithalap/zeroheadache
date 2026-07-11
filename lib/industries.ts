@@ -19,7 +19,7 @@ export const industries: IndustryItem[] = [
     id: "weight-loss-wellness-clinics",
     name: "Weight-Loss & Wellness Clinics",
     image:
-      "https://images.pexels.com/photos/7772653/pexels-photo-7772653.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/7772653/pexels-photo-7772653.jpeg?auto=compress&cs=tinysrgb&w=1000",
     tagline:
       "Semaglutide demand is exploding — be the clinic that picks up first.",
     questions: [
@@ -45,7 +45,7 @@ export const industries: IndustryItem[] = [
     id: "medspas-aesthetics-centers",
     name: "Med Spas & Aesthetics Centers",
     image:
-      "https://images.pexels.com/photos/7446664/pexels-photo-7446664.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/7446664/pexels-photo-7446664.jpeg?auto=compress&cs=tinysrgb&w=1000",
     tagline:
       "Turn a 10pm DM or web chat into tomorrow's highest-ticket booking.",
     questions: [
@@ -70,7 +70,7 @@ export const industries: IndustryItem[] = [
     id: "elderly-care-in-home-services",
     name: "Elderly Care & In-Home Services",
     image:
-      "https://images.pexels.com/photos/7224926/pexels-photo-7224926.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/7224926/pexels-photo-7224926.jpeg?auto=compress&cs=tinysrgb&w=1000",
     tagline: "Answer the hardest call families make — the moment they make it.",
     questions: [
       "Is this care being arranged for yourself or for a loved one?",
@@ -95,7 +95,7 @@ export const industries: IndustryItem[] = [
     id: "hvac-repairing-services",
     name: "HVAC & Repairing Services",
     image:
-      "https://images.pexels.com/photos/7347538/pexels-photo-7347538.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/7347538/pexels-photo-7347538.jpeg?auto=compress&cs=tinysrgb&w=1000",
     tagline:
       "No heat, no cooling, no ventilation, no excuse — booked in seconds, day or night.",
     questions: [
@@ -120,7 +120,7 @@ export const industries: IndustryItem[] = [
     id: "electricians-electrical-services",
     name: "Electricians & Electrical Services",
     image:
-      "https://images.pexels.com/photos/4981802/pexels-photo-4981802.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/4981802/pexels-photo-4981802.jpeg?auto=compress&cs=tinysrgb&w=1000",
     tagline:
       "From a tripped panel at midnight to a full industrial rewiring — booked either way, before you hang up.",
     questions: [
@@ -145,7 +145,7 @@ export const industries: IndustryItem[] = [
     id: "pest-termite-control-services",
     name: "Pest & Termite Control Services",
     image:
-      "https://images.pexels.com/photos/4176543/pexels-photo-4176543.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/4176543/pexels-photo-4176543.jpeg?auto=compress&cs=tinysrgb&w=1000",
     tagline:
       "Same-day dispatch for emergencies. Recurring revenue on autopilot.",
     questions: [
@@ -170,7 +170,7 @@ export const industries: IndustryItem[] = [
     id: "solar-panel-installation-services",
     name: "Solar Panel Installation Services",
     image:
-      "https://images.pexels.com/photos/8853504/pexels-photo-8853504.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/8853504/pexels-photo-8853504.jpeg?auto=compress&cs=tinysrgb&w=1000",
     tagline: "Qualify the homeowner before your rep wastes the drive.",
     questions: [
       "What's your average monthly electric bill?",
@@ -194,7 +194,7 @@ export const industries: IndustryItem[] = [
     id: "roofing-exteriors-services",
     name: "Roofing & Exterior Services",
     image:
-      "https://images.pexels.com/photos/37704251/pexels-photo-37704251.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/37704251/pexels-photo-37704251.jpeg?auto=compress&cs=tinysrgb&w=1000",
     tagline:
       "Beat the next five roofers to the inspection — and the insurance claim.",
     questions: [
@@ -219,7 +219,7 @@ export const industries: IndustryItem[] = [
     id: "plumbing-cleaning-services",
     name: "Plumbing & Cleaning Services",
     image:
-      "https://images.pexels.com/photos/34927382/pexels-photo-34927382.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/34927382/pexels-photo-34927382.jpeg?auto=compress&cs=tinysrgb&w=1000",
     tagline: "Stop the damage, book the dispatch — all in the same call.",
     questions: [
       "Is there an active leak or flooding happening right now?",
@@ -244,7 +244,7 @@ export const industries: IndustryItem[] = [
     id: "law-firms-legal-practices",
     name: "Law Firms & Legal Practices",
     image:
-      "https://images.pexels.com/photos/8112175/pexels-photo-8112175.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "https://images.pexels.com/photos/8112175/pexels-photo-8112175.jpeg?auto=compress&cs=tinysrgb&w=1000",
     tagline: "The firm that answers first is the firm that gets the case.",
     questions: [
       "Have you already retained another attorney for this matter?",

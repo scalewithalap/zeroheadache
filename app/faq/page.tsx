@@ -10,7 +10,6 @@ import {
   AudioLines,
   ShieldCheck,
   Globe,
-  ArrowRight,
   ChevronLeft,
   ChevronRight,
   Star,
@@ -237,9 +236,9 @@ export default function FAQPage() {
             transition={{ duration: 0.25, delay: 0.15 }}
             className="italic text-5xl md:text-7xl font-serif text-main mb-2 md:mb-4 leading-none ml-3.25"
           >
-            No Secrets Kept.{" "}
+            We Answer Instantly.{" "}
             <span className="text-gradient-underline">
-              Crystal Clear Answers.
+              You Book the Revenue.
             </span>
           </motion.h1>
 
@@ -247,7 +246,7 @@ export default function FAQPage() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-lg md:text-xl text-main font-medium mx-auto max-w-6xl"
+            className="text-lg md:text-xl text-main font-medium mx-auto max-w-7xl md:px-6"
           >
             Got questions? Find answers to the most common ones regarding how
             Zero Headache operates. This section covers system setup, the

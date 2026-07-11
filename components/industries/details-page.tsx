@@ -13,11 +13,12 @@ import {
   BookOpen,
   ChevronRight,
   ShieldCheck,
-  ArrowRight,
+  CalendarClock,
+  Star,
 } from "lucide-react";
 import { IndustryItem, industries } from "@/lib/industries";
 import { homeFaqs } from "@/lib/faqs";
-import { LogoMarquee } from "@/components/shared/logo-marquee";
+import TestimonialsSection from "../testimonials";
 
 // ─────────────────────────────────────────────────────────────────────────────
 // Gradient color helpers — extract the primary accent from Tailwind gradient
@@ -285,16 +286,17 @@ export default function IndustryPageContent({
   const otherIndustries = industries.filter((ind) => ind.id !== industry.id);
 
   return (
-    <main className="flex-1 flex flex-col w-full relative pt-36 bg-bg min-h-screen">
-      {/* Ambient Glows */}
+    <main className="overflow-hidden flex flex-col w-full relative pt-36 bg-bg min-h-screen">
+      {/* Background Gradients */}
       <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
-        <div className="absolute top-[-20%] left-[-10%] w-[60%] h-[60%] rounded-full bg-accent-3/20 filter blur-[130px] animate-glow-1" />
-        <div className="absolute top-[30%] right-[-20%] w-[60%] h-[60%] rounded-full bg-accent-2/15 filter blur-[130px] animate-glow-2" />
+        <div className="absolute top-[-20%] left-[-10%] w-[60%] h-[60%] rounded-full bg-accent-3/30 filter blur-[150px] animate-glow-1" />
+        <div className="absolute top-[30%] right-[-20%] w-[70%] h-[70%] rounded-full bg-accent-2/20 filter blur-[150px] animate-glow-2" />
+        <div className="absolute bottom-[-10%] left-[10%] w-[50%] h-[50%] rounded-full bg-accent-3/15 filter blur-[150px] animate-glow-3" />
       </div>
 
       <div className="relative z-10 w-full max-w-7xl mx-auto px-4">
-        {/* Header Intro Section */}
-        <div className="text-center mb-12 relative max-w-5xl mx-auto flex flex-col items-center">
+        {/* Header Section */}
+        <div className="text-center mx-auto mb-6 md:mb-12">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -302,8 +304,8 @@ export default function IndustryPageContent({
             className="flex items-center justify-center gap-3 mb-4 md:mb-6"
           >
             <div className="h-px w-8 bg-brand/30" />
-            <p className="text-sm font-sans font-semibold uppercase tracking-[0.2em] text-brand">
-              {industry.name} Solutions
+            <p className="text-sm font-sans font-medium uppercase tracking-widest text-brand">
+              For {industry.name}
             </p>
             <div className="h-px w-8 bg-brand/30" />
           </motion.div>
@@ -311,19 +313,18 @@ export default function IndustryPageContent({
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl sm:text-5xl md:text-7xl font-serif text-main mx-auto mb-2 md:mb-4 leading-none tracking-tight text-center"
+            className="italic text-4xl sm:text-6xl md:text-7xl max-w-5xl font-serif text-main mx-auto mb-2 md:mb-4 leading-20.5"
           >
             {industry.headlinePrefix}{" "}
             <span className="text-gradient-underline">
               {industry.headlineHighlight}
             </span>
           </motion.h1>
-
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-lg md:text-xl text-muted mb-6 font-medium mx-auto max-w-4xl mt-6 text-center"
+            className="text-lg md:text-xl text-main font-medium mx-auto max-w-6xl"
           >
             {industry.subtitle}
           </motion.p>
@@ -331,21 +332,58 @@ export default function IndustryPageContent({
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.25, delay: 0.25 }}
-            className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4 w-full sm:w-auto mx-auto my-6"
+            transition={{ duration: 0.5, delay: 0.25 }}
+            className="flex flex-col sm:flex-row items-center justify-center gap-4 text-center sm:text-left py-6 md:py-8"
+          >
+            {/* Avatar Stack */}
+            <div className="flex -space-x-3 overflow-hidden">
+              {[
+                "/testimonials/alex.webp",
+                "/testimonials/chloe.webp",
+                "/testimonials/david.webp",
+                "/testimonials/james.webp",
+                "/testimonials/nina.webp",
+              ].map((src, idx) => (
+                <Image
+                  key={src}
+                  src={src}
+                  alt={`Client Avatar ${idx + 1}`}
+                  width={48}
+                  height={48}
+                  className="inline-block h-12 w-12 rounded-full border-brand/50 border-2 object-cover"
+                />
+              ))}
+            </div>
+            {/* Trust Text & Stars */}
+            <div className="flex flex-col items-center sm:items-start gap-1">
+              <div className="flex items-center gap-0.5">
+                {Array.from({ length: 5 }).map((_, i) => (
+                  <Star key={i} className="w-4 h-4 fill-accent text-accent" />
+                ))}
+                <span className="text-base font-sans font-bold text-muted ml-1.5">
+                  Rated 5.0 by the top founders
+                </span>
+              </div>
+              <p className="text-sm font-sans font-semibold text-main leading-tight">
+                Trusted by the{" "}
+                <span className="text-brand font-bold">fastest growing</span>{" "}
+                service businesses.
+              </p>
+            </div>
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.25, delay: 0.3 }}
+            className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4 w-full sm:w-auto mx-auto"
           >
             <Link
               href="/book-a-call"
-              className="inline-flex items-center justify-center gap-2 bg-brand text-white font-semibold px-8 py-4 rounded-full hover:bg-brand/90 transition-all duration-200 shadow-md hover:shadow-lg group text-base text-center cursor-pointer"
+              className="inline-flex items-center justify-center gap-2 bg-brand text-white hover:text-brand font-semibold px-5 py-2.5 rounded-full hover:bg-transparent border-2 border-brand transition-all duration-200 shadow-md hover:shadow-lg group text-base text-center cursor-pointer"
             >
               Book a Call
-              <ArrowRight className="w-5 h-5 transition-transform duration-200 group-hover:translate-x-1" />
-            </Link>
-            <Link
-              href="/pricing"
-              className="inline-flex items-center justify-center border border-border bg-surface/40 hover:bg-surface-2/80 backdrop-blur-xs text-main font-semibold px-8 py-4 rounded-full transition-all duration-200 text-base text-center cursor-pointer"
-            >
-              Explore Plans
+              <CalendarClock className="w-4 h-4" />
             </Link>
           </motion.div>
         </div>
@@ -380,11 +418,6 @@ export default function IndustryPageContent({
             </div>
           </div>
         </section>
-      </div>
-
-      {/* LogoMarquee Component full width */}
-      <div className="w-full border-y border-border/40 bg-surface-2/20 py-8 mb-16">
-        <LogoMarquee />
       </div>
 
       <div className="relative z-10 w-full max-w-7xl mx-auto px-4">
@@ -700,7 +733,7 @@ export default function IndustryPageContent({
               </p>
               <Link
                 href="/pricing"
-                className={`block w-full py-3 rounded-xl font-semibold text-white shadow-sm transition-all hover:shadow-md ${accent.bg}`}
+                className="block w-full py-3 rounded-xl font-semibold text-white shadow-sm transition-all hover:shadow-md bg-brand"
               >
                 See Pricing
               </Link>
@@ -708,6 +741,9 @@ export default function IndustryPageContent({
           </div>
         </div>
       </div>
+
+      {/* ─── Testimonials Section ─── */}
+      <TestimonialsSection className="bg-surface" />
     </main>
   );
 }

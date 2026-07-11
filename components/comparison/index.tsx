@@ -169,7 +169,7 @@ export default function ComparisonTable() {
 
   return (
     <section
-      className="pt-18 bg-surface text-main relative overflow-hidden"
+      className="pt-18 bg-surface text-main relative overflow-hidden w-full"
       id="comparison"
     >
       <div className="mx-auto max-w-7xl w-full pb-6">

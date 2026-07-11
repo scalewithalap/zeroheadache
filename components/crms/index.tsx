@@ -62,7 +62,7 @@ export default function CrmPartnersSection() {
     <section
       ref={containerRef}
       id="integrations"
-      className="relative py-18 overflow-hidden bg-bg"
+      className="relative py-18 overflow-hidden bg-bg w-full"
     >
       {/* Header */}
       <div className="text-center mb-8 relative z-10">

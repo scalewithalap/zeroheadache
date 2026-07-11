@@ -7,22 +7,18 @@ import {
   X,
   ChevronDown,
   Mail,
-  FileText,
   HelpCircle,
-  Heart,
+  HeartPlus,
   Sparkles,
   Home,
   Wind,
   Zap,
   Bug,
   Sun,
-  Shield,
   Droplets,
   Scale,
-  Phone,
-  MessageSquare,
-  MessageCircle,
   GitFork,
+  ShieldCheck,
 } from "lucide-react";
 import { motion, AnimatePresence } from "motion/react";
 import Link from "next/link";
@@ -43,14 +39,14 @@ export default function Navbar() {
   }, []);
 
   const industryIcons: Record<string, React.ReactNode> = {
-    "weight-loss-wellness-clinics": <Heart className="w-4 h-4 shrink-0" />,
+    "weight-loss-wellness-clinics": <HeartPlus className="w-4 h-4 shrink-0" />,
     "medspas-aesthetics-centers": <Sparkles className="w-4 h-4 shrink-0" />,
     "elderly-care-in-home-services": <Home className="w-4 h-4 shrink-0" />,
     "hvac-repairing-services": <Wind className="w-4 h-4 shrink-0" />,
     "electricians-electrical-services": <Zap className="w-4 h-4 shrink-0" />,
     "pest-termite-control-services": <Bug className="w-4 h-4 shrink-0" />,
     "solar-panel-installation-services": <Sun className="w-4 h-4 shrink-0" />,
-    "roofing-exteriors-services": <Shield className="w-4 h-4 shrink-0" />,
+    "roofing-exteriors-services": <ShieldCheck className="w-4 h-4 shrink-0" />,
     "plumbing-cleaning-services": <Droplets className="w-4 h-4 shrink-0" />,
     "law-firms-legal-practices": <Scale className="w-4 h-4 shrink-0" />,
   };
@@ -65,103 +61,11 @@ export default function Navbar() {
         icon: industryIcons[ind.id] || <Home className="w-4 h-4 shrink-0" />,
       })),
     },
-    {
-      name: "Channels",
-      href: "/#channels",
-      dropdown: [
-        {
-          name: "Phone / Voice Call",
-          href: "/channels/phone-voice",
-          icon: <Phone className="w-4 h-4 shrink-0" />,
-        },
-        {
-          name: "SMS / Text Message",
-          href: "/channels/sms-text",
-          icon: <MessageSquare className="w-4 h-4 shrink-0" />,
-        },
-        {
-          name: "Email Auto-Capture",
-          href: "/channels/email",
-          icon: <Mail className="w-4 h-4 shrink-0" />,
-        },
-        {
-          name: "Web Chat / AI Chatbot",
-          href: "/channels/ai-chatbot",
-          icon: <MessageCircle className="w-4 h-4 shrink-0" />,
-        },
-        {
-          name: "Contact Forms",
-          href: "/channels/contact-form",
-          icon: <FileText className="w-4 h-4 shrink-0" />,
-        },
-        {
-          name: "Facebook Leads Form",
-          href: "/channels/facebook-leads",
-          icon: (
-            <Image
-              src="/logos/facebook.svg"
-              width={16}
-              height={16}
-              alt="Facebook"
-              className="w-4 h-4 object-contain shrink-0"
-            />
-          ),
-        },
-        {
-          name: "Messenger DMs",
-          href: "/channels/messenger-dms",
-          icon: (
-            <Image
-              src="/logos/messenger.svg"
-              width={16}
-              height={16}
-              alt="Messenger"
-              className="w-4 h-4 object-contain shrink-0"
-            />
-          ),
-        },
-        {
-          name: "Instagram Leads Form",
-          href: "/channels/instagram-leads",
-          icon: (
-            <Image
-              src="/logos/instagram.svg"
-              width={16}
-              height={16}
-              alt="Instagram"
-              className="w-4 h-4 object-contain shrink-0"
-            />
-          ),
-        },
-        {
-          name: "Instagram DMs",
-          href: "/channels/instagram-dms",
-          icon: (
-            <Image
-              src="/logos/instagram.svg"
-              width={16}
-              height={16}
-              alt="Instagram"
-              className="w-4 h-4 object-contain shrink-0"
-            />
-          ),
-        },
-        {
-          name: "WhatsApp DMs",
-          href: "/channels/whatsapp-dms",
-          icon: (
-            <Image
-              src="/logos/whatsapp.svg"
-              width={16}
-              height={16}
-              alt="WhatsApp"
-              className="w-4 h-4 object-contain shrink-0"
-            />
-          ),
-        },
-      ],
-    },
     { name: "Pricing", href: "/pricing" },
+    {
+      name: "Case Studies",
+      href: "/case-studies",
+    },
     { name: "About Us", href: "/about" },
     {
       name: "Resources",
@@ -169,13 +73,8 @@ export default function Navbar() {
       dropdown: [
         {
           name: "Integrations",
-          href: "/#integrations",
+          href: "/integrations",
           icon: <GitFork className="w-4 h-4 shrink-0" />,
-        },
-        {
-          name: "Case Studies",
-          href: "/case-studies",
-          icon: <FileText className="w-4 h-4 shrink-0" />,
         },
         {
           name: "Contact Us",

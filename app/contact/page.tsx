@@ -135,7 +135,7 @@ export default function ContactPage() {
               </p>
               <Link
                 href="tel:+14244607084"
-                className="inline-block px-6 py-3 rounded-xl bg-brand text-white hover:text-brand border border-brand/50 font-sans text-md tracking-wider font-medium hover:bg-transparent transition-colors"
+                className="inline-block px-6 py-3 rounded-xl bg-brand text-white hover:text-brand border border-brand/50 font-sans text-md font-semibold hover:bg-transparent transition-colors"
               >
                 +1 (424) 460-7084
               </Link>
@@ -161,7 +161,7 @@ export default function ContactPage() {
               <motion.div
                 initial={{ opacity: 0, y: 24 }}
                 animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.5, delay: 0.35 }}
+                transition={{ duration: 0.5, delay: 0.25 }}
                 className="flex z-15 flex-col items-center text-center p-10 md:p-18 rounded-4xl bg-zinc-950 text-white border border-border shadow-xl relative overflow-hidden h-full"
               >
                 {/* Mesh glowing accents */}
@@ -169,7 +169,7 @@ export default function ContactPage() {
                 <div className="absolute -top-20 -left-20 w-64 h-64 bg-accent/20 rounded-full blur-[90px] pointer-events-none z-0" />
 
                 <div className="relative z-10 flex flex-col items-center">
-                  <h2 className="text-3xl sm:text-4xl lg:text-5xl font-sans text-accent tracking-tight mb-4">
+                  <h2 className="text-3xl sm:text-4xl lg:text-5xl font-sans text-accent-2 tracking-tight mb-4">
                     Sales & Support
                   </h2>
                   <p className="text-base md:text-lg text-white/90 mb-6 max-w-md leading-snug">
@@ -179,14 +179,14 @@ export default function ContactPage() {
                   <div className="flex flex-col md:flex-row md:items-center gap-2.5 md:gap-4">
                     <Link
                       href="mailto: contact@zeroheadache.co"
-                      className="inline-block px-6 py-3 rounded-xl border border-success/50 bg-transparent text-success hover:text-main font-sans text-md tracking-wider hover:font-semibold uppercase font-medium hover:bg-success transition-colors"
+                      className="inline-block px-6 py-3 rounded-xl border border-success/50 bg-transparent text-success hover:text-main font-sans text-md font-semibold hover:bg-success transition-colors"
                     >
                       contact@zeroheadache.co
                     </Link>
                     <Link
                       href="https://wa.me/917980301128"
                       target="_blank"
-                      className="inline-block px-6 py-3 rounded-xl border border-accent-3/50 bg-transparent text-accent-3 hover:text-main font-sans text-md tracking-wider hover:font-semibold uppercase font-medium hover:bg-accent-3 transition-colors"
+                      className="inline-block px-6 py-3 rounded-xl border border-accent-2/50 bg-transparent text-accent-2 hover:text-main font-sans text-md font-semibold hover:bg-accent-2 transition-colors"
                     >
                       WhatsApp
                     </Link>

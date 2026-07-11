@@ -88,7 +88,7 @@ export default function UseCases() {
 
   return (
     <section
-      className="py-18 bg-surface relative overflow-hidden"
+      className="py-18 bg-surface relative overflow-hidden w-full"
       id="use-cases"
     >
       <div className="mx-auto max-w-7xl px-2 w-full relative z-10">

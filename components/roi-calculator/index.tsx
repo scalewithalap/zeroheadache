@@ -76,7 +76,7 @@ export default function RoiCalculator() {
 
   return (
     <section
-      className="pb-18 bg-bg relative overflow-hidden"
+      className="pb-18 bg-bg relative overflow-hidden w-full"
       id="roi-calculator"
     >
       <CurvedLoop

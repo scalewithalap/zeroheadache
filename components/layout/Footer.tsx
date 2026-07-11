@@ -85,7 +85,7 @@ export default function Footer() {
       />
 
       {/* FINAL CTA SECTION */}
-      <section className="cta-gradient pt-18 pb-10 text-main relative overflow-hidden text-center">
+      <section className="cta-gradient pt-18 pb-10 text-main relative overflow-hidden text-center w-full">
         {/* Background animation blobs */}
         <div className="absolute inset-0 z-0 pointer-events-none opacity-80">
           <div className="absolute opacity-70 top-[10%] left-[25%] w-[350px] h-[350px] rounded-full bg-accent/15 filter blur-3xl animate-glow-1" />

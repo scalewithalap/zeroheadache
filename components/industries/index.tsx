@@ -26,7 +26,7 @@ export default function IndustryCarousel() {
 
   return (
     <section
-      className="py-18 bg-surface relative overflow-hidden"
+      className="py-18 bg-surface relative overflow-hidden w-full"
       id="industries"
     >
       <div className="mx-auto max-w-7xl px-2 w-full relative z-10">

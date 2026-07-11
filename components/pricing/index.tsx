@@ -64,7 +64,7 @@ export default function Pricing() {
 
   return (
     <section
-      className="pt-16 md:pt-22 pb-5 md:pb-10 overflow-hidden relative"
+      className="pt-16 md:pt-22 pb-5 md:pb-10 overflow-hidden relative w-full"
       id="pricing"
     >
       <div className="mx-auto max-w-7xl px-2 w-full z-10">

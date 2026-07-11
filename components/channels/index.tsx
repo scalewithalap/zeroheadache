@@ -207,7 +207,7 @@ export default function ChannelsGrid() {
   return (
     <section
       id="channels"
-      className="bg-surface py-18 relative overflow-hidden"
+      className="bg-surface py-18 relative overflow-hidden w-full"
       ref={sectionRef}
     >
       <div className="mx-auto max-w-7xl px-2 w-full relative z-10">

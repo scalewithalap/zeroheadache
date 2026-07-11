@@ -43,7 +43,7 @@ export default function Home() {
         <ComparisonTable />
 
         {/* Interactive FAQs Accordion */}
-        <Faq />
+        <Faq className="bg-surface -mt-54" />
       </main>
     </SmoothScroll>
   );

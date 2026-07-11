@@ -94,7 +94,7 @@ export default function HowItWorks() {
 
   return (
     <section
-      className="pt-18 pb-22 bg-bg relative overflow-hidden"
+      className="pt-18 pb-22 bg-bg relative overflow-hidden w-full"
       id="how-it-works"
     >
       <div className="mx-auto max-w-7xl px-4 w-full relative z-10">
