@@ -250,7 +250,7 @@ export const channelPages: Record<string, ChannelPageData> = {
       {
         question: "How does it integrate with my website?",
         answer:
-          "We embed a lightweight chat script on your site. Setup typically takes 3 to 7 days.",
+          "We embed a lightweight chat script on your site. Setup typically takes up to 7 business days.",
       },
       {
         question: "What if a visitor asks a question outside my service scope?",
@@ -460,7 +460,7 @@ export const channelPages: Record<string, ChannelPageData> = {
       {
         question: "What if a lead doesn't respond to the text?",
         answer:
-          "The AI can send configured follow-up reminders based on your rules.",
+          "The AI can run a configured follow-up cadence, reaching back out by text and email based on your rules.",
       },
       {
         question: "Is this different from the Facebook Leads channel?",
@@ -667,7 +667,7 @@ export const channelPages: Record<string, ChannelPageData> = {
       {
         question: "Does this require a Telegram Bot account?",
         answer:
-          "Yes. We connect the AI to your official Telegram Bot API token.",
+          "We connect the AI through your official Telegram Bot API token or through a managed Telegram connection. Either works.",
       },
       {
         question: "Can it handle multiple languages?",

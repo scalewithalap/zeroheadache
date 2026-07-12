@@ -30,7 +30,7 @@ export const industries: IndustryItem[] = [
     outcome:
       "Books the intake consultation while interest is highest, and flags high-intent GLP-1 inquiries so your team follows up first.",
     solutionStatement:
-      "Medical weight-loss is one of the fastest-growing clinic categories in the country — and most GLP-1 inquiries come in through a DM or web form outside business hours. Our AI answers immediately, qualifies program interest and prior treatment history, and books the intake consultation directly into GoHighLevel or HubSpot, so the patient is on your calendar before they check a competitor's site.",
+      "Medical weight-loss is one of the fastest-growing clinic categories in the country — and most GLP-1 inquiries come in through a DM or web form outside business hours. Our AI answers immediately, qualifies program interest and prior treatment history, and books the intake consultation directly into your CRM, so the patient is on your calendar before they check a competitor's site.",
     headlinePrefix:
       "Every GLP-1 inquiry you miss is a $3,000+ patient your competitor books.",
     headlineHighlight: "We answer them all.",
@@ -56,7 +56,7 @@ export const industries: IndustryItem[] = [
     outcome:
       "Books the consultation while the interest is still hot — and hands your team full context before they even say hello.",
     solutionStatement:
-      "Late-night DMs are your highest-intent leads — and the ones you're most likely to miss. Our AI responds in seconds, qualifies the treatment interest and patient status, and books the consultation directly into GoHighLevel or HubSpot before the prospect scrolls to a competitor's page instead.",
+      "Late-night DMs are your highest-intent leads — and the ones you're most likely to miss. Our AI responds in seconds, qualifies the treatment interest and patient status, and books the consultation directly into your CRM before the prospect scrolls to a competitor's page instead.",
     headlinePrefix: "That 10 PM DM asking about Botox pricing?",
     headlineHighlight: "It's tomorrow's $1,200 appointment.",
     shortName: "Med Spa",
@@ -80,7 +80,7 @@ export const industries: IndustryItem[] = [
     outcome:
       "Books a care assessment while the family is still deciding who to trust — before they call the next agency.",
     solutionStatement:
-      "Families searching for home care are calling every agency on the page in one sitting, and the first to answer with genuine warmth usually wins the case. Our AI picks up instantly, day or night, qualifies the type and urgency of care needed, and books an in-home assessment straight into HubSpot or Zoho CRM.",
+      "Families searching for home care are calling every agency on the page in one sitting, and the first to answer with genuine warmth usually wins the case. Our AI picks up instantly, day or night, qualifies the type and urgency of care needed, and books an in-home assessment straight into your CRM.",
     headlinePrefix:
       "Families choosing home care call every agency on the page.",
     headlineHighlight: "The first one to answer wins.",
@@ -106,7 +106,7 @@ export const industries: IndustryItem[] = [
     outcome:
       "Routes real emergencies to the next open technician slot — even at 2am.",
     solutionStatement:
-      "No heat in January or no AC in July isn't maintenance — it's an emergency, and the homeowner is calling every HVAC company in town until someone answers. Our AI picks up on the first ring, confirms it's real, checks homeownership and system age, and drops the job into JobNimbus or RepairShopr before your competitor's line even connects.",
+      "No heat in January or no AC in July isn't maintenance — it's an emergency, and the homeowner is calling every HVAC company in town until someone answers. Our AI picks up on the first ring, confirms it's real, checks homeownership and system age, and drops the job into your CRM before your competitor's line even connects.",
     headlinePrefix: "No heat in January. No AC in July.",
     headlineHighlight: "Your phone should never go to voicemail.",
     shortName: "HVAC",
@@ -131,7 +131,7 @@ export const industries: IndustryItem[] = [
     outcome:
       "Routes true emergencies to the next open technician, and books installations and inspections to a proper site visit after confirming property details.",
     solutionStatement:
-      "Electrical work spans two very different calls — a tripped panel at midnight, and a facility manager scheduling a full industrial rewiring for next quarter. Our AI asks the right qualifying questions for each, confirms property type, ownership, and panel capacity, then books emergencies to the next open slot and installations to a proper site visit — all inside JobNimbus or RepairShopr.",
+      "Electrical work spans two very different calls — a tripped panel at midnight, and a facility manager scheduling a full industrial rewiring for next quarter. Our AI asks the right qualifying questions for each, confirms property type, ownership, and panel capacity, then books emergencies to the next open slot and installations to a proper site visit — all inside your CRM.",
     headlinePrefix: "A tripped panel at midnight. A rewiring quote by morning.",
     headlineHighlight: "Both booked before your competitor wakes up.",
     shortName: "Electrical",
@@ -156,7 +156,7 @@ export const industries: IndustryItem[] = [
     outcome:
       "Books same-day inspections for active infestations and quietly upsells the recurring protection plan.",
     solutionStatement:
-      "Nobody waits on a pest emergency — they call the next name on Google within minutes. Our AI answers instantly, qualifies the pest type and urgency, books the inspection into RepairShopr or GoHighLevel, and quietly offers the recurring plan that turns a one-time panic call into years of contract revenue.",
+      "Nobody waits on a pest emergency — they call the next name on Google within minutes. Our AI answers instantly, qualifies the pest type and urgency, books the inspection into your CRM, and quietly offers the recurring plan that turns a one-time panic call into years of contract revenue.",
     headlinePrefix: "Nobody waits on a pest emergency.",
     headlineHighlight: "They call the next name on Google in 90 seconds.",
     shortName: "Pest Control",
@@ -180,7 +180,7 @@ export const industries: IndustryItem[] = [
     outcome:
       "Filters out renters and shaded roofs instantly, so your reps only drive to homes that actually qualify.",
     solutionStatement:
-      "Solar leads are expensive to generate, and half the calls that come in don't qualify — renters, shaded roofs, bills too low to pencil out. Our AI runs every lead through your exact criteria before a human gets involved, then books the site evaluation into HubSpot or Pipedrive, so your reps only drive to homes worth the trip.",
+      "Solar leads are expensive to generate, and half the calls that come in don't qualify — renters, shaded roofs, bills too low to pencil out. Our AI runs every lead through your exact criteria before a human gets involved, then books the site evaluation into your CRM, so your reps only drive to homes worth the trip.",
     headlinePrefix: "Half your solar leads are renters or shaded roofs.",
     headlineHighlight: "Stop wasting your reps' drive time.",
     shortName: "Solar",
@@ -205,7 +205,7 @@ export const industries: IndustryItem[] = [
     outcome:
       "Flags active leaks as same-day emergencies and locks in the inspection before the adjuster even calls.",
     solutionStatement:
-      "After a storm, the roofer who inspects first usually wins the insurance claim — and homeowners are calling five contractors in the same hour. Our AI answers every one of those calls instantly, qualifies the damage and insurance status, and books the inspection straight into AccuLynx or JobNimbus, so your crew is on the roof before the competition calls back.",
+      "After a storm, the roofer who inspects first usually wins the insurance claim — and homeowners are calling five contractors in the same hour. Our AI answers every one of those calls instantly, qualifies the damage and insurance status, and books the inspection straight into your CRM, so your crew is on the roof before the competition calls back.",
     headlinePrefix: "After a storm, homeowners call five roofers in one hour.",
     headlineHighlight: "The one who inspects first wins the claim.",
     shortName: "Roofing",
@@ -229,7 +229,7 @@ export const industries: IndustryItem[] = [
     outcome:
       "Talks the caller through the shut-off valve while quietly booking the emergency dispatch behind the scenes.",
     solutionStatement:
-      "A burst pipe doesn't wait for business hours, and neither does the damage. Our AI answers instantly, calmly walks the caller through the shut-off valve to limit damage while they're still on the line, qualifies the severity, and dispatches the job into JobNimbus or RepairShopr — a booked emergency visit before you've even woken up.",
+      "A burst pipe doesn't wait for business hours, and neither does the damage. Our AI answers instantly, calmly walks the caller through the shut-off valve to limit damage while they're still on the line, qualifies the severity, and dispatches the job into your CRM — a booked emergency visit before you've even woken up.",
     headlinePrefix: "A burst pipe floods $10,000 in damage per hour.",
     headlineHighlight:
       "Our AI picks up and talks them through the shut-off valve.",
@@ -254,7 +254,7 @@ export const industries: IndustryItem[] = [
     outcome:
       "Delivers a clean, conflict-checked intake to your desk before the caller dials the next firm on the list.",
     solutionStatement:
-      "In personal injury and family law, the firm that answers first usually gets the case — callers dial down a list and stop at the first pickup. Our AI answers 24/7, qualifies the matter type, checks for existing representation and key deadlines, and books the consultation into GoHighLevel or HubSpot, so intake is clean and waiting by morning.",
+      "In personal injury and family law, the firm that answers first usually gets the case — callers dial down a list and stop at the first pickup. Our AI answers 24/7, qualifies the matter type, checks for existing representation and key deadlines, and books the consultation into your CRM, so intake is clean and waiting by morning.",
     headlinePrefix: "The accident victim calling at 9 PM stops dialing",
     headlineHighlight: "the moment someone picks up.",
     shortName: "Legal",

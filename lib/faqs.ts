@@ -20,12 +20,12 @@ export const faqSections: FaqSection[] = [
       {
         question: "What exactly does Zero Headache do?",
         answer:
-          "Zero Headache is a fully managed, AI-native service that answers every inbound lead — phone calls, texts, emails, web chat, lead forms, social DMs — qualifies them against your custom business rules, and books confirmed appointments directly onto your calendar. Every booking, transcript, and customer detail then syncs straight into your CRM. We operate 24/7/365 so you never miss a lead, even at 9 PM on a Sunday.",
+          "Zero Headache is a fully managed, AI-native service that answers every inbound lead — phone calls, texts, emails, web chat, lead forms, social DMs — qualifies them against your custom business rules, and books confirmed appointments directly onto your calendar. Every booking, transcript, and customer detail then syncs straight into your CRM. We also reach back out to leads who went quiet, recover customers who no-showed, and reactivate clients who haven't been seen in a while. We operate 24/7/365 so you never miss a lead, even at 9 PM on a Sunday.",
       },
       {
         question: "Is Zero Headache a marketing or lead-generation agency?",
         answer:
-          "No. We do not run ads, manage SEO campaigns, build websites, or promise new clicks. We are strictly a managed lead capture, qualification, and calendar booking service. Our job is to make sure the leads you already pay to generate actually get answered, qualified, and converted into booked jobs — instead of bouncing to voicemail.",
+          "No. We do not run ads, manage SEO campaigns, build websites, or promise new clicks. We are strictly a managed lead capture, qualification, calendar booking, and follow-up service. Our job is to make sure the leads you already pay to generate actually get answered, qualified, and converted into booked jobs — instead of bouncing to voicemail.",
       },
       {
         question: "Who is this service designed for?",
@@ -64,19 +64,24 @@ export const faqSections: FaqSection[] = [
       {
         question: "How does the outcome-based pricing model work?",
         answer:
-          "Instead of charging for raw AI tokens, per-minute call durations, SMS segments, or software seats, Zero Headache uses a pure outcome-based model. You pay a flat monthly subscription that includes a set number of conversations and booked appointments. You are only billed for qualified engagements — never for empty minutes or failed connections.",
+          "Instead of charging for raw AI tokens, per-minute call durations, SMS segments, or software seats, Zero Headache uses a pure outcome-based model. You pay a flat monthly subscription that includes a set number of conversations and booked appointments. You are only billed for qualified engagements — never for empty minutes or failed connections. Outbound touches, like follow-ups and no-show recovery, count toward your conversation allotment, so there is no separate outbound module to buy.",
+      },
+      {
+        question: "What are the pricing tiers and what do they include?",
+        answer:
+          "Three plans. Launch is $997 a month plus a one-time $1,997 setup, and includes 100 booked appointments and 300 conversations a month, one location, three lead sources, one native CRM integration plus Google Sheets, and 10 concurrent call lines. Scale is $1,997 a month plus a one-time $3,997 setup, and includes 225 booked appointments and 625 conversations a month, three locations, six lead sources, two native CRM integrations, and 20 concurrent call lines. Growth is $2,997 a month plus a one-time $5,997 setup, and includes 450 booked appointments and 950 conversations a month, six locations, 10 lead sources, three native CRM integrations, and 30 concurrent call lines.",
       },
       {
         question:
           "What happens if I exceed my monthly conversation or appointment limits?",
         answer:
-          "Your service continues. Overage volume beyond your plan's monthly allocation is billed at a flat rate of $10 per additional booked appointment and $2.50 per additional conversation. These charges are added to your next billing cycle. There are no hidden multipliers or surprise fees.",
+          "Your service continues. Overage volume beyond your plan's monthly allocation is billed at a flat rate of $10 per additional booked appointment, $2.50 per additional conversation, and $15 per month for each additional concurrent call line. These charges are added to your next billing cycle. There are no hidden multipliers or surprise fees.",
       },
       {
         question:
           "Are there any hidden fees, per-minute charges, or token costs?",
         answer:
-          "None. Everything is bundled into your monthly subscription — phone number hosting, AI processing, voice synthesis, SMS delivery, and platform access. You never pay for raw AI tokens, per-minute call durations, SMS segments, or platform licensing fees separately.",
+          "None. Everything is bundled into your monthly subscription — phone number hosting, AI processing, voice synthesis, SMS delivery, email delivery, and platform access. You never pay for raw AI tokens, per-minute call durations, SMS segments, or platform licensing fees separately.",
       },
       {
         question: "What does the one-time setup fee cover?",
@@ -84,9 +89,15 @@ export const faqSections: FaqSection[] = [
           "The setup fee covers the end-to-end design, training, and deployment of your custom AI agent. Our AI experts build qualification playbooks tailored to your business, map your CRM integrations, set up telephony trunk lines, construct webhook routing, and perform real-world testing before launch. This is not a template — it is a custom-built system for your specific operations.",
       },
       {
+        question:
+          "Can I add more locations, lead sources, or CRM integrations?",
+        answer:
+          "Yes. Extra locations can be configured for a flat $995 one-time setup fee per location. Extra lead sources can be added for $195 each (one-time). Extra native CRM integrations can be added for $495 each (one-time). All conversation and appointment allotments are shared dynamically across every location on your account. Google Sheets is free on every plan.",
+      },
+      {
         question: "Can I upgrade, downgrade, or cancel my plan?",
         answer:
-          "Yes. You can scale your subscription up or down at the end of any billing cycle. Cancellations require a 7-day written notice (sent to alap@zeroheadache.co) prior to your next renewal date. One-time setup fees are non-refundable since they cover custom developer configurations that are completed before your agent goes live.",
+          "Yes. You can scale your subscription up or down at the end of any billing cycle. Cancellations require a 7-day written notice (sent to [email protected]) prior to your next renewal date. One-time setup fees are non-refundable since they cover custom developer configurations that are completed before your agent goes live.",
       },
     ],
   },
@@ -100,12 +111,12 @@ export const faqSections: FaqSection[] = [
       {
         question: "How do I sign up for Zero Headache?",
         answer:
-          "Start by scheduling a demo. On the call, we'll walk you through the platform, learn how your business handles leads, and map out exactly how the AI system will fit into your daily operations. Since this is a fully managed service, we handle all the technical setup for you. If it's a good fit, we can usually have you live and taking calls in just 2 to 5 business days.",
+          "Start by scheduling a demo. On the call, we'll walk you through the platform, learn how your business handles leads, and map out exactly how the AI system will fit into your daily operations. Since this is a fully managed service, we handle all the technical setup for you. If it's a good fit, we can usually have you live and taking calls within up to 7 business days.",
       },
       {
         question: "How fast can we go live after signing up?",
         answer:
-          "Most businesses go live within 2 to 5 business days from the initial onboarding call. Our AI experts designs, builds, and deploys your custom agent flow — including CRM sync, qualification rules, and telephony routing — within that window. Complex multi-location or custom-CRM setups may take slightly longer.",
+          "Most businesses go live within up to 7 business days from the initial onboarding call. Our AI experts design, build, and deploy your custom agent flow — including CRM sync, qualification rules, and telephony routing — within that window. Complex multi-location or custom-CRM setups may take slightly longer.",
       },
       {
         question: "Do I need to change my phone number or existing software?",
@@ -149,7 +160,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "How does the calendar booking integration work?",
         answer:
-          "Once the AI agent qualifies a lead, it offers open time slots pulled directly from your live calendar — whether that is Google Calendar, Cal.com, or a CRM-native scheduler. The confirmed appointment syncs instantly.",
+          "Once the AI agent qualifies a lead, it offers open time slots pulled directly from your live calendar — whether that is Google Calendar, your CRM's native scheduler, or another scheduling tool your team already uses. The confirmed appointment syncs instantly.",
       },
       {
         question: "How many lead sources and CRM integrations are included?",
@@ -224,7 +235,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "What is your SLA guarantee and how does it work?",
         answer:
-          "We guarantee that every lead is answered in under 60 seconds, 24 hours a day, 7 days a week, 365 days a year. If we fail to meet this standard, your next month of service is completely free (credited to your account). The SLA applies as long as a concurrent call line is available — during moments when all your contracted lines are busy simultaneously, callers are queued and the SLA clock pauses during queue time.",
+          "We guarantee that every lead is answered in under 60 seconds, 24 hours a day, 7 days a week, 365 days a year. If we fail to meet this standard and a concurrent call line was available, your next month of service is completely free (credited to your account). The SLA applies as long as a concurrent call line is available — during moments when all your contracted lines are busy simultaneously, callers are queued and the SLA clock pauses during queue time.",
       },
       {
         question: "Who owns the data captured during conversations?",
@@ -254,7 +265,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "Which communication channels does Zero Headache cover?",
         answer:
-          "We cover 10 inbound channels: phone calls, SMS/text messages, email, web chat, website contact forms, Facebook lead forms, Instagram lead forms, WhatsApp DMs, Messenger DMs, and Instagram DMs. Every channel is answered instantly by the same AI agent using the same qualification logic and booking flow.",
+          "We cover 12 inbound channels: phone calls, SMS/text messages, email, web chat, website contact forms, Facebook lead forms, Instagram lead forms, WhatsApp DMs, Messenger DMs, Instagram DMs, Google Local Services Ads, and Telegram DMs. Every channel is answered instantly by the same AI agent using the same qualification logic and booking flow.",
       },
       {
         question: "Does the service operate after business hours?",
@@ -264,13 +275,13 @@ export const faqSections: FaqSection[] = [
       {
         question: "How do concurrent call lines work?",
         answer:
-          "Concurrency is the number of active phone calls Zero Headache can process at the exact same second. The Launch plan includes 5 concurrent lines, Scale includes 10, and Growth includes 20. If all your contracted lines are busy simultaneously, additional callers are queued or captured via voicemail/callback. You can add more lines anytime for $15 per line per month.",
+          "Concurrency is the number of active phone calls Zero Headache can process at the exact same second. The Launch plan includes 10 concurrent lines, Scale includes 20, and Growth includes 30. If all your contracted lines are busy simultaneously, additional callers are queued or captured via voicemail/callback. You can add more lines anytime for $15 per line per month.",
       },
       {
         question:
           "Can the AI handle leads from web forms and social media DMs?",
         answer:
-          "Yes. Contact form submissions, Lead form submissions, Messenger messages, Instagram DMs, and WhatsApp messages are all captured and processed by the same AI agent. The lead is qualified using your custom rules and booked onto your calendar — the same way a phone call would be handled, just across a different channel.",
+          "Yes. Contact form submissions, lead form submissions, Messenger messages, Instagram DMs, and WhatsApp messages are all captured and processed by the same AI agent. The lead is qualified using your custom rules and booked onto your calendar — the same way a phone call would be handled, just across a different channel.",
       },
       {
         question:
@@ -279,9 +290,14 @@ export const faqSections: FaqSection[] = [
           "The AI agent tracks conversations contextually. If the same lead reaches out via text and then calls, the system recognizes the continuity and avoids redundant qualification steps. All interactions are logged under a single lead record that syncs to your CRM, giving your team a complete picture of every touchpoint.",
       },
       {
+        question: "Does Zero Headache also reach out to leads proactively?",
+        answer:
+          "Yes. On top of answering every inbound lead, the agent follows up with leads who went quiet, recovers customers who no-showed, sends appointment reminders, runs nurture sequences for qualified-but-unbooked leads, requests reviews after a job is completed, and reactivates customers who haven't been seen in a while. Every outbound touch is consent-based and respects quiet hours.",
+      },
+      {
         question: "How many phone calls can Zero Headache handle at once?",
         answer:
-          "It depends on your plan. Our Launch plan handles up to 10 calls at the exact same second, while our Growth plan handles up to 30. If you receive more calls than your plan allows at the exact same time, we queue the extra callers or take a message so you still capture the lead. You can also purchase extra lines for $15 per line per month.",
+          "It depends on your plan. Our Launch plan handles up to 10 calls at the exact same second, Scale handles up to 20, and Growth handles up to 30. If you receive more calls than your plan allows at the exact same time, we queue the extra callers or take a message so you still capture the lead. You can also purchase extra lines for $15 per line per month.",
       },
     ],
   },
@@ -296,16 +312,16 @@ export const homeFaqs: FaqItem[] = [
   faqSections[0].faqs[3], // Will this replace my staff?
   faqSections[3].faqs[0], // Which CRMs do you integrate with?
   faqSections[1].faqs[0], // How does outcome-based pricing work?
-  faqSections[2].faqs[0], // How fast can we go live?
+  faqSections[2].faqs[0], // How do I sign up?
 ];
 
 /** Top 5 pricing-specific FAQs for the /pricing page. */
 export const pricingFaqs: FaqItem[] = [
   faqSections[1].faqs[0], // Outcome-based pricing
-  faqSections[1].faqs[3], // What the setup fee covers
-  faqSections[1].faqs[1], // Overage billing
-  faqSections[1].faqs[2], // Hidden fees
-  faqSections[1].faqs[4], // Upgrade/cancel
+  faqSections[1].faqs[4], // What the setup fee covers
+  faqSections[1].faqs[2], // Overage billing
+  faqSections[1].faqs[3], // Hidden fees
+  faqSections[1].faqs[6], // Upgrade/cancel
 ];
 
 /** Company & operations FAQs for the /about page. */
@@ -314,24 +330,24 @@ export const aboutFaqs: FaqItem[] = [
   faqSections[0].faqs[5], // Is this a traditional call center?
   faqSections[0].faqs[6], // Will my customers know they are talking to an AI?
   faqSections[0].faqs[3], // Will this replace my staff?
-  faqSections[2].faqs[0], // How fast can we go live?
+  faqSections[2].faqs[0], // How do I sign up?
 ];
 
 /** Contact/Onboarding FAQs for the /contact page. */
 export const contactFaqs: FaqItem[] = [
   faqSections[2].faqs[0], // How do I sign up for Zero Headache?
-  faqSections[2].faqs[1], // How fast can we go live after signing up?
-  faqSections[2].faqs[5], // Do I need any technical knowledge to get started?
-  faqSections[2].faqs[3], // What do you actually build during the onboarding process?
+  faqSections[2].faqs[1], // How fast can we go live?
+  faqSections[2].faqs[5], // Do I need any technical knowledge?
+  faqSections[2].faqs[3], // What do you actually build during onboarding?
 ];
 
 /** FAQs for the /book-a-call page */
 export const bookACallFaqs: FaqItem[] = [
   faqSections[2].faqs[0], // How do I sign up for Zero Headache?
-  faqSections[2].faqs[1], // How fast can we go live after signing up?
-  faqSections[2].faqs[2], // Do I need to change my phone number or existing software?
-  faqSections[2].faqs[3], // What do you actually build during the onboarding process?
-  faqSections[2].faqs[5], // Do I need any technical knowledge to get started?
+  faqSections[2].faqs[1], // How fast can we go live?
+  faqSections[2].faqs[2], // Do I need to change my phone number or software?
+  faqSections[2].faqs[3], // What do you build during onboarding?
+  faqSections[2].faqs[5], // Do I need any technical knowledge?
 ];
 
 /** FAQs for the /case-studies page */
@@ -339,15 +355,15 @@ export const caseStudiesFaqs: FaqItem[] = [
   faqSections[0].faqs[0], // What exactly does ZH do?
   faqSections[4].faqs[3], // How is the AI trained for my specific business?
   faqSections[3].faqs[2], // How does the calendar booking integration work?
-  faqSections[5].faqs[2], // What is your SLA guarantee and how does it work?
+  faqSections[5].faqs[2], // What is your SLA guarantee?
   faqSections[0].faqs[6], // Will my customers know they are talking to an AI?
 ];
 
 /** FAQs for the /integrations page */
 export const integrationsFaqs: FaqItem[] = [
   faqSections[3].faqs[0], // Which CRMs do you integrate with?
-  faqSections[3].faqs[1], // What if I use a CRM that is not on your supported list?
+  faqSections[3].faqs[1], // What if I use a CRM not on the list?
   faqSections[3].faqs[2], // How does the calendar booking integration work?
-  faqSections[3].faqs[4], // Does the data sync happen in real time or in batches?
-  faqSections[2].faqs[2], // Do I need to change my phone number or existing software?
+  faqSections[3].faqs[4], // Real time or batches?
+  faqSections[2].faqs[2], // Do I need to change my phone number or software?
 ];
