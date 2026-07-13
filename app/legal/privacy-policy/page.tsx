@@ -1,3 +1,4 @@
+import Link from "next/link";
 import React from "react";
 
 export const metadata = {
@@ -9,8 +10,10 @@ export const metadata = {
 export default function PrivacyPolicyPage() {
   return (
     <div className="prose prose-slate max-w-none font-sans text-main">
-      <h1 className="text-4xl font-serif text-main mb-2">Privacy Policy</h1>
-      <p className="text-sm text-muted font-semibold mb-8">
+      <h1 className="text-4xl font-serif font-bold italic text-brand mb-1.5">
+        Privacy Policy
+      </h1>
+      <p className="text-sm text-muted font-semibold mb-5">
         Effective date: July 15, 2026
       </p>
 
@@ -24,8 +27,10 @@ export default function PrivacyPolicyPage() {
           handle personal information.
         </p>
 
-        <div className="p-5 bg-surface-2/40 border border-border rounded-2xl">
-          <h3 className="font-bold text-main mb-2">Two roles — please read.</h3>
+        <div className="p-4 bg-brand/5 border border-brand/20 rounded-2xl">
+          <h3 className="font-bold text-brand mb-1 text-xl">
+            Two roles — please read.
+          </h3>
           <p className="text-sm">
             We handle personal information in two distinct capacities:
           </p>
@@ -47,8 +52,8 @@ export default function PrivacyPolicyPage() {
           </ol>
         </div>
 
-        <div className="space-y-4">
-          <h2 className="text-2xl font-serif text-main">
+        <div className="space-y-3">
+          <h2 className="text-2xl font-bold text-main">
             1. Information we collect
           </h2>
           <ul className="list-disc pl-5 space-y-1">
@@ -72,8 +77,8 @@ export default function PrivacyPolicyPage() {
           </ul>
         </div>
 
-        <div className="space-y-4">
-          <h2 className="text-2xl font-serif text-main">
+        <div className="space-y-3 border-t border-border pt-5">
+          <h2 className="text-2xl font-bold text-main">
             2. How we use information
           </h2>
           <p>
@@ -83,8 +88,8 @@ export default function PrivacyPolicyPage() {
           </p>
         </div>
 
-        <div className="space-y-4">
-          <h2 className="text-2xl font-serif text-main">
+        <div className="space-y-3 border-t border-border pt-5">
+          <h2 className="text-2xl font-bold text-main">
             3. Calls and messages
           </h2>
           <p>
@@ -95,8 +100,8 @@ export default function PrivacyPolicyPage() {
           </p>
         </div>
 
-        <div className="space-y-4">
-          <h2 className="text-2xl font-serif text-main">4. Sharing</h2>
+        <div className="space-y-3 border-t border-border pt-5">
+          <h2 className="text-2xl font-bold text-main">4. Sharing</h2>
           <p>
             We share information with our sub-processors (telephony, speech, AI,
             scheduling, hosting, payments, integrations), with our clients (for
@@ -105,8 +110,8 @@ export default function PrivacyPolicyPage() {
           </p>
         </div>
 
-        <div className="space-y-4">
-          <h2 className="text-2xl font-serif text-main">5. Retention</h2>
+        <div className="space-y-3 border-t border-border pt-5">
+          <h2 className="text-2xl font-bold text-main">5. Retention</h2>
           <p>
             We keep personal information only as long as needed for the purposes
             above or as instructed by our clients, then delete or anonymize it.
@@ -114,8 +119,8 @@ export default function PrivacyPolicyPage() {
           </p>
         </div>
 
-        <div className="space-y-4">
-          <h2 className="text-2xl font-serif text-main">6. Security</h2>
+        <div className="space-y-3 border-t border-border pt-5">
+          <h2 className="text-2xl font-bold text-main">6. Security</h2>
           <p>
             We use encryption in transit and at rest, access controls, and
             region-appropriate hosting. See Security & Data Protection. No
@@ -123,8 +128,8 @@ export default function PrivacyPolicyPage() {
           </p>
         </div>
 
-        <div className="space-y-4">
-          <h2 className="text-2xl font-serif text-main">
+        <div className="space-y-3 border-t border-border pt-5">
+          <h2 className="text-2xl font-bold text-main">
             7. International transfers
           </h2>
           <p>
@@ -134,8 +139,8 @@ export default function PrivacyPolicyPage() {
           </p>
         </div>
 
-        <div className="space-y-4">
-          <h2 className="text-2xl font-serif text-main">8. Your rights</h2>
+        <div className="space-y-3 border-t border-border pt-5">
+          <h2 className="text-2xl font-bold text-main">8. Your rights</h2>
           <p>
             Depending on your location (GDPR/UK GDPR, CCPA/CPRA, others), you
             may have rights to access, correct, delete, port, or restrict your
@@ -145,8 +150,8 @@ export default function PrivacyPolicyPage() {
           </p>
         </div>
 
-        <div className="space-y-4">
-          <h2 className="text-2xl font-serif text-main">9. Children</h2>
+        <div className="space-y-3 border-t border-border pt-5">
+          <h2 className="text-2xl font-bold text-main">9. Children</h2>
           <p>
             The Service is for businesses and is not directed to children under
             16. We do not knowingly collect their data.
@@ -154,14 +159,22 @@ export default function PrivacyPolicyPage() {
         </div>
 
         <div className="space-y-4 border-t border-border pt-6">
-          <h2 className="text-2xl font-serif text-main">
+          <h2 className="text-2xl font-bold text-main">
             10. Changes & contact
           </h2>
           <p>
             We may update this policy; material changes will be posted with a
-            new effective date. Questions: <code>legal@zeroheadache.co</code>{" "}
-            · Zero Headache, Kolkata, India.
+            new effective date.
           </p>
+        </div>
+
+        <div>
+          Questions? Contact us at{" "}
+          <Link href="mailto:legal@zeroheadache.co">
+            <code className="text-brand font-semibold">
+              legal@zeroheadache.co
+            </code>
+          </Link>
         </div>
       </div>
     </div>

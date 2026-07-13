@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   title:
     "Zero Headache - The 24/7 fully-managed AI that answers every lead for local service businesses.",
   description:
-    "A fully-managed AI that answers every inbound lead in under 60 seconds, qualifies it, and books the appointment into your CRM. 24/7, across 12 channels.",
+    "You didn't build your business to babysit a phone. Zero Headache answers, qualifies, and books every lead across 12 channels, 24/7, and syncs each booking to your CRM.",
   metadataBase: new URL("https://zeroheadache.co"),
   alternates: {
     canonical: "/",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     title:
       "Zero Headache - The 24/7 fully-managed AI that answers every lead for local service businesses.",
     description:
-      "Answers every inbound lead in under 60 seconds, qualifies it against your rules, and books the appointment straight into your CRM. 24/7, across 12 channels.",
+      "Zero Headache answers every lead across 12 channels, 24/7, and books the appointment straight into your CRM.",
     url: "https://zeroheadache.co",
     siteName: "Zero Headache",
     images: [
@@ -51,7 +51,7 @@ export const metadata: Metadata = {
     title:
       "Zero Headache - The 24/7 fully-managed AI that answers every lead for local service businesses.",
     description:
-      "Every lead your service business gets, answered in under 60 seconds, qualified, and booked on your calendar. 24/7, across 12 channels.",
+      "Zero Headache answers every lead across 12 channels, 24/7, and books the appointment straight into your CRM.",
     images: ["/og.webp"],
   },
 };

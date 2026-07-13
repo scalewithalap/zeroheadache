@@ -483,7 +483,7 @@ export default function IndustryPageContent({
                     step: "01",
                     title: "Instant Inbound Ingestion",
                     description:
-                      "Customers reach out via calls, SMS, web chat, or forms. Our AI monitors every channel 24/7/365, engaging within 60 seconds. Zero missed opportunities.",
+                      "Customers reach out via calls, SMS, web chat, or forms. Our AI monitors every channel 24/7, answers calls in under 10 seconds, and engages every lead. Zero missed opportunities.",
                     icon: <Zap className="w-4 h-4" />,
                   },
                   {

@@ -28,7 +28,7 @@ export default function ChannelsGrid() {
       eyebrow: "VOICE",
       icon: <Phone className="w-5 h-5 text-white" />,
       description:
-        "Answered in a warm, natural assistant voice in under 60 seconds.",
+        "Answered in a warm, natural voice in under 10 seconds.",
       bgImage:
         "https://images.pexels.com/photos/23496956/pexels-photo-23496956.jpeg",
       gradient: "from-teal-900/95 via-teal-900/60 to-teal-500/20",

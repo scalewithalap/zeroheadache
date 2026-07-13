@@ -48,7 +48,7 @@ export default function HowItWorks() {
     {
       num: "02",
       title: "Answer to Leads & Qualify Them",
-      desc: "Every inbound call, text message & form submission gets answered instantly, 24/7. Our AI agent speaks in a natural, conversational voice trained exactly on your playbook to triage emergencies, qualify job types, and capture the lead. Anything outside its scope is immediately escalated to your human team.",
+      desc: "Every inbound call is answered in under 10 seconds, 24/7. Texts, DMs, and form submissions get a response right away. Our AI agent speaks in a natural, conversational voice trained on your playbook to triage emergencies, qualify job types, and capture the lead. Anything outside its scope is escalated to your team.",
       bullets: [
         "Zero missed calls while you are on the job",
         "Natural voice AI trained on your specific services",

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import React from "react";
 
 export const metadata = {
@@ -9,60 +10,74 @@ export const metadata = {
 export default function SlaPage() {
   return (
     <div className="prose prose-slate max-w-none font-sans text-main">
-      <h1 className="text-4xl font-serif text-main mb-2">
-        Guarantee / SLA Terms
+      <h1 className="text-4xl font-serif font-bold italic text-brand mb-1.5">
+        SLA Terms / Guarantee
       </h1>
-      <p className="text-sm text-muted font-semibold mb-8">
+      <p className="text-sm text-muted font-semibold mb-5">
         Effective date: July 15, 2026 · Part of the Terms of Service.
       </p>
 
       <div className="space-y-6 leading-relaxed font-medium text-muted text-base">
-        <div className="p-5 bg-success-dark/5 border border-success-dark/20 rounded-2xl">
-          <h3 className="font-bold text-success-dark mb-2">The Promise:</h3>
+        <div className="p-4 bg-brand/5 border border-brand/20 rounded-2xl">
+          <h3 className="font-bold text-brand mb-1 text-xl">The Promise:</h3>
           <p className="text-sm">
-            Across your <strong>connected channels</strong>, and while a
-            contracted call line is available, Zero Headache will (a){" "}
-            <strong>
-              acknowledge/answer at least 99% of inbound leads within 60
-              seconds, 24/7
-            </strong>
-            , and (b){" "}
-            <strong>
-              book or route to a human every lead that meets your approved
-              qualification rules
-            </strong>
-            , measured per calendar month.
+            We commit to 99.5% monthly uptime on your connected channels,
+            measured per calendar month. Every call is answered in under 10
+            seconds while a contracted call line is available. Every lead that
+            meets your approved qualification rules is booked on your calendar
+            or routed to your team.
           </p>
         </div>
 
-        <div className="space-y-4">
-          <h2 className="text-2xl font-serif text-main">1. Call concurrency</h2>
+        <div className="space-y-3">
+          <h2 className="text-2xl font-bold text-main">1. Call concurrency</h2>
           <p>
             Your plan includes a fixed number of simultaneous call lines
             (Launch: 10 lines, Scale: 20 lines, Growth: 30 lines; extra lines
-            available at $15/line/month). Concurrency is fixed per your contract
-            and <strong>does not auto-burst</strong>. The SLA does{" "}
+            available at $15 per line per month). Concurrency is fixed per your
+            contract and <strong>does not auto-burst</strong>. The SLA does{" "}
             <strong>not</strong> apply to calls that arrive while all of your
             contracted lines are simultaneously in use — those callers are
             queued or captured by voicemail/callback.
           </p>
         </div>
 
-        <div className="space-y-4">
-          <h2 className="text-2xl font-serif text-main">
+        <div className="space-y-3 border-t border-border pt-5">
+          <h2 className="text-2xl font-bold text-main">
             2. Remedy for SLA miss
           </h2>
           <p>
-            If we miss the 99% response threshold in any calendar month, your{" "}
-            <strong>next month's subscription fee is credited</strong> to your
-            account. This account credit is your{" "}
-            <strong>sole and exclusive remedy</strong> for an SLA miss.
+            If monthly uptime falls below 99.5% in any calendar month, you
+            receive a pro-rated account credit equal to the downtime percentage
+            of that month's subscription fee. This credit is your sole and
+            exclusive remedy for an uptime miss.
           </p>
         </div>
 
-        <div className="space-y-4">
-          <h2 className="text-2xl font-serif text-main">
-            3. How SLA is measured
+        <div className="space-y-3 border-t border-border pt-5">
+          <h2 className="text-2xl font-bold text-main">
+            3. First 30-day performance guarantee
+          </h2>
+          <p>
+            Separate from the uptime SLA above, your first deployment comes with
+            a 30-day performance guarantee. During onboarding we agree a target
+            number of booked appointments in writing, based on your historical
+            inbound lead volume and a conservative booking rate. The target is
+            recorded in your deployment agreement. If we book fewer than the
+            target in your first 30 calendar days from production deploy, you
+            choose: (a) your second monthly subscription is waived while we
+            re-tune, or (b) a full refund of your first monthly subscription and
+            the agreement ends. This is a one-time commitment on your first
+            deployment only. A booked appointment is one confirmed on your
+            connected calendar by a qualified lead; no-shows and cancellations
+            count as booked. The first 5 days after a new channel goes live are
+            excluded from the count.
+          </p>
+        </div>
+
+        <div className="space-y-3 border-t border-border pt-5">
+          <h2 className="text-2xl font-bold text-main">
+            4. How SLA is measured
           </h2>
           <p>
             Response metrics are compiled directly from platform logs.
@@ -73,9 +88,9 @@ export default function SlaPage() {
           </p>
         </div>
 
-        <div className="space-y-4 border-t border-border pt-6">
-          <h2 className="text-2xl font-serif text-main">
-            4. Exclusions (An SLA miss does not include):
+        <div className="space-y-3 border-t border-border pt-5">
+          <h2 className="text-2xl font-bold text-main">
+            5. Exclusions (An SLA miss does not include):
           </h2>
           <ul className="list-disc pl-5 space-y-1.5 text-sm">
             <li>
@@ -110,13 +125,21 @@ export default function SlaPage() {
           </ul>
         </div>
 
-        <div className="space-y-4 pt-4">
-          <h2 className="text-2xl font-serif text-main">5. Claiming credits</h2>
+        <div className="space-y-3 border-t border-border pt-5">
+          <h2 className="text-2xl font-bold text-main">6. Claiming credits</h2>
           <p>
             SLA credits are automatically calculated and applied upon confirming
             an SLA breach. If you believe your account qualifies for a credit,
-            please notify <code>legal@zeroheadache.co</code> within{" "}
-            <strong>15 days</strong> of the month-end.
+            please notify{" "}
+            <span>
+              Questions? Contact us at{" "}
+              <Link href="mailto:contact@zeroheadache.co">
+                <code className="text-brand font-semibold">
+                  contact@zeroheadache.co
+                </code>
+              </Link>
+            </span>{" "}
+            within <strong>15 days</strong> prior the month-end.
           </p>
         </div>
       </div>

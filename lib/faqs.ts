@@ -235,7 +235,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "What is your SLA guarantee and how does it work?",
         answer:
-          "We guarantee that every lead is answered in under 60 seconds, 24 hours a day, 7 days a week, 365 days a year. If we fail to meet this standard and a concurrent call line was available, your next month of service is completely free (credited to your account). The SLA applies as long as a concurrent call line is available — during moments when all your contracted lines are busy simultaneously, callers are queued and the SLA clock pauses during queue time.",
+          "Every call is answered in under 10 seconds, 24/7, while a call line is available. We also commit to 99.5% monthly uptime on your connected channels. On top of that, your first deployment comes with a 30-day performance guarantee: we agree an appointment target in onboarding based on your lead volume, and if we don't hit it in your first 30 days, your second month is on us. If all your contracted lines are busy at once, new callers are queued or captured by callback.",
       },
       {
         question: "Who owns the data captured during conversations?",

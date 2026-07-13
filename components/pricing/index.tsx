@@ -195,6 +195,19 @@ export default function Pricing() {
           ))}
         </div>
 
+        {/* Public Guarantee */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5, ease: "easeOut" }}
+          className="mb-8 p-6 bg-brand/5 border border-brand/20 rounded-2xl text-center"
+        >
+          <p className="text-lg text-main font-medium">
+            <span className="font-bold text-brand">First 30-day performance guarantee.</span> We agree on an appointment target in onboarding based on your lead volume. If we don't hit it in your first 30 days, your second month is on us.
+          </p>
+        </motion.div>
+
         {/* Footnote explanations */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -235,12 +248,7 @@ export default function Pricing() {
             Salesforce, GoHighLevel, JobNimbus, AccuLynx, etc.).
           </p>
           <p className="text-sm text-muted/80 border-t border-border/70 pt-2.5">
-            Note: the under-60-second SLA applies while a call line is
-            available. During moments when all of your contracted concurrent
-            call lines are busy at once, new callers are queued or captured by
-            voicemail/callback and the SLA does not apply. Concurrency is fixed
-            per your contract and does not auto-burst — add lines anytime at
-            $15/line/month.
+            Every call is answered in under 10 seconds while a call line is available. If all of your contracted lines are busy at once, new callers are queued or captured by callback. Concurrency is fixed per your plan — add lines anytime at $15 per line per month. The first 30-day performance guarantee is separate and applies to your first deployment only.
           </p>
         </motion.div>
 

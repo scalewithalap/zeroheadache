@@ -154,8 +154,8 @@ export default function Navbar() {
         transition={{ type: "spring", stiffness: 300, damping: 30, mass: 1 }}
         className={`fixed top-0 left-0 right-0 z-50 ${mounted ? "transition-all duration-300" : ""} ${
           isScrolled
-            ? "py-1.25"
-            : "py-1 border-b border-border/50 backdrop-blur-md"
+            ? "py-1.25 backdrop-blur-md border border-transparent"
+            : "py-1 border-b border-border/80 backdrop-blur-md"
         }`}
       >
         <div

@@ -38,11 +38,11 @@ const USE_CASES: UseCase[] = [
     id: "speed-to-lead",
     name: "AI Speed-to-Lead System",
     pitch:
-      "Responds to every SMS, DM, web chat, form, etc. fill in under 60 seconds. Qualifies the lead, answers questions, and books the appointment — across 12 channels, 24/7.",
+      "Answers every call in under 10 seconds and responds to every SMS, DM, web chat, and form fill. Qualifies the lead, answers questions, and books the appointment across 12 channels, 24/7.",
     bullets: [
       {
         icon: <Zap className="w-4 h-4" />,
-        text: "Under-60s response on all channels",
+        text: "Under-10s answer on calls",
       },
       {
         icon: <Target className="w-4 h-4" />,

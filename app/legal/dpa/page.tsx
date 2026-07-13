@@ -9,10 +9,10 @@ export const metadata = {
 export default function DpaPage() {
   return (
     <div className="prose prose-slate max-w-none font-sans text-main">
-      <h1 className="text-4xl font-serif text-main mb-2">
+      <h1 className="text-4xl font-serif font-bold italic text-brand mb-1.5">
         Data Processing Agreement (DPA)
       </h1>
-      <p className="text-sm text-muted font-semibold mb-8">
+      <p className="text-sm text-muted font-semibold mb-5">
         Effective date: July 15, 2026 · Forms part of the Terms of Service.
       </p>
 
@@ -26,8 +26,8 @@ export default function DpaPage() {
           .&quot;
         </p>
 
-        <div className="space-y-4">
-          <h2 className="text-2xl font-serif text-main">1. Scope & roles</h2>
+        <div className="space-y-3">
+          <h2 className="text-2xl font-bold text-main">1. Scope & roles</h2>
           <p>
             We process end-customer personal data only to provide the Service
             and only on your documented instructions (your account
@@ -35,8 +35,8 @@ export default function DpaPage() {
           </p>
         </div>
 
-        <div className="space-y-4">
-          <h2 className="text-2xl font-serif text-main">
+        <div className="space-y-3 border-t border-border pt-5">
+          <h2 className="text-2xl font-bold text-main">
             2. Subject matter & details
           </h2>
           <ul className="list-disc pl-5 space-y-1 text-sm">
@@ -64,8 +64,8 @@ export default function DpaPage() {
           </ul>
         </div>
 
-        <div className="space-y-4">
-          <h2 className="text-2xl font-serif text-main">3. Our obligations</h2>
+        <div className="space-y-3 border-t border-border pt-5">
+          <h2 className="text-2xl font-bold text-main">3. Our obligations</h2>
           <p>We will:</p>
           <ul className="list-disc pl-5 space-y-1 text-sm">
             <li>(a) process only on your instructions;</li>
@@ -89,8 +89,8 @@ export default function DpaPage() {
           </ul>
         </div>
 
-        <div className="space-y-4">
-          <h2 className="text-2xl font-serif text-main">4. Sub-processors</h2>
+        <div className="space-y-3 border-t border-border pt-5">
+          <h2 className="text-2xl font-bold text-main">4. Sub-processors</h2>
           <p>
             You authorize us to engage the sub-processors listed in our
             Sub-processor List. We bind each to data-protection obligations no
@@ -100,8 +100,8 @@ export default function DpaPage() {
           </p>
         </div>
 
-        <div className="space-y-4">
-          <h2 className="text-2xl font-serif text-main">
+        <div className="space-y-3 border-t border-border pt-5">
+          <h2 className="text-2xl font-bold text-main">
             5. International transfers
           </h2>
           <p>
@@ -110,8 +110,8 @@ export default function DpaPage() {
           </p>
         </div>
 
-        <div className="space-y-4">
-          <h2 className="text-2xl font-serif text-main">6. Audits</h2>
+        <div className="space-y-3 border-t border-border pt-5">
+          <h2 className="text-2xl font-bold text-main">6. Audits</h2>
           <p>
             We will make available information reasonably necessary to
             demonstrate compliance and allow audits (including via third-party
@@ -119,8 +119,8 @@ export default function DpaPage() {
           </p>
         </div>
 
-        <div className="space-y-4">
-          <h2 className="text-2xl font-serif text-main">7. Liability</h2>
+        <div className="space-y-3 border-t border-border pt-5">
+          <h2 className="text-2xl font-bold text-main">7. Liability</h2>
           <p>
             Each party's liability under this DPA is subject to the limitations
             in the Terms of Service.

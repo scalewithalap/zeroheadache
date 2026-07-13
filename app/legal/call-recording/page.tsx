@@ -9,20 +9,20 @@ export const metadata = {
 export default function CallRecordingPage() {
   return (
     <div className="prose prose-slate max-w-none font-sans text-main">
-      <h1 className="text-4xl font-serif text-main mb-2">
+      <h1 className="text-4xl font-serif font-bold italic text-brand mb-1.5">
         Call Recording & Consent Policy
       </h1>
-      <p className="text-sm text-muted font-semibold mb-8">
+      <p className="text-sm text-muted font-semibold mb-5">
         Effective date: July 15, 2026
       </p>
 
-      <div className="space-y-6 leading-relaxed font-medium text-muted text-base">
+      <div className="space-y-4 leading-relaxed font-medium text-muted text-base">
         <p>
           Calls and messages handled by Zero Headache may be{" "}
           <strong>recorded and transcribed</strong>.
         </p>
 
-        <ul className="list-disc pl-5 space-y-3.5 text-sm">
+        <ul className="list-disc pl-5 space-y-3.5 text-md">
           <li>
             <strong>Notice & consent:</strong> Where applicable law requires
             (including &quot;all-party&quot; or &quot;two-party&quot; consent
@@ -44,12 +44,12 @@ export default function CallRecordingPage() {
           <li>
             <strong>Your choices:</strong> You may request access to, correction
             of, or deletion of a call recording by contacting the business you
-            reached out to, or us directly at{" "}
-            <code>legal@zeroheadache.co</code>.
+            reached out to, or us directly at <code>legal@zeroheadache.co</code>
+            .
           </li>
         </ul>
 
-        <div className="p-5 bg-surface-2/40 border border-border rounded-2xl">
+        <div className="p-4 bg-brand/5 border border-brand/20 rounded-2xl">
           <h4 className="font-bold text-main mb-2">Client responsibility:</h4>
           <p className="text-sm">
             Clients of Zero Headache are responsible for ensuring that all

@@ -30,8 +30,10 @@ export default function CookiesPage() {
 
   return (
     <div className="prose prose-slate max-w-none font-sans text-main">
-      <h1 className="text-4xl font-serif text-main mb-2">Cookie Policy</h1>
-      <p className="text-sm text-muted font-semibold mb-8">
+      <h1 className="text-4xl font-serif font-bold italic text-brand mb-1.5">
+        Cookie Policy
+      </h1>
+      <p className="text-sm text-muted font-semibold mb-5">
         Effective date: July 15, 2026
       </p>
 

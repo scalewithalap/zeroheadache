@@ -1,3 +1,4 @@
+import Link from "next/link";
 import React from "react";
 
 export const metadata = {
@@ -9,8 +10,10 @@ export const metadata = {
 export default function TermsOfServicePage() {
   return (
     <div className="prose prose-slate max-w-none font-sans text-main">
-      <h1 className="text-4xl font-serif text-main mb-2">Terms of Service</h1>
-      <p className="text-sm text-muted font-semibold mb-8">
+      <h1 className="text-4xl font-serif font-bold italic text-brand mb-1.5">
+        Terms of Service
+      </h1>
+      <p className="text-sm text-muted font-semibold mb-5">
         Effective date: July 15, 2026
       </p>
 
@@ -27,8 +30,8 @@ export default function TermsOfServicePage() {
           you are authorized to bind it.
         </p>
 
-        <div className="space-y-4">
-          <h2 className="text-2xl font-serif text-main">1. The Service</h2>
+        <div className="space-y-3 border-t border-border pt-5">
+          <h2 className="text-2xl font-bold text-main">1. The Service</h2>
           <p>
             Zero Headache provides a managed AI service that processes inbound
             leads on your behalf, configured to rules you approve. The Service
@@ -37,8 +40,8 @@ export default function TermsOfServicePage() {
           </p>
         </div>
 
-        <div className="space-y-4">
-          <h2 className="text-2xl font-serif text-main">
+        <div className="space-y-3 border-t border-border pt-5">
+          <h2 className="text-2xl font-bold text-main">
             2. What the Service is NOT
           </h2>
           <p>
@@ -51,8 +54,8 @@ export default function TermsOfServicePage() {
           </p>
         </div>
 
-        <div className="space-y-4">
-          <h2 className="text-2xl font-serif text-main">
+        <div className="space-y-3 border-t border-border pt-5">
+          <h2 className="text-2xl font-bold text-main">
             3. Accounts & client responsibilities
           </h2>
           <p>
@@ -66,8 +69,8 @@ export default function TermsOfServicePage() {
           </p>
         </div>
 
-        <div className="space-y-4">
-          <h2 className="text-2xl font-serif text-main">
+        <div className="space-y-3 border-t border-border pt-5">
+          <h2 className="text-2xl font-bold text-main">
             4. Plans, fees & billing
           </h2>
           <p>
@@ -116,8 +119,8 @@ export default function TermsOfServicePage() {
           </ul>
         </div>
 
-        <div className="space-y-4">
-          <h2 className="text-2xl font-serif text-main">
+        <div className="space-y-3 border-t border-border pt-5">
+          <h2 className="text-2xl font-bold text-main">
             5. Service-Level commitment & call concurrency
           </h2>
           <p>
@@ -131,16 +134,16 @@ export default function TermsOfServicePage() {
           </p>
         </div>
 
-        <div className="space-y-4">
-          <h2 className="text-2xl font-serif text-main">6. Acceptable use</h2>
+        <div className="space-y-3 border-t border-border pt-5">
+          <h2 className="text-2xl font-bold text-main">6. Acceptable use</h2>
           <p>
             Your use is subject to the Acceptable Use Policy. Violations may
             result in suspension or termination.
           </p>
         </div>
 
-        <div className="space-y-4">
-          <h2 className="text-2xl font-serif text-main">
+        <div className="space-y-3 border-t border-border pt-5">
+          <h2 className="text-2xl font-bold text-main">
             7. Intellectual property
           </h2>
           <p>
@@ -151,16 +154,16 @@ export default function TermsOfServicePage() {
           </p>
         </div>
 
-        <div className="space-y-4">
-          <h2 className="text-2xl font-serif text-main">8. Confidentiality</h2>
+        <div className="space-y-3 border-t border-border pt-5">
+          <h2 className="text-2xl font-bold text-main">8. Confidentiality</h2>
           <p>
             Each party will protect the other's non-public information and use
             it only to perform under these Terms.
           </p>
         </div>
 
-        <div className="space-y-4">
-          <h2 className="text-2xl font-serif text-main">
+        <div className="space-y-3 border-t border-border pt-5">
+          <h2 className="text-2xl font-bold text-main">
             9. Term & termination
           </h2>
           <p>
@@ -173,8 +176,8 @@ export default function TermsOfServicePage() {
           </p>
         </div>
 
-        <div className="space-y-4">
-          <h2 className="text-2xl font-serif text-main">
+        <div className="space-y-3 border-t border-border pt-5">
+          <h2 className="text-2xl font-bold text-main">
             10. Disclaimers & limitation of liability
           </h2>
           <p>
@@ -187,8 +190,8 @@ export default function TermsOfServicePage() {
           </p>
         </div>
 
-        <div className="space-y-4">
-          <h2 className="text-2xl font-serif text-main">11. Indemnity</h2>
+        <div className="space-y-3 border-t border-border pt-5">
+          <h2 className="text-2xl font-bold text-main">11. Indemnity</h2>
           <p>
             You will indemnify us against claims arising from your data, your
             scripts/rules, your end-customer relationships, or your breach of
@@ -197,7 +200,7 @@ export default function TermsOfServicePage() {
         </div>
 
         <div className="space-y-4 border-t border-border pt-6">
-          <h2 className="text-2xl font-serif text-main">
+          <h2 className="text-2xl font-bold text-main">
             12. Governing law & disputes
           </h2>
           <p>
@@ -207,10 +210,13 @@ export default function TermsOfServicePage() {
           </p>
         </div>
 
-        <div className="space-y-4 pt-4">
-          <p>
-            Questions? Contact us at: <code>legal@zeroheadache.co</code>.
-          </p>
+        <div>
+          Questions? Contact us at{" "}
+          <Link href="mailto:legal@zeroheadache.co">
+            <code className="text-brand font-semibold">
+              legal@zeroheadache.co
+            </code>
+          </Link>
         </div>
       </div>
     </div>

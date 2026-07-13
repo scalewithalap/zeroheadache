@@ -19,7 +19,7 @@
 
 ### Channels covered
 
-- [Phone/Voice](https://zeroheadache.co/channels/phone-voice): AI answers calls in under 60 seconds
+- [Phone/Voice](https://zeroheadache.co/channels/phone-voice): AI answers calls in under 10 seconds
 - [SMS/Text](https://zeroheadache.co/channels/sms-text): Instant text replies and booking
 - [Email](https://zeroheadache.co/channels/email): Inbox triage, reply, and CRM sync
 - [AI Chatbot](https://zeroheadache.co/channels/ai-chatbot): Website chat widget that qualifies and books
@@ -95,7 +95,7 @@ If the same lead reaches out on two channels, the agent recognizes them and does
 
 ## Channels covered (12 total)
 
-- Phone/voice — answers in under 60 seconds, handles after-hours and overflow
+- Phone/voice — answers in under 10 seconds, handles after-hours and overflow
 - SMS/text — inbound texts get a reply in seconds with back-and-forth qualification
 - Email — scans the inbox, tells service requests from spam, replies with booking options
 - Web chat — visitor gets greeted, qualifies inside the chat, books without leaving the page
@@ -181,7 +181,7 @@ Businesses can scale up, down, or cancel at the end of any billing cycle. Cancel
 
 ## The guarantee
 
-Every lead is answered in under 60 seconds, 24/7/365. If Zero Headache misses that standard and a call line was available, the next month of service is free.
+Every call is answered in under 10 seconds, 24/7. First 30-day performance guarantee: we agree on an appointment target, and if we don't hit it in your first 30 days, your second month is on us.
 
 ---
 
@@ -280,7 +280,7 @@ It never freelances. If a caller asks for medical advice, legal guidance, or any
 Yes. Business associate agreements and zero-data-retention options are available.
 
 **What is the SLA?**
-Every lead answered in under 60 seconds, 24/7/365. If Zero Headache misses that and a line was available, the next month is free.
+Every call is answered in under 10 seconds, 24/7. 99.5% uptime SLA. First 30-day performance guarantee: if we miss the agreed target, your second month is on us.
 
 **Who owns the data?**
 The business does. All lead data, transcripts, booking records, and customer details belong to the business.

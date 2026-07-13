@@ -1,3 +1,4 @@
+import Link from "next/link";
 import React from "react";
 
 export const metadata = {
@@ -9,10 +10,10 @@ export const metadata = {
 export default function AiDisclosurePage() {
   return (
     <div className="prose prose-slate max-w-none font-sans text-main">
-      <h1 className="text-4xl font-serif text-main mb-2">
+      <h1 className="text-4xl font-serif font-bold italic text-brand mb-1.5">
         AI Disclosure Statement
       </h1>
-      <p className="text-sm text-muted font-semibold mb-8">
+      <p className="text-sm text-muted font-semibold mb-5">
         Published: July 15, 2026
       </p>
 
@@ -22,14 +23,14 @@ export default function AiDisclosurePage() {
           qualify, and book communications on behalf of the businesses we serve.
         </p>
 
-        <ul className="list-disc pl-5 space-y-3.5 text-sm">
+        <ul className="list-disc pl-5 space-y-3.5 text-md">
           <li>
             When you contact a business that integrates Zero Headache, you may
-            be interacting with an <strong>automated AI assistant</strong>{" "}
-            rather than a human representative.
+            be interacting with an <strong>automated AI agent</strong> rather
+            than a human representative.
           </li>
           <li>
-            The AI assistant handles{" "}
+            The AI agent handles{" "}
             <strong>
               scheduling, answers questions, and qualifies requests
             </strong>
@@ -57,7 +58,13 @@ export default function AiDisclosurePage() {
 
         <p className="border-t border-border pt-6 mt-6">
           If you have questions about how our AI agents process your requests,
-          contact us at: <code>legal@zeroheadache.co</code>.
+          contact us at{" "}
+          <Link href="mailto:contact@zeroheadache.co">
+            <code className="text-brand font-semibold">
+              contact@zeroheadache.co
+            </code>
+          </Link>
+          .
         </p>
       </div>
     </div>

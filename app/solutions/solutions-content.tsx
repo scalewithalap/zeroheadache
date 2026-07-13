@@ -34,7 +34,7 @@ export default function SolutionsContent() {
           <div className="absolute bottom-[-10%] left-[10%] w-[50%] h-[50%] rounded-full bg-accent-3/15 filter blur-[150px] animate-glow-3" />
         </div>
 
-        <div className="mx-auto max-w-7xl relative z-10 px-4 md:px-8">
+        <div className="mx-auto max-w-7xl relative z-10">
           <div className="text-center mx-auto mb-8 md:mb-16">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -131,7 +131,7 @@ export default function SolutionsContent() {
 
           <div className="relative mt-12 md:mt-18">
             {/* System 1: Speed to Lead */}
-            <div className="relative grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24 items-center mb-12 md:mb-18 z-10">
+            <div className="relative grid grid-cols-1 lg:grid-cols-2 gap-9 lg:gap-18 items-center mb-12 md:mb-18 z-10">
               <motion.div
                 initial={{ opacity: 0, x: -35 }}
                 whileInView={{ opacity: 1, x: 0 }}
@@ -140,7 +140,7 @@ export default function SolutionsContent() {
                 className="order-2 lg:order-1"
               >
                 <h2 className="text-3xl md:text-5xl font-bold text-brand mb-6 tracking-tight font-serif italic leading-14">
-                  Every text, chat, and DM answered in &lt;60 seconds.
+                  Every text, chat, email & DM answered right away.
                 </h2>
                 <p className="text-lg text-muted font-medium mb-6 leading-relaxed">
                   When a customer sends an Instagram DM at 10 PM or opens your
@@ -149,7 +149,7 @@ export default function SolutionsContent() {
                 </p>
                 <p className="text-lg text-muted font-medium mb-8 leading-relaxed">
                   This system answers inbound messages across 12 text-based
-                  channels in under 60 seconds. It asks your exact qualification
+                  channels right away. It asks your exact qualification
                   questions, reads your live calendar, and books the appointment
                   straight into your CRM, with the full conversation logged for
                   your team.
@@ -221,7 +221,7 @@ export default function SolutionsContent() {
             </div>
 
             {/* System 2: AI Receptionist */}
-            <div className="relative grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24 items-center mb-12 md:mb-18 z-10">
+            <div className="relative grid grid-cols-1 lg:grid-cols-2 gap-9 lg:gap-18 items-center mb-12 md:mb-18 z-10">
               <motion.div
                 initial={{ opacity: 0, x: -35 }}
                 whileInView={{ opacity: 1, x: 0 }}
@@ -310,7 +310,7 @@ export default function SolutionsContent() {
             </div>
 
             {/* System 3: Outbound */}
-            <div className="relative grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24 items-center mb-16 md:mb-24 z-10">
+            <div className="relative grid grid-cols-1 lg:grid-cols-2 gap-9 lg:gap-18 items-center z-10">
               <motion.div
                 initial={{ opacity: 0, x: -35 }}
                 whileInView={{ opacity: 1, x: 0 }}
@@ -343,9 +343,9 @@ export default function SolutionsContent() {
                   ].map((item, i) => (
                     <div
                       key={i}
-                      className="flex items-start gap-3 p-4 bg-surface border border-border/80 rounded-2xl hover:border-success-dark/40 hover:shadow-xs transition-all duration-200"
+                      className="flex items-start gap-3 p-4 bg-surface border border-border/80 rounded-2xl hover:border-brand/40 hover:shadow-xs transition-all duration-200"
                     >
-                      <CheckCircle2 className="w-5 h-5 text-success-dark shrink-0 mt-0.5" />
+                      <CheckCircle2 className="w-5 h-5 text-brand shrink-0 mt-0.5" />
                       <span className="text-main font-medium text-sm leading-snug">
                         {item}
                       </span>
@@ -356,14 +356,12 @@ export default function SolutionsContent() {
                 <div className="flex flex-wrap items-center gap-x-1 gap-y-3 mb-2">
                   <p className="text-sm font-sans font-semibold text-muted">
                     One pest control company booked{" "}
-                    <span className="text-success-dark font-bold">
-                      210 jobs
-                    </span>{" "}
-                    in the first 90 days.
+                    <span className="text-brand font-bold">210 jobs</span> in
+                    the first 90 days.
                   </p>
                   <Link
                     href="/book-a-call"
-                    className="inline-flex items-center gap-1.5 text-sm font-sans font-bold text-success-dark hover:text-success-dark/80 transition-colors"
+                    className="inline-flex items-center gap-1.5 text-sm font-sans font-bold text-brand hover:text-brand/80 transition-colors"
                   >
                     Talk to us.
                     <CalendarClock className="w-3.5 h-3.5" />
@@ -379,7 +377,7 @@ export default function SolutionsContent() {
                 className="order-1 lg:order-2 relative"
               >
                 {/* Glow Backdrop */}
-                <div className="absolute -inset-4 rounded-[40px] bg-success-dark/5 blur-3xl pointer-events-none" />
+                <div className="absolute -inset-4 rounded-[40px] bg-brand/5 blur-3xl pointer-events-none" />
 
                 {/* macOS Windows Frame Shell */}
                 <div className="w-full flex flex-col bg-white rounded-3xl border border-border/80 shadow-2xl overflow-hidden relative">

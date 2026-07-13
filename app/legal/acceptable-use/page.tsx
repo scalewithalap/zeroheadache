@@ -9,61 +9,61 @@ export const metadata = {
 export default function AcceptableUsePage() {
   return (
     <div className="prose prose-slate max-w-none font-sans text-main">
-      <h1 className="text-4xl font-serif text-main mb-2">
+      <h1 className="text-4xl font-serif font-bold italic text-brand mb-1.5">
         Acceptable Use Policy (AUP)
       </h1>
-      <p className="text-sm text-muted font-semibold mb-8">
+      <p className="text-sm text-muted font-semibold mb-5">
         Effective date: July 15, 2026
       </p>
 
       <div className="space-y-6 leading-relaxed font-medium text-muted text-base">
-        <p>
-          You agree <strong>not</strong> to use the Zero Headache Service to:
-        </p>
+        <div className="space-y-3">
+          <p>
+            This policy defines the limits of what you can do on our platform.
+            You cannot use Zero Headache to send unsolicited messages, break
+            consent laws, or attack our infrastructure.
+          </p>
+        </div>
 
-        <ul className="list-disc pl-5 space-y-3.5 text-sm">
-          <li>
-            Contact individuals without a lawful basis or the required legal
-            consent (including violating TCPA/telemarketing regulations and A2P
-            messaging-consent frameworks).
-          </li>
-          <li>
-            Send spam, unsolicited messages, or communications that are
-            deceptive, harassing, threatening, or fraudulent.
-          </li>
-          <li>
-            Impersonate other individuals, or configure the AI agents to
-            dispense regulated advice (legal, medical, financial) or make
-            guarantees you are not authorized to fulfill.
-          </li>
-          <li>
-            Process special-category or health data (PHI) through the Service
-            unless a HIPAA-compliant configuration with a signed Business
-            Associate Agreement (BAA) is explicitly enabled on your account (see
-            our{" "}
-            <a href="/legal/hipaa" className="text-brand font-bold underline">
-              PHI / HIPAA Position
-            </a>
-            ).
-          </li>
-          <li>
-            Violate any applicable laws, carrier rules (including A2P 10DLC
-            restrictions), or policies of connected third-party platforms (such
-            as Facebook, Instagram, WhatsApp, GoHighLevel, HubSpot, etc.).
-          </li>
-          <li>
-            Attempt to disrupt, reverse-engineer, overload, or gain unauthorized
-            access to our systems, servers, or APIs.
-          </li>
-        </ul>
+        <div className="space-y-3 border-t border-border pt-5">
+          <h2 className="text-2xl font-bold text-main">
+            Restricted activities
+          </h2>
+          <p>
+            Do not configure your AI agents or use our infrastructure to do any
+            of the following:
+          </p>
+          <ul className="list-disc pl-5 space-y-2 text-md">
+            <li>
+              Contact people who have not opted in. You must follow TCPA and A2P
+              messaging rules.
+            </li>
+            <li>Send deceptive or harassing messages.</li>
+            <li>
+              Give regulated advice. The agents are built for lead qualification
+              and booking.
+            </li>
+            <li>
+              Process protected health information (PHI) unless you have signed
+              a Business Associate Agreement with us for a HIPAA-compliant
+              workspace.
+            </li>
+            <li>
+              Break the terms of service of the third-party platforms you
+              connect.
+            </li>
+            <li>Reverse-engineer or overload our APIs.</li>
+          </ul>
+        </div>
 
-        <p className="border-t border-border pt-6 mt-6">
-          We reserve the right to suspend or terminate accounts that violate
-          this Acceptable Use Policy, with or without notice, and we will report
-          illegal activities to law enforcement where necessary. You remain
-          fully responsible for the consents and scripts provided to your AI
-          agents.
-        </p>
+        <div className="space-y-3 border-t border-border pt-5">
+          <h2 className="text-2xl font-bold text-main">Enforcement</h2>
+          <p>
+            You are responsible for the prompts, scripts, and consent records in
+            your account. We suspend accounts that break these rules, and we
+            report illegal activity to law enforcement.
+          </p>
+        </div>
       </div>
     </div>
   );

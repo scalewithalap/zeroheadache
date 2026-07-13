@@ -1,3 +1,4 @@
+import Link from "next/link";
 import React from "react";
 
 export const metadata = {
@@ -9,18 +10,16 @@ export const metadata = {
 export default function RefundPolicyPage() {
   return (
     <div className="prose prose-slate max-w-none font-sans text-main">
-      <h1 className="text-4xl font-serif text-main mb-2">
+      <h1 className="text-4xl font-serif font-bold italic text-brand mb-1.5">
         Refund & Billing Policy
       </h1>
-      <p className="text-sm text-muted font-semibold mb-8">
+      <p className="text-sm text-muted font-semibold mb-5">
         Effective date: July 15, 2026
       </p>
 
       <div className="space-y-6 leading-relaxed font-medium text-muted text-base">
-        <div className="space-y-4">
-          <h2 className="text-2xl font-serif text-main">
-            1. Billing structure
-          </h2>
+        <div className="space-y-3">
+          <h2 className="text-2xl font-bold text-main">1. Billing structure</h2>
           <p>Zero Headache operates on a structured pricing model:</p>
           <ul className="list-disc pl-5 space-y-1 text-sm">
             <li>
@@ -39,14 +38,15 @@ export default function RefundPolicyPage() {
             </li>
             <li>
               <strong>Add-ons:</strong> Location expansion ($995 setup),
-              additional CRM integration ($495), extra lead source ($195), and extra concurrent call lines
-              ($15/line/month) are billed upon ordering.
+              additional CRM integration ($495), extra lead source ($195), and
+              extra concurrent call lines ($15/line/month) are billed upon
+              ordering.
             </li>
           </ul>
         </div>
 
-        <div className="space-y-4">
-          <h2 className="text-2xl font-serif text-main">2. Payments & taxes</h2>
+        <div className="space-y-3 border-t border-border pt-5">
+          <h2 className="text-2xl font-bold text-main">2. Payments & taxes</h2>
           <p>
             All financial transactions are processed securely through{" "}
             <strong>Dodo Payments</strong>, our authorized merchant of record.
@@ -55,8 +55,8 @@ export default function RefundPolicyPage() {
           </p>
         </div>
 
-        <div className="space-y-4">
-          <h2 className="text-2xl font-serif text-main">
+        <div className="space-y-3 border-t border-border pt-5">
+          <h2 className="text-2xl font-bold text-main">
             3. Cancellation policy
           </h2>
           <p>
@@ -69,7 +69,7 @@ export default function RefundPolicyPage() {
         </div>
 
         <div className="space-y-4 border-t border-border pt-6">
-          <h2 className="text-2xl font-serif text-main">
+          <h2 className="text-2xl font-bold text-main">
             4. Refund eligibility
           </h2>
           <ul className="list-disc pl-5 space-y-1.5 text-sm">
@@ -90,12 +90,17 @@ export default function RefundPolicyPage() {
         </div>
 
         <div className="space-y-4 pt-4">
-          <h2 className="text-2xl font-serif text-main">5. Billing disputes</h2>
+          <h2 className="text-2xl font-bold text-main">5. Billing disputes</h2>
           <p>
             If you have a billing concern or want to dispute a charge, contact
-            our support team at <code>legal@zeroheadache.co</code> before
-            initiating a chargeback with your bank. We will review your billing
-            concern.
+            our support team at{" "}
+            <Link href="mailto:legal@zeroheadache.co">
+              <code className="text-brand font-semibold">
+                legal@zeroheadache.co
+              </code>
+            </Link>{" "}
+            before initiating a chargeback with your bank. We will review your
+            billing concern promptly.
           </p>
         </div>
       </div>

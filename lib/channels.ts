@@ -38,7 +38,7 @@ export const channelPages: Record<string, ChannelPageData> = {
     iconName: "Phone",
     headline: "Your phone rings. Nobody answers. That customer is gone.",
     subheadline:
-      "Missed calls cost you revenue. Our AI voice agent answers every call in under 60 seconds, qualifies the caller based on your rules, and books the appointment directly into your calendar.",
+      "Missed calls cost you revenue. Our AI voice agent answers every call in under 10 seconds, qualifies the caller based on your rules, and books the appointment directly into your calendar.",
     workflowSteps: [
       {
         label: "Lead arrives",

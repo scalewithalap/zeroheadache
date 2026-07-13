@@ -9,21 +9,21 @@ export const metadata = {
 export default function SmsTermsPage() {
   return (
     <div className="prose prose-slate max-w-none font-sans text-main">
-      <h1 className="text-4xl font-serif text-main mb-2">
+      <h1 className="text-4xl font-serif font-bold italic text-brand mb-1.5">
         SMS / Messaging Terms & Opt-Out
       </h1>
-      <p className="text-sm text-muted font-semibold mb-8">
+      <p className="text-sm text-muted font-semibold mb-5">
         Effective date: July 15, 2026
       </p>
 
-      <div className="space-y-6 leading-relaxed font-medium text-muted text-base">
+      <div className="space-y-4 leading-relaxed font-medium text-muted text-base">
         <p>
           These terms apply to all SMS/text messages and messaging interactions
           conducted by Zero Headache on behalf of a business you have contacted
           or engaged.
         </p>
 
-        <ul className="list-disc pl-5 space-y-3.5 text-sm">
+        <ul className="list-disc pl-5 space-y-3.5 text-md">
           <li>
             <strong>Consent:</strong> Messages are sent on behalf of the
             business you interacted with, based on your explicit request, form
@@ -51,8 +51,8 @@ export default function SmsTermsPage() {
           </li>
         </ul>
 
-        <div className="p-5 bg-surface-2/40 border border-border rounded-2xl">
-          <h4 className="font-bold text-main mb-2">
+        <div className="p-4 bg-brand/5 border border-brand/20 rounded-2xl">
+          <h4 className="font-bold text-brand mb-2 text-xl">
             Internal Note (For Businesses):
           </h4>
           <p className="text-sm">

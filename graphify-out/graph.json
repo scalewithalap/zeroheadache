@@ -43,7 +43,7 @@
       "label": "RootLayout()",
       "file_type": "code",
       "source_file": "app\\layout.tsx",
-      "source_location": "L97",
+      "source_location": "L98",
       "id": "app_layout_rootlayout",
       "community": 8,
       "norm_label": "rootlayout()"
@@ -63,17 +63,8 @@
       "source_file": "app\\page.tsx",
       "source_location": "L1",
       "id": "app_page_tsx",
-      "community": 9,
+      "community": 41,
       "norm_label": "page.tsx"
-    },
-    {
-      "label": "Home()",
-      "file_type": "code",
-      "source_file": "app\\page.tsx",
-      "source_location": "L14",
-      "id": "app_page_home",
-      "community": 9,
-      "norm_label": "home()"
     },
     {
       "label": "sitemap.ts",
@@ -81,7 +72,7 @@
       "source_file": "app\\sitemap.ts",
       "source_location": "L1",
       "id": "app_sitemap_ts",
-      "community": 10,
+      "community": 9,
       "norm_label": "sitemap.ts"
     },
     {
@@ -90,7 +81,7 @@
       "source_file": "app\\sitemap.ts",
       "source_location": "L5",
       "id": "app_sitemap_sitemap",
-      "community": 10,
+      "community": 9,
       "norm_label": "sitemap()"
     },
     {
@@ -99,7 +90,7 @@
       "source_file": "app\\about\\about-content.tsx",
       "source_location": "L1",
       "id": "app_about_about_content_tsx",
-      "community": 41,
+      "community": 42,
       "norm_label": "about-content.tsx"
     },
     {
@@ -108,7 +99,7 @@
       "source_file": "app\\about\\page.tsx",
       "source_location": "L1",
       "id": "app_about_page_tsx",
-      "community": 11,
+      "community": 10,
       "norm_label": "page.tsx"
     },
     {
@@ -117,7 +108,7 @@
       "source_file": "app\\about\\page.tsx",
       "source_location": "L28",
       "id": "about_page_aboutpage",
-      "community": 11,
+      "community": 10,
       "norm_label": "aboutpage()"
     },
     {
@@ -126,7 +117,7 @@
       "source_file": "app\\book-a-call\\book-a-call-content.tsx",
       "source_location": "L1",
       "id": "app_book_a_call_book_a_call_content_tsx",
-      "community": 42,
+      "community": 43,
       "norm_label": "book-a-call-content.tsx"
     },
     {
@@ -135,7 +126,7 @@
       "source_file": "app\\book-a-call\\page.tsx",
       "source_location": "L1",
       "id": "app_book_a_call_page_tsx",
-      "community": 12,
+      "community": 11,
       "norm_label": "page.tsx"
     },
     {
@@ -144,7 +135,7 @@
       "source_file": "app\\book-a-call\\page.tsx",
       "source_location": "L28",
       "id": "book_a_call_page_bookacallpage",
-      "community": 12,
+      "community": 11,
       "norm_label": "bookacallpage()"
     },
     {
@@ -180,7 +171,7 @@
       "source_file": "app\\case-studies\\page.tsx",
       "source_location": "L1",
       "id": "app_case_studies_page_tsx",
-      "community": 13,
+      "community": 12,
       "norm_label": "page.tsx"
     },
     {
@@ -189,7 +180,7 @@
       "source_file": "app\\case-studies\\page.tsx",
       "source_location": "L28",
       "id": "case_studies_page_casestudiespage",
-      "community": 13,
+      "community": 12,
       "norm_label": "casestudiespage()"
     },
     {
@@ -234,7 +225,7 @@
       "source_file": "app\\contact\\contact-content.tsx",
       "source_location": "L1",
       "id": "app_contact_contact_content_tsx",
-      "community": 43,
+      "community": 44,
       "norm_label": "contact-content.tsx"
     },
     {
@@ -243,7 +234,7 @@
       "source_file": "app\\contact\\page.tsx",
       "source_location": "L1",
       "id": "app_contact_page_tsx",
-      "community": 14,
+      "community": 13,
       "norm_label": "page.tsx"
     },
     {
@@ -252,7 +243,7 @@
       "source_file": "app\\contact\\page.tsx",
       "source_location": "L28",
       "id": "contact_page_contactpage",
-      "community": 14,
+      "community": 13,
       "norm_label": "contactpage()"
     },
     {
@@ -315,7 +306,7 @@
       "source_file": "app\\faq\\page.tsx",
       "source_location": "L1",
       "id": "app_faq_page_tsx",
-      "community": 15,
+      "community": 14,
       "norm_label": "page.tsx"
     },
     {
@@ -324,7 +315,7 @@
       "source_file": "app\\faq\\page.tsx",
       "source_location": "L28",
       "id": "faq_page_faqpage",
-      "community": 15,
+      "community": 14,
       "norm_label": "faqpage()"
     },
     {
@@ -351,7 +342,7 @@
       "source_file": "app\\integrations\\integrations-content.tsx",
       "source_location": "L1",
       "id": "app_integrations_integrations_content_tsx",
-      "community": 44,
+      "community": 45,
       "norm_label": "integrations-content.tsx"
     },
     {
@@ -360,7 +351,7 @@
       "source_file": "app\\integrations\\page.tsx",
       "source_location": "L1",
       "id": "app_integrations_page_tsx",
-      "community": 16,
+      "community": 15,
       "norm_label": "page.tsx"
     },
     {
@@ -369,7 +360,7 @@
       "source_file": "app\\integrations\\page.tsx",
       "source_location": "L28",
       "id": "integrations_page_integrationspage",
-      "community": 16,
+      "community": 15,
       "norm_label": "integrationspage()"
     },
     {
@@ -378,15 +369,33 @@
       "source_file": "app\\legal\\layout.tsx",
       "source_location": "L1",
       "id": "app_legal_layout_tsx",
-      "community": 17,
+      "community": 16,
       "norm_label": "layout.tsx"
+    },
+    {
+      "label": "LegalLayout()",
+      "file_type": "code",
+      "source_file": "app\\legal\\layout.tsx",
+      "source_location": "L4",
+      "id": "legal_layout_legallayout",
+      "community": 16,
+      "norm_label": "legallayout()"
+    },
+    {
+      "label": "legal-navigation.tsx",
+      "file_type": "code",
+      "source_file": "app\\legal\\legal-navigation.tsx",
+      "source_location": "L1",
+      "id": "app_legal_legal_navigation_tsx",
+      "community": 17,
+      "norm_label": "legal-navigation.tsx"
     },
     {
       "label": "handleSelectPage()",
       "file_type": "code",
-      "source_file": "app\\legal\\layout.tsx",
-      "source_location": "L68",
-      "id": "legal_layout_handleselectpage",
+      "source_file": "app\\legal\\legal-navigation.tsx",
+      "source_location": "L63",
+      "id": "legal_legal_navigation_handleselectpage",
       "community": 17,
       "norm_label": "handleselectpage()"
     },
@@ -576,7 +585,7 @@
       "source_file": "app\\legal\\terms-of-service\\page.tsx",
       "source_location": "L1",
       "id": "app_legal_terms_of_service_page_tsx",
-      "community": 45,
+      "community": 46,
       "norm_label": "page.tsx"
     },
     {
@@ -639,7 +648,7 @@
       "source_file": "app\\pricing\\pricing-content.tsx",
       "source_location": "L1",
       "id": "app_pricing_pricing_content_tsx",
-      "community": 46,
+      "community": 47,
       "norm_label": "pricing-content.tsx"
     },
     {
@@ -666,7 +675,7 @@
       "source_file": "app\\solutions\\solutions-content.tsx",
       "source_location": "L1",
       "id": "app_solutions_solutions_content_tsx",
-      "community": 47,
+      "community": 48,
       "norm_label": "solutions-content.tsx"
     },
     {
@@ -702,7 +711,7 @@
       "source_file": "components\\channels\\index.tsx",
       "source_location": "L1",
       "id": "components_channels_index_tsx",
-      "community": 48,
+      "community": 49,
       "norm_label": "index.tsx"
     },
     {
@@ -711,7 +720,7 @@
       "source_file": "components\\comparison\\index.tsx",
       "source_location": "L1",
       "id": "components_comparison_index_tsx",
-      "community": 49,
+      "community": 50,
       "norm_label": "index.tsx"
     },
     {
@@ -720,7 +729,7 @@
       "source_file": "components\\crms\\index.tsx",
       "source_location": "L1",
       "id": "components_crms_index_tsx",
-      "community": 50,
+      "community": 51,
       "norm_label": "index.tsx"
     },
     {
@@ -729,7 +738,7 @@
       "source_file": "components\\faq\\index.tsx",
       "source_location": "L1",
       "id": "components_faq_index_tsx",
-      "community": 51,
+      "community": 52,
       "norm_label": "index.tsx"
     },
     {
@@ -738,7 +747,7 @@
       "source_file": "components\\founder\\index.tsx",
       "source_location": "L1",
       "id": "components_founder_index_tsx",
-      "community": 52,
+      "community": 53,
       "norm_label": "index.tsx"
     },
     {
@@ -747,7 +756,7 @@
       "source_file": "components\\hero\\index.tsx",
       "source_location": "L1",
       "id": "components_hero_index_tsx",
-      "community": 53,
+      "community": 54,
       "norm_label": "index.tsx"
     },
     {
@@ -756,7 +765,7 @@
       "source_file": "components\\how-it-works\\index.tsx",
       "source_location": "L1",
       "id": "components_how_it_works_index_tsx",
-      "community": 54,
+      "community": 55,
       "norm_label": "index.tsx"
     },
     {
@@ -819,7 +828,7 @@
       "source_file": "components\\layout\\footer.tsx",
       "source_location": "L1",
       "id": "components_layout_footer_tsx",
-      "community": 55,
+      "community": 56,
       "norm_label": "footer.tsx"
     },
     {
@@ -828,7 +837,7 @@
       "source_file": "components\\layout\\header.tsx",
       "source_location": "L1",
       "id": "components_layout_header_tsx",
-      "community": 56,
+      "community": 57,
       "norm_label": "header.tsx"
     },
     {
@@ -837,7 +846,7 @@
       "source_file": "components\\pricing\\index.tsx",
       "source_location": "L1",
       "id": "components_pricing_index_tsx",
-      "community": 57,
+      "community": 58,
       "norm_label": "index.tsx"
     },
     {
@@ -846,7 +855,7 @@
       "source_file": "components\\problem\\index.tsx",
       "source_location": "L1",
       "id": "components_problem_index_tsx",
-      "community": 58,
+      "community": 59,
       "norm_label": "index.tsx"
     },
     {
@@ -898,7 +907,7 @@
       "label": "getRotationTransition()",
       "file_type": "code",
       "source_file": "components\\shared\\circular-text.tsx",
-      "source_location": "L18",
+      "source_location": "L20",
       "id": "shared_circular_text_getrotationtransition",
       "community": 4,
       "norm_label": "getrotationtransition()"
@@ -907,7 +916,7 @@
       "label": "getTransition()",
       "file_type": "code",
       "source_file": "components\\shared\\circular-text.tsx",
-      "source_location": "L31",
+      "source_location": "L33",
       "id": "shared_circular_text_gettransition",
       "community": 4,
       "norm_label": "gettransition()"
@@ -916,7 +925,7 @@
       "label": "CircularText()",
       "file_type": "code",
       "source_file": "components\\shared\\circular-text.tsx",
-      "source_location": "L40",
+      "source_location": "L42",
       "id": "shared_circular_text_circulartext",
       "community": 4,
       "norm_label": "circulartext()"
@@ -943,7 +952,7 @@
       "label": "step()",
       "file_type": "code",
       "source_file": "components\\shared\\curved-text-marquee.tsx",
-      "source_location": "L128",
+      "source_location": "L133",
       "id": "shared_curved_text_marquee_step",
       "community": 2,
       "norm_label": "step()"
@@ -952,7 +961,7 @@
       "label": "onPointerDown()",
       "file_type": "code",
       "source_file": "components\\shared\\curved-text-marquee.tsx",
-      "source_location": "L147",
+      "source_location": "L152",
       "id": "shared_curved_text_marquee_onpointerdown",
       "community": 2,
       "norm_label": "onpointerdown()"
@@ -961,7 +970,7 @@
       "label": "onPointerMove()",
       "file_type": "code",
       "source_file": "components\\shared\\curved-text-marquee.tsx",
-      "source_location": "L156",
+      "source_location": "L161",
       "id": "shared_curved_text_marquee_onpointermove",
       "community": 2,
       "norm_label": "onpointermove()"
@@ -970,7 +979,7 @@
       "label": "endDrag()",
       "file_type": "code",
       "source_file": "components\\shared\\curved-text-marquee.tsx",
-      "source_location": "L172",
+      "source_location": "L177",
       "id": "shared_curved_text_marquee_enddrag",
       "community": 2,
       "norm_label": "enddrag()"
@@ -981,7 +990,7 @@
       "source_file": "components\\shared\\logo-marquee.tsx",
       "source_location": "L1",
       "id": "components_shared_logo_marquee_tsx",
-      "community": 59,
+      "community": 60,
       "norm_label": "logo-marquee.tsx"
     },
     {
@@ -1026,7 +1035,7 @@
       "source_file": "components\\shared\\testimonials-marquee.tsx",
       "source_location": "L1",
       "id": "components_shared_testimonials_marquee_tsx",
-      "community": 60,
+      "community": 61,
       "norm_label": "testimonials-marquee.tsx"
     },
     {
@@ -1035,7 +1044,7 @@
       "source_file": "components\\testimonials\\index.tsx",
       "source_location": "L1",
       "id": "components_testimonials_index_tsx",
-      "community": 61,
+      "community": 62,
       "norm_label": "index.tsx"
     },
     {
@@ -1071,7 +1080,7 @@
       "source_file": "components\\use-cases\\use-case-visuals.tsx",
       "source_location": "L1",
       "id": "components_use_cases_use_case_visuals_tsx",
-      "community": 62,
+      "community": 63,
       "norm_label": "use-case-visuals.tsx"
     },
     {
@@ -1080,7 +1089,7 @@
       "source_file": "lib\\case-studies.ts",
       "source_location": "L1",
       "id": "lib_case_studies_ts",
-      "community": 63,
+      "community": 64,
       "norm_label": "case-studies.ts"
     },
     {
@@ -1089,7 +1098,7 @@
       "source_file": "lib\\channels.ts",
       "source_location": "L1",
       "id": "lib_channels_ts",
-      "community": 64,
+      "community": 65,
       "norm_label": "channels.ts"
     },
     {
@@ -1098,7 +1107,7 @@
       "source_file": "lib\\faqs.ts",
       "source_location": "L1",
       "id": "lib_faqs_ts",
-      "community": 65,
+      "community": 66,
       "norm_label": "faqs.ts"
     },
     {
@@ -1107,7 +1116,7 @@
       "source_file": "lib\\industries.ts",
       "source_location": "L1",
       "id": "lib_industries_ts",
-      "community": 66,
+      "community": 67,
       "norm_label": "industries.ts"
     }
   ],
@@ -1116,24 +1125,12 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app\\layout.tsx",
-      "source_location": "L97",
+      "source_location": "L98",
       "weight": 1.0,
       "_src": "app_layout_tsx",
       "_tgt": "app_layout_rootlayout",
       "source": "app_layout_tsx",
       "target": "app_layout_rootlayout",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app\\page.tsx",
-      "source_location": "L14",
-      "weight": 1.0,
-      "_src": "app_page_tsx",
-      "_tgt": "app_page_home",
-      "source": "app_page_tsx",
-      "target": "app_page_home",
       "confidence_score": 1.0
     },
     {
@@ -1380,12 +1377,24 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app\\legal\\layout.tsx",
-      "source_location": "L68",
+      "source_location": "L4",
       "weight": 1.0,
       "_src": "app_legal_layout_tsx",
-      "_tgt": "legal_layout_handleselectpage",
+      "_tgt": "legal_layout_legallayout",
       "source": "app_legal_layout_tsx",
-      "target": "legal_layout_handleselectpage",
+      "target": "legal_layout_legallayout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app\\legal\\legal-navigation.tsx",
+      "source_location": "L63",
+      "weight": 1.0,
+      "_src": "app_legal_legal_navigation_tsx",
+      "_tgt": "legal_legal_navigation_handleselectpage",
+      "source": "app_legal_legal_navigation_tsx",
+      "target": "legal_legal_navigation_handleselectpage",
       "confidence_score": 1.0
     },
     {
@@ -1656,7 +1665,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "components\\shared\\circular-text.tsx",
-      "source_location": "L18",
+      "source_location": "L20",
       "weight": 1.0,
       "_src": "components_shared_circular_text_tsx",
       "_tgt": "shared_circular_text_getrotationtransition",
@@ -1668,7 +1677,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "components\\shared\\circular-text.tsx",
-      "source_location": "L31",
+      "source_location": "L33",
       "weight": 1.0,
       "_src": "components_shared_circular_text_tsx",
       "_tgt": "shared_circular_text_gettransition",
@@ -1680,7 +1689,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "components\\shared\\circular-text.tsx",
-      "source_location": "L40",
+      "source_location": "L42",
       "weight": 1.0,
       "_src": "components_shared_circular_text_tsx",
       "_tgt": "shared_circular_text_circulartext",
@@ -1692,7 +1701,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "components\\shared\\circular-text.tsx",
-      "source_location": "L32",
+      "source_location": "L34",
       "weight": 1.0,
       "_src": "shared_circular_text_gettransition",
       "_tgt": "shared_circular_text_getrotationtransition",
@@ -1716,7 +1725,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "components\\shared\\curved-text-marquee.tsx",
-      "source_location": "L128",
+      "source_location": "L133",
       "weight": 1.0,
       "_src": "components_shared_curved_text_marquee_tsx",
       "_tgt": "shared_curved_text_marquee_step",
@@ -1728,7 +1737,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "components\\shared\\curved-text-marquee.tsx",
-      "source_location": "L147",
+      "source_location": "L152",
       "weight": 1.0,
       "_src": "components_shared_curved_text_marquee_tsx",
       "_tgt": "shared_curved_text_marquee_onpointerdown",
@@ -1740,7 +1749,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "components\\shared\\curved-text-marquee.tsx",
-      "source_location": "L156",
+      "source_location": "L161",
       "weight": 1.0,
       "_src": "components_shared_curved_text_marquee_tsx",
       "_tgt": "shared_curved_text_marquee_onpointermove",
@@ -1752,7 +1761,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "components\\shared\\curved-text-marquee.tsx",
-      "source_location": "L172",
+      "source_location": "L177",
       "weight": 1.0,
       "_src": "components_shared_curved_text_marquee_tsx",
       "_tgt": "shared_curved_text_marquee_enddrag",

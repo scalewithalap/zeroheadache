@@ -176,11 +176,11 @@ export default function FounderNote() {
           >
             <Zap className="w-4 h-4 shrink-0" />
             <span className="text-base font-semibold font-sans">
-              Answers every lead in{" "}
+              Answers every call in{" "}
               <span className="underline underline-offset-2 decoration-1">
-                &lt;60 seconds
+                under 10 seconds
               </span>
-              . Guaranteed!
+              .
             </span>
           </motion.div>
         </div>

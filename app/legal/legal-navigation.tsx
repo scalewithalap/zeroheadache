@@ -11,16 +11,22 @@ import {
   Cookie,
   UserCheck,
   Brain,
-  Video,
   MessageSquare,
   HelpCircle,
   Undo2,
   ChevronDown,
+  PhoneCall,
 } from "lucide-react";
 
 const legalLinks = [
   { name: "Privacy Policy", href: "/legal/privacy-policy", icon: ShieldCheck },
   { name: "Terms of Service", href: "/legal/terms-of-service", icon: Scale },
+  { name: "SLA Terms / Guarantee", href: "/legal/sla-terms", icon: HelpCircle },
+  {
+    name: "Refund & Billing Policy",
+    href: "/legal/refund-policy",
+    icon: Undo2,
+  },
   { name: "Data Processing Agreement", href: "/legal/dpa", icon: FileText },
   { name: "Sub-processor List", href: "/legal/subprocessors", icon: Database },
   { name: "Cookie Policy", href: "/legal/cookie-policy", icon: Cookie },
@@ -37,18 +43,12 @@ const legalLinks = [
   {
     name: "Call Recording & Consent",
     href: "/legal/call-recording",
-    icon: Video,
+    icon: PhoneCall,
   },
   {
     name: "SMS / Messaging Terms",
     href: "/legal/sms-terms",
     icon: MessageSquare,
-  },
-  { name: "SLA / Guarantee Terms", href: "/legal/sla-terms", icon: HelpCircle },
-  {
-    name: "Refund & Billing Policy",
-    href: "/legal/refund-policy",
-    icon: Undo2,
   },
 ];
 
@@ -110,10 +110,7 @@ export default function LegalNavigation() {
       </div>
 
       {/* DESKTOP SIDEBAR NAVIGATION */}
-      <aside className="hidden lg:block lg:col-span-4 sticky top-28 bg-surface border border-border p-6 rounded-3xl shadow-xs space-y-2">
-        <div className="text-sm font-sans uppercase tracking-widest text-brand bg-brand/5 border border-brand/10 px-3 py-1.5 rounded-lg w-fit mb-6 font-bold">
-          Compliance Center
-        </div>
+      <aside className="hidden lg:block lg:col-span-4 sticky top-28 bg-surface border border-border p-4 rounded-3xl shadow-xs space-y-2">
         <nav className="flex flex-col gap-1">
           {legalLinks.map((link) => {
             const LinkIcon = link.icon;
@@ -121,14 +118,14 @@ export default function LegalNavigation() {
               <Link
                 key={link.name}
                 href={link.href}
-                className={`flex items-center gap-3 px-4 py-3 rounded-xl font-medium text-sm transition-colors ${
+                className={`flex items-center gap-2 px-6 py-3 rounded-xl font-medium text-md transition-colors ${
                   pathname === link.href
-                    ? "bg-brand/5 text-brand font-semibold border-l-4 border-brand pl-3"
-                    : "text-muted hover:bg-surface-2 hover:text-main"
+                    ? "bg-brand/5 text-brand font-semibold border-l-4 border-brand pl-5"
+                    : "text-muted hover:bg-brand/5 hover:text-main"
                 }`}
               >
                 <LinkIcon
-                  className={`w-4 h-4 ${pathname === link.href ? "text-brand" : "text-muted"}`}
+                  className={`w-4.5 h-4.5 ${pathname === link.href ? "text-brand" : "text-muted"}`}
                 />
                 {link.name}
               </Link>
