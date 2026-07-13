@@ -266,32 +266,32 @@ export default function ChannelsGrid() {
             className="flex items-center justify-center gap-3 mb-4"
           >
             <div className="h-px w-8 bg-brand/30" />
-            <p className="text-sm font-sans font-medium uppercase tracking-widest text-brand">
+            <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
               Omnichannel Coverage
             </p>
             <div className="h-px w-8 bg-brand/30" />
           </motion.div>
-          <motion.h2
+          <motion.h3
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl font-serif text-main mb-2 md:mb-4 leading-none"
+            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-2.25 tracking-[-1]"
           >
             Any Channel. Any Time.{" "}
             <span className="text-gradient-underline">Booked Instantly.</span>
-          </motion.h2>
+          </motion.h3>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-5xl"
+            className="text-base md:text-lg text-muted max-w-5xl mx-auto leading-snug font-medium"
           >
-            We cover all the major channels where customers reach you — phone
-            calls, texts, social DMs, emails, Google ads, Meta ads, lead forms,
-            web chat, etc. Every lead is answered, qualified & booked
-            automatically.
+            Your customers don't just call anymore. They message you across 12
+            inbound channels like SMS, social media DMs, emails, lead forms, web
+            forms, AI chat, etc. If a lead reaches out, we answer them —
+            instantly.
           </motion.p>
         </div>
 

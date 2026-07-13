@@ -115,8 +115,9 @@ export default function Pricing() {
                       </p>
                     </div>
                     <p className="text-sm text-muted leading-relaxed">
-                      Covers lead sources & CRM integrations, onboarding, custom
-                      qualification rules design, agent training & more.
+                      Covers building your AI agent, connecting your channels,
+                      calendar & CRM, writing custom scripts, prompts & rules,
+                      and live testing before go-live.
                     </p>
                   </div>
                 </div>

@@ -24,21 +24,21 @@ export default function TestimonialsSection({
           className="flex items-center justify-center gap-3 mb-4"
         >
           <div className="h-px w-8 bg-brand/30" />
-          <p className="text-sm font-sans font-medium uppercase tracking-widest text-brand">
-            The Proof
+          <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
+            What Our Customers Say
           </p>
           <div className="h-px w-8 bg-brand/30" />
         </motion.div>
-        <motion.h2
+        <motion.h3
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-50px" }}
           transition={{ duration: 0.25, delay: 0.15 }}
-          className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none"
+          className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-2.25 tracking-[-1]"
         >
           They've Stopped Missing Calls. <br className="md:hidden" />
-          <span className="text-gradient-underline">You Can Too!</span>
-        </motion.h2>
+          <span className="text-gradient-underline">So Can You.</span>
+        </motion.h3>
         <motion.p
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -46,8 +46,9 @@ export default function TestimonialsSection({
           transition={{ duration: 0.25, delay: 0.2 }}
           className="text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-5xl"
         >
-          See how local service operators use our AI receptionist to answer the
-          phone at 8 PM, qualify leads instantly, and keep their calendars full.
+          See how local service operators use our AI agent to answer the leads
+          while you're busy on the job, qualify leads instantly, and keep their
+          calendars full.
         </motion.p>
       </div>
 

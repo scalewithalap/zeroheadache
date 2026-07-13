@@ -19,22 +19,27 @@ const bricolageGrotesque = Bricolage_Grotesque({
 });
 
 export const metadata: Metadata = {
-  title: "Zero Headache | 24/7 AI-Native Lead Capture, Qualify & Book",
+  title:
+    "Zero Headache - The 24/7 fully-managed AI that answers every lead for local service businesses.",
   description:
-    "You didn't build your business to babysit a phone. Zero Headache answers, qualifies, and books every lead across 10 channels — 24/7/365 — and syncs each booking to your CRM.",
+    "A fully-managed AI that answers every inbound lead in under 60 seconds, qualifies it, and books the appointment into your CRM. 24/7, across 12 channels.",
   metadataBase: new URL("https://zeroheadache.co"),
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
-    title: "Zero Headache | 24/7 AI-Native Lead Capture, Qualify & Book",
+    title:
+      "Zero Headache - The 24/7 fully-managed AI that answers every lead for local service businesses.",
     description:
-      "Stop losing leads to voicemail. Zero Headache captures, qualifies, and books leads 24/7/365 across 10 channels.",
+      "Answers every inbound lead in under 60 seconds, qualifies it against your rules, and books the appointment straight into your CRM. 24/7, across 12 channels.",
     url: "https://zeroheadache.co",
     siteName: "Zero Headache",
     images: [
       {
-        url: "/og-image.jpg",
+        url: "/og.webp",
         width: 1200,
         height: 630,
-        alt: "Zero Headache - 24/7 AI-Native Lead Capture & Booking",
+        alt: "Zero Headache - The 24/7 fully-managed AI that answers every lead for local service businesses.",
       },
     ],
     locale: "en_US",
@@ -42,11 +47,51 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Zero Headache | 24/7 AI-Native Lead Capture, Qualify & Book",
+    title:
+      "Zero Headache - The 24/7 fully-managed AI that answers every lead for local service businesses.",
     description:
-      "Stop losing leads to voicemail. Zero Headache captures, qualifies, and books leads 24/7/365 across 10 channels.",
-    images: ["/og-image.jpg"],
+      "Every lead your service business gets, answered in under 60 seconds, qualified, and booked on your calendar. 24/7, across 12 channels.",
+    images: ["/og.webp"],
   },
+};
+// TODO: Create OG image.
+
+const organizationSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://zeroheadache.co/#organization",
+      name: "Zero Headache",
+      url: "https://zeroheadache.co",
+      logo: "https://zeroheadache.co/logo.webp",
+      description:
+        "Fully managed AI service that answers every inbound lead for local service businesses, qualifies each one, and books the appointment into the CRM. 24/7/365 across 12 channels.",
+      founder: {
+        "@type": "Person",
+        name: "Alap Putatunda",
+        url: "https://www.linkedin.com/in/scalewithalap",
+      },
+      contactPoint: {
+        "@type": "ContactPoint",
+        email: "alap@zeroheadache.co",
+        contactType: "sales",
+        availableLanguage: ["English"],
+      },
+      sameAs: [
+        "https://x.com/scalewithalap",
+        "https://www.linkedin.com/in/scalewithalap",
+      ],
+      areaServed: ["US", "GB", "EU", "AU", "NZ", "AE", "IN", "JP", "SG"],
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://zeroheadache.co/#website",
+      url: "https://zeroheadache.co",
+      name: "Zero Headache",
+      publisher: { "@id": "https://zeroheadache.co/#organization" },
+    },
+  ],
 };
 
 export default function RootLayout({
@@ -60,7 +105,14 @@ export default function RootLayout({
       className={`${instrumentSerif.variable} ${bricolageGrotesque.variable} h-full antialiased`}
       suppressHydrationWarning
     >
-      <head />
+      <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(organizationSchema),
+          }}
+        />
+      </head>
       <body
         className="min-h-full flex flex-col font-sans text-main relative overflow-x-hidden"
         suppressHydrationWarning

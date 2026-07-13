@@ -183,21 +183,21 @@ export default function ComparisonTable() {
             className="flex items-center justify-center gap-3 mb-4"
           >
             <div className="h-px w-8 bg-brand/20" />
-            <p className="text-sm font-sans font-medium uppercase tracking-widest text-brand">
+            <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
               Competitive Matrix
             </p>
             <div className="h-px w-8 bg-brand/20" />
           </motion.div>
-          <motion.h2
+          <motion.h3
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl font-serif text-main mb-2 md:mb-4 leading-none"
+            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-2.25 tracking-[-1]"
           >
             The Old Way is Broken.{" "}
             <span className="text-gradient-underline">See Why We Win!</span>
-          </motion.h2>
+          </motion.h3>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -207,9 +207,8 @@ export default function ComparisonTable() {
           >
             Most solutions drain your budget by charging for minutes answered,
             software seats, or empty clicks — whether they deliver results or
-            not. But we are 100% outcome-driven, meaning you only pay when a
-            fully qualified lead drops an appointment directly onto your
-            calendar.
+            not. We operate purely on outcomes! You only pay when a fully
+            qualified lead drops an appointment directly onto your calendar.
           </motion.p>
         </div>
 
@@ -444,7 +443,7 @@ export default function ComparisonTable() {
       </div>
 
       <CurvedLoop
-        marqueeText="10X YOUR LEAD CONVERSION ✦ FASTER THAN CALL CENTERS ✦ SMARTER THAN AUTORESPONDERS ✦ THE FUTURE OF INBOUND LEAD CAPTURE WITH AI ✦ "
+        marqueeText="ZERO MISSED CALLS ✦ FASTER THAN CALL CENTERS ✦ SMARTER THAN AUTORESPONDERS ✦ FULLY MANAGED LEAD CAPTURE WITH AI ✦ "
         speed={1}
         curveAmount={500}
         interactive={false}

@@ -113,10 +113,10 @@ export default function Hero() {
             }}
             className="text-lg md:text-xl text-main mb-6 font-medium mx-auto max-w-4xl"
           >
-            That missed call at 8 PM? Your competitor answered it. Our AI CSR
-            answers every lead on 10+ channels, qualifies them, books the
-            appointment, and syncs it in your CRM in real-time, 24/7. So that
-            you & your team can focus on the work that matters.
+            That missed call at 8 PM? Your competitor answered it. Our AI agent
+            answers every lead across 12 channels, qualifies them, books the
+            appointment, and syncs it into your CRM, 24/7. So that you & your
+            team can focus on the work that matters.
           </motion.p>
 
           {/* Hero Pill CTA */}

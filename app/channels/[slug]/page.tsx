@@ -34,6 +34,9 @@ export async function generateMetadata({
   return {
     title,
     description,
+    alternates: {
+      canonical: `/channels/${slug}`,
+    },
     openGraph: {
       title,
       description,
@@ -74,5 +77,38 @@ export default async function ChannelPage({
     notFound();
   }
 
-  return <ChannelPageContent channel={channel} />;
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: "https://zeroheadache.co",
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Channels",
+        item: "https://zeroheadache.co/integrations",
+      },
+      {
+        "@type": "ListItem",
+        position: 3,
+        name: channel.name,
+        item: `https://zeroheadache.co/channels/${slug}`,
+      },
+    ],
+  };
+
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
+      <ChannelPageContent channel={channel} />
+    </>
+  );
 }

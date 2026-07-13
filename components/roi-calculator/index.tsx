@@ -112,36 +112,38 @@ export default function RoiCalculator({
             className="flex items-center justify-center gap-3 mb-4"
           >
             <div className="h-px w-8 bg-brand/30" />
-            <p className="text-sm font-sans font-medium uppercase tracking-widest text-brand">
+            <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
               Calculate Your Potential ROI
             </p>
             <div className="h-px w-8 bg-brand/30" />
           </motion.div>
 
-          <motion.h2
+          <motion.h3
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl font-serif text-main mb-2 md:mb-4 leading-none"
+            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-2.25 tracking-[-1]"
           >
-            How Much Unanswered Leads{" "}
-            <span className="text-gradient-underline">Really Cost You?</span>
-          </motion.h2>
+            How Much Do{" "}
+            <span className="text-gradient-underline">
+              Unanswered Leads Cost You?
+            </span>
+          </motion.h3>
 
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-6xl md:px-4"
+            className="text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-5xl"
           >
-            Every missed call is a missed paycheck. Adjust the sliders below to
+            Every missed call is a missed paycheck! Adjust the sliders below to
             uncover the revenue quietly bleeding from your business each month.
             The upside?{" "}
             <span className="text-main font-semibold">
-              AI speed-to-lead systems & AI receptionists have already reclaimed
-              $42,000+ in lost revenue annually
+              AI front-desk agents have already recovered $42,000+ in lost
+              revenue annually
             </span>{" "}
             for businesses just like yours.
           </motion.p>
@@ -484,7 +486,7 @@ export default function RoiCalculator({
                           Work on your marketing first
                         </span>
                       ) : (
-                        <span className="text-2xl font-serif font-bold text-accent leading-none">
+                        <span className="text-2xl font-serif font-bold text-accent leading-none tracking-wide">
                           {recommendedPlan.name} Plan (
                           {formatCurrency(recommendedPlan.price)}/mo)
                         </span>
@@ -499,7 +501,7 @@ export default function RoiCalculator({
                       Potential ROI
                     </p>
                     <div className="flex items-baseline justify-center sm:justify-end gap-1.5 py-1">
-                      <div className="text-2xl font-serif text-success font-bold leading-none flex items-center gap-1.5 justify-center sm:justify-end">
+                      <div className="text-2xl tracking-wide font-serif text-success font-bold leading-none flex items-center gap-1.5 justify-center sm:justify-end">
                         <TrendingUp className="w-5 h-5 text-success" />
                         {roiMultiple}x Return
                       </div>

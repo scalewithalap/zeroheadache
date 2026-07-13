@@ -22,21 +22,21 @@ export default function FounderNote() {
             className="flex items-center justify-center gap-3 mb-4"
           >
             <div className="h-px w-8 bg-brand/30" />
-            <p className="text-sm font-sans font-medium uppercase tracking-widest text-brand">
+            <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
               A Message From the Founder.
             </p>
             <div className="h-px w-8 bg-brand/30" />
           </motion.div>
-          <motion.h2
+          <motion.h3
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl font-serif text-main mb-2 md:mb-4 leading-none"
+            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-2.25 tracking-[-1]"
           >
             Missed Leads are Costing You{" "}
             <span className="text-gradient-underline">Thousands!</span>
-          </motion.h2>
+          </motion.h3>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -86,7 +86,7 @@ export default function FounderNote() {
                 className="text-lg md:text-xl text-muted font-medium leading-relaxed mb-8 space-y-1.5 list-disc pl-6 marker:text-brand/80"
               >
                 <li>
-                  We build, deploy & actively manage your custom AI agents.
+                  We build, deploy & actively manage your custom AI agent.
                 </li>
                 <li>
                   First it learns, then it books jobs into your calendar & CRM,
@@ -118,7 +118,7 @@ export default function FounderNote() {
                     Know More About Me 👇
                   </div>
                   <Link
-                    href="https://scalewithalap.com"
+                    href="https://scalewithalap.com/"
                     target="_blank"
                     className="inline-flex items-center gap-1 text-lg text-brand font-sans font-bold hover:text-accent leading-none"
                   >

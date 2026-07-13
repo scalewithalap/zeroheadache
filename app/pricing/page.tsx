@@ -1,146 +1,30 @@
-"use client";
+import type { Metadata } from "next";
+import PricingContent from "./pricing-content";
 
-import { Star, CalendarClock } from "lucide-react";
-import Pricing from "@/components/pricing";
-import { motion } from "motion/react";
-import Link from "next/link";
-import Image from "next/image";
-import { pricingFaqs } from "@/lib/faqs";
-import TestimonialsSection from "@/components/testimonials";
-import Faq from "@/components/faq";
-import FounderNote from "@/components/founder";
-import RoiCalculator from "@/components/roi-calculator";
-import { LogoMarquee } from "@/components/shared/logo-marquee";
+export const metadata: Metadata = {
+  title: "Pricing — Zero Headache",
+  description:
+    "Three flat-rate plans from $997 to $2,997/month. No per-minute charges, no per-text fees, no token costs. Includes AI voice, SMS, email, chat, social DMs, CRM sync, and calendar booking.",
+  alternates: {
+    canonical: "/pricing",
+  },
+  openGraph: {
+    title: "Pricing — Zero Headache",
+    description:
+      "Three flat-rate plans from $997 to $2,997/month. No per-minute charges, no per-text fees, no token costs. Includes AI voice, SMS, email, chat, social DMs, CRM sync, and calendar booking.",
+    url: "https://zeroheadache.co/pricing",
+    siteName: "Zero Headache",
+    locale: "en_US",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Pricing — Zero Headache",
+    description:
+      "Flat-rate AI lead answering from $997/month. No per-minute charges, no hidden fees.",
+  },
+};
 
 export default function PricingPage() {
-  return (
-    <main className="flex-1 flex flex-col w-full relative overflow-hidden">
-      {/* Hero Section */}
-      <section className="relative flex items-center overflow-hidden bg-bg pt-16 md:pt-22">
-        {/* Background Gradients */}
-        <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
-          <div className="absolute top-[-20%] left-[-10%] w-[60%] h-[60%] rounded-full bg-accent-3/30 filter blur-[150px] animate-glow-1" />
-          <div className="absolute top-[30%] right-[-20%] w-[70%] h-[70%] rounded-full bg-accent-2/20 filter blur-[150px] animate-glow-2" />
-          <div className="absolute bottom-[-10%] left-[10%] w-[50%] h-[50%] rounded-full bg-accent-3/15 filter blur-[150px] animate-glow-3" />
-        </div>
-
-        <div className="mx-auto max-w-7xl relative z-10 flex flex-col items-center justify-center py-12">
-          {/* Header Section */}
-          <div className="text-center mx-auto">
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.25, delay: 0.1 }}
-              className="flex items-center justify-center gap-3 mb-4 md:mb-6"
-            >
-              <div className="h-px w-8 bg-brand/30" />
-              <p className="text-sm font-sans font-semibold uppercase tracking-[0.2em] text-brand">
-                No Hidden Fees. Ever.
-              </p>
-              <div className="h-px w-8 bg-brand/30" />
-            </motion.div>
-            <motion.h1
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.25, delay: 0.15 }}
-              className="italic text-4xl sm:text-5xl md:text-7xl font-serif text-main mx-auto mb-2 md:mb-4 leading-none tracking-tight"
-            >
-              Outcome-based Pricing.{" "}
-              <span className="text-gradient-underline">Built for ROI.</span>
-            </motion.h1>
-            <motion.p
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.25, delay: 0.2 }}
-              className="text-lg md:text-xl text-muted font-medium mx-auto max-w-5xl"
-            >
-              Instead of charging for raw usage, token consumption, or software
-              seats, Zero Headache operates purely on an outcome-based model.
-              You pay for qualified engagements.
-            </motion.p>
-
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.25 }}
-              className="flex flex-col sm:flex-row items-center justify-center gap-4 text-center sm:text-left py-6 md:py-8"
-            >
-              {/* Avatar Stack */}
-              <div className="flex -space-x-3 overflow-hidden">
-                {[
-                  "/testimonials/alex.webp",
-                  "/testimonials/chloe.webp",
-                  "/testimonials/david.webp",
-                  "/testimonials/james.webp",
-                  "/testimonials/nina.webp",
-                ].map((src, idx) => (
-                  <Image
-                    key={src}
-                    src={src}
-                    alt={`Client Avatar ${idx + 1}`}
-                    width={48}
-                    height={48}
-                    className="inline-block h-12 w-12 rounded-full border-brand/50 border-2 object-cover"
-                  />
-                ))}
-              </div>
-              {/* Trust Text & Stars */}
-              <div className="flex flex-col items-center sm:items-start gap-1">
-                <div className="flex items-center gap-0.5">
-                  {Array.from({ length: 5 }).map((_, i) => (
-                    <Star key={i} className="w-4 h-4 fill-accent text-accent" />
-                  ))}
-                  <span className="text-base font-sans font-bold text-muted ml-1.5">
-                    Rated 5.0 by the top founders
-                  </span>
-                </div>
-                <p className="text-sm font-sans font-semibold text-main leading-tight">
-                  Trusted by the{" "}
-                  <span className="text-brand font-bold">fastest growing</span>{" "}
-                  service businesses.
-                </p>
-              </div>
-            </motion.div>
-
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.25, delay: 0.3 }}
-              className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4 w-full sm:w-auto mx-auto md:mt-1"
-            >
-              <Link
-                href="/book-a-call"
-                className="inline-flex items-center justify-center gap-2 bg-brand text-white hover:text-brand font-semibold px-5 py-2.5 rounded-full hover:bg-transparent border-2 border-brand transition-all duration-200 shadow-md hover:shadow-lg group text-base text-center cursor-pointer"
-              >
-                Talk to an AI Expert
-                <CalendarClock className="w-4 h-4" />
-              </Link>
-            </motion.div>
-          </div>
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.25, delay: 0.35 }}
-          >
-            <LogoMarquee className="pt-7.5 md:pt-15 relative z-10" />
-          </motion.div>
-
-          {/* Pricing Section */}
-          <Pricing />
-        </div>
-      </section>
-
-      {/* Interactive ROI Calculator */}
-      <RoiCalculator className="bg-surface" showMarquee={false} />
-
-      {/* ─── Testimonials Section ─── */}
-      <TestimonialsSection className="bg-surface" />
-
-      {/* ─── Founder Note Section ─── */}
-      <FounderNote />
-
-      {/* FAQs Section */}
-      <Faq className="bg-surface" faqs={pricingFaqs} />
-    </main>
-  );
+  return <PricingContent />;
 }

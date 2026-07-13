@@ -73,7 +73,7 @@ export default function CrmPartnersSection() {
           className="flex items-center justify-center gap-3 mb-4"
         >
           <div className="h-px w-8 bg-brand/30" />
-          <p className="text-sm font-sans font-medium uppercase tracking-widest text-brand">
+          <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
             Zero-Friction Integration
           </p>
           <div className="h-px w-8 bg-brand/30" />
@@ -83,7 +83,7 @@ export default function CrmPartnersSection() {
           initial={{ opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
           transition={{ duration: 0.25, delay: 0.15 }}
-          className="italic text-4xl md:text-5xl lg:text-6xl font-serif text-main mb-2 md:mb-4 leading-none"
+          className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-2.25 tracking-[-1]"
         >
           Your Existing CRM.{" "}
           <span className="text-gradient-underline">Synced in Seconds.</span>
@@ -93,11 +93,11 @@ export default function CrmPartnersSection() {
           initial={{ opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
           transition={{ duration: 0.25, delay: 0.2 }}
-          className="text-base md:text-lg text-muted max-w-5xl mx-auto leading-snug font-medium"
+          className="text-base md:text-lg text-muted max-w-5xl mx-auto leading-snug font-medium md:px-12"
         >
-          Every lead your AI employee qualifies drops instantly into your
-          existing CRM. No manual data entry, no setup headaches, and no new
-          tools to learn — just a seamless, automated flow of booked revenue.
+          Every lead your AI agent qualifies drops instantly into your existing
+          CRM. No manual data entry, no new tools to learn, and no new software
+          to configure — just an automated flow of booked revenue.
         </motion.p>
       </div>
 

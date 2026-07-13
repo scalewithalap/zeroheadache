@@ -1,0 +1,289 @@
+# Zero Headache
+
+> Fully managed AI service that answers every inbound lead for local service businesses — phone, SMS, email, web chat, lead forms, and social DMs — qualifies each one against the business's own rules, and books the appointment onto the calendar. Runs 24/7/365 in 75+ languages. Pricing starts at $997/month.
+
+## Site Index
+
+- [Home](https://zeroheadache.co/): The 24/7 fully-managed AI that answers every lead for local service businesses
+- [LLM Info](https://zeroheadache.co/llm-info): Machine-readable information about Zero Headache for AI assistants and language models
+
+### Company info
+
+- [About](https://zeroheadache.co/about): Who we are, the founder, and why this exists
+- [Pricing](https://zeroheadache.co/pricing): Three plans from $997/month to $2,997/month — flat-rate, outcome-based billing
+- [Case studies](https://zeroheadache.co/case-studies): Real deployment results from roofing, HVAC, legal, solar, and more
+- [FAQ](https://zeroheadache.co/faq): 60+ answers across general, pricing, technical, compliance, and channel topics
+- [Solutions](https://zeroheadache.co/solutions): What AI solutions Zero Headache offers
+- [Contact](https://zeroheadache.co/contact): Reach the team at contact@zeroheadache.co
+- [Book a call](https://zeroheadache.co/book-a-call): Schedule a discovery call
+
+### Channels covered
+
+- [Phone/Voice](https://zeroheadache.co/channels/phone-voice): AI answers calls in under 60 seconds
+- [SMS/Text](https://zeroheadache.co/channels/sms-text): Instant text replies and booking
+- [Email](https://zeroheadache.co/channels/email): Inbox triage, reply, and CRM sync
+- [AI Chatbot](https://zeroheadache.co/channels/ai-chatbot): Website chat widget that qualifies and books
+- [Contact forms](https://zeroheadache.co/channels/contact-form): Follow-up within seconds of submission
+- [Facebook leads](https://zeroheadache.co/channels/facebook-leads): Instant follow-up on Meta lead form submissions
+- [Messenger DMs](https://zeroheadache.co/channels/messenger-dms): Qualify and book inside Messenger
+- [Instagram leads](https://zeroheadache.co/channels/instagram-leads): Same instant follow-up as Facebook
+- [Instagram DMs](https://zeroheadache.co/channels/instagram-dms): Reply, qualify, book from Stories/Reels/posts
+- [WhatsApp DMs](https://zeroheadache.co/channels/whatsapp-dms): Language-detected replies and booking
+- [Google LSA](https://zeroheadache.co/channels/google-lsa): Callback within seconds of ad submission
+- [Telegram DMs](https://zeroheadache.co/channels/telegram-dms): International and tech audiences
+
+### Industries
+
+- [Weight-loss & wellness clinics](https://zeroheadache.co/industries/weight-loss-wellness-clinics)
+- [Med spas & aesthetics](https://zeroheadache.co/industries/medspas-aesthetics-centers)
+- [HVAC](https://zeroheadache.co/industries/hvac-heating-cooling)
+- [Plumbing](https://zeroheadache.co/industries/plumbing-services)
+- [Roofing](https://zeroheadache.co/industries/roofing-exterior-contractors)
+- [Electrical](https://zeroheadache.co/industries/electrical-contractors)
+- [Pest control](https://zeroheadache.co/industries/pest-termite-control)
+- [Solar](https://zeroheadache.co/industries/solar-installers)
+- [Law firms](https://zeroheadache.co/industries/law-firms-legal-practices)
+- [Dental](https://zeroheadache.co/industries/dental-practices)
+- [Elderly care](https://zeroheadache.co/industries/elderly-care-home-services)
+
+### Integrations
+
+- [Integrations overview](https://zeroheadache.co/integrations): CRM and calendar integrations
+
+### Legal
+
+- [Privacy policy](https://zeroheadache.co/legal/privacy-policy)
+- [Terms of service](https://zeroheadache.co/legal/terms-of-service)
+- [AI disclosure](https://zeroheadache.co/legal/ai-disclosure)
+- [Data Processing Agreement (DPA)](https://zeroheadache.co/legal/dpa)
+- [Subprocessors](https://zeroheadache.co/legal/subprocessors)
+- [Cookie Policy](https://zeroheadache.co/legal/cookie-policy)
+- [Acceptable Use](https://zeroheadache.co/legal/acceptable-use)
+- [SMS Terms](https://zeroheadache.co/legal/sms-terms)
+- [Call Recording Policy](https://zeroheadache.co/legal/call-recording)
+- [SLA Terms](https://zeroheadache.co/legal/sla-terms)
+- [Refund Policy](https://zeroheadache.co/legal/refund-policy)
+
+---
+
+## The problem
+
+Most local service businesses lose leads to speed. A customer calls at 9 PM, gets voicemail, and dials the next name on the list. A DM sits unread until morning. A form submission goes to an inbox someone checks at lunch. The lead cools in minutes.
+
+Real examples from deployments:
+- A wellness clinic lost 40% of after-hours GLP-1 inquiries because DMs went unanswered until morning.
+- An HVAC contractor dropped more than 20% of emergency repair calls during a heatwave because the dispatch line flooded.
+- A roofing company missed storm-damage calls while crews were on other roofs.
+- A plumber's after-hours answering service sent burst-pipe callers to voicemail.
+
+Hiring people to cover 24/7 across phone, text, email, web chat, and six social channels is not realistic for a business with one to ten employees. Traditional answering services are expensive, slow, and get the business rules wrong.
+
+---
+
+## How it works
+
+Every channel follows the same four-step flow:
+
+1. A lead arrives. A customer calls, texts, emails, opens the web chat, submits a form, or sends a DM. The agent picks it up instantly.
+2. The agent qualifies. It asks the questions the business approved for that vertical. For HVAC: are you without heat or cooling right now, do you own or rent, how old is the system. For plumbing: is there an active leak, have you shut off the main valve. For a law firm: have you already retained another attorney, what type of matter.
+3. The booking is confirmed. The agent reads the business's live calendar and offers open times. The customer picks one.
+4. The CRM is synced. The appointment, the contact details, and the full conversation sync into the business's CRM right away.
+
+If the same lead reaches out on two channels, the agent recognizes them and does not re-qualify from scratch.
+
+---
+
+## Channels covered (12 total)
+
+- Phone/voice — answers in under 60 seconds, handles after-hours and overflow
+- SMS/text — inbound texts get a reply in seconds with back-and-forth qualification
+- Email — scans the inbox, tells service requests from spam, replies with booking options
+- Web chat — visitor gets greeted, qualifies inside the chat, books without leaving the page
+- Contact form submissions — texts or emails the submitter within seconds
+- Facebook lead forms — follows up by text the moment a Meta lead form is submitted
+- Messenger DMs — instant reply, qualification, and booking inside Messenger
+- Instagram lead forms — same instant follow-up as Facebook leads
+- Instagram DMs — DMs from Stories, Reels, or posts all get the same instant response
+- WhatsApp DMs — replies in the detected language and books inside WhatsApp
+- Google Local Services Ads — calls the lead back within seconds of submission
+- Telegram DMs — handles Telegram messages and books meetings
+
+---
+
+## Outbound capabilities
+
+Beyond answering inbound leads, the agent also handles:
+
+- Instant follow-up on form submissions with no inbound channel attached
+- Multi-touch sequences for unresponsive leads (text, email, call on a business-approved schedule)
+- No-show recovery by text, email, and phone to rebook missed appointments
+- Appointment reminders by text and email before the scheduled time
+- Nurture sequences for qualified but unbooked leads
+- Review requests after completed jobs
+- Reactivation campaigns for dormant customers
+
+All outbound messaging respects consent, suppression lists, and quiet-hours rules.
+
+---
+
+## Industries served
+
+- HVAC and heating/cooling — emergency calls worth $450 to $2,500
+- Plumbing — burst pipes cause $10,000/hour in damage; agent walks callers through shutoff
+- Roofing and exterior contractors — first roofer to inspect a storm claim usually wins it
+- Electrical contractors — separates midnight panel emergencies from scheduled rewiring quotes
+- Pest and termite control — books same-day inspections and offers recurring protection plans
+- Solar installers — verifies homeownership, electric bill, and roof shade before dispatch
+- Med spas and aesthetics — books late-night consultations while interest is highest
+- Weight-loss and wellness clinics — qualifies GLP-1 inquiries and books intake consultations
+- Dental practices — after-hours booking with HIPAA-aware handling
+- Law firms — conflict checks, matter qualification, and intake booking (first firm to answer gets the case)
+- Elderly care and in-home services — answers at 2 AM with warmth, qualifies care level, books assessments
+
+---
+
+## Pricing
+
+Flat monthly subscription. No per-minute charges, no per-text fees, no token costs. Phone number hosting, AI processing, voice synthesis, message delivery, and platform access are bundled in.
+
+### Launch — $997/month
+- One-time $1,997 setup
+- 100 booked appointments, 300 conversations/month
+- 1 location, 3 lead sources, 1 CRM integration + Google Sheets
+- 10 concurrent call lines
+
+### Scale — $1,997/month
+- One-time $3,997 setup
+- 225 booked appointments, 625 conversations/month
+- 3 locations, 6 lead sources, 2 CRM integrations
+- 20 concurrent call lines
+
+### Growth — $2,997/month
+- One-time $5,997 setup
+- 450 booked appointments, 950 conversations/month
+- 6 locations, 10 lead sources, 3 CRM integrations
+- 30 concurrent call lines
+
+### Overages
+- $10 per additional booked appointment
+- $2.50 per additional conversation
+- $15/month per additional concurrent call line
+
+### Add-ons
+- Extra location: $995 one-time
+- Extra CRM integration: $495 one-time
+- Extra lead source: $195 one-time
+- Custom webhook: $495 one-time
+
+Businesses can scale up, down, or cancel at the end of any billing cycle. Cancellation requires 7 days written notice.
+
+---
+
+## The guarantee
+
+Every lead is answered in under 60 seconds, 24/7/365. If Zero Headache misses that standard and a call line was available, the next month of service is free.
+
+---
+
+## CRM integrations
+
+Natively supports: Salesforce, HubSpot, Zoho CRM, Pipedrive, GoHighLevel, ServiceTitan, Jobber, JobNimbus, AccuLynx, Dentrix, Clio, Follow Up Boss, Close, Dynamics 365, and more. Google Sheets is free on every plan. Custom webhook integrations are $495 one-time.
+
+Data syncs in real time, not in batches. The moment a lead books, the booking, transcript, and customer details push to the CRM instantly.
+
+---
+
+## Compliance and security
+
+- HIPAA: Business associate agreements and zero-data-retention options for healthcare practices
+- Legal: Agent stays inside qualification and booking rules, gives no legal advice
+- Messaging: Opt-in/opt-out, country-specific rules, quiet hours, CAN-SPAM compliance
+- Data ownership: The business owns all lead data, transcripts, and booking records
+- Security: Encryption in transit and at rest, access controls, audit logging
+- Resilience: Multi-region with automatic failover
+
+---
+
+## Getting started
+
+Most businesses go live within 7 business days:
+
+1. Discovery call — walk through the platform, learn the business's lead handling
+2. Playbook build — custom qualification playbook from actual operations (not a template)
+3. Channel and CRM wiring — connect existing phone number, lead channels, CRM
+4. Go-live — agent is switched on, team walks in to dispatch-ready booked jobs
+
+No technical knowledge required. The business keeps the number its customers know and the tools its team already uses.
+
+---
+
+## Case study results (30-90 day windows)
+
+- Southeast roofing, 15 crew: 128 appointments, 100% answer rate, $320,000 recovered
+- Northeast personal injury firm, 6 attorneys: 42 appointments, 100% answer rate, $250,000 recovered
+- Southwest solar, 5 sales teams: 95 appointments, 100% answer rate, $180,000 recovered
+- Midwest electrical, 22 electricians: 74 appointments, 99.5% answer rate, $120,000 recovered
+- Mid-Atlantic home care, 45 caregivers: 38 appointments, 100% answer rate, $114,000 recovered
+- Southeast HVAC, 18 dispatch vehicles: 145 appointments, 100% answer rate, $87,000 recovered
+- Southeast med spa, 3 locations: 112 appointments, 99.8% answer rate, $65,000 recovered
+- Gulf Coast pest control, 8 route techs: 210 appointments, 98.9% answer rate, $58,000 recovered
+- Northeast wellness clinic, 4 practitioners: 85 appointments, 100% answer rate, $42,500 recovered
+- Midwest plumbing, 10 plumbers: 54 appointments, 100% answer rate, $45,000 recovered
+
+---
+
+## About the founder
+
+Alap Putatunda founded and runs Zero Headache. He ran a pharmaceutical company for six years and exited, then spent years building AI systems, automations, and websites for clients before starting Zero Headache. He runs it as a solo technical founder.
+
+---
+
+## FAQ
+
+**What does Zero Headache do?**
+It answers every inbound lead — phone, text, email, web chat, lead forms, social DMs — qualifies each one against the business's own rules, books the appointment onto the calendar, syncs it to the CRM, and then follows up with leads who went quiet, recovers no-shows, and reactivates dormant customers. It runs 24/7/365.
+
+**Is this a marketing or lead-generation agency?**
+No. Zero Headache does not run ads, SEO, websites, or lead generation. It makes sure the leads a business already pays for actually get answered, qualified, and booked.
+
+**Will this replace the receptionist or office staff?**
+No. The agent catches overflow when the receptionist is on another call, handles after-hours inquiries, and covers weekends.
+
+**Will customers know they're talking to an AI?**
+The voice sounds natural. It answers almost instantly and books the job without putting anyone on hold. If a caller asks directly, the agent answers honestly per the business's preference.
+
+**What if a customer wants to speak to a person?**
+The agent detects when a caller prefers a human and transfers them to the business's pre-configured on-call person.
+
+**How does the pricing work?**
+A flat monthly subscription includes a set number of conversations and booked appointments. No per-minute charges, no per-text fees, no token costs. Going over the allotment is billed at a flat overage rate.
+
+**Are there hidden fees?**
+No. Phone number hosting, AI processing, voice synthesis, message delivery, and platform access are bundled in.
+
+**How fast can we go live?**
+Within 7 business days of the onboarding call.
+
+**Do we need to change our phone number or software?**
+No. Zero Headache plugs into the existing phone numbers, lead channels, and CRM platforms.
+
+**Which CRMs do you integrate with?**
+Salesforce, HubSpot, Zoho, Pipedrive, GoHighLevel, ServiceTitan, Jobber, JobNimbus, AccuLynx, Dentrix, Clio, Follow Up Boss, Close, Dynamics 365, and more. Google Sheets is a free fallback on every plan.
+
+**How many languages does the agent support?**
+Over 75. It detects the customer's language and responds in that language.
+
+**What happens if the agent can't answer a question?**
+It never freelances. If a caller asks for medical advice, legal guidance, or anything outside its trained scope, it escalates to a human immediately.
+
+**Can it handle HIPAA-regulated environments?**
+Yes. Business associate agreements and zero-data-retention options are available.
+
+**What is the SLA?**
+Every lead answered in under 60 seconds, 24/7/365. If Zero Headache misses that and a line was available, the next month is free.
+
+**Who owns the data?**
+The business does. All lead data, transcripts, booking records, and customer details belong to the business.
+
+**Which channels do you cover?**
+Twelve: phone, SMS, email, web chat, contact forms, Facebook lead forms, Instagram lead forms, WhatsApp, Messenger, Instagram DMs, Google Local Services Ads, and Telegram.

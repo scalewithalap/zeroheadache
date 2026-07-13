@@ -12,6 +12,8 @@ import {
   Headphones,
   Form,
   CalendarClock,
+  Send,
+  RotateCcw,
 } from "lucide-react";
 
 /* ─── Speed-to-Lead Mock UI ─────────────────────────────────────────────── */
@@ -123,7 +125,7 @@ export function SpeedToLeadMock() {
                   </div>
                   <div className="flex-1 min-w-0">
                     <div className="flex items-center justify-between gap-2">
-                      <span className="text-[11px] font-bold uppercase tracking-wider text-brand">
+                      <span className="text-xs font-bold uppercase tracking-wider text-brand">
                         {notif.channel}
                       </span>
                       <span className="text-[10px] text-muted font-medium shrink-0">
@@ -137,7 +139,7 @@ export function SpeedToLeadMock() {
                 </motion.div>
               ))}
               <div className="text-center mt-4">
-                <span className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-brand bg-brand/5 px-3 py-1.5 rounded-full border border-brand/15">
+                <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-brand bg-brand/5 px-3 py-1.5 rounded-full border border-brand/15">
                   <span className="relative flex size-1.5">
                     <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand opacity-75" />
                     <span className="relative inline-flex rounded-full size-1.5 bg-brand" />
@@ -162,7 +164,7 @@ export function SpeedToLeadMock() {
                   <MessageSquare className="w-3.5 h-3.5" />
                 </div>
                 <div>
-                  <div className="text-[11px] font-bold uppercase tracking-wider text-brand">
+                  <div className="text-xs font-bold uppercase tracking-wider text-brand">
                     AI Qualifying Lead
                   </div>
                   <div className="text-xs text-muted font-medium">
@@ -269,7 +271,7 @@ export function SpeedToLeadMock() {
                     transition={{ delay: 0.15 + idx * 0.08, duration: 0.2 }}
                     className="flex items-center justify-between py-1.5 px-3 rounded-lg bg-surface-2/30"
                   >
-                    <span className="text-[11px] font-bold uppercase tracking-wider text-muted">
+                    <span className="text-xs font-bold uppercase tracking-wider text-muted">
                       {item.label}
                     </span>
                     <span className="text-xs font-semibold text-main">
@@ -280,7 +282,7 @@ export function SpeedToLeadMock() {
               </div>
 
               <div className="mt-3 text-center">
-                <span className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-success-dark bg-success-dark/5 px-3 py-1.5 rounded-full border border-success-dark/15">
+                <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-success-dark bg-success-dark/5 px-3 py-1.5 rounded-full border border-success-dark/15">
                   <CheckCircle className="w-3 h-3" />
                   Qualified → Booked
                 </span>
@@ -343,7 +345,7 @@ export function ReceptionistMock() {
                 </div>
               </div>
 
-              <div className="text-[11px] font-bold uppercase tracking-wider text-accent mb-1">
+              <div className="text-xs font-bold uppercase tracking-wider text-accent mb-1">
                 Incoming Call
               </div>
               <div className="text-lg font-bold text-main mb-0.5">
@@ -501,6 +503,186 @@ export function ReceptionistMock() {
                 <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-success-dark bg-success-dark/5 px-3 py-1.5 rounded-full border border-success-dark/15">
                   <CheckCircle className="w-3 h-3" />
                   Booked & Confirmed
+                </span>
+              </div>
+            </motion.div>
+          )}
+        </AnimatePresence>
+      </div>
+    </div>
+  );
+}
+
+/* ─── AI Outbound Mock UI ───────────────────────────────────────────── */
+
+export function OutboundMock() {
+  const [step, setStep] = useState<0 | 1 | 2>(0);
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setStep((prev) => ((prev + 1) % 3) as 0 | 1 | 2);
+    }, 3000);
+    return () => clearInterval(interval);
+  }, []);
+
+  return (
+    <div className="relative w-full h-full min-h-[320px] md:min-h-[380px] flex flex-col justify-center items-center p-4 md:p-6 overflow-hidden">
+      {/* Background decoration */}
+      <div className="absolute -top-16 -right-16 w-48 h-48 bg-success-dark/8 rounded-full blur-[60px] pointer-events-none" />
+
+      {/* Step indicators */}
+      <div className="flex items-center gap-2 mb-4 z-10">
+        {[0, 1, 2].map((i) => (
+          <div
+            key={i}
+            className={`h-1.5 rounded-full transition-all duration-500 ${
+              step === i ? "w-8 bg-success-dark" : "w-3 bg-border"
+            }`}
+          />
+        ))}
+      </div>
+
+      {/* Animated cards */}
+      <div className="relative w-full max-w-md z-10">
+        <AnimatePresence mode="wait">
+          {step === 0 && (
+            <motion.div
+              key="out-trigger"
+              initial={{ opacity: 0, y: 16, scale: 0.96 }}
+              animate={{ opacity: 1, y: 0, scale: 1 }}
+              exit={{ opacity: 0, y: -12, scale: 0.96 }}
+              transition={{ duration: 0.35 }}
+              className="bg-white rounded-2xl p-5 shadow-[0_4px_20px_rgba(0,0,0,0.06)] border border-border text-center"
+            >
+              <div className="w-16 h-16 mx-auto mb-4 bg-amber-50 rounded-full flex items-center justify-center text-amber-500 border border-amber-200">
+                <CalendarClock className="w-7 h-7" />
+              </div>
+              <div className="text-xs font-bold uppercase tracking-wider text-amber-600 mb-1">
+                Trigger Event
+              </div>
+              <div className="text-lg font-bold text-main mb-1">
+                Missed Appointment
+              </div>
+              <div className="text-sm text-muted font-medium mb-4">
+                Customer: Michael Ross • 15 mins ago
+              </div>
+              <div className="inline-flex items-center gap-1.5 text-xs font-bold text-amber-600 bg-amber-50 px-3 py-1.5 rounded-full border border-amber-200">
+                Initiating Recovery Sequence
+              </div>
+            </motion.div>
+          )}
+
+          {step === 1 && (
+            <motion.div
+              key="out-reach"
+              initial={{ opacity: 0, y: 16, scale: 0.96 }}
+              animate={{ opacity: 1, y: 0, scale: 1 }}
+              exit={{ opacity: 0, y: -12, scale: 0.96 }}
+              transition={{ duration: 0.35 }}
+              className="bg-white rounded-2xl p-4 shadow-[0_4px_20px_rgba(0,0,0,0.06)] border border-border"
+            >
+              <div className="flex items-center gap-2 mb-3">
+                <div className="w-8 h-8 rounded-lg bg-success-dark flex items-center justify-center text-white">
+                  <Send className="w-3.5 h-3.5" />
+                </div>
+                <div>
+                  <div className="text-xs font-bold uppercase tracking-wider text-success-dark">
+                    AI Agent
+                  </div>
+                  <div className="text-xs text-muted font-medium">
+                    SMS Recovery Sequence
+                  </div>
+                </div>
+              </div>
+
+              <div className="space-y-2">
+                <div className="flex justify-end">
+                  <div className="bg-success-dark/5 border border-success-dark/10 rounded-xl rounded-br-sm px-3 py-2 max-w-[80%]">
+                    <p className="text-xs text-main font-medium">
+                      Hi Michael, it looks like we missed you for your 2:00 PM
+                      appointment.
+                    </p>
+                  </div>
+                </div>
+                <div className="flex justify-end">
+                  <div className="bg-success-dark/5 border border-success-dark/10 rounded-xl rounded-br-sm px-3 py-2 max-w-[80%]">
+                    <p className="text-xs text-main font-medium">
+                      Would you like to reschedule for tomorrow at 10:00 AM or
+                      1:30 PM?
+                    </p>
+                  </div>
+                </div>
+                <div className="flex justify-start">
+                  <div className="bg-surface-2 rounded-xl rounded-bl-sm px-3 py-2 max-w-[80%]">
+                    <p className="text-xs text-main font-medium">
+                      Sorry about that! 10:00 AM tomorrow works for me.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </motion.div>
+          )}
+
+          {step === 2 && (
+            <motion.div
+              key="out-success-dark"
+              initial={{ opacity: 0, y: 16, scale: 0.96 }}
+              animate={{ opacity: 1, y: 0, scale: 1 }}
+              exit={{ opacity: 0, y: -12, scale: 0.96 }}
+              transition={{ duration: 0.35 }}
+              className="bg-white rounded-2xl p-5 shadow-[0_4px_20px_rgba(0,0,0,0.06)] border border-success-dark/20"
+            >
+              <div className="flex items-center gap-3 mb-4">
+                <motion.div
+                  initial={{ scale: 0 }}
+                  animate={{ scale: 1 }}
+                  transition={{
+                    type: "spring",
+                    stiffness: 200,
+                    damping: 12,
+                    delay: 0.2,
+                  }}
+                  className="w-10 h-10 rounded-full bg-success-dark/10 flex items-center justify-center text-success-dark border border-success-dark/20"
+                >
+                  <RotateCcw className="w-5 h-5" />
+                </motion.div>
+                <div>
+                  <div className="text-sm font-bold text-main">
+                    Appointment Recovered
+                  </div>
+                  <div className="text-xs text-muted font-medium">
+                    Rebooked in 3 minutes
+                  </div>
+                </div>
+              </div>
+
+              <div className="bg-surface-2/30 rounded-xl p-3 border border-border space-y-2">
+                {[
+                  { label: "Customer", value: "Michael Ross" },
+                  { label: "New Date", value: "Tomorrow, 10:00 AM" },
+                  { label: "CRM Status", value: "Updated automatically" },
+                ].map((item, idx) => (
+                  <motion.div
+                    key={idx}
+                    initial={{ opacity: 0, x: -10 }}
+                    animate={{ opacity: 1, x: 0 }}
+                    transition={{ delay: 0.15 + idx * 0.08, duration: 0.2 }}
+                    className="flex items-center justify-between py-1.5"
+                  >
+                    <span className="text-xs font-bold uppercase tracking-wider text-muted">
+                      {item.label}
+                    </span>
+                    <span className="text-xs font-semibold text-main">
+                      {item.value}
+                    </span>
+                  </motion.div>
+                ))}
+              </div>
+
+              <div className="mt-3 text-center">
+                <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-success-dark bg-success-dark/5 px-3 py-1.5 rounded-full border border-success-dark/15">
+                  <CheckCircle className="w-3 h-3" />
+                  Revenue Recovered
                 </span>
               </div>
             </motion.div>

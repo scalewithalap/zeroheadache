@@ -12,10 +12,17 @@ import {
   Link2,
   ChevronLeft,
   ChevronRight,
-  Calculator,
   CalendarCheck,
+  Send,
+  RotateCcw,
+  Star,
+  ExternalLink,
 } from "lucide-react";
-import { SpeedToLeadMock, ReceptionistMock } from "./use-case-visuals";
+import {
+  SpeedToLeadMock,
+  ReceptionistMock,
+  OutboundMock,
+} from "./use-case-visuals";
 
 /* ─── Use Case Data ─────────────────────────────────────────────────────── */
 
@@ -31,7 +38,7 @@ const USE_CASES: UseCase[] = [
     id: "speed-to-lead",
     name: "AI Speed-to-Lead System",
     pitch:
-      "Responds to every SMS, DM, web chat, and form fill in under 60 seconds. Qualifies the lead, answers questions, and books the appointment — across 10 channels, 24/7.",
+      "Responds to every SMS, DM, web chat, form, etc. fill in under 60 seconds. Qualifies the lead, answers questions, and books the appointment — across 12 channels, 24/7.",
     bullets: [
       {
         icon: <Zap className="w-4 h-4" />,
@@ -49,7 +56,7 @@ const USE_CASES: UseCase[] = [
   },
   {
     id: "ai-receptionist",
-    name: "AI CSR/Receptionist",
+    name: "AI Receptionist System",
     pitch:
       "Answers every inbound call like your best employee. Handles scheduling, rescheduling, and customer inquiries with natural voice AI — no hold music, no missed calls.",
     bullets: [
@@ -67,9 +74,29 @@ const USE_CASES: UseCase[] = [
       },
     ],
   },
+  {
+    id: "ai-outbound",
+    name: "AI Outbound System",
+    pitch:
+      "Contacts leads who went quiet, recovers no-shows, and reactivates dormant customers. The system runs multi-touch sequences over text and email to get appointments back on the calendar.",
+    bullets: [
+      {
+        icon: <Send className="w-4 h-4" />,
+        text: "Reaches out to unresponsive leads automatically",
+      },
+      {
+        icon: <RotateCcw className="w-4 h-4" />,
+        text: "Reschedules no-shows and cancellations",
+      },
+      {
+        icon: <Star className="w-4 h-4" />,
+        text: "Requests reviews after a job is finished",
+      },
+    ],
+  },
 ];
 
-const MOCK_UIS = [SpeedToLeadMock, ReceptionistMock];
+const MOCK_UIS = [SpeedToLeadMock, ReceptionistMock, OutboundMock];
 
 export default function UseCases() {
   const [activeIdx, setActiveIdx] = useState(0);
@@ -96,32 +123,32 @@ export default function UseCases() {
             className="flex items-center justify-center gap-3 mb-4"
           >
             <div className="h-px w-8 bg-brand/30" />
-            <p className="text-sm font-sans font-medium uppercase tracking-widest text-brand">
-              Two AI Systems. Every Channel Covered.
+            <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
+              One AI Agent, Three Important Systems
             </p>
             <div className="h-px w-8 bg-brand/30" />
           </motion.div>
 
-          <motion.h2
+          <motion.h3
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none"
+            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-2.25 tracking-[-1]"
           >
             Never Lose Another Lead to{" "}
             <span className="text-gradient-underline">Slow Response.</span>
-          </motion.h2>
+          </motion.h3>
 
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-5xl md:px-2"
+            className="text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-5xl"
           >
-            Whether they call, text, DM, or fill out a form — your AI employee
-            answers instantly, qualifies the lead, and books the appointment
+            Whether they call, text, DM, or fill out a form — your AI agent
+            answers instantly, pre-qualifies, and books directly into your CRM
             while you stay focused on the job.
           </motion.p>
         </div>
@@ -160,13 +187,18 @@ export default function UseCases() {
                 {activeIdx === 1 && (
                   <div className="absolute -top-15 -left-15 w-48 h-48 bg-accent/8 rounded-full blur-[60px] pointer-events-none" />
                 )}
+                {activeIdx === 2 && (
+                  <div className="absolute -bottom-12 -left-12 w-40 h-40 bg-accent/8 rounded-full blur-[50px] pointer-events-none" />
+                )}
                 {/* ─── Left: Text Content ─── */}
                 <div className="px-6 md:px-12 py-8 md:py-10 flex flex-col justify-between h-full md:col-span-6">
                   <div>
                     <span className="inline-block text-xs font-sans font-bold uppercase tracking-wider text-brand bg-brand/5 px-2.5 py-1 rounded-md border border-brand/20 mb-4">
                       {activeIdx === 0
                         ? "Text & Chat Channels"
-                        : "Voice & Phone Calls"}
+                        : activeIdx === 1
+                          ? "Voice & Phone Calls"
+                          : "Outbound Follow-Up"}
                     </span>
 
                     <h3 className="text-3xl md:text-5xl font-bold text-accent mb-3">
@@ -203,11 +235,11 @@ export default function UseCases() {
                       <CalendarPlus className="w-4 h-4" />
                     </Link>
                     <Link
-                      href="/#roi-calculator"
+                      href="/solutions"
                       className="inline-flex items-center justify-center gap-1.5 hover:bg-brand hover:text-white font-semibold text-lg px-6 py-1.75 rounded-full bg-transparent text-brand border-2 border-brand transition-color duration-200 shadow-md cursor-pointer"
                     >
-                      Calculate Your ROI
-                      <Calculator className="w-4 h-4" />
+                      Learn more
+                      <ExternalLink className="w-4 h-4" />
                     </Link>
                   </div>
                 </div>

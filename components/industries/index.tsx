@@ -40,7 +40,7 @@ export default function IndustryCarousel() {
             className="flex items-center justify-center gap-3 mb-4"
           >
             <div className="h-px w-8 bg-brand/30" />
-            <p className="text-sm font-sans font-medium uppercase tracking-widest text-brand">
+            <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
               Purposefully-built for your industry
             </p>
             <div className="h-px w-8 bg-brand/30" />
@@ -50,7 +50,7 @@ export default function IndustryCarousel() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none"
+            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-2.25 tracking-[-1]"
           >
             Your Revenue Engine.{" "}
             <span className="text-gradient-underline">Supercharged by AI.</span>
@@ -151,28 +151,14 @@ export default function IndustryCarousel() {
                   className="object-cover"
                   priority
                 />
-                <div className="absolute inset-0 bg-linear-to-t from-black/80 via-black/20 to-transparent md:bg-linear-to-r md:from-transparent md:to-black/30" />
-                <div className="absolute bottom-6 left-6 md:hidden">
-                  <div className="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-black/40 backdrop-blur-md border border-white/20 mb-2">
-                    <span className="relative flex size-1.5">
-                      <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand opacity-75"></span>
-                      <span className="relative inline-flex rounded-full size-1.5 bg-brand"></span>
-                    </span>
-                    <span className="text-sm font-bold uppercase tracking-widest text-white/90">
-                      AI Employee Optimized for Your Industry
-                    </span>
-                  </div>
-                  <h3 className="text-2xl font-serif text-white font-semibold mt-1">
-                    {industries[activeIdx].name}
-                  </h3>
-                </div>
+                <div className="absolute inset-0 bg-linear-to-t from-brand/80 via-brand/20 to-transparent md:bg-linear-to-r md:to-accent/5 md:from-brand/5 md:via-brand/2" />
               </div>
 
               {/* Details side (md:col-span-6) */}
               <div className="px-6 md:px-10 py-4 md:py-8 flex flex-col justify-between h-full md:col-span-6">
                 <div>
                   <span className="hidden md:inline-block text-xs font-sans font-bold uppercase tracking-wider text-brand bg-brand/5 px-2.5 py-1 rounded-md border border-brand/20 mb-4 animate-fade-in-up">
-                    AI Employee Optimized for Your Industry
+                    AI Agent Built & Optimized for Your Industry
                   </span>
                   <h3 className="hidden md:block text-4xl md:text-5xl font-bold text-accent mb-3 animate-fade-in-up">
                     {industries[activeIdx].name}

@@ -78,7 +78,7 @@ export default function HowItWorks() {
     {
       num: "04",
       title: "Prove ROI & Protect Revenue",
-      desc: "Stop guessing your ROI. You get a transparent, live dashboard showing every call answered, lead qualified, and high-value job booked. We guarantee our performance with an SLA: if we drop the ball on a response, you do not pay for it.",
+      desc: "Stop guessing your ROI. You get a transparent, live dashboard showing every call answered, lead qualified, and high-value job booked. We guarantee our performance with an SLA: if we drop the ball on a response, your next month of service is free.",
       bullets: [
         "Real-time dashboard of every captured lead",
         "Track exact ROI and revenue recovered",
@@ -108,21 +108,21 @@ export default function HowItWorks() {
             className="flex items-center justify-center gap-3 mb-4"
           >
             <div className="h-px w-8 bg-brand/30" />
-            <p className="text-sm font-sans font-medium uppercase tracking-widest text-brand">
+            <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
               No Guesswork Before You Buy
             </p>
             <div className="h-px w-8 bg-brand/30" />
           </motion.div>
-          <motion.h2
+          <motion.h3
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl font-serif text-main mx-auto mb-2 md:mb-4 leading-none"
+            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-2.25 tracking-[-1]"
           >
             From First Ring to Booked Job.{" "}
             <span className="text-gradient-underline">Fully Automated.</span>
-          </motion.h2>
+          </motion.h3>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}

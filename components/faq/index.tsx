@@ -94,7 +94,10 @@ export default function Faq({ className, faqs = homeFaqs }: FaqProps) {
   };
 
   return (
-    <section className={`py-18 z-10 w-full ${className || "bg-bg -mt-54"}`} id="faq">
+    <section
+      className={`py-18 z-10 w-full ${className || "bg-bg -mt-54"}`}
+      id="faq"
+    >
       {/* Inject JSON-LD Schema */}
       <script
         type="application/ld+json"
@@ -111,23 +114,23 @@ export default function Faq({ className, faqs = homeFaqs }: FaqProps) {
             className="flex items-center justify-center gap-3 mb-4"
           >
             <div className="h-px w-8 bg-brand/30" />
-            <p className="text-sm font-sans font-medium uppercase tracking-widest text-brand">
+            <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
               Frequently Asked Questions
             </p>
             <div className="h-px w-8 bg-brand/30" />
           </motion.div>
-          <motion.h2
+          <motion.h3
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl font-serif text-main mb-2 md:mb-4 leading-none"
+            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-2.25 tracking-[-1]"
           >
             No Secrets Kept.{" "}
             <span className="text-gradient-underline">
               Crystal Clear Answers.
             </span>
-          </motion.h2>
+          </motion.h3>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -136,8 +139,8 @@ export default function Faq({ className, faqs = homeFaqs }: FaqProps) {
             className="text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-5xl md:px-10"
           >
             Got questions? We've got answers. Explore everything from
-            lightning-fast setup to how our AI agent answers & books leads
-            straight into your calendar.
+            lightning-fast setup to how our AI answers & books leads straight
+            into your calendar & CRM.
           </motion.p>
 
           {/* Search bar */}

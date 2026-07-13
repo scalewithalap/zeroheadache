@@ -28,6 +28,9 @@ export async function generateMetadata({
   return {
     title,
     description,
+    alternates: {
+      canonical: `/industries/${slug}`,
+    },
     openGraph: {
       title,
       description,
@@ -65,5 +68,38 @@ export default async function IndustryPage({
     notFound();
   }
 
-  return <IndustryPageContent industry={industry} />;
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: "https://zeroheadache.co",
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Industries",
+        item: "https://zeroheadache.co",
+      },
+      {
+        "@type": "ListItem",
+        position: 3,
+        name: industry.name,
+        item: `https://zeroheadache.co/industries/${slug}`,
+      },
+    ],
+  };
+
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
+      <IndustryPageContent industry={industry} />
+    </>
+  );
 }

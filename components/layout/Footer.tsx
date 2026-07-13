@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import { motion } from "motion/react";
 import {
   ShieldCheck,
   Mail,
@@ -9,6 +10,7 @@ import {
   Calendar,
   CircleDollarSign,
   CalendarClock,
+  DollarSign,
 } from "lucide-react";
 import { LogoMarquee } from "../shared/logo-marquee";
 import Link from "next/link";
@@ -30,7 +32,7 @@ export default function Footer() {
           logo: "https://zeroheadache.co/logo.webp",
         },
         description:
-          "AI-native managed service that answers, qualifies, and books every inbound lead across 10 channels 24/7/365, then syncs each booking to your CRM.",
+          "AI-native managed service that answers, qualifies, and books every inbound lead across 12 channels 24/7/365, then syncs each booking to your CRM.",
         offers: {
           "@type": "AggregateOffer",
           priceCurrency: "USD",
@@ -93,43 +95,77 @@ export default function Footer() {
         </div>
 
         <div className="mx-auto max-w-5xl px-2 relative z-10">
-          <span className="inline-flex items-center gap-1.5 bg-brand/5 px-3.5 py-1 rounded-full text-sm font-sans uppercase tracking-widest text-brand mb-6">
+          <motion.span
+            initial={{ opacity: 0, scale: 0.9 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.25 }}
+            className="inline-flex items-center gap-1.5 bg-brand/5 px-3.5 py-1 rounded-full text-sm font-sans uppercase tracking-widest text-brand mb-6"
+          >
             <Zap className="w-3.5 h-3.5 fill-brand/20" />
-            Scale On Autopilot
-          </span>
+            Fully Managed AI System
+          </motion.span>
 
-          <div className="relative max-w-3xl mx-auto mb-2">
-            <h2 className="italic text-5xl md:text-6xl lg:text-7xl font-serif text-main leading-none tracking-tight mb-6">
-              Get Fully Booked
+          <motion.div
+            initial={{ opacity: 0, y: 25 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.25, delay: 0.1 }}
+            className="relative max-w-3xl mx-auto mb-2"
+          >
+            <h2 className="italic text-6xl md:text-8xl font-serif text-main leading-22 tracking-tight mb-4">
+              Get Fully Booked with
               <br />
-              <span className="text-gradient">With Zero Headache.</span>
+              <span className="text-gradient text-7xl md:text-9xl">
+                Zero Headache.
+              </span>
             </h2>
-          </div>
+          </motion.div>
 
-          <p className="text-lg md:text-xl font-medium max-w-2xl mx-auto mb-6 text-muted">
-            Secure your lead pipeline 24/7/365. Stop sending callers to
-            voicemail. Start locking in high-value bookings automatically.
-          </p>
+          <motion.p
+            initial={{ opacity: 0, y: 25 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.25, delay: 0.15 }}
+            className="text-lg md:text-xl font-medium max-w-3xl mx-auto mb-6 text-muted"
+          >
+            Local service businesses lose 40% of leads to missed calls & slow
+            answers. We deploy a custom AI agent that answers every inbound lead
+            in &lt;60 seconds, qualifies it & books the leads directly onto your
+            calendar.
+          </motion.p>
 
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 max-w-lg mx-auto mb-8">
-            <a
+          <motion.div
+            initial={{ opacity: 0, y: 25 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.25, delay: 0.2 }}
+            className="flex flex-col sm:flex-row items-center justify-center gap-4 max-w-xl mx-auto mb-8"
+          >
+            <Link
               href="/book-a-call"
-              className="w-full sm:w-auto inline-flex items-center hover:scale-105 justify-center gap-1.5 bg-brand text-white font-semibold px-6 py-3 rounded-full transition-all duration-200 shadow-md group cursor-pointer"
+              className="w-full sm:w-auto inline-flex items-center hover:scale-105 justify-center gap-1.5 bg-brand text-white font-semibold px-6 py-2.5 rounded-full transition-all duration-200 shadow-md group cursor-pointer text-lg"
             >
-              <CalendarClock className="w-4 h-4" />
               Book a Call
-            </a>
-            <a
+              <CalendarClock className="w-4 h-4" />
+            </Link>
+            <Link
               href="/pricing"
-              className="w-full gap-1.5 sm:w-auto inline-flex items-center hover:scale-105 justify-center border border-border bg-surface hover:bg-bg text-main font-semibold px-6 py-3 rounded-full transition-all duration-200 cursor-pointer"
+              className="w-full gap-1.25 sm:w-auto inline-flex items-center hover:scale-105 justify-center border border-border bg-surface hover:bg-bg text-main text-lg font-semibold px-6 py-2.5 rounded-full transition-all duration-200 cursor-pointer"
             >
-              <Zap className="w-4 h-4" />
-              Get Started Now
-            </a>
-          </div>
+              <DollarSign className="w-4 h-4" />
+              Explore Pricing
+            </Link>
+          </motion.div>
 
           {/* Trust points footer */}
-          <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-md text-muted font-sans mt-8 border-t border-border pt-6">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.25, delay: 0.25 }}
+            className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-md text-muted font-sans mt-8 border-t border-border pt-6"
+          >
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-brand" />
               &lt;60s Response SLA
@@ -147,36 +183,49 @@ export default function Footer() {
             <span className="text-black/50">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-brand" />
-              Live in Days
+              &lt;7 Business Days to Live
             </span>
-          </div>
+          </motion.div>
         </div>
 
-        <LogoMarquee className="pt-16" />
+        <motion.div
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.25, delay: 0.3 }}
+        >
+          <LogoMarquee className="pt-16" />
+        </motion.div>
       </section>
 
       {/* FOOTER */}
-      <footer className="bg-[#0b0b12] text-zinc-100 border-t border-white/10 pt-16 pb-8 relative z-10">
-        <div className="mx-auto max-w-7xl px-2">
+      <footer className="bg-[#0b0b12] pt-16 pb-8 relative z-10">
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-50px" }}
+          transition={{ duration: 0.5, ease: "easeOut" }}
+          className="mx-auto max-w-7xl px-2"
+        >
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 items-start mb-12">
             {/* Column 1: Brand Wordmark */}
             <div className="md:col-span-4 space-y-2">
-              <Link href="#" className="flex items-center">
+              <Link href="/" className="flex items-center">
                 <Image
                   src="/logo-light.webp"
                   alt="Zero Headache Logo"
                   width={140}
                   height={42}
-                  className="h-8 sm:h-9 w-auto object-contain"
+                  className="h-9 sm:h-10 md:h-11 w-auto object-contain"
                 />
               </Link>
-              <p className="text-md text-white/70 leading-relaxed font-medium max-w-sm">
-                Every inbound lead — answered, qualified, and booked while you
-                sleep. Please note: we capture your leads, we don't generate
-                them.
+              <p className="text-md text-white/80 leading-snug font-medium max-w-sm">
+                A fully-managed AI that answers every inbound lead in &lt;60
+                seconds, qualifies it & books the appointment into your
+                calendar, 24/7/365.
               </p>
               <div className="flex items-center gap-3 mt-4">
-                <a
+                <Link
                   href="https://x.com/scalewithalap"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -196,8 +245,8 @@ export default function Footer() {
                       WebkitMaskSize: "contain",
                     }}
                   />
-                </a>
-                <a
+                </Link>
+                <Link
                   href="https://www.linkedin.com/in/scalewithalap"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -212,8 +261,8 @@ export default function Footer() {
                   >
                     <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z" />
                   </svg>
-                </a>
-                <a
+                </Link>
+                <Link
                   href="https://github.com/scalewithalap/"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -233,8 +282,8 @@ export default function Footer() {
                     <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
                     <path d="M9 18c-4.51 2-5-2-7-2" />
                   </svg>
-                </a>
-                <a
+                </Link>
+                <Link
                   href="https://www.instagram.com/scalewithalap"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -255,8 +304,8 @@ export default function Footer() {
                       WebkitMaskSize: "contain",
                     }}
                   />
-                </a>
-                <a
+                </Link>
+                <Link
                   href="https://www.youtube.com/@scalewithalap"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -277,8 +326,8 @@ export default function Footer() {
                       WebkitMaskSize: "contain",
                     }}
                   />
-                </a>
-                <a
+                </Link>
+                <Link
                   href="https://www.threads.com/@scalewithalap"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -299,7 +348,7 @@ export default function Footer() {
                       WebkitMaskSize: "contain",
                     }}
                   />
-                </a>
+                </Link>
               </div>
             </div>
 
@@ -311,36 +360,36 @@ export default function Footer() {
                 </div>
                 <ul className="space-y-2 text-md font-medium text-white/70">
                   <li>
-                    <a
-                      href="#how-it-works"
-                      className="hover:text-accent transition-colors"
-                    >
-                      How it Works
-                    </a>
-                  </li>
-                  <li>
-                    <a
-                      href="#roi-calculator"
-                      className="hover:text-accent transition-colors"
-                    >
-                      ROI Calculator
-                    </a>
-                  </li>
-                  <li>
-                    <a
-                      href="#industries"
-                      className="hover:text-accent transition-colors"
-                    >
-                      Industries
-                    </a>
-                  </li>
-                  <li>
-                    <a
-                      href="#pricing"
+                    <Link
+                      href="/pricing"
                       className="hover:text-accent transition-colors"
                     >
                       Pricing
-                    </a>
+                    </Link>
+                  </li>
+                  <li>
+                    <Link
+                      href="/#industries"
+                      className="hover:text-accent transition-colors"
+                    >
+                      Industries
+                    </Link>
+                  </li>
+                  <li>
+                    <Link
+                      href="/integrations"
+                      className="hover:text-accent transition-colors"
+                    >
+                      Integrations
+                    </Link>
+                  </li>
+                  <li>
+                    <Link
+                      href="/case-studies"
+                      className="hover:text-accent transition-colors"
+                    >
+                      Case Studies
+                    </Link>
                   </li>
                 </ul>
               </div>
@@ -350,36 +399,36 @@ export default function Footer() {
                 </div>
                 <ul className="space-y-2 text-md font-medium text-white/70">
                   <li>
-                    <a
-                      href="#faq"
+                    <Link
+                      href="/faq"
                       className="hover:text-accent transition-colors"
                     >
-                      FAQ
-                    </a>
+                      FAQs
+                    </Link>
                   </li>
                   <li>
-                    <a
+                    <Link
+                      href="/llm-info"
+                      className="hover:text-accent transition-colors"
+                    >
+                      LLM Info
+                    </Link>
+                  </li>
+                  <li>
+                    <Link
                       href="/about"
                       className="hover:text-accent transition-colors"
                     >
                       About Us
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a
-                      href="/security"
+                    <Link
+                      href="/contact"
                       className="hover:text-accent transition-colors"
                     >
-                      Security & Data
-                    </a>
-                  </li>
-                  <li>
-                    <a
-                      href="/case-studies"
-                      className="hover:text-accent transition-colors"
-                    >
-                      Case Studies
-                    </a>
+                      Contact Us
+                    </Link>
                   </li>
                 </ul>
               </div>
@@ -394,16 +443,18 @@ export default function Footer() {
                   </div>
                   <ul className="space-y-2 text-md font-medium text-white/70">
                     <li className="hover:text-accent transition-colors">
-                      <a href="/legal/privacy-policy">Privacy Policy</a>
+                      <Link href="/legal/terms-of-service">
+                        Terms of Service
+                      </Link>
                     </li>
                     <li className="hover:text-accent transition-colors">
-                      <a href="/legal/terms-of-service">Terms of Service</a>
+                      <Link href="/legal/privacy-policy">Privacy Policy</Link>
                     </li>
                     <li className="hover:text-accent transition-colors">
-                      <a href="/legal/refund-policy">Refund Policy</a>
+                      <Link href="/legal/refund-policy">Refund Policy</Link>
                     </li>
                     <li className="hover:text-accent transition-colors">
-                      <a href="/legal/cookie-policy">Cookie Policy</a>
+                      <Link href="/legal/cookie-policy">Cookie Policy</Link>
                     </li>
                   </ul>
                 </div>
@@ -413,16 +464,16 @@ export default function Footer() {
                   </div>
                   <ul className="space-y-2 text-md font-medium text-white/70">
                     <li className="hover:text-accent transition-colors">
-                      <a href="/legal/subprocessors">Sub-processors</a>
+                      <Link href="/legal/subprocessors">Sub-processors</Link>
                     </li>
                     <li className="hover:text-accent transition-colors">
-                      <a href="/legal/acceptable-use">Acceptable Use</a>
+                      <Link href="/legal/acceptable-use">Acceptable Use</Link>
                     </li>
                     <li className="hover:text-accent transition-colors">
-                      <a href="/legal/dpa">Data Processing (DPA)</a>
+                      <Link href="/legal/dpa">Data Processing</Link>
                     </li>
                     <li className="hover:text-accent transition-colors">
-                      <a href="/legal/sla-terms">SLA Guarantee</a>
+                      <Link href="/legal/sla-terms">SLA Guarantee</Link>
                     </li>
                   </ul>
                 </div>
@@ -438,12 +489,12 @@ export default function Footer() {
             </div>
             <div className="flex items-center gap-1.5 hover:text-accent transition-colors cursor-pointer">
               <Mail className="w-4 h-4" />
-              <a href="mailto:contact@zeroheadache.co" className="">
+              <Link href="mailto:contact@zeroheadache.co" className="">
                 contact@zeroheadache.co
-              </a>
+              </Link>
             </div>
           </div>
-        </div>
+        </motion.div>
       </footer>
     </>
   );

@@ -1,11 +1,10 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useRef } from "react";
 import {
   ArrowRight,
   Menu,
   X,
-  ChevronDown,
   Mail,
   HelpCircle,
   HeartPlus,
@@ -19,8 +18,14 @@ import {
   Scale,
   GitFork,
   ShieldCheck,
+  UsersRound,
 } from "lucide-react";
-import { motion, AnimatePresence } from "motion/react";
+import {
+  motion,
+  AnimatePresence,
+  useScroll,
+  useMotionValueEvent,
+} from "motion/react";
 import Link from "next/link";
 
 import Image from "next/image";
@@ -29,13 +34,42 @@ import { industries } from "@/lib/industries";
 export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [isHidden, setIsHidden] = useState(false);
+  const upScrollRef = useRef<number>(0);
+
+  const { scrollY } = useScroll();
+
+  useMotionValueEvent(scrollY, "change", (latest) => {
+    const previous = scrollY.getPrevious() ?? 0;
+    const diff = latest - previous;
+
+    if (latest > 20) {
+      setIsScrolled(true);
+    } else {
+      setIsScrolled(false);
+    }
+
+    if (diff > 0) {
+      // Scrolling down: reset accumulator and hide if past threshold
+      upScrollRef.current = 0;
+      if (latest > 150) {
+        setIsHidden(true);
+      }
+    } else if (diff < 0) {
+      // Scrolling up: accumulate distance
+      upScrollRef.current += Math.abs(diff);
+
+      // Reveal if accumulated > 150px or back near the top
+      if (upScrollRef.current > 150 || latest <= 50) {
+        setIsHidden(false);
+      }
+    }
+  });
 
   useEffect(() => {
-    const handleScroll = () => {
+    if (typeof window !== "undefined") {
       setIsScrolled(window.scrollY > 20);
-    };
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
+    }
   }, []);
 
   const industryIcons: Record<string, React.ReactNode> = {
@@ -53,6 +87,11 @@ export default function Navbar() {
 
   const navLinks = [
     {
+      name: "Solutions",
+      href: "/solutions",
+    },
+    { name: "Pricing", href: "/pricing" },
+    {
       name: "Industries",
       href: "/#industries",
       dropdown: industries.map((ind) => ({
@@ -61,12 +100,10 @@ export default function Navbar() {
         icon: industryIcons[ind.id] || <Home className="w-4 h-4 shrink-0" />,
       })),
     },
-    { name: "Pricing", href: "/pricing" },
     {
       name: "Case Studies",
       href: "/case-studies",
     },
-    { name: "About Us", href: "/about" },
     {
       name: "Resources",
       href: "#",
@@ -82,6 +119,11 @@ export default function Navbar() {
           icon: <Mail className="w-4 h-4 shrink-0" />,
         },
         {
+          name: "About Us",
+          href: "/about",
+          icon: <UsersRound className="w-4 h-4 shrink-0" />,
+        },
+        {
           name: "FAQs",
           href: "/faq",
           icon: <HelpCircle className="w-4 h-4 shrink-0" />,
@@ -92,7 +134,13 @@ export default function Navbar() {
 
   return (
     <>
-      <header
+      <motion.header
+        variants={{
+          visible: { y: 0 },
+          hidden: { y: "-100%" },
+        }}
+        animate={isHidden ? "hidden" : "visible"}
+        transition={{ type: "spring", stiffness: 300, damping: 30, mass: 1 }}
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
           isScrolled
             ? "py-1.25"
@@ -100,7 +148,7 @@ export default function Navbar() {
         }`}
       >
         <div
-          className={`mx-auto max-w-7xl rounded-full transition-all duration-300 flex items-center justify-between py-3 border ${
+          className={`mx-auto max-w-7xl rounded-full transition-all duration-300 flex items-center justify-between py-2 border ${
             isScrolled
               ? "bg-surface pl-4 pr-2.5 md:pl-6 md:pr-3.5 shadow-xl border-border/50"
               : "bg-transparent border-transparent"
@@ -114,7 +162,7 @@ export default function Navbar() {
               width={250}
               height={100}
               className={`w-auto object-contain transition-all duration-300 ${
-                isScrolled ? "h-7 sm:h-8 md:h-9" : "h-8 sm:h-10 md:h-12"
+                isScrolled ? "h-7 sm:h-8 md:h-9" : "h-9 sm:h-10 md:h-11"
               }`}
               priority
             />
@@ -134,8 +182,8 @@ export default function Navbar() {
                       className="relative font-serif flex items-center gap-1 text-2xl font-medium text-main hover:text-brand transition-colors duration-200 cursor-pointer group/nav py-0.5"
                     >
                       <span>{link.name}</span>
-                      <ChevronDown className="mt-0.5 w-4 h-4 transition-transform duration-200 group-hover/dropdown:rotate-180 text-muted group-hover/dropdown:text-brand" />
-                      <span className="absolute bottom-0 left-0 w-[calc(100%-20px)] h-[2px] bg-brand translate-y-1 opacity-0 group-hover/dropdown:translate-y-0 group-hover/dropdown:opacity-100 transition-all duration-300 pointer-events-none" />
+
+                      <span className="absolute bottom-0 left-0 w-full h-[2px] bg-brand translate-y-1 opacity-0 group-hover/dropdown:translate-y-0 group-hover/dropdown:opacity-100 transition-all duration-300 pointer-events-none" />
                     </Link>
                     {/* Dropdown Menu Panel */}
                     <div
@@ -149,9 +197,11 @@ export default function Navbar() {
                         <Link
                           key={subLink.name}
                           href={subLink.href}
-                          className="flex items-center gap-2 px-3.5 py-2.5 rounded-xl hover:bg-brand/5 text-base font-semibold text-main hover:text-brand transition-colors duration-150"
+                          className="group flex items-center gap-3 px-3.5 py-2 rounded-xl hover:bg-brand/5 text-base font-semibold text-main hover:text-brand transition-colors duration-150"
                         >
-                          {subLink.icon}
+                          <div className="w-8 h-8 rounded-lg bg-brand/5 flex items-center justify-center text-brand shrink-0 group-hover:bg-brand/10 transition-all duration-200">
+                            {subLink.icon}
+                          </div>
                           <span>{subLink.name}</span>
                         </Link>
                       ))}
@@ -177,7 +227,7 @@ export default function Navbar() {
             {/* CTA */}
             <Link
               href="/book-a-call"
-              className="inline-flex items-center justify-center gap-1.5 bg-brand text-white font-semibold text-lg px-6 py-1.75 rounded-full hover:bg-transparent hover:text-brand border-2 border-brand transition-all duration-200 shadow-md group cursor-pointer"
+              className="inline-flex items-center justify-center gap-1.5 bg-brand text-white font-semibold text-lg px-6 py-1.75 rounded-xl hover:bg-transparent hover:text-brand border-2 border-brand transition-all duration-200 shadow-md group cursor-pointer"
             >
               Book a Call
               <ArrowRight className="w-5 h-5 transition-transform duration-200 group-hover:translate-x-1" />
@@ -199,7 +249,7 @@ export default function Navbar() {
             </button>
           </div>
         </div>
-      </header>
+      </motion.header>
 
       {/* Mobile Menu Panel */}
       <AnimatePresence>

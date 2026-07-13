@@ -367,3 +367,12 @@ export const integrationsFaqs: FaqItem[] = [
   faqSections[3].faqs[4], // Real time or batches?
   faqSections[2].faqs[2], // Do I need to change my phone number or software?
 ];
+
+/** FAQs for the /solutions page */
+export const solutionsFaqs: FaqItem[] = [
+  faqSections[6].faqs[0], // Which communication channels does Zero Headache cover?
+  faqSections[4].faqs[0], // Does the AI sound robotic or artificial on phone calls?
+  faqSections[6].faqs[5], // Does Zero Headache also reach out to leads proactively?
+  faqSections[4].faqs[5], // What if customers want to speak to a person?
+  faqSections[4].faqs[2], // What happens if the AI encounters a question it cannot answer?
+];

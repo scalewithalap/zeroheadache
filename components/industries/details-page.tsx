@@ -295,7 +295,6 @@ export default function IndustryPageContent({
       </div>
 
       <div className="relative z-10 w-full max-w-7xl mx-auto px-4">
-        {/* Header Section */}
         <div className="text-center mx-auto mb-6 md:mb-12">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -304,7 +303,7 @@ export default function IndustryPageContent({
             className="flex items-center justify-center gap-3 mb-4 md:mb-6"
           >
             <div className="h-px w-8 bg-brand/30" />
-            <p className="text-sm font-sans font-medium uppercase tracking-widest text-brand">
+            <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
               For {industry.name}
             </p>
             <div className="h-px w-8 bg-brand/30" />
@@ -605,41 +604,6 @@ export default function IndustryPageContent({
               </div>
               <IndustryFaqAccordion faqs={homeFaqs} accent={accent} />
             </AnimatedSection>
-
-            {/* CTA Section */}
-            <AnimatedSection>
-              <div
-                className={`bg-linear-to-br from-surface to-surface-2 border border-border rounded-3xl p-8 md:p-12 text-center shadow-lg relative overflow-hidden`}
-              >
-                <div
-                  className={`absolute inset-0 bg-linear-to-b ${config.gradient} opacity-10 pointer-events-none`}
-                />
-                <div className="relative z-10 max-w-2xl mx-auto space-y-6">
-                  <h3 className="text-3xl md:text-4xl font-serif text-main">
-                    Ready to dominate the{" "}
-                    <span className={accent.text}>{industry.name}</span> market?
-                  </h3>
-                  <p className="text-lg text-muted font-medium">
-                    Stop losing leads to competitors. Deploy a custom AI agent
-                    that books appointments 24/7/365.
-                  </p>
-                  <div className="pt-4 flex items-center justify-center gap-4 flex-wrap">
-                    <Link
-                      href="/pricing"
-                      className={`px-8 py-4 rounded-full font-semibold text-white shadow-md transition-all hover:shadow-xl hover:scale-105 ${accent.bg}`}
-                    >
-                      View Pricing & Plans
-                    </Link>
-                    <Link
-                      href="/contact"
-                      className="px-8 py-4 rounded-full font-semibold text-main bg-surface border border-border shadow-xs transition-all hover:bg-surface-2"
-                    >
-                      Book a Demo
-                    </Link>
-                  </div>
-                </div>
-              </div>
-            </AnimatedSection>
           </div>
 
           {/* Right Column (Sidebar) */}
@@ -694,7 +658,7 @@ export default function IndustryPageContent({
               <div className="flex items-center gap-2">
                 <ShieldCheck className="w-5 h-5 text-brand" />
                 <h4 className="text-sm font-bold uppercase tracking-wider text-main font-sans">
-                  The Alap Guarantee
+                  The Zero Headache Guarantee
                 </h4>
               </div>
               <ul className="space-y-3.5 text-xs md:text-sm font-medium text-muted">

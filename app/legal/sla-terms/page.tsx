@@ -17,8 +17,8 @@ export default function SlaPage() {
       </p>
 
       <div className="space-y-6 leading-relaxed font-medium text-muted text-base">
-        <div className="p-5 bg-success/5 border border-success/20 rounded-2xl">
-          <h3 className="font-bold text-success mb-2">The Promise:</h3>
+        <div className="p-5 bg-success-dark/5 border border-success-dark/20 rounded-2xl">
+          <h3 className="font-bold text-success-dark mb-2">The Promise:</h3>
           <p className="text-sm">
             Across your <strong>connected channels</strong>, and while a
             contracted call line is available, Zero Headache will (a){" "}
