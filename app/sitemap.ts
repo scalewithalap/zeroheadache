@@ -90,7 +90,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.3,
       changeFrequency: "yearly" as const,
     },
-    { url: "/legal/hipaa", priority: 0.3, changeFrequency: "yearly" as const },
   ];
 
   return routes.map((route) => ({

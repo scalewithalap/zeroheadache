@@ -42,6 +42,9 @@
   --success: #13e800;
   --success-dark: #13c300;
   --border: rgba(20, 20, 30, 0.1);
+  --cta-start: #fbf8f3;
+  --cta-mid: #f5efe4;
+  --cta-end: #e4daff;
 }
 
 html {
@@ -70,7 +73,7 @@ body {
   border-radius: 5px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--text-mut);
+  background: var(--text-muted);
 }
 
 /* Lenis smooth scroll */
@@ -201,7 +204,7 @@ h6 {
 
 /* CTA section gradient — theme-aware */
 .cta-gradient {
-  background: linear-gradient(135deg, #fbf8f3 0%, #f5efe4 50%, #e4daff 100%);
+  background: linear-gradient(135deg, var(--cta-start) 0%, var(--cta-mid) 50%, var(--cta-end) 100%);
 }
 
 /* Seamless Marquee Scrolling Animations */

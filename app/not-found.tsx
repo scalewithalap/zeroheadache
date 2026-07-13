@@ -34,13 +34,13 @@ export default function NotFound() {
           >
             Back to home
           </Link>
-          <a
+          <Link
             href="/book-a-call"
             className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brand text-white font-semibold px-6 py-3.5 rounded-full hover:bg-brand/90 transition-all duration-200 cursor-pointer shadow-xs"
           >
             Book a Call
             <ArrowRight className="w-4 h-4" />
-          </a>
+          </Link>
         </div>
       </section>
     </main>

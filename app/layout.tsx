@@ -4,6 +4,7 @@ import "./globals.css";
 import Navbar from "../components/layout/header";
 import Footer from "../components/layout/footer";
 import ScrollToTop from "../components/shared/scroll-to-top";
+import SmoothScroll from "../components/shared/smooth-scroll";
 
 const instrumentSerif = Instrument_Serif({
   variable: "--font-instrument-serif",
@@ -117,10 +118,12 @@ export default function RootLayout({
         className="min-h-full flex flex-col font-sans text-main relative overflow-x-hidden"
         suppressHydrationWarning
       >
-        <Navbar />
-        {children}
-        <Footer />
-        <ScrollToTop />
+        <SmoothScroll>
+          <Navbar />
+          {children}
+          <Footer />
+          <ScrollToTop />
+        </SmoothScroll>
       </body>
     </html>
   );

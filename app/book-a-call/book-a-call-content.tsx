@@ -131,9 +131,7 @@ export default function BookACallContent() {
               className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none"
             >
               What We Map Out on{" "}
-              <span className="text-gradient-underline">
-                the Discovery Call?
-              </span>
+              <span className="text-gradient-underline">the Infra Review?</span>
             </motion.h3>
             <motion.p
               initial={{ opacity: 0, y: 20 }}

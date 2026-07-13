@@ -34,8 +34,8 @@ export default function FounderNote() {
             transition={{ duration: 0.25, delay: 0.15 }}
             className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-2.25 tracking-[-1]"
           >
-            Missed Leads are Costing You{" "}
-            <span className="text-gradient-underline">Thousands!</span>
+            Missed Leads Are Costing You{" "}
+            <span className="text-gradient-underline">Thousands.</span>
           </motion.h3>
           <motion.p
             initial={{ opacity: 0, y: 20 }}

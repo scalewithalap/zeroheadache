@@ -35,11 +35,14 @@ export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isHidden, setIsHidden] = useState(false);
+  const [mounted, setMounted] = useState(false);
+  const isInitialScroll = useRef(true);
   const upScrollRef = useRef<number>(0);
 
   const { scrollY } = useScroll();
 
   useMotionValueEvent(scrollY, "change", (latest) => {
+    if (isInitialScroll.current) return;
     const previous = scrollY.getPrevious() ?? 0;
     const diff = latest - previous;
 
@@ -48,6 +51,9 @@ export default function Navbar() {
     } else {
       setIsScrolled(false);
     }
+
+    // Ignore huge jumps from page refresh
+    if (Math.abs(diff) > 150) return;
 
     if (diff > 0) {
       // Scrolling down: reset accumulator and hide if past threshold
@@ -67,9 +73,14 @@ export default function Navbar() {
   });
 
   useEffect(() => {
+    setMounted(true);
     if (typeof window !== "undefined") {
       setIsScrolled(window.scrollY > 20);
     }
+    const timer = setTimeout(() => {
+      isInitialScroll.current = false;
+    }, 100);
+    return () => clearTimeout(timer);
   }, []);
 
   const industryIcons: Record<string, React.ReactNode> = {
@@ -141,14 +152,14 @@ export default function Navbar() {
         }}
         animate={isHidden ? "hidden" : "visible"}
         transition={{ type: "spring", stiffness: 300, damping: 30, mass: 1 }}
-        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+        className={`fixed top-0 left-0 right-0 z-50 ${mounted ? "transition-all duration-300" : ""} ${
           isScrolled
             ? "py-1.25"
             : "py-1 border-b border-border/50 backdrop-blur-md"
         }`}
       >
         <div
-          className={`mx-auto max-w-7xl rounded-full transition-all duration-300 flex items-center justify-between py-2 border ${
+          className={`mx-auto max-w-7xl rounded-full flex items-center justify-between py-2 border ${mounted ? "transition-all duration-300" : ""} ${
             isScrolled
               ? "bg-surface pl-4 pr-2.5 md:pl-6 md:pr-3.5 shadow-xl border-border/50"
               : "bg-transparent border-transparent"
@@ -227,7 +238,7 @@ export default function Navbar() {
             {/* CTA */}
             <Link
               href="/book-a-call"
-              className="inline-flex items-center justify-center gap-1.5 bg-brand text-white font-semibold text-lg px-6 py-1.75 rounded-xl hover:bg-transparent hover:text-brand border-2 border-brand transition-all duration-200 shadow-md group cursor-pointer"
+              className="inline-flex items-center justify-center gap-1.5 bg-brand text-white font-semibold text-lg px-6 py-1.75 rounded-full hover:bg-transparent hover:text-brand border-2 border-brand transition-all duration-200 shadow-md group cursor-pointer"
             >
               Book a Call
               <ArrowRight className="w-5 h-5 transition-transform duration-200 group-hover:translate-x-1" />

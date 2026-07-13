@@ -97,7 +97,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "Can I upgrade, downgrade, or cancel my plan?",
         answer:
-          "Yes. You can scale your subscription up or down at the end of any billing cycle. Cancellations require a 7-day written notice (sent to [email protected]) prior to your next renewal date. One-time setup fees are non-refundable since they cover custom developer configurations that are completed before your agent goes live.",
+          "Yes. You can scale your subscription up or down at the end of any billing cycle. Cancellations require a 7-day written notice (sent to legal@zeroheadache.co) prior to your next renewal date. One-time setup fees are non-refundable since they cover custom developer configurations that are completed before your agent goes live.",
       },
     ],
   },

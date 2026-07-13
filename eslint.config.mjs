@@ -9,9 +9,7 @@ const eslintConfig = defineConfig([
     files: [
       "app/**/*.{ts,tsx}",
       "components/**/*.{ts,tsx}",
-      "hooks/**/*.{ts,tsx}",
       "lib/**/*.{ts,tsx}",
-      "packages/**/*.{ts,tsx}",
     ],
     rules: {
       "@typescript-eslint/no-explicit-any": "error",

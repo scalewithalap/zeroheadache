@@ -125,7 +125,7 @@ export default function ComparisonTable() {
       voicemail: "Free (but loses jobs)",
       receptionist: "No (Hourly salary + overhead)",
       diyBot: "No (Fixed fee + API costs)",
-      aiCompetitor: "No (SaaS Subscription + Pay-Per-Minute)",
+      aiCompetitor: "Most bill per minute or seat",
     },
   ];
 

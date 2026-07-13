@@ -27,16 +27,6 @@ export default function SmoothScroll({ children }: { children: React.ReactNode }
 
     animationFrameId = requestAnimationFrame(raf);
 
-    // Sync with GSAP ScrollTrigger if GSAP is loaded
-    // Since we'll use GSAP, let's hook into Lenis scroll events
-    lenis.on("scroll", () => {
-      // Import dynamically or let scrollTrigger know to update
-      const win = window as unknown as { ScrollTrigger?: { update: () => void } };
-      if (typeof window !== "undefined" && win.ScrollTrigger) {
-        win.ScrollTrigger.update();
-      }
-    });
-
     return () => {
       cancelAnimationFrame(animationFrameId);
       lenis.destroy();

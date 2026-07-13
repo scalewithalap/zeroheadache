@@ -39,7 +39,7 @@ export default function RefundPolicyPage() {
             </li>
             <li>
               <strong>Add-ons:</strong> Location expansion ($995 setup),
-              additional CRM integration ($195), and extra concurrent call lines
+              additional CRM integration ($495), extra lead source ($195), and extra concurrent call lines
               ($15/line/month) are billed upon ordering.
             </li>
           </ul>
@@ -61,7 +61,7 @@ export default function RefundPolicyPage() {
           </h2>
           <p>
             You may cancel your monthly subscription. Cancellations require a
-            7-day written notice (sent to alap@zeroheadache.co) prior to your
+            7-day written notice (sent to legal@zeroheadache.co) prior to your
             next renewal date. Your service will remain active until the end of
             your final pre-paid billing cycle. We do not provide prorated
             refunds.
@@ -93,7 +93,7 @@ export default function RefundPolicyPage() {
           <h2 className="text-2xl font-serif text-main">5. Billing disputes</h2>
           <p>
             If you have a billing concern or want to dispute a charge, contact
-            our support team at <code>contact@zeroheadache.co</code> before
+            our support team at <code>legal@zeroheadache.co</code> before
             initiating a chargeback with your bank. We will review your billing
             concern.
           </p>

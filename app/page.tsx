@@ -1,5 +1,4 @@
 import React from "react";
-import SmoothScroll from "../components/shared/smooth-scroll";
 import Hero from "../components/hero";
 import UseCases from "../components/use-cases";
 import ChannelsGrid from "../components/channels";
@@ -11,40 +10,103 @@ import ComparisonTable from "../components/comparison";
 import Faq from "../components/faq";
 import CrmPartnersSection from "@/components/crms";
 
+const serviceSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "https://zeroheadache.co/pricing",
+      name: "Zero Headache",
+      serviceType: "Managed Lead Capture, Qualification, and Booking Service",
+      provider: {
+        "@type": "Organization",
+        name: "Zero Headache",
+        url: "https://zeroheadache.co",
+        logo: "https://zeroheadache.co/logo.webp",
+      },
+      description:
+        "AI-native managed service that answers, qualifies, and books every inbound lead across 12 channels 24/7/365, then syncs each booking to your CRM.",
+      offers: {
+        "@type": "AggregateOffer",
+        priceCurrency: "USD",
+        lowPrice: "997",
+        highPrice: "2997",
+      },
+      areaServed: ["US", "GB", "EU", "AU", "NZ", "AE", "IN", "JP", "SG"],
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: "Service Plans",
+        itemListElement: [
+          {
+            "@type": "Offer",
+            itemOffered: {
+              "@type": "Service",
+              name: "Launch Plan",
+            },
+            price: "997.00",
+            priceCurrency: "USD",
+          },
+          {
+            "@type": "Offer",
+            itemOffered: {
+              "@type": "Service",
+              name: "Scale Plan",
+            },
+            price: "1997.00",
+            priceCurrency: "USD",
+          },
+          {
+            "@type": "Offer",
+            itemOffered: {
+              "@type": "Service",
+              name: "Growth Plan",
+            },
+            price: "2997.00",
+            priceCurrency: "USD",
+          },
+        ],
+      },
+    },
+  ],
+};
+
 export default function Home() {
   return (
-    <SmoothScroll>
-      <main className="flex-1 flex flex-col w-full relative">
-        {/* Hero Area & Live Lead Simulator */}
-        <Hero />
+    <main className="flex-1 flex flex-col w-full relative">
+      {/* Inject Service Schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
+      />
+      {/* Hero Area & Live Lead Simulator */}
+      <Hero />
 
-        {/* Use Cases (AI Systems) */}
-        <UseCases />
+      {/* Use Cases (AI Systems) */}
+      <UseCases />
 
-        {/* Chronological Day-Timeline of the Problem */}
-        <ProblemTimeline />
+      {/* Chronological Day-Timeline of the Problem */}
+      <ProblemTimeline />
 
-        {/* Interactive ROI Calculator */}
-        <RoiCalculator />
+      {/* Interactive ROI Calculator */}
+      <RoiCalculator />
 
-        {/* Industry verticals carousel */}
-        <IndustryCarousel />
+      {/* Industry verticals carousel */}
+      <IndustryCarousel />
 
-        {/* 4 Step Integration Process */}
-        <HowItWorks />
+      {/* 4 Step Integration Process */}
+      <HowItWorks />
 
-        {/* 10 Channels Coverage and Integrations Grid */}
-        <ChannelsGrid />
+      {/* 10 Channels Coverage and Integrations Grid */}
+      <ChannelsGrid />
 
-        {/* CRM Partners Section */}
-        <CrmPartnersSection />
+      {/* CRM Partners Section */}
+      <CrmPartnersSection />
 
-        {/* Competitor comparison matrix */}
-        <ComparisonTable />
+      {/* Competitor comparison matrix */}
+      <ComparisonTable />
 
-        {/* Interactive FAQs Accordion */}
-        <Faq className="bg-surface -mt-54" />
-      </main>
-    </SmoothScroll>
+      {/* Interactive FAQs Accordion */}
+      <Faq className="bg-surface -mt-54" />
+    </main>
   );
 }

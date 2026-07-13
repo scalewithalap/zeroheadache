@@ -34,7 +34,7 @@ export default function PricingContent() {
             >
               <div className="h-px w-8 bg-brand/30" />
               <p className="text-sm font-sans font-semibold uppercase tracking-[0.2em] text-brand">
-                No Hidden Fees. Ever.
+                No hidden fees. Every fee is on this page.
               </p>
               <div className="h-px w-8 bg-brand/30" />
             </motion.div>

@@ -53,7 +53,7 @@ export default function ContactContent() {
               className="text-lg md:text-xl text-main font-medium mx-auto max-w-4xl"
             >
               Call the number below. Zeha AI answers in &lt;5 seconds. Test the
-              voice quality & latency yourself. Need a human to talk with? Email
+              voice quality and latency yourself. Need a human to talk with? Email
               us and we'll reply within 24 business hours.
             </motion.p>
 

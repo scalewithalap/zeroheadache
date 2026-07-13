@@ -45,7 +45,7 @@ export default function CallRecordingPage() {
             <strong>Your choices:</strong> You may request access to, correction
             of, or deletion of a call recording by contacting the business you
             reached out to, or us directly at{" "}
-            <code>contact@zeroheadache.co</code>.
+            <code>legal@zeroheadache.co</code>.
           </li>
         </ul>
 

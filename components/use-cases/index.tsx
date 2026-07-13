@@ -219,7 +219,7 @@ export default function UseCases() {
                           <div className="shrink-0 w-8 h-8 rounded-lg bg-brand/5 border border-brand/10 flex items-center justify-center text-brand">
                             {bullet.icon}
                           </div>
-                          <span>{bullet.text}.</span>
+                          <span>{bullet.text}</span>
                         </div>
                       ))}
                     </div>

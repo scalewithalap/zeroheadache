@@ -234,7 +234,7 @@ function ProblemInteractive() {
         whileInView={{ opacity: 1 }}
         viewport={{ once: true, margin: "-100px" }}
         transition={{ duration: 0.5, delay: 0.15 }}
-        className="absolute -top-21.5 -right-21.5 z-5 scale-75 hidden md:block"
+        className="absolute -top-21.5 -right-21.5 z-10 scale-75 hidden md:block"
       >
         <CircularText
           text="STOP LOSING LEADS • START BOOKING JOBS • "

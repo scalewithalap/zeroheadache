@@ -104,9 +104,9 @@ function TestimonialCard({
   index: number;
 }) {
   return (
-    <div className="testimonial-card shrink-0 w-[calc(100vw-32px)] sm:w-[450px] md:w-[calc(50vw)] p-5 sm:p-6 rounded-3xl bg-surface border border-border/50 hover:border-brand/25 transition-all duration-300 shadow-sm hover:shadow-md flex flex-col sm:flex-row gap-5 items-stretch">
+    <div className="testimonial-card shrink-0 w-[calc(100%-32px)] sm:w-[450px] md:w-[calc(50vw)] p-5 sm:p-6 rounded-3xl bg-surface border border-border/50 hover:border-brand/25 transition-all duration-300 shadow-sm hover:shadow-md flex flex-col sm:flex-row gap-5 items-stretch">
       {/* Left side: Avatar Portrait */}
-      <div className="relative w-full sm:w-[150px] md:w-[200px] shrink-0 rounded-2xl overflow-hidden bg-muted">
+      <div className="relative w-full sm:w-[150px] md:w-[200px] shrink-0 rounded-2xl overflow-hidden bg-muted h-[180px] sm:h-auto">
         <Image
           src={testimonial.avatar}
           alt={testimonial.name}
@@ -134,18 +134,18 @@ function TestimonialCard({
           )}
 
           {/* Quote */}
-          <p className="text-md md:text-lg text-main font-body leading-normal mb-2 md:mb-4 wrap-break-word">
+          <p className="text-md md:text-lg text-main font-sans leading-normal mb-2 md:mb-4 wrap-break-word">
             "{testimonial.text}"
           </p>
         </div>
 
         {/* Author */}
         <div className="mt-auto">
-          <div className="flex items-center gap-0.75 text-base sm:text-lg font-heading font-semibold text-main">
+          <div className="flex items-center gap-0.75 text-base sm:text-lg font-serif font-semibold text-main">
             {testimonial.name}
             <BadgeCheck className="w-5 h-5 fill-brand text-white shrink-0" />
           </div>
-          <div className="text-sm md:text-base text-muted font-body -mt-0.75">
+          <div className="text-sm md:text-base text-muted font-sans -mt-0.75">
             {testimonial.designation}
           </div>
         </div>

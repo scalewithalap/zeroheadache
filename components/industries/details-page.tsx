@@ -440,7 +440,6 @@ export default function IndustryPageContent({
                 <p>{industry.solutionStatement}</p>
                 <div className="flex items-center gap-4 mt-6 pt-6 border-t border-border">
                   <div className="flex -space-x-3">
-                    {/* Fake avatars for social proof */}
                     {[1, 2, 3, 4].map((i) => (
                       <div
                         key={i}

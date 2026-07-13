@@ -22,7 +22,7 @@ export async function generateMetadata({
     return { title: "Industry Not Found — Zero Headache" };
   }
 
-  const title = `${industry.name} — AI Voice Solutions - Zero Headache`;
+  const title = `${industry.name} — AI Lead Capture & Booking with Zero Headache`;
   const description = industry.tagline;
 
   return {
@@ -38,7 +38,7 @@ export async function generateMetadata({
       siteName: "Zero Headache",
       images: [
         {
-          url: industry.image || "/og-image.jpg",
+          url: "/og.webp",
           width: 1200,
           height: 630,
           alt: `${industry.name} — Zero Headache`,
@@ -51,7 +51,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title,
       description,
-      images: [industry.image || "/og-image.jpg"],
+      images: ["/og.webp"],
     },
   };
 }

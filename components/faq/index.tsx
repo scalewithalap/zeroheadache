@@ -9,7 +9,7 @@ import {
   Minus,
   HelpCircle as HelpCircleIcon,
 } from "lucide-react";
-import { motion } from "motion/react";
+import { motion, AnimatePresence } from "motion/react";
 import { homeFaqs, FaqItem } from "@/lib/faqs";
 import Link from "next/link";
 
@@ -58,11 +58,21 @@ export function FaqAccordion({ faqs }: { faqs: FaqItem[] }) {
               </div>
             </button>
 
-            {isOpen && (
-              <div className="px-6 pb-6 text-md text-muted leading-relaxed font-medium border-t border-border pt-4 animate-fade-in-up">
-                {faq.answer}
-              </div>
-            )}
+            <AnimatePresence initial={false}>
+              {isOpen && (
+                <motion.div
+                  initial={{ height: 0, opacity: 0 }}
+                  animate={{ height: "auto", opacity: 1 }}
+                  exit={{ height: 0, opacity: 0 }}
+                  transition={{ duration: 0.2, ease: "easeInOut" }}
+                  className="overflow-hidden"
+                >
+                  <div className="px-6 pb-6 text-md text-muted leading-relaxed font-medium border-t border-border pt-4">
+                    {faq.answer}
+                  </div>
+                </motion.div>
+              )}
+            </AnimatePresence>
           </motion.div>
         );
       })}

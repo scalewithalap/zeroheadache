@@ -3,16 +3,11 @@
 import { memo } from "react";
 import { motion } from "motion/react";
 import {
-  ElevenLabs,
   OpenAI,
   Claude,
   Gemini,
-  DeepSeek,
-  OpenRouter,
-  HermesAgent,
   Notion,
   Meta,
-  LangChain,
   Grok,
   GoogleCloud,
   Aws,
@@ -35,8 +30,6 @@ const PARTNER_LOGOS = [
   { name: "CentralStationCRM", src: "/logos/centralstationcrm.svg" },
   { name: "Clientary", src: "/logos/clientary.svg" },
   { name: "Close", src: "/logos/close.svg" },
-  { name: "Composio", src: "/logos/composio.svg" },
-  { name: "Deepgram", src: "/logos/deepgram.svg" },
   { name: "Dynamics 365", src: "/logos/dynamics365.svg" },
   { name: "EspoCRM", src: "/logos/espocrm.svg" },
   { name: "Facebook", src: "/logos/facebook.svg" },
@@ -58,17 +51,10 @@ const PARTNER_LOGOS = [
   { name: "Outlook", src: "/logos/outlook.svg" },
   { name: "Pipedrive", src: "/logos/pipedrive.svg" },
   { name: "Pipeline CRM", src: "/logos/pipelinecrm.svg" },
-  { name: "PostHog", src: "/logos/posthog.svg" },
   { name: "RepairShopr", src: "/logos/repairshopr.svg" },
-  { name: "Resend", src: "/logos/resend.svg" },
-  { name: "Retell AI", src: "/logos/retellai.svg" },
   { name: "Salesflare", src: "/logos/salesflare.svg" },
   { name: "Salesforce", src: "/logos/salesforce.svg" },
   { name: "Salesmate", src: "/logos/salesmate.svg" },
-  { name: "Sentry", src: "/logos/sentry.svg" },
-  { name: "Supabase", src: "/logos/supabase.svg" },
-  { name: "Twilio", src: "/logos/twilio.svg" },
-  { name: "Vapi", src: "/logos/vapi.svg" },
   { name: "WhatsApp", src: "/logos/whatsapp.svg" },
   { name: "Zixflow", src: "/logos/zixflow.svg" },
   { name: "Zoho Bigin", src: "/logos/bigin.svg" },
@@ -78,47 +64,6 @@ const PARTNER_LOGOS = [
 function LogoSet() {
   return (
     <>
-      {/* LobeHub LLMs & Utilities */}
-      <div className={logoWrapperClass}>
-        <Claude.Color size={32} className={iconClass} />
-      </div>
-      <div className={logoWrapperClass}>
-        <OpenAI size={32} className={iconClass} />
-      </div>
-      <div className={logoWrapperClass}>
-        <Gemini.Color size={32} className={iconClass} />
-      </div>
-      <div className={logoWrapperClass}>
-        <DeepSeek.Color size={32} className={iconClass} />
-      </div>
-      <div className={logoWrapperClass}>
-        <ElevenLabs size={32} className={iconClass} />
-      </div>
-      <div className={logoWrapperClass}>
-        <Grok size={32} className={iconClass} />
-      </div>
-      <div className={logoWrapperClass}>
-        <OpenRouter size={32} className={iconClass} />
-      </div>
-      <div className={logoWrapperClass}>
-        <Meta.Color size={32} className={iconClass} />
-      </div>
-      <div className={logoWrapperClass}>
-        <Notion size={32} className={iconClass} />
-      </div>
-      <div className={logoWrapperClass}>
-        <LangChain.Color size={32} className={iconClass} />
-      </div>
-      <div className={logoWrapperClass}>
-        <HermesAgent size={32} className={iconClass} />
-      </div>
-      <div className={logoWrapperClass}>
-        <Aws.Color size={32} className={iconClass} />
-      </div>
-      <div className={logoWrapperClass}>
-        <GoogleCloud.Color size={32} className={iconClass} />
-      </div>
-
       {/* Other Partner Integrations */}
       {PARTNER_LOGOS.map((logo) => (
         <div key={logo.name} className={logoWrapperClass}>
@@ -131,6 +76,32 @@ function LogoSet() {
           />
         </div>
       ))}
+
+      {/* LobeHub LLMs & Utilities */}
+      <div className={logoWrapperClass}>
+        <Claude.Color size={32} className={iconClass} />
+      </div>
+      <div className={logoWrapperClass}>
+        <OpenAI size={32} className={iconClass} />
+      </div>
+      <div className={logoWrapperClass}>
+        <Gemini.Color size={32} className={iconClass} />
+      </div>
+      <div className={logoWrapperClass}>
+        <Grok size={32} className={iconClass} />
+      </div>
+      <div className={logoWrapperClass}>
+        <Meta.Color size={32} className={iconClass} />
+      </div>
+      <div className={logoWrapperClass}>
+        <Notion size={32} className={iconClass} />
+      </div>
+      <div className={logoWrapperClass}>
+        <Aws.Color size={32} className={iconClass} />
+      </div>
+      <div className={logoWrapperClass}>
+        <GoogleCloud.Color size={32} className={iconClass} />
+      </div>
     </>
   );
 }

@@ -36,7 +36,7 @@ export default function Hero() {
             playsInline
             autoPlay
             loop
-            preload="auto"
+            preload="metadata"
           >
             <source
               src="https://videos.pexels.com/video-files/8347698/8347698-sd_960_540_25fps.mp4"
@@ -113,10 +113,10 @@ export default function Hero() {
             }}
             className="text-lg md:text-xl text-main mb-6 font-medium mx-auto max-w-4xl"
           >
-            That missed call at 8 PM? Your competitor answered it. Our AI agent
+            That missed call at 8 PM? Your competitor answered it. Our AI
             answers every lead across 12 channels, qualifies them, books the
-            appointment, and syncs it into your CRM, 24/7. So that you & your
-            team can focus on the work that matters.
+            appointment, and syncs to your CRM as the booking is confirmed,
+            24/7. So that you & your team can focus on the work that matters.
           </motion.p>
 
           {/* Hero Pill CTA */}
@@ -189,9 +189,9 @@ export default function Hero() {
             </motion.a>
 
             {/* Disclaimer Text */}
-            <p className="mt-4 text-[10px] sm:text-xs text-main/85 max-w-md text-center font-medium leading-snug px-4">
+            <p className="mt-4 text-[10px] sm:text-xs text-main/85 max-w-sm text-center font-medium leading-snug">
               Call the number from your mobile phone. Our AI CSR Zeha picks up
-              in &lt;5 seconds. Judge the voice quality & latency yourself.
+              in &lt;10 seconds. Judge the voice quality and latency yourself.
             </p>
 
             {/* Secondary Action */}

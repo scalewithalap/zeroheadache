@@ -140,7 +140,7 @@ export default function PrivacyPolicyPage() {
             Depending on your location (GDPR/UK GDPR, CCPA/CPRA, others), you
             may have rights to access, correct, delete, port, or restrict your
             data, and to opt out of certain processing. Exercise them at{" "}
-            <code>contact@zeroheadache.co</code>. You may also complain to your
+            <code>legal@zeroheadache.co</code>. You may also complain to your
             local authority. We honor browser opt-out signals where required.
           </p>
         </div>
@@ -159,7 +159,7 @@ export default function PrivacyPolicyPage() {
           </h2>
           <p>
             We may update this policy; material changes will be posted with a
-            new effective date. Questions: <code>contact@zeroheadache.co</code>{" "}
+            new effective date. Questions: <code>legal@zeroheadache.co</code>{" "}
             · Zero Headache, Kolkata, India.
           </p>
         </div>

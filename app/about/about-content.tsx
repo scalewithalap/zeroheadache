@@ -51,8 +51,8 @@ export default function AboutContent() {
               className="text-lg md:text-xl text-main font-medium mx-auto max-w-6xl md:px-8"
             >
               After running a pharmaceutical company for six years and building
-              AI systems, we saw local service businesses losing money simply
-              because they couldn't answer the phone. We built Zero Headache to
+              AI systems, I saw local service businesses losing money simply
+              because they couldn't answer the phone. I built Zero Headache to
               answer your phones the second they ring and put the job directly
               on your calendar.
             </motion.p>

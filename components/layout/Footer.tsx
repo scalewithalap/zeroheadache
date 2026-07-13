@@ -17,75 +17,8 @@ import Link from "next/link";
 import Image from "next/image";
 
 export default function Footer() {
-  const schemaMarkup = {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Service",
-        "@id": "https://zeroheadache.co/pricing",
-        name: "Zero Headache",
-        serviceType: "Managed Lead Capture, Qualification, and Booking Service",
-        provider: {
-          "@type": "Organization",
-          name: "Zero Headache",
-          url: "https://zeroheadache.co",
-          logo: "https://zeroheadache.co/logo.webp",
-        },
-        description:
-          "AI-native managed service that answers, qualifies, and books every inbound lead across 12 channels 24/7/365, then syncs each booking to your CRM.",
-        offers: {
-          "@type": "AggregateOffer",
-          priceCurrency: "USD",
-          lowPrice: "997",
-          highPrice: "2997",
-          priceValuedType: "Monthly Subscription",
-        },
-        areaServed: ["US", "GB", "EU", "AU", "NZ", "AE", "IN", "JP", "SG"],
-        hasOfferCatalog: {
-          "@type": "OfferCatalog",
-          name: "Service Plans",
-          itemListElement: [
-            {
-              "@type": "Offer",
-              itemOffered: {
-                "@type": "Service",
-                name: "Launch Plan",
-              },
-              price: "997.00",
-              priceCurrency: "USD",
-            },
-            {
-              "@type": "Offer",
-              itemOffered: {
-                "@type": "Service",
-                name: "Scale Plan",
-              },
-              price: "1997.00",
-              priceCurrency: "USD",
-            },
-            {
-              "@type": "Offer",
-              itemOffered: {
-                "@type": "Service",
-                name: "Growth Plan",
-              },
-              price: "2997.00",
-              priceCurrency: "USD",
-            },
-          ],
-        },
-      },
-    ],
-  };
-
   return (
     <>
-      {/* Inject JSON-LD to Head */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaMarkup) }}
-      />
-
       {/* FINAL CTA SECTION */}
       <section className="cta-gradient pt-18 pb-10 text-main relative overflow-hidden text-center w-full">
         {/* Background animation blobs */}
@@ -94,23 +27,28 @@ export default function Footer() {
           <div className="absolute bottom-[10%] right-[20%] w-[400px] h-[400px] rounded-full bg-accent-2/10 filter blur-3xl animate-glow-3" />
         </div>
 
-        <div className="mx-auto max-w-5xl px-2 relative z-10">
-          <motion.span
-            initial={{ opacity: 0, scale: 0.9 }}
-            whileInView={{ opacity: 1, scale: 1 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.25 }}
-            className="inline-flex items-center gap-1.5 bg-brand/5 px-3.5 py-1 rounded-full text-sm font-sans uppercase tracking-widest text-brand mb-6"
-          >
-            <Zap className="w-3.5 h-3.5 fill-brand/20" />
-            Fully Managed AI System
-          </motion.span>
+        <motion.div 
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, margin: "-50px" }}
+          variants={{
+            hidden: { opacity: 0 },
+            visible: {
+              opacity: 1,
+              transition: { staggerChildren: 0.15, delayChildren: 0.1 }
+            }
+          }}
+          className="mx-auto max-w-5xl px-2 relative z-10"
+        >
+          <motion.div variants={{ hidden: { opacity: 0, y: 20, scale: 0.95 }, visible: { opacity: 1, y: 0, scale: 1, transition: { type: "spring", stiffness: 300, damping: 25 } } }}>
+            <span className="inline-flex items-center gap-1.5 bg-brand/5 px-3.5 py-1 rounded-full text-sm font-sans uppercase tracking-widest text-brand mb-6">
+              <Zap className="w-3.5 h-3.5 fill-brand/20" />
+              Fully Managed AI System
+            </span>
+          </motion.div>
 
           <motion.div
-            initial={{ opacity: 0, y: 25 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.25, delay: 0.1 }}
+            variants={{ hidden: { opacity: 0, y: 30, scale: 0.95 }, visible: { opacity: 1, y: 0, scale: 1, transition: { type: "spring", stiffness: 300, damping: 25 } } }}
             className="relative max-w-3xl mx-auto mb-2"
           >
             <h2 className="italic text-6xl md:text-8xl font-serif text-main leading-22 tracking-tight mb-4">
@@ -123,10 +61,7 @@ export default function Footer() {
           </motion.div>
 
           <motion.p
-            initial={{ opacity: 0, y: 25 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.25, delay: 0.15 }}
+            variants={{ hidden: { opacity: 0, y: 20 }, visible: { opacity: 1, y: 0, transition: { type: "spring", stiffness: 300, damping: 25 } } }}
             className="text-lg md:text-xl font-medium max-w-3xl mx-auto mb-6 text-muted"
           >
             Local service businesses lose 40% of leads to missed calls & slow
@@ -136,10 +71,7 @@ export default function Footer() {
           </motion.p>
 
           <motion.div
-            initial={{ opacity: 0, y: 25 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.25, delay: 0.2 }}
+            variants={{ hidden: { opacity: 0, y: 20 }, visible: { opacity: 1, y: 0, transition: { type: "spring", stiffness: 300, damping: 25 } } }}
             className="flex flex-col sm:flex-row items-center justify-center gap-4 max-w-xl mx-auto mb-8"
           >
             <Link
@@ -147,13 +79,13 @@ export default function Footer() {
               className="w-full sm:w-auto inline-flex items-center hover:scale-105 justify-center gap-1.5 bg-brand text-white font-semibold px-6 py-2.5 rounded-full transition-all duration-200 shadow-md group cursor-pointer text-lg"
             >
               Book a Call
-              <CalendarClock className="w-4 h-4" />
+              <CalendarClock className="w-4 h-4 transition-transform duration-300 group-hover:rotate-12 group-hover:scale-110" />
             </Link>
             <Link
               href="/pricing"
-              className="w-full gap-1.25 sm:w-auto inline-flex items-center hover:scale-105 justify-center border border-border bg-surface hover:bg-bg text-main text-lg font-semibold px-6 py-2.5 rounded-full transition-all duration-200 cursor-pointer"
+              className="w-full gap-1.25 sm:w-auto inline-flex items-center hover:scale-105 justify-center border border-border bg-surface hover:bg-bg text-main text-lg font-semibold px-6 py-2.5 rounded-full transition-all duration-200 cursor-pointer group"
             >
-              <DollarSign className="w-4 h-4" />
+              <DollarSign className="w-4 h-4 transition-transform duration-300 group-hover:-rotate-12 group-hover:scale-110" />
               Explore Pricing
             </Link>
           </motion.div>
@@ -186,7 +118,7 @@ export default function Footer() {
               &lt;7 Business Days to Live
             </span>
           </motion.div>
-        </div>
+        </motion.div>
 
         <motion.div
           initial={{ opacity: 0 }}
@@ -201,15 +133,21 @@ export default function Footer() {
       {/* FOOTER */}
       <footer className="bg-[#0b0b12] pt-16 pb-8 relative z-10">
         <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
+          initial="hidden"
+          whileInView="visible"
           viewport={{ once: true, margin: "-50px" }}
-          transition={{ duration: 0.5, ease: "easeOut" }}
+          variants={{
+            hidden: { opacity: 0 },
+            visible: {
+              opacity: 1,
+              transition: { staggerChildren: 0.1, delayChildren: 0.2 }
+            }
+          }}
           className="mx-auto max-w-7xl px-2"
         >
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 items-start mb-12">
             {/* Column 1: Brand Wordmark */}
-            <div className="md:col-span-4 space-y-2">
+            <motion.div variants={{ hidden: { opacity: 0, y: 20 }, visible: { opacity: 1, y: 0, transition: { type: "spring", stiffness: 300, damping: 25 } } }} className="md:col-span-4 space-y-2">
               <Link href="/" className="flex items-center">
                 <Image
                   src="/logo-light.webp"
@@ -350,10 +288,10 @@ export default function Footer() {
                   />
                 </Link>
               </div>
-            </div>
+            </motion.div>
 
             {/* Column 2: Nav links */}
-            <div className="md:col-span-4 grid grid-cols-2 gap-4 pl-4">
+            <motion.div variants={{ hidden: { opacity: 0, y: 20 }, visible: { opacity: 1, y: 0, transition: { type: "spring", stiffness: 300, damping: 25 } } }} className="md:col-span-4 grid grid-cols-2 gap-4 pl-4">
               <div>
                 <div className="underline underline-offset-2 text-md font-sans uppercase tracking-wider text-white/90 mb-4">
                   Product
@@ -432,10 +370,10 @@ export default function Footer() {
                   </li>
                 </ul>
               </div>
-            </div>
+            </motion.div>
 
             {/* Column 3: Legal */}
-            <div className="md:col-span-4 pl-4">
+            <motion.div variants={{ hidden: { opacity: 0, y: 20 }, visible: { opacity: 1, y: 0, transition: { type: "spring", stiffness: 300, damping: 25 } } }} className="md:col-span-4 pl-4">
               <div className="grid grid-cols-2 gap-4">
                 <div>
                   <div className="underline underline-offset-2 text-md font-sans uppercase tracking-wider text-white/90 mb-4">
@@ -478,11 +416,11 @@ export default function Footer() {
                   </ul>
                 </div>
               </div>
-            </div>
+            </motion.div>
           </div>
 
           {/* Bottom copyright */}
-          <div className="border-t flex justify-center sm:justify-between items-center border-white/10 pt-8 text-center sm:text-left text-md text-white/70 font-medium">
+          <motion.div variants={{ hidden: { opacity: 0, y: 20 }, visible: { opacity: 1, y: 0, transition: { type: "spring", stiffness: 300, damping: 25 } } }} className="border-t flex justify-center sm:justify-between items-center border-white/10 pt-8 text-center sm:text-left text-md text-white/70 font-medium">
             <div>
               Copyright © {new Date().getFullYear()} Zero Headache. All rights
               reserved.
@@ -493,7 +431,7 @@ export default function Footer() {
                 contact@zeroheadache.co
               </Link>
             </div>
-          </div>
+          </motion.div>
         </motion.div>
       </footer>
     </>

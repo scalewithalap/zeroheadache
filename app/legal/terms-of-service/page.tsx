@@ -103,7 +103,7 @@ export default function TermsOfServicePage() {
               <strong>Add-ons:</strong> extra location{" "}
               <strong>$995 one-time</strong>; extra lead source{" "}
               <strong>$195 one-time</strong>; extra supported CRM integration{" "}
-              <strong>$195 one-time</strong>; extra concurrent call line{" "}
+              <strong>$495 one-time</strong>; extra concurrent call line{" "}
               <strong>$15 per line per month.</strong> Add-on quantities are
               fixed in your order/contract.
             </li>
@@ -209,7 +209,7 @@ export default function TermsOfServicePage() {
 
         <div className="space-y-4 pt-4">
           <p>
-            Questions? Contact us at: <code>contact@zeroheadache.co</code>.
+            Questions? Contact us at: <code>legal@zeroheadache.co</code>.
           </p>
         </div>
       </div>

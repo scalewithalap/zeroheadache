@@ -39,7 +39,7 @@ export default function SlaPage() {
           <h2 className="text-2xl font-serif text-main">1. Call concurrency</h2>
           <p>
             Your plan includes a fixed number of simultaneous call lines
-            (Launch: 5 lines, Scale: 10 lines, Growth: 20 lines; extra lines
+            (Launch: 10 lines, Scale: 20 lines, Growth: 30 lines; extra lines
             available at $15/line/month). Concurrency is fixed per your contract
             and <strong>does not auto-burst</strong>. The SLA does{" "}
             <strong>not</strong> apply to calls that arrive while all of your
@@ -115,7 +115,7 @@ export default function SlaPage() {
           <p>
             SLA credits are automatically calculated and applied upon confirming
             an SLA breach. If you believe your account qualifies for a credit,
-            please notify <code>contact@zeroheadache.co</code> within{" "}
+            please notify <code>legal@zeroheadache.co</code> within{" "}
             <strong>15 days</strong> of the month-end.
           </p>
         </div>

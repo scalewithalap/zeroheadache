@@ -83,8 +83,10 @@ const CurvedLoop: FC<CurvedLoopProps> = ({
     handleResize();
 
     // Re-measure after fonts are loaded to ensure correct size
+    let timeoutId: NodeJS.Timeout;
     if (typeof document !== "undefined" && document.fonts) {
       document.fonts.ready.then(handleResize);
+      timeoutId = setTimeout(handleResize, 500);
     }
 
     const observer = new ResizeObserver(handleResize);
@@ -97,6 +99,9 @@ const CurvedLoop: FC<CurvedLoopProps> = ({
     return () => {
       observer.disconnect();
       window.removeEventListener("resize", handleResize);
+      if (timeoutId) {
+        clearTimeout(timeoutId);
+      }
     };
   }, [text, className]);
 
