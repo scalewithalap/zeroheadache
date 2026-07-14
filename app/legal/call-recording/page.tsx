@@ -12,9 +12,11 @@ export default function CallRecordingPage() {
       <h1 className="text-4xl font-serif font-bold italic text-brand mb-1.5">
         Call Recording & Consent Policy
       </h1>
-      <p className="text-sm text-muted font-semibold mb-5">
-        Effective date: July 15, 2026
-      </p>
+      <div className="mb-5">
+        <p className="text-sm text-muted font-semibold">
+          Last updated: July 20, 2026 — Version 1.0
+        </p>
+      </div>
 
       <div className="space-y-4 leading-relaxed font-medium text-muted text-base">
         <p>
@@ -24,12 +26,15 @@ export default function CallRecordingPage() {
 
         <ul className="list-disc pl-5 space-y-3.5 text-md">
           <li>
-            <strong>Notice & consent:</strong> Where applicable law requires
-            (including &quot;all-party&quot; or &quot;two-party&quot; consent
-            jurisdictions), callers are explicitly informed at the beginning of
-            the interaction that their call is handled by an AI assistant and
-            may be recorded. Callers may decline recording or request to speak
-            with a human.
+            <strong>Notice & consent:</strong> In all-party-consent
+            jurisdictions (currently California, Connecticut, Delaware, Florida,
+            Illinois, Maryland, Massachusetts, Montana, New Hampshire, Oregon,
+            Pennsylvania, and Washington), and in any call where a participant
+            is in one of those states, recording and transcription begin only
+            after all parties have consented. If a party declines, the call
+            continues without recording. For calls crossing state or national
+            borders, the stricter jurisdiction's consent standard applies. We
+            maintain an up-to-date state list.
           </li>
           <li>
             <strong>Why we record:</strong> Recordings are used to verify lead
@@ -50,7 +55,9 @@ export default function CallRecordingPage() {
         </ul>
 
         <div className="p-4 bg-brand/5 border border-brand/20 rounded-2xl">
-          <h4 className="font-bold text-main mb-2">Client responsibility:</h4>
+          <h4 className="font-bold text-brand mb-2 text-xl">
+            Client responsibility:
+          </h4>
           <p className="text-sm">
             Clients of Zero Headache are responsible for ensuring that all
             call-recording disclosures and caller contact scripts comply with

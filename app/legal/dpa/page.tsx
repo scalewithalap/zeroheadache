@@ -12,18 +12,24 @@ export default function DpaPage() {
       <h1 className="text-4xl font-serif font-bold italic text-brand mb-1.5">
         Data Processing Agreement (DPA)
       </h1>
-      <p className="text-sm text-muted font-semibold mb-5">
-        Effective date: July 15, 2026 · Forms part of the Terms of Service.
-      </p>
+      <div className="mb-5">
+        <p className="text-sm text-muted font-semibold">
+          Last updated: July 20, 2026 — Version 1.0 · Forms part of the Terms of
+          Service.
+        </p>
+      </div>
 
       <div className="space-y-6 leading-relaxed font-medium text-muted text-base">
         <p>
-          This Data Processing Agreement (&quot;<strong>DPA</strong>&quot;)
-          governs our processing of <strong>end-customer personal data</strong>{" "}
-          that we process <strong>on your behalf</strong> when providing the
-          Service. In this DPA, you are the &quot;<strong>Controller</strong>
-          &quot; and Zero Headache is the &quot;<strong>Processor</strong>
-          .&quot;
+          This Data Processing Agreement ("<strong>DPA</strong>") governs our
+          processing of <strong>end-customer personal data</strong> that we
+          process <strong>on your behalf</strong> when providing the Service. In
+          this DPA, you are the "<strong>Controller</strong>" and Zero Headache
+          is the "<strong>Processor</strong>
+          ." This DPA is intended to satisfy the requirements of GDPR Article 28
+          and Section 8(2) of India's Digital Personal Data Protection Act 2023
+          and the DPDP Rules 2025. Alap Putatunda is designated as our Grievance
+          Officer.
         </p>
 
         <div className="space-y-3">
@@ -67,24 +73,36 @@ export default function DpaPage() {
         <div className="space-y-3 border-t border-border pt-5">
           <h2 className="text-2xl font-bold text-main">3. Our obligations</h2>
           <p>We will:</p>
-          <ul className="list-disc pl-5 space-y-1 text-sm">
+          <ul className="list-disc pl-5 space-y-2 text-sm">
             <li>(a) process only on your instructions;</li>
-            <li>(b) ensure personnel are bound by confidentiality;</li>
             <li>
-              (c) implement appropriate technical and organizational security
-              measures (see Security & Data Protection);
+              (b) <strong>not use</strong> your end-customer personal data, call
+              audio, or transcripts to train, improve, or fine-tune any AI
+              model, ours or our sub-processors', without your explicit written
+              authorization;
+            </li>
+            <li>(c) ensure personnel are bound by confidentiality;</li>
+            <li>
+              (d) implement appropriate technical and organizational security
+              measures;
             </li>
             <li>
-              (d) assist you with data-subject requests and with security,
-              breach, and impact-assessment obligations;
+              (e) assist you with data-subject requests and with security,
+              breach, and impact-assessment obligations (a Data Protection
+              Impact Assessment has been conducted and is available to clients
+              on reasonable request);
             </li>
             <li>
-              (e) notify you without undue delay after becoming aware of a
-              personal-data breach; and
+              (f) notify you of a personal-data breach without undue delay (and
+              in any event within 72 hours of becoming aware, consistent with
+              GDPR Article 33, and "as soon as possible" under the DPDP Rules);
+              and
             </li>
             <li>
-              (f) on termination, delete or return the data at your choice, save
-              where retention is legally required.
+              (g) on termination, you may request return of your end-customer
+              data in a standard format (CSV or JSON) within 30 days, after
+              which we delete all copies except where retention is legally
+              required (e.g., tax records or DPDP log-retention of 1 year).
             </li>
           </ul>
         </div>
@@ -95,8 +113,10 @@ export default function DpaPage() {
             You authorize us to engage the sub-processors listed in our
             Sub-processor List. We bind each to data-protection obligations no
             less protective than this DPA and remain responsible for their
-            performance. We will give notice of new sub-processors and a chance
-            to object on reasonable grounds.
+            performance. We will notify you of new sub-processors at least 30
+            days before they begin processing. You may object on reasonable
+            grounds related to data-protection. If we cannot resolve your
+            objection, you may terminate the affected service without penalty.
           </p>
         </div>
 
@@ -106,7 +126,11 @@ export default function DpaPage() {
           </h2>
           <p>
             Where data is transferred across borders, we rely on lawful transfer
-            mechanisms (e.g., Standard Contractual Clauses).
+            mechanisms, including the EU Standard Contractual Clauses, Module 2
+            (controller-to-processor) or Module 3 (processor-to-processor) as
+            applicable, as implemented by Commission Implementing Decision
+            2021/914. We will conduct and provide a Transfer Impact Assessment
+            for transfers to India upon reasonable request.
           </p>
         </div>
 

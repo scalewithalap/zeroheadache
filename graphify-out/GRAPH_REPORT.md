@@ -1,16 +1,16 @@
-# Graph Report - scalewithalap  (2026-07-13)
+# Graph Report - scalewithalap  (2026-07-14)
 
 ## Corpus Check
-- 69 files · ~129,272 words
+- 76 files · ~132,772 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 124 nodes · 58 edges · 2 communities detected
+- 132 nodes · 59 edges · 2 communities detected
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
 ## Community Hubs (Navigation)
-- [[_COMMUNITY_Community 0|Community 0]]
+- [[_COMMUNITY_Community 1|Community 1]]
 - [[_COMMUNITY_Community 4|Community 4]]
 
 ## God Nodes (most connected - your core abstractions)
@@ -24,7 +24,7 @@
 
 ## Communities
 
-### Community 0 - "Community 0"
+### Community 1 - "Community 1"
 Cohesion: 0.4
 Nodes (2): generateMetadata(), generateStaticParams()
 
@@ -33,7 +33,7 @@ Cohesion: 0.67
 Nodes (2): getRotationTransition(), getTransition()
 
 ## Knowledge Gaps
-- **Thin community `Community 0`** (6 nodes): `page.tsx`, `page.tsx`, `ChannelPage()`, `generateMetadata()`, `generateStaticParams()`, `IndustryPage()`
+- **Thin community `Community 1`** (6 nodes): `page.tsx`, `page.tsx`, `ChannelPage()`, `generateMetadata()`, `generateStaticParams()`, `IndustryPage()`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
 - **Thin community `Community 4`** (4 nodes): `circular-text.tsx`, `CircularText()`, `getRotationTransition()`, `getTransition()`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.

@@ -12,9 +12,11 @@ export default function SmsTermsPage() {
       <h1 className="text-4xl font-serif font-bold italic text-brand mb-1.5">
         SMS / Messaging Terms & Opt-Out
       </h1>
-      <p className="text-sm text-muted font-semibold mb-5">
-        Effective date: July 15, 2026
-      </p>
+      <div className="mb-5">
+        <p className="text-sm text-muted font-semibold">
+          Last updated: July 20, 2026 — Version 1.0
+        </p>
+      </div>
 
       <div className="space-y-4 leading-relaxed font-medium text-muted text-base">
         <p>
@@ -51,15 +53,34 @@ export default function SmsTermsPage() {
           </li>
         </ul>
 
-        <div className="p-4 bg-brand/5 border border-brand/20 rounded-2xl">
-          <h4 className="font-bold text-brand mb-2 text-xl">
-            Internal Note (For Businesses):
-          </h4>
-          <p className="text-sm">
-            SMS messaging campaigns require A2P 10DLC brand and campaign
-            registration. Save this page's URL and our Privacy Policy URL for
-            your carrier compliance submissions.
+        <div className="space-y-3 border-t border-border pt-5 mt-6">
+          <h2 className="text-2xl font-bold text-main">
+            Client Compliance Requirements
+          </h2>
+          <p>
+            If you are a Client using Zero Headache to message your customers,
+            you must comply with the following:
           </p>
+          <ul className="list-disc pl-5 space-y-1.5 text-sm mt-3">
+            <li>
+              <strong>A2P 10DLC Registration:</strong> US-bound SMS requires
+              valid A2P 10DLC brand and campaign registration through our
+              telephony sub-processors. You must maintain an active, accurate
+              registration that reflects your actual messaging use case.
+            </li>
+            <li>
+              <strong>WhatsApp Compliance:</strong> If integrating WhatsApp, you
+              must abide by the WhatsApp Business Messaging Policy. You may only
+              message users who have explicitly opted in via an approved channel
+              or who initiate a conversation.
+            </li>
+            <li>
+              <strong>Consent verification:</strong> You are responsible for
+              proving that you hold legally valid consent (e.g., TCPA prior
+              express written consent for marketing) before enabling the AI
+              agent to initiate outbound messages.
+            </li>
+          </ul>
         </div>
       </div>
     </div>

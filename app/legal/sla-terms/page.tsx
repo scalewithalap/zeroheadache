@@ -13,9 +13,12 @@ export default function SlaPage() {
       <h1 className="text-4xl font-serif font-bold italic text-brand mb-1.5">
         SLA Terms / Guarantee
       </h1>
-      <p className="text-sm text-muted font-semibold mb-5">
-        Effective date: July 15, 2026 · Part of the Terms of Service.
-      </p>
+      <div className="mb-5">
+        <p className="text-sm text-muted font-semibold">
+          Last updated: July 20, 2026 — Version 1.0 — Part of the Terms of
+          Service.
+        </p>
+      </div>
 
       <div className="space-y-6 leading-relaxed font-medium text-muted text-base">
         <div className="p-4 bg-brand/5 border border-brand/20 rounded-2xl">
@@ -80,11 +83,11 @@ export default function SlaPage() {
             4. How SLA is measured
           </h2>
           <p>
-            Response metrics are compiled directly from platform logs.
-            &quot;Response time&quot; is defined as the elapsed duration between
-            the inbound message/call arriving on a connected channel and our
-            system sending the first automated acknowledgement/response. Monthly
-            logs are available on request.
+            Response metrics are compiled directly from platform logs. "Response
+            time" is defined as the elapsed duration between the inbound
+            message/call arriving on a connected channel and our system sending
+            the first automated acknowledgement/response. Monthly logs are
+            available on request.
           </p>
         </div>
 

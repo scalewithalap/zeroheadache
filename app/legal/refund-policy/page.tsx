@@ -13,9 +13,11 @@ export default function RefundPolicyPage() {
       <h1 className="text-4xl font-serif font-bold italic text-brand mb-1.5">
         Refund & Billing Policy
       </h1>
-      <p className="text-sm text-muted font-semibold mb-5">
-        Effective date: July 15, 2026
-      </p>
+      <div className="mb-5">
+        <p className="text-sm text-muted font-semibold">
+          Last updated: July 20, 2026 — Version 1.0
+        </p>
+      </div>
 
       <div className="space-y-6 leading-relaxed font-medium text-muted text-base">
         <div className="space-y-3">
@@ -61,7 +63,7 @@ export default function RefundPolicyPage() {
           </h2>
           <p>
             You may cancel your monthly subscription. Cancellations require a
-            7-day written notice (sent to legal@zeroheadache.co) prior to your
+            7-day written notice (sent to contact@zeroheadache.co) prior to your
             next renewal date. Your service will remain active until the end of
             your final pre-paid billing cycle. We do not provide prorated
             refunds.
@@ -94,9 +96,9 @@ export default function RefundPolicyPage() {
           <p>
             If you have a billing concern or want to dispute a charge, contact
             our support team at{" "}
-            <Link href="mailto:legal@zeroheadache.co">
+            <Link href="mailto:contact@zeroheadache.co">
               <code className="text-brand font-semibold">
-                legal@zeroheadache.co
+                contact@zeroheadache.co
               </code>
             </Link>{" "}
             before initiating a chargeback with your bank. We will review your

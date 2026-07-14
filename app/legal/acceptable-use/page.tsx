@@ -12,9 +12,11 @@ export default function AcceptableUsePage() {
       <h1 className="text-4xl font-serif font-bold italic text-brand mb-1.5">
         Acceptable Use Policy (AUP)
       </h1>
-      <p className="text-sm text-muted font-semibold mb-5">
-        Effective date: July 15, 2026
-      </p>
+      <div className="mb-5">
+        <p className="text-sm text-muted font-semibold">
+          Last updated: July 20, 2026 — Version 1.0
+        </p>
+      </div>
 
       <div className="space-y-6 leading-relaxed font-medium text-muted text-base">
         <div className="space-y-3">

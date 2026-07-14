@@ -16,6 +16,13 @@ import {
   Undo2,
   ChevronDown,
   PhoneCall,
+  Globe,
+  Accessibility,
+  MessageCircle,
+  Lock,
+  Activity,
+  UserCog,
+  EyeOff,
 } from "lucide-react";
 
 const legalLinks = [
@@ -49,6 +56,41 @@ const legalLinks = [
     name: "SMS / Messaging Terms",
     href: "/legal/sms-terms",
     icon: MessageSquare,
+  },
+  {
+    name: "DPDP Act Compliance",
+    href: "/legal/dpdp",
+    icon: Globe,
+  },
+  {
+    name: "Accessibility Statement",
+    href: "/legal/accessibility",
+    icon: Accessibility,
+  },
+  {
+    name: "Security & Data Protection",
+    href: "/legal/security",
+    icon: Lock,
+  },
+  {
+    name: "HIPAA & PHI Position",
+    href: "/legal/hipaa",
+    icon: Activity,
+  },
+  {
+    name: "GDPR Data Subject Rights",
+    href: "/legal/gdpr",
+    icon: UserCog,
+  },
+  {
+    name: "California Privacy Notice",
+    href: "/legal/ccpa",
+    icon: EyeOff,
+  },
+  {
+    name: "WhatsApp Messaging Compliance",
+    href: "/legal/whatsapp",
+    icon: MessageCircle,
   },
 ];
 

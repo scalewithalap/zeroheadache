@@ -13,14 +13,26 @@ export default function AiDisclosurePage() {
       <h1 className="text-4xl font-serif font-bold italic text-brand mb-1.5">
         AI Disclosure Statement
       </h1>
-      <p className="text-sm text-muted font-semibold mb-5">
-        Published: July 15, 2026
-      </p>
+      <div className="mb-5">
+        <p className="text-sm text-muted font-semibold">
+          Last updated: July 20, 2026 — Version 1.0
+        </p>
+      </div>
 
       <div className="space-y-6 leading-relaxed font-medium text-muted text-base">
         <p>
           Zero Headache uses <strong>artificial intelligence</strong> to answer,
           qualify, and book communications on behalf of the businesses we serve.
+        </p>
+
+        <p>
+          At the start of any call, chat, or message handled by our AI, the
+          person is informed that they are interacting with an AI agent, not a
+          human. This disclosure is delivered in the same channel and language
+          as the interaction. In jurisdictions that require it (including under
+          the EU AI Act, and state laws in Utah, California, Colorado, and
+          others), the disclosure is given before any qualification or booking
+          conversation begins.
         </p>
 
         <ul className="list-disc pl-5 space-y-3.5 text-md">

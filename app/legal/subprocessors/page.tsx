@@ -21,34 +21,52 @@ export default function SubprocessorsPage() {
       region: "US",
     },
     {
-      name: "Deepgram",
-      purpose: "Speech-to-text transcription",
+      name: "Retell AI",
+      purpose: "Conversational voice API",
       data: "Call audio, transcripts",
       region: "US",
     },
     {
-      name: "ElevenLabs",
-      purpose: "Text-to-speech voice",
-      data: "Generated audio, text",
+      name: "Hermes Agent",
+      purpose: "Custom AI reasoning & orchestration",
+      data: "Conversation text & intents",
       region: "US",
     },
     {
-      name: "Anthropic",
-      purpose: "AI language model (qualification/book-a-calling logic)",
+      name: "ElevenAgents",
+      purpose: "Conversational AI voice generation",
+      data: "Call audio generation",
+      region: "US",
+    },
+    {
+      name: "OpenRouter",
+      purpose: "LLM routing & inference",
       data: "Conversation text",
       region: "US",
+    },
+    {
+      name: "Zernio",
+      purpose: "Knowledge retrieval & agent memory",
+      data: "Business context & transcripts",
+      region: "US",
+    },
+    {
+      name: "Zapier",
+      purpose: "Automation & CRM integration",
+      data: "Lead & appointment records",
+      region: "Global",
     },
     {
       name: "Composio",
       purpose: "Lead-source & CRM integration layer",
       data: "Lead & appointment records",
-      region: "US (Cloud & Self-Hosted)",
+      region: "US",
     },
     {
       name: "Cal.com",
       purpose: "Scheduling & calendar",
       data: "Appointment & contact details",
-      region: "EU (Self-Hosted)",
+      region: "EU",
     },
     {
       name: "Supabase",
@@ -69,8 +87,20 @@ export default function SubprocessorsPage() {
       region: "US",
     },
     {
+      name: "Sent",
+      purpose: "SMS delivery",
+      data: "Phone numbers, message content",
+      region: "US",
+    },
+    {
       name: "Dodo Payments",
       purpose: "Payment processing (merchant of record)",
+      data: "Billing & contact details",
+      region: "Global",
+    },
+    {
+      name: "Paddle",
+      purpose: "Backup payment processing (merchant of record)",
       data: "Billing & contact details",
       region: "Global",
     },
@@ -81,10 +111,16 @@ export default function SubprocessorsPage() {
       region: "US/EU",
     },
     {
-      name: "Vercel",
-      purpose: "Website hosting & CDN",
-      data: "Network request data",
-      region: "Global",
+      name: "AWS Lightsail",
+      purpose: "Application hosting & deployment",
+      data: "Service data",
+      region: "US/EU",
+    },
+    {
+      name: "Langfuse",
+      purpose: "LLM observability & tracing",
+      data: "Conversation logs",
+      region: "US",
     },
   ];
 
@@ -93,9 +129,11 @@ export default function SubprocessorsPage() {
       <h1 className="text-4xl font-serif font-bold italic text-brand mb-1.5">
         Sub-processor List
       </h1>
-      <p className="text-sm text-muted font-semibold mb-5">
-        Last updated: July 15, 2026
-      </p>
+      <div className="mb-5">
+        <p className="text-sm text-muted font-semibold">
+          Last updated: July 20, 2026 — Version 1.0
+        </p>
+      </div>
 
       <div className="space-y-6 leading-relaxed font-medium text-muted text-base">
         <p>

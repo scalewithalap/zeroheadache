@@ -13,21 +13,23 @@ export default function TermsOfServicePage() {
       <h1 className="text-4xl font-serif font-bold italic text-brand mb-1.5">
         Terms of Service
       </h1>
-      <p className="text-sm text-muted font-semibold mb-5">
-        Effective date: July 15, 2026
-      </p>
+      <div className="mb-5">
+        <p className="text-sm text-muted font-semibold">
+          Last updated: July 20, 2026 — Version 1.0
+        </p>
+      </div>
 
       <div className="space-y-6 leading-relaxed font-medium text-muted text-base">
         <p>
-          These Terms of Service (&quot;<strong>Terms</strong>&quot;) are a
-          binding agreement between Zero Headache (&quot;
-          <strong>Zero Headache</strong>&quot;, &quot;<strong>we</strong>
-          &quot;, &quot;<strong>us</strong>&quot;) and the individual or entity
-          that signs up, purchases, or uses the Service (&quot;
-          <strong>Client</strong>,&quot; &quot;<strong>you</strong>&quot;). By
-          creating an account, completing checkout, or using the Service, you
-          accept these Terms. If signing on behalf of a company, you represent
-          you are authorized to bind it.
+          These Terms of Service ("<strong>Terms</strong>") are a binding
+          agreement between Zero Headache ("
+          <strong>Zero Headache</strong>", "<strong>we</strong>
+          ", "<strong>us</strong>") and the individual or entity that signs up,
+          purchases, or uses the Service ("
+          <strong>Client</strong>," "<strong>you</strong>"). By creating an
+          account, completing checkout, or using the Service, you accept these
+          Terms. If signing on behalf of a company, you represent you are
+          authorized to bind it.
         </p>
 
         <div className="space-y-3 border-t border-border pt-5">
@@ -87,10 +89,10 @@ export default function TermsOfServicePage() {
           </p>
           <ul className="list-disc pl-5 space-y-1 mt-2 text-sm">
             <li>
-              <strong>&quot;Conversation&quot;</strong> means one complete
-              inbound interaction with a potential lead on any channel (not each
-              message). <strong>&quot;Booked appointment&quot;</strong> means a
-              lead booking an appointment or meeting.
+              <strong>"Conversation"</strong> means one complete inbound
+              interaction with a potential lead on any channel (not each
+              message). <strong>"Booked appointment"</strong> means a lead
+              booking an appointment or meeting.
             </li>
             <li>
               <strong>Setup</strong> is a one-time fee;{" "}
@@ -181,12 +183,16 @@ export default function TermsOfServicePage() {
             10. Disclaimers & limitation of liability
           </h2>
           <p>
-            The Service is provided &quot;as is.&quot; To the maximum extent
-            permitted by law, we disclaim implied warranties, and our total
-            liability is limited to the fees you paid in the 3 months before the
-            claim. We are not liable for indirect or consequential damages, or
-            for outcomes dependent on your lead volume, your systems, or
-            third-party providers.
+            The Service is provided "as is." To the maximum extent permitted by
+            law, we disclaim implied warranties, and our total liability is
+            limited to the fees you paid in the 3 months before the claim
+            (subject to SLA credits). We are not liable for indirect or
+            consequential damages, or for outcomes dependent on your lead
+            volume, your systems, or third-party providers. Nothing in these
+            Terms limits liability for death or personal injury caused by
+            negligence, fraud, or any liability that cannot be excluded under
+            applicable law (including liability under GDPR Article 82 and the
+            DPDP Act).
           </p>
         </div>
 
@@ -195,18 +201,25 @@ export default function TermsOfServicePage() {
           <p>
             You will indemnify us against claims arising from your data, your
             scripts/rules, your end-customer relationships, or your breach of
-            these Terms or law (including telephone/messaging consent laws).
+            these Terms or law (including telephone/messaging consent laws). We
+            will indemnify you against third-party claims that the Service
+            infringes intellectual property rights, and for data breaches caused
+            directly by our negligence, to the extent permitted by the
+            limitation of liability section.
           </p>
         </div>
 
-        <div className="space-y-4 border-t border-border pt-6">
+        <div className="space-y-3 border-t border-border pt-5">
           <h2 className="text-2xl font-bold text-main">
             12. Governing law & disputes
           </h2>
           <p>
-            These Terms are governed by the laws of West Bengal, India. Disputes
-            will be resolved in the courts of Kolkata, West Bengal, India / by
-            local arbitration courts in Kolkata, India, as applicable.
+            If you are located in India, these Terms are governed by the laws of
+            West Bengal, India, and disputes will be resolved in the courts of
+            Kolkata. If you are located outside India, these Terms are governed
+            by the laws of Singapore, and disputes will be resolved by
+            arbitration administered by the Singapore International Arbitration
+            Centre (SIAC) under its rules, with the seat in Singapore.
           </p>
         </div>
 

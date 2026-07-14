@@ -20,12 +20,6 @@ export default function CookiesPage() {
       type: "Necessary",
       duration: "Session",
     },
-    {
-      name: "zh_analytics",
-      purpose: "Usage statistics gathered via anonymous metrics",
-      type: "Optional (Consent-based)",
-      duration: "13 Months",
-    },
   ];
 
   return (
@@ -33,20 +27,22 @@ export default function CookiesPage() {
       <h1 className="text-4xl font-serif font-bold italic text-brand mb-1.5">
         Cookie Policy
       </h1>
-      <p className="text-sm text-muted font-semibold mb-5">
-        Effective date: July 15, 2026
-      </p>
+      <div className="mb-5">
+        <p className="text-sm text-muted font-semibold">
+          Last updated: July 20, 2026 — Version 1.0
+        </p>
+      </div>
 
       <div className="space-y-6 leading-relaxed font-medium text-muted text-base">
-        <p>We use cookies to operate our website.</p>
+        <p>
+          We use only strictly necessary cookies to operate our website. We do
+          not use tracking, marketing, or analytics cookies that require
+          consent, which is why you will not see a cookie banner on our site.
+        </p>
         <ul className="list-disc pl-5 space-y-1.5 text-sm">
           <li>
             <strong>Strictly necessary:</strong> Used for account security, load
             balancing, and session management — always active.
-          </li>
-          <li>
-            <strong>Analytics (optional):</strong> Help us understand platform
-            usage to improve our service; set only after user consent.
           </li>
           <li>
             <strong>No advertising:</strong> No third-party marketing or
@@ -55,10 +51,10 @@ export default function CookiesPage() {
         </ul>
 
         <p>
-          You can manage cookie preferences via our cookie banner or your web
-          browser settings. Blocking strictly necessary cookies may degrade some
-          site features. For further details on how we protect your personal
-          information, see our Privacy Policy.
+          You can manage cookies via your web browser settings. Blocking
+          strictly necessary cookies may degrade some site features. For further
+          details on how we protect your personal information, see our Privacy
+          Policy.
         </p>
 
         <div className="overflow-x-auto border border-border rounded-2xl mt-6">
