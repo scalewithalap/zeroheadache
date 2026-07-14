@@ -97,8 +97,8 @@ export default function WhatsappPage() {
             content complies with Meta&apos;s commerce and business policies,
             and for any industry-specific rules that apply to their vertical
             (for example, healthcare messaging may be subject to HIPAA). See our
-            HIPAA &amp; PHI Position if you handle protected health information
-            over WhatsApp.
+            HIPAA & PHI Position if you handle protected health information over
+            WhatsApp.
           </p>
         </div>
 

@@ -334,7 +334,7 @@ export default function SolutionsContent() {
                   schedule. The moment a customer replies, it stops.
                 </p>
 
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+                <div className="flex flex-col gap-3.5 mb-8 border-l border-border/70 pl-6 ml-3">
                   {[
                     "Follows up with unresponsive quotes on a cadence",
                     "Rebooks no-shows by text, email, and call",
@@ -343,10 +343,15 @@ export default function SolutionsContent() {
                   ].map((item, i) => (
                     <div
                       key={i}
-                      className="flex items-start gap-3 p-4 bg-surface border border-border/80 rounded-2xl hover:border-brand/40 hover:shadow-xs transition-all duration-200"
+                      className="relative flex items-center gap-3.5 p-4 bg-surface border border-border/80 rounded-2xl hover:border-brand/40 hover:shadow-xs transition-all duration-300 group"
                     >
-                      <CheckCircle2 className="w-5 h-5 text-brand shrink-0 mt-0.5" />
-                      <span className="text-main font-medium text-sm leading-snug">
+                      {/* Connector Dot */}
+                      <span className="absolute left-[-30px] top-1/2 -translate-y-1/2 w-3 h-3 rounded-full bg-border/80 group-hover:bg-brand border-2 border-bg group-hover:border-brand/20 transition-all duration-300 z-10" />
+
+                      <div className="flex items-center justify-center w-8 h-8 rounded-xl bg-brand/5 text-brand font-bold text-sm shrink-0 group-hover:bg-brand group-hover:text-bg transition-colors duration-300">
+                        0{i + 1}
+                      </div>
+                      <span className="text-main font-semibold text-sm leading-snug">
                         {item}
                       </span>
                     </div>

@@ -71,9 +71,9 @@ export default function AiDisclosurePage() {
         <p className="border-t border-border pt-6 mt-6">
           If you have questions about how our AI agents process your requests,
           contact us at{" "}
-          <Link href="mailto:contact@zeroheadache.co">
+          <Link href="mailto:legal@zeroheadache.co">
             <code className="text-brand font-semibold">
-              contact@zeroheadache.co
+              legal@zeroheadache.co
             </code>
           </Link>
           .

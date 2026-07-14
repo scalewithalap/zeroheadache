@@ -35,7 +35,7 @@ export default function RefundPolicyPage() {
             </li>
             <li>
               <strong>Overages:</strong> Billed monthly in arrears at our
-              standard published rates ($10 per booked appointment, $2.50 per
+              standard published rates ($15 per booked appointment, $5 per
               conversation exceeding your plan cap).
             </li>
             <li>
@@ -63,10 +63,16 @@ export default function RefundPolicyPage() {
           </h2>
           <p>
             You may cancel your monthly subscription. Cancellations require a
-            7-day written notice (sent to contact@zeroheadache.co) prior to your
-            next renewal date. Your service will remain active until the end of
-            your final pre-paid billing cycle. We do not provide prorated
-            refunds.
+            written notice sent at least 7 days prior to your next renewal date
+            to{" "}
+            <Link
+              href="mailto:contact@zeroheadache.co"
+              className="text-brand font-semibold"
+            >
+              contact@zeroheadache.co
+            </Link>
+            . Your service will remain active until the end of your final
+            pre-paid billing cycle. We do not provide prorated refunds.
           </p>
         </div>
 
@@ -74,7 +80,7 @@ export default function RefundPolicyPage() {
           <h2 className="text-2xl font-bold text-main">
             4. Refund eligibility
           </h2>
-          <ul className="list-disc pl-5 space-y-1.5 text-sm">
+          <ul className="list-disc pl-5 space-y-1.5 text-md">
             <li>
               <strong>Setup fees:</strong> Non-refundable once onboarding
               workflows or system configurations have commenced.

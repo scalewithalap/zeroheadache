@@ -101,8 +101,8 @@ export default function TermsOfServicePage() {
             </li>
             <li>
               <strong>Overages</strong> (billed in arrears, only if you exceed
-              your plan): <strong>$10 per extra booked appointment</strong> and{" "}
-              <strong>$2.50 per extra conversation.</strong>
+              your plan): <strong>$15 per extra booked appointment</strong> and{" "}
+              <strong>$5 per extra conversation.</strong>
             </li>
             <li>
               <strong>Add-ons:</strong> extra location{" "}

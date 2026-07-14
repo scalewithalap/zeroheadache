@@ -31,7 +31,7 @@ export default function Pricing() {
       setup: "$1,997",
       bookings: "100",
       convos: "300",
-      locations: "1",
+      locations: "3",
       sources: "3",
       crms: "1",
       calls: "10",
@@ -42,8 +42,8 @@ export default function Pricing() {
       price: "$1,997",
       setup: "$3,997",
       bookings: "225",
-      convos: "625",
-      locations: "3",
+      convos: "675",
+      locations: "6",
       sources: "6",
       crms: "2",
       calls: "20",
@@ -53,9 +53,9 @@ export default function Pricing() {
       name: "Growth",
       price: "$2,997",
       setup: "$5,997",
-      bookings: "450",
-      convos: "950",
-      locations: "6",
+      bookings: "350",
+      convos: "1,050",
+      locations: "10",
       sources: "10",
       crms: "3",
       calls: "30",
@@ -201,10 +201,15 @@ export default function Pricing() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5, ease: "easeOut" }}
-          className="mb-8 p-6 bg-brand/5 border border-brand/20 rounded-2xl text-center"
+          className="mb-8 p-6 bg-brand/5 border border-brand/20 rounded-2xl text-left"
         >
           <p className="text-lg text-main font-medium">
-            <span className="font-bold text-brand">First 30-day performance guarantee.</span> We agree on an appointment target in onboarding based on your lead volume. If we don't hit it in your first 30 days, your second month is on us.
+            <span className="font-bold text-brand">
+              First 30-day performance guarantee.
+            </span>{" "}
+            We agree on an appointment target in onboarding based on your lead
+            volume. If we don't hit it in your first 30 days,{" "}
+            <b>your second month is on us</b>.
           </p>
         </motion.div>
 
@@ -230,11 +235,11 @@ export default function Pricing() {
             above stated monthly volume extra booked appointments and
             conversations are charged at{" "}
             <span className="font-semibold text-main">
-              $10 per booked appointment
+              $15 per booked appointment
             </span>{" "}
             and{" "}
             <span className="font-semibold text-main">
-              $2.50 per conversation
+              $5 per conversation
             </span>
             .
           </p>
@@ -248,27 +253,51 @@ export default function Pricing() {
             Salesforce, GoHighLevel, JobNimbus, AccuLynx, etc.).
           </p>
           <p className="text-sm text-muted/80 border-t border-border/70 pt-2.5">
-            Every call is answered in under 10 seconds while a call line is available. If all of your contracted lines are busy at once, new callers are queued or captured by callback. Concurrency is fixed per your plan — add lines anytime at $15 per line per month. The first 30-day performance guarantee is separate and applies to your first deployment only.
+            Every call is answered in under 10 seconds while a call line is
+            available. If all of your contracted lines are busy at once, new
+            callers are queued or captured by callback. Concurrency is fixed per
+            your plan — add lines anytime at $15 per line per month. The first
+            30-day performance guarantee is separate and applies to your first
+            deployment only.
           </p>
         </motion.div>
 
         {/* Add-ons & Special Request Box */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
+        <div className="gap-6 md:gap-12 border border-border bg-surface p-6 md:p-10 rounded-3xl flex flex-col">
           {/* Add-ons List */}
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 0.5, ease: "easeOut" }}
-            className="border border-border bg-surface p-8 rounded-3xl"
           >
-            <h3 className="text-2xl font-serif text-brand font-bold mb-4 flex items-center gap-1.5">
-              <LayersPlus className="w-5 h-5 text-brand" /> Add-ons (Set at
-              signing) & Overages
+            <h3 className="text-3xl font-serif text-brand font-bold mb-4 flex items-center gap-1.5">
+              <LayersPlus className="w-7 h-7 text-brand" />
+              Overages & Add-ons (Set at signing)
             </h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
               <div className="p-4 bg-bg/70 border border-border/60 rounded-xl">
-                <div className="font-semibold text-main">Extra Location</div>
+                <div className="font-semibold text-main text-base">
+                  Extra Booked Appointments
+                </div>
+                <div className="text-brand font-sans font-bold mt-1">
+                  $15{" "}
+                  <span className="text-sm text-muted">per appointment</span>
+                </div>
+              </div>
+              <div className="p-4 bg-bg/70 border border-border/60 rounded-xl">
+                <div className="font-semibold text-main text-base">
+                  Extra Conversations
+                </div>
+                <div className="text-brand font-sans font-bold mt-1">
+                  $5{" "}
+                  <span className="text-sm text-muted">per conversation</span>
+                </div>
+              </div>
+              <div className="p-4 bg-bg/70 border border-border/60 rounded-xl">
+                <div className="font-semibold text-main text-base">
+                  Extra Location
+                </div>
                 <div className="text-brand font-sans font-bold mt-1">
                   $995{" "}
                   <span className="text-sm text-muted">
@@ -277,7 +306,9 @@ export default function Pricing() {
                 </div>
               </div>
               <div className="p-4 bg-bg/70 border border-border/60 rounded-xl">
-                <div className="font-semibold text-main">Extra Lead Source</div>
+                <div className="font-semibold text-main text-base">
+                  Extra Lead Source
+                </div>
                 <div className="text-brand font-sans font-bold mt-1">
                   $195{" "}
                   <span className="text-sm text-muted">
@@ -286,7 +317,7 @@ export default function Pricing() {
                 </div>
               </div>
               <div className="p-4 bg-bg/70 border border-border/60 rounded-xl">
-                <div className="font-semibold text-main">
+                <div className="font-semibold text-main text-base">
                   Extra CRM Integration
                 </div>
                 <div className="text-brand font-sans font-bold mt-1">
@@ -295,29 +326,11 @@ export default function Pricing() {
                 </div>
               </div>
               <div className="p-4 bg-bg/70 border border-border/60 rounded-xl">
-                <div className="font-semibold text-main">
+                <div className="font-semibold text-main text-base">
                   Concurrent Call Line
                 </div>
                 <div className="text-brand font-sans font-bold mt-1">
                   $15 <span className="text-sm text-muted">/ line / mo</span>
-                </div>
-              </div>
-              <div className="p-4 bg-bg/70 border border-border/60 rounded-xl">
-                <div className="font-semibold text-main">
-                  Extra Booked Appointments
-                </div>
-                <div className="text-brand font-sans font-bold mt-1">
-                  $10{" "}
-                  <span className="text-sm text-muted">per appointment</span>
-                </div>
-              </div>
-              <div className="p-4 bg-bg/70 border border-border/60 rounded-xl">
-                <div className="font-semibold text-main">
-                  Extra Conversations
-                </div>
-                <div className="text-brand font-sans font-bold mt-1">
-                  $2.50{" "}
-                  <span className="text-sm text-muted">per conversation</span>
                 </div>
               </div>
             </div>
@@ -329,43 +342,76 @@ export default function Pricing() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 0.5, delay: 0.15, ease: "easeOut" }}
-            className="border border-border bg-surface p-8 rounded-3xl flex flex-col justify-between"
           >
             <div>
-              <h3 className="text-2xl font-serif text-brand font-bold mb-4 flex items-center gap-1.5">
-                <ShieldCheck className="w-5 h-5 text-brand" />
-                <span>Enterprise & Franchise Organizations</span>
+              <h3 className="text-3xl font-serif text-brand font-bold mb-4 flex items-center gap-1.5">
+                <ShieldCheck className="w-7 h-7 text-brand" />
+                <span>Enterprise &amp; franchise</span>
               </h3>
-              <p className="text-md text-muted leading-relaxed font-medium mb-4">
-                Are you operating a franchise group or large multi-location
-                brand beyond 6 locations? Need custom HIPAA compliance or
-                zero-data-retention security policies for healthcare or legal
-                practices?
+              <p className="text-lg text-main leading-relaxed font-medium mb-6">
+                Operating more than 10 locations, a franchise group, or a
+                regulated practice? We sign BAAs for healthcare, configure
+                zero-data-retention for high-security verticals, and pin data to
+                your required region. Multi-location billing and per-location
+                analytics are included today; per-location access controls and a
+                unified franchise dashboard are on the roadmap.
               </p>
 
-              <ul className="space-y-2 text-lg text-muted mb-4 font-medium">
+              <ul className="space-y-2 text-lg text-muted mb-6 font-medium">
                 <li className="flex items-center gap-2">
-                  <CheckCircle className="w-4 h-4 text-accent shrink-0" />
-                  <span>HIPAA business associate agreements (BAA) signed.</span>
+                  <CheckCircle className="w-4 h-4 text-success-dark shrink-0" />
+                  <span>Signed HIPAA business associate agreements (BAA).</span>
                 </li>
                 <li className="flex items-center gap-2">
-                  <CheckCircle className="w-4 h-4 text-accent shrink-0" />
+                  <CheckCircle className="w-4 h-4 text-success-dark shrink-0" />
                   <span>
-                    Franchise configurations with unified billing dashboard.
+                    Zero-data-retention: audio and transcripts purged after CRM
+                    sync.
                   </span>
                 </li>
                 <li className="flex items-center gap-2">
-                  <CheckCircle className="w-4 h-4 text-accent shrink-0" />
+                  <CheckCircle className="w-4 h-4 text-success-dark shrink-0" />
                   <span>
-                    Zero-data-retention options for high-security environments.
+                    Region-pinned hosting for US or EU data residency.
+                  </span>
+                </li>
+                <li className="flex items-center gap-2">
+                  <CheckCircle className="w-4 h-4 text-success-dark shrink-0" />
+                  <span>
+                    Multi-location billing: one invoice, shared allotments
+                    across all locations.
+                  </span>
+                </li>
+                <li className="flex items-center gap-2">
+                  <CheckCircle className="w-4 h-4 text-success-dark shrink-0" />
+                  <span>
+                    Per-location analytics: filter appointments, conversations,
+                    and conversion by location.
+                  </span>
+                </li>
+                <li className="flex items-center gap-2 opacity-90">
+                  <Sparkles className="w-4 h-4 text-brand shrink-0" />
+                  <span>
+                    Per-location access controls for branch managers. Coming
+                    soon.
+                  </span>
+                </li>
+                <li className="flex items-center gap-2 opacity-90">
+                  <Sparkles className="w-4 h-4 text-brand shrink-0" />
+                  <span>
+                    Unified franchise dashboard across multiple brands. Coming
+                    soon.
                   </span>
                 </li>
               </ul>
             </div>
 
-            <span className="inline-flex items-center justify-center gap-2 bg-main text-bg font-medium text-md px-6 py-3.5 rounded-xl hover:opacity-90 transition-all duration-200">
-              Coming soon! We're working hard to serve you.
-            </span>
+            <Link
+              href="/contact"
+              className="inline-flex items-center justify-center gap-2 bg-main text-bg font-medium text-lg px-6 py-3 rounded-xl hover:opacity-90 transition-all duration-200"
+            >
+              Contact us for a custom plan
+            </Link>
           </motion.div>
         </div>
       </div>

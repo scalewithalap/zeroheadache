@@ -48,9 +48,7 @@ export default function SecurityPage() {
         </div>
 
         <div className="space-y-3 border-t border-border pt-5">
-          <h2 className="text-2xl font-bold text-main">
-            3. Hosting &amp; region
-          </h2>
+          <h2 className="text-2xl font-bold text-main">3. Hosting & region</h2>
           <p>
             The Service is hosted on cloud infrastructure with region-pinned
             storage for clients who require data residency. EU clients can have
@@ -72,9 +70,7 @@ export default function SecurityPage() {
         </div>
 
         <div className="space-y-3 border-t border-border pt-5">
-          <h2 className="text-2xl font-bold text-main">
-            5. Incident response
-          </h2>
+          <h2 className="text-2xl font-bold text-main">5. Incident response</h2>
           <p>
             We maintain an incident-response process for security incidents
             involving personal data. On becoming aware of a confirmed breach, we
@@ -87,7 +83,7 @@ export default function SecurityPage() {
 
         <div className="space-y-3 border-t border-border pt-5">
           <h2 className="text-2xl font-bold text-main">
-            6. Retention &amp; deletion
+            6. Retention & deletion
           </h2>
           <p>
             Call recordings and transcripts are retained for the period
@@ -114,7 +110,7 @@ export default function SecurityPage() {
 
         <div className="space-y-3 border-t border-border pt-5">
           <h2 className="text-2xl font-bold text-main">
-            8. Certifications &amp; roadmap
+            8. Certifications & roadmap
           </h2>
           <p>
             We are working toward SOC 2 Type II. Until that is achieved, we make

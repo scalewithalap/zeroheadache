@@ -134,15 +134,12 @@ export default function SlaPage() {
             SLA credits are automatically calculated and applied upon confirming
             an SLA breach. If you believe your account qualifies for a credit,
             please notify{" "}
-            <span>
-              Questions? Contact us at{" "}
-              <Link href="mailto:contact@zeroheadache.co">
-                <code className="text-brand font-semibold">
-                  contact@zeroheadache.co
-                </code>
-              </Link>
-            </span>{" "}
-            within <strong>15 days</strong> prior the month-end.
+            <Link href="mailto:contact@zeroheadache.co">
+              <code className="text-brand font-semibold">
+                contact@zeroheadache.co
+              </code>
+            </Link>{" "}
+            within <strong>15 days</strong> of the month-end.
           </p>
         </div>
       </div>

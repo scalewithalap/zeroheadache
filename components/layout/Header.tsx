@@ -27,11 +27,13 @@ import {
   useMotionValueEvent,
 } from "motion/react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 
 import Image from "next/image";
 import { industries } from "@/lib/industries";
 
 export default function Navbar() {
+  const pathname = usePathname();
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isHidden, setIsHidden] = useState(false);
@@ -82,6 +84,12 @@ export default function Navbar() {
     }, 100);
     return () => clearTimeout(timer);
   }, []);
+
+  useEffect(() => {
+    setIsHidden(false);
+    setIsScrolled(false);
+    upScrollRef.current = 0;
+  }, [pathname]);
 
   const industryIcons: Record<string, React.ReactNode> = {
     "weight-loss-wellness-clinics": <HeartPlus className="w-4 h-4 shrink-0" />,
@@ -146,6 +154,7 @@ export default function Navbar() {
   return (
     <>
       <motion.header
+        initial="visible"
         variants={{
           visible: { y: 0 },
           hidden: { y: "-100%" },

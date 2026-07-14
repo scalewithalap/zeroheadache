@@ -1,3 +1,4 @@
+import Link from "next/link";
 import React from "react";
 
 export const metadata = {
@@ -47,8 +48,9 @@ export default function AcceptableUsePage() {
             </li>
             <li>
               Process protected health information (PHI) unless you have signed
-              a Business Associate Agreement with us for a HIPAA-compliant
-              workspace.
+              a Business Associate Agreement with us for a{" "}
+              <Link href="/legal/hipaa">HIPAA & PHI Position</Link>
+              HIPAA-compliant workspace.
             </li>
             <li>
               Break the terms of service of the third-party platforms you

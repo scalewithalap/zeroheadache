@@ -69,13 +69,13 @@ export const faqSections: FaqSection[] = [
       {
         question: "What are the pricing tiers and what do they include?",
         answer:
-          "Three plans. Launch is $997 a month plus a one-time $1,997 setup, and includes 100 booked appointments and 300 conversations a month, one location, three lead sources, one native CRM integration plus Google Sheets, and 10 concurrent call lines. Scale is $1,997 a month plus a one-time $3,997 setup, and includes 225 booked appointments and 625 conversations a month, three locations, six lead sources, two native CRM integrations, and 20 concurrent call lines. Growth is $2,997 a month plus a one-time $5,997 setup, and includes 450 booked appointments and 950 conversations a month, six locations, 10 lead sources, three native CRM integrations, and 30 concurrent call lines.",
+          "Three plans. Launch is $997 a month plus a one-time $1,997 setup, and includes 100 booked appointments and 300 conversations a month, three locations, three lead sources, one native CRM integration plus Google Sheets, and 10 concurrent call lines. Scale is $1,997 a month plus a one-time $3,997 setup, and includes 225 booked appointments and 675 conversations a month, six locations, six lead sources, two native CRM integrations, and 20 concurrent call lines. Growth is $2,997 a month plus a one-time $5,997 setup, and includes 350 booked appointments and 1,050 conversations a month, 10 locations, 10 lead sources, three native CRM integrations, and 30 concurrent call lines.",
       },
       {
         question:
           "What happens if I exceed my monthly conversation or appointment limits?",
         answer:
-          "Your service continues. Overage volume beyond your plan's monthly allocation is billed at a flat rate of $10 per additional booked appointment, $2.50 per additional conversation, and $15 per month for each additional concurrent call line. These charges are added to your next billing cycle. There are no hidden multipliers or surprise fees.",
+          "Your service continues. Overage volume beyond your plan's monthly allocation is billed at a flat rate of $15 per additional booked appointment, $5 per additional conversation, and $15 per month for each additional concurrent call line. These charges are added to your next billing cycle. There are no hidden multipliers or surprise fees.",
       },
       {
         question:
@@ -131,7 +131,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "What if I have multiple locations?",
         answer:
-          "Our Launch plan includes 1 location, Scale includes 3, and Growth includes 6. If you need more, additional locations can be configured for a flat $995 one-time setup fee per location. All conversation and appointment allotments are shared dynamically across every location on your account.",
+          "Our Launch plan includes 3 locations, Scale includes 6, and Growth includes 10. If you need more, additional locations can be configured for a flat $995 one-time setup fee per location. All conversation and appointment allotments are shared dynamically across every location on your account.",
       },
       {
         question: "Do I need any technical knowledge to get started?",

@@ -57,9 +57,9 @@ export default function RoiCalculator({
     // 5. Select recommended plan based on monthly leads capacity (estimating 2 conversations per lead)
     const estimatedConversations = leadsPerMonth * 2.0;
     let plan = { name: "Launch", price: 997 };
-    if (estimatedConversations > 300 && estimatedConversations <= 625) {
+    if (estimatedConversations > 300 && estimatedConversations <= 675) {
       plan = { name: "Scale", price: 1997 };
-    } else if (estimatedConversations > 625) {
+    } else if (estimatedConversations > 675) {
       plan = { name: "Growth", price: 2997 };
     }
     setRecommendedPlan(plan);
