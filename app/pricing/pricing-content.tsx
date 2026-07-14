@@ -14,9 +14,9 @@ import { LogoMarquee } from "@/components/shared/logo-marquee";
 
 export default function PricingContent() {
   return (
-    <main className="flex-1 flex flex-col w-full relative overflow-hidden">
+    <main className="min-h-screen bg-bg relative overflow-hidden">
       {/* Hero Section */}
-      <section className="relative flex items-center overflow-hidden bg-bg pt-16 md:pt-22">
+      <section className="relative z-10 pt-22 pb-10 md:pb-20 md:pt-32">
         {/* Background Gradients */}
         <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
           <div className="absolute top-[-20%] left-[-10%] w-[60%] h-[60%] rounded-full bg-accent-3/30 filter blur-[150px] animate-glow-1" />
@@ -24,7 +24,7 @@ export default function PricingContent() {
           <div className="absolute bottom-[-10%] left-[10%] w-[50%] h-[50%] rounded-full bg-accent-3/15 filter blur-[150px] animate-glow-3" />
         </div>
 
-        <div className="mx-auto max-w-7xl relative z-10 flex flex-col items-center justify-center py-12">
+        <div className="mx-auto max-w-7xl relative z-10">
           <div className="text-center mx-auto">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -90,7 +90,7 @@ export default function PricingContent() {
                     <Star key={i} className="w-4 h-4 fill-accent text-accent" />
                   ))}
                   <span className="text-base font-sans font-bold text-muted ml-1.5">
-                    Rated 5.0 by the top founders
+                    Rated 5.0 by the top operators
                   </span>
                 </div>
                 <p className="text-sm font-sans font-semibold text-main leading-tight">

@@ -360,7 +360,7 @@ export default function IndustryPageContent({
                   <Star key={i} className="w-4 h-4 fill-accent text-accent" />
                 ))}
                 <span className="text-base font-sans font-bold text-muted ml-1.5">
-                  Rated 5.0 by the top founders
+                  Rated 5.0 by the top operators
                 </span>
               </div>
               <p className="text-sm font-sans font-semibold text-main leading-tight">

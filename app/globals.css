@@ -40,7 +40,7 @@
   --accent-2: #b3a3ff;
   --accent-3: #bfe3ff;
   --success: #13e800;
-  --success-dark: #13c300;
+  --success-dark: #12b600;
   --border: rgba(20, 20, 30, 0.1);
   --cta-start: #fbf8f3;
   --cta-mid: #f5efe4;
@@ -204,7 +204,12 @@ h6 {
 
 /* CTA section gradient — theme-aware */
 .cta-gradient {
-  background: linear-gradient(135deg, var(--cta-start) 0%, var(--cta-mid) 50%, var(--cta-end) 100%);
+  background: linear-gradient(
+    135deg,
+    var(--cta-start) 0%,
+    var(--cta-mid) 50%,
+    var(--cta-end) 100%
+  );
 }
 
 /* Seamless Marquee Scrolling Animations */

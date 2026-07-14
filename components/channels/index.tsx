@@ -2,7 +2,13 @@
 
 import React from "react";
 import { motion } from "motion/react";
-import { Phone, MessageCircle, Mail, Sparkles, Form } from "lucide-react";
+import {
+  Phone,
+  MessageCircle,
+  Mail,
+  Form,
+  BotMessageSquare,
+} from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -27,8 +33,7 @@ export default function ChannelsGrid() {
       name: "Voice Call",
       eyebrow: "VOICE",
       icon: <Phone className="w-5 h-5 text-white" />,
-      description:
-        "Answered in a warm, natural voice in under 10 seconds.",
+      description: "Answered in a warm, natural voice in under 10 seconds.",
       bgImage:
         "https://images.pexels.com/photos/23496956/pexels-photo-23496956.jpeg",
       gradient: "from-teal-900/95 via-teal-900/60 to-teal-500/20",
@@ -65,7 +70,7 @@ export default function ChannelsGrid() {
       slug: "ai-chatbot",
       name: "AI Chatbot on Website",
       eyebrow: "CHATBOT",
-      icon: <Sparkles className="w-5 h-5 text-white" />,
+      icon: <BotMessageSquare className="w-5 h-5 text-white" />,
       description:
         "Engage website visitors immediately before they bounce to competitors.",
       bgImage:

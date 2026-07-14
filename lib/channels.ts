@@ -205,7 +205,7 @@ export const channelPages: Record<string, ChannelPageData> = {
     slug: "ai-chatbot",
     name: "AI Chatbot on Website",
     eyebrow: "CHATBOT",
-    iconName: "Sparkles",
+    iconName: "BotMessageSquare",
     headline:
       "Your website gets 200 visitors a day. How many leave without saying a word?",
     subheadline:

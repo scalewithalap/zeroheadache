@@ -4,7 +4,7 @@ import React, { useState, useEffect } from "react";
 import Image from "next/image";
 import { motion, AnimatePresence } from "motion/react";
 import {
-  MessageSquare,
+  BotMessageSquare,
   Globe,
   CheckCircle,
   Clock,
@@ -14,6 +14,7 @@ import {
   CalendarClock,
   Send,
   RotateCcw,
+  MessageSquare,
 } from "lucide-react";
 
 /* ─── Speed-to-Lead Mock UI ─────────────────────────────────────────────── */
@@ -31,7 +32,7 @@ export function SpeedToLeadMock() {
   return (
     <div className="relative w-full h-full min-h-[320px] md:min-h-[380px] flex flex-col justify-center items-center p-4 md:p-6 overflow-hidden">
       {/* Background decoration */}
-      <div className="absolute -top-16 -right-16 w-48 h-48 bg-brand/8 rounded-full blur-[60px] pointer-events-none" />
+      <div className="absolute -top-16 -right-16 w-48 h-48 bg-brand/5 rounded-full blur-[50px] pointer-events-none" />
 
       {/* Step indicators */}
       <div className="flex items-center gap-2 mb-4 z-10">
@@ -46,7 +47,7 @@ export function SpeedToLeadMock() {
       </div>
 
       {/* Animated cards */}
-      <div className="relative w-full max-w-md z-10">
+      <div className="relative w-full max-w-md z-10 items-start">
         <AnimatePresence mode="wait">
           {step === 0 && (
             <motion.div
@@ -55,7 +56,7 @@ export function SpeedToLeadMock() {
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: -12, scale: 0.96 }}
               transition={{ duration: 0.35 }}
-              className="space-y-2.5"
+              className="space-y-2.5 min-h-fit"
             >
               {/* Notification stack */}
               {[
@@ -116,7 +117,7 @@ export function SpeedToLeadMock() {
                   initial={{ opacity: 0, x: 20 }}
                   animate={{ opacity: 1, x: 0 }}
                   transition={{ delay: idx * 0.1, duration: 0.25 }}
-                  className="flex items-center gap-3 bg-white rounded-xl p-3 shadow-[0_2px_12px_rgba(0,0,0,0.06)] border border-border"
+                  className="flex items-center gap-3 bg-surface rounded-xl p-3 shadow-[0_2px_12px_rgba(0,0,0,0.06)] border border-border"
                 >
                   <div
                     className={`shrink-0 w-8 h-8 rounded-lg ${notif.color} flex items-center justify-center text-white`}
@@ -157,56 +158,72 @@ export function SpeedToLeadMock() {
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: -12, scale: 0.96 }}
               transition={{ duration: 0.35 }}
-              className="bg-white rounded-2xl p-4 shadow-[0_4px_20px_rgba(0,0,0,0.06)] border border-border"
+              className="bg-surface rounded-2xl p-5 shadow-[0_4px_20px_rgba(0,0,0,0.06)] border border-border min-h-[385px] flex flex-col justify-between"
             >
-              <div className="flex items-center gap-2 mb-3">
-                <div className="w-8 h-8 rounded-lg bg-brand flex items-center justify-center text-white">
-                  <MessageSquare className="w-3.5 h-3.5" />
-                </div>
-                <div>
-                  <div className="text-xs font-bold uppercase tracking-wider text-brand">
-                    AI Qualifying Lead
+              <div>
+                <div className="flex items-center gap-2 mb-3">
+                  <div className="w-8 h-8 rounded-lg bg-brand flex items-center justify-center text-white">
+                    <BotMessageSquare className="w-4 h-4" />
                   </div>
-                  <div className="text-xs text-muted font-medium">
-                    SMS • Emergency Plumber Request
+                  <div>
+                    <div className="text-xs font-bold uppercase tracking-wider text-brand">
+                      Qualifying a Lead (SMS)
+                    </div>
+                    <div className="text-xs text-muted font-medium">
+                      Emergency Plumber Request
+                    </div>
+                  </div>
+                  <div className="ml-auto">
+                    <span className="inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider text-accent bg-accent/5 px-2 py-0.5 rounded-md border border-accent/20">
+                      <Clock className="w-3 h-3" />
+                      Qualifying
+                    </span>
                   </div>
                 </div>
-                <div className="ml-auto">
-                  <span className="inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider text-amber-600 bg-amber-50 px-2 py-0.5 rounded-md border border-amber-200">
-                    <Clock className="w-3 h-3" />
-                    Qualifying
-                  </span>
-                </div>
-              </div>
 
-              {/* Mock conversation */}
-              <div className="space-y-2 mb-3">
-                <div className="flex justify-end">
-                  <div className="bg-brand/5 border border-brand/10 rounded-xl rounded-br-sm px-3 py-2 max-w-[80%]">
-                    <p className="text-xs text-main font-medium">
-                      Hi! I'd be happy to help. What type of service do you
-                      need?
-                    </p>
+                {/* Mock conversation */}
+                <div className="space-y-2 mb-3">
+                  <div className="flex justify-end">
+                    <div className="bg-brand/5 border border-brand/10 rounded-xl rounded-br-sm px-3 py-2 max-w-[80%]">
+                      <p className="text-xs text-main font-medium">
+                        Hi! I'd be happy to help. What type of service do you
+                        need?
+                      </p>
+                    </div>
                   </div>
-                </div>
-                <div className="flex justify-start">
-                  <div className="bg-surface-2 rounded-xl rounded-bl-sm px-3 py-2 max-w-[80%]">
-                    <p className="text-xs text-main font-medium">
-                      Emergency leak — water is coming through the ceiling
-                    </p>
+                  <div className="flex justify-start">
+                    <div className="bg-bg rounded-xl rounded-bl-sm px-3 py-2 max-w-[80%]">
+                      <p className="text-xs text-main font-medium">
+                        Emergency leak — water is coming through the ceiling
+                      </p>
+                    </div>
                   </div>
-                </div>
-                <div className="flex justify-end">
-                  <div className="bg-brand/5 border border-brand/10 rounded-xl rounded-br-sm px-3 py-2 max-w-[80%]">
-                    <p className="text-xs text-main font-medium">
-                      I can get a technician to you today. What's your zip code?
-                    </p>
+                  <div className="flex justify-end">
+                    <div className="bg-brand/5 border border-brand/10 rounded-xl rounded-br-sm px-3 py-2 max-w-[80%]">
+                      <p className="text-xs text-main font-medium">
+                        I can get a technician to you today. What's your zip
+                        code?
+                      </p>
+                    </div>
+                  </div>
+                  <div className="flex justify-start">
+                    <div className="bg-bg rounded-xl rounded-bl-sm px-3 py-2 max-w-[80%]">
+                      <p className="text-xs text-main font-medium">90210</p>
+                    </div>
+                  </div>
+                  <div className="flex justify-end">
+                    <div className="bg-brand/5 border border-brand/10 rounded-xl rounded-br-sm px-3 py-2 max-w-[80%]">
+                      <p className="text-xs text-main font-medium">
+                        Perfect. We have an opening at 2:30 PM today. Should I
+                        book that for you?
+                      </p>
+                    </div>
                   </div>
                 </div>
               </div>
 
               {/* Qualification progress */}
-              <div className="bg-surface-2/50 rounded-xl p-2.5 border border-border">
+              <div className="bg-bg rounded-xl p-2.5 border border-border">
                 <div className="flex items-center justify-between text-[10px] font-bold uppercase tracking-wider text-muted mb-1.5">
                   <span>Qualification Progress</span>
                   <span className="text-brand">75%</span>
@@ -230,55 +247,76 @@ export function SpeedToLeadMock() {
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: -12, scale: 0.96 }}
               transition={{ duration: 0.35 }}
-              className="bg-white rounded-2xl p-4 shadow-[0_4px_20px_rgba(0,0,0,0.06)] border border-success-dark/20"
+              className="bg-surface rounded-2xl p-5 shadow-[0_4px_20px_rgba(0,0,0,0.06)] border border-success-dark/20 min-h-[385px] flex flex-col justify-between"
             >
-              <div className="flex items-center gap-3 mb-4">
-                <motion.div
-                  initial={{ scale: 0 }}
-                  animate={{ scale: 1 }}
-                  transition={{
-                    type: "spring",
-                    stiffness: 200,
-                    damping: 12,
-                    delay: 0.2,
-                  }}
-                  className="w-10 h-10 rounded-full bg-success-dark/10 flex items-center justify-center text-success-dark border border-success-dark/20"
-                >
-                  <CheckCircle className="w-5 h-5" />
-                </motion.div>
-                <div>
-                  <div className="text-sm font-bold text-main">
-                    Lead Qualified & Booked
-                  </div>
-                  <div className="text-xs text-muted font-medium">
-                    Responded in 14 seconds
+              <div>
+                <div className="flex items-center gap-3 mb-3.5">
+                  <motion.div
+                    initial={{ scale: 0 }}
+                    animate={{ scale: 1 }}
+                    transition={{
+                      type: "spring",
+                      stiffness: 200,
+                      damping: 12,
+                      delay: 0.2,
+                    }}
+                    className="w-9 h-9 rounded-full bg-success-dark/10 flex items-center justify-center text-success-dark border border-success-dark/20"
+                  >
+                    <CheckCircle className="w-4 h-4" />
+                  </motion.div>
+                  <div>
+                    <div className="text-sm font-bold text-main">
+                      Lead Qualified & Booked
+                    </div>
+                    <div className="text-xs text-muted font-medium">
+                      Responded in 14 seconds
+                    </div>
                   </div>
                 </div>
-              </div>
 
-              {/* Booking details */}
-              <div className="space-y-2">
-                {[
-                  { label: "Service", value: "Emergency Leak Repair" },
-                  { label: "Appointment", value: "Today, 2:30 PM" },
-                  { label: "Est. Value", value: "$950" },
-                  { label: "CRM Status", value: "Synced to HubSpot" },
-                ].map((item, idx) => (
-                  <motion.div
-                    key={idx}
-                    initial={{ opacity: 0, x: -10 }}
-                    animate={{ opacity: 1, x: 0 }}
-                    transition={{ delay: 0.15 + idx * 0.08, duration: 0.2 }}
-                    className="flex items-center justify-between py-1.5 px-3 rounded-lg bg-surface-2/30"
-                  >
-                    <span className="text-xs font-bold uppercase tracking-wider text-muted">
-                      {item.label}
-                    </span>
-                    <span className="text-xs font-semibold text-main">
-                      {item.value}
-                    </span>
-                  </motion.div>
-                ))}
+                {/* Booking details */}
+                <div className="space-y-1.5">
+                  {[
+                    { label: "Customer", value: "John Doe" },
+                    { label: "Location", value: "Beverly Hills (90210)" },
+                    { label: "Service", value: "Emergency Leak Repair" },
+                    { label: "Appointment", value: "Today, 2:30 PM" },
+                    { label: "Est. Value", value: "$950" },
+                    { label: "CRM Status", value: "Synced to HubSpot" },
+                  ].map((item, idx) => (
+                    <motion.div
+                      key={idx}
+                      initial={{ opacity: 0, x: -10 }}
+                      animate={{ opacity: 1, x: 0 }}
+                      transition={{ delay: 0.15 + idx * 0.08, duration: 0.2 }}
+                      className="flex items-center justify-between py-1.25 px-2.5 rounded-lg bg-surface-2/25"
+                    >
+                      <span className="text-[10px] font-bold uppercase tracking-wider text-muted">
+                        {item.label}
+                      </span>
+                      <span className="text-xs font-semibold text-main">
+                        {item.value}
+                      </span>
+                    </motion.div>
+                  ))}
+                </div>
+
+                {/* System automation logs */}
+                <div className="mt-4 pt-3.5 border-t border-border/60">
+                  <span className="text-[10px] font-sans font-bold uppercase tracking-widest text-muted/50 mb-2 block">
+                    System automation logs
+                  </span>
+                  <div className="space-y-1.5">
+                    <div className="flex items-center gap-2 text-xs text-muted font-medium">
+                      <span className="w-1.5 h-1.5 rounded-full bg-success-dark animate-pulse" />
+                      <span>HubSpot CRM contact profile created</span>
+                    </div>
+                    <div className="flex items-center gap-2 text-xs text-muted font-medium">
+                      <span className="w-1.5 h-1.5 rounded-full bg-success-dark animate-pulse" />
+                      <span>Dispatch confirmation sent to Tech #4</span>
+                    </div>
+                  </div>
+                </div>
               </div>
 
               <div className="mt-3 text-center">
@@ -334,7 +372,7 @@ export function ReceptionistMock() {
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: -12, scale: 0.96 }}
               transition={{ duration: 0.35 }}
-              className="bg-white rounded-2xl p-5 shadow-[0_4px_20px_rgba(0,0,0,0.06)] border border-border text-center"
+              className="bg-surface rounded-2xl p-5 shadow-[0_4px_20px_rgba(0,0,0,0.06)] border border-border text-center"
             >
               {/* Ringing animation */}
               <div className="relative w-16 h-16 mx-auto mb-4">
@@ -375,7 +413,7 @@ export function ReceptionistMock() {
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: -12, scale: 0.96 }}
               transition={{ duration: 0.35 }}
-              className="bg-white rounded-2xl p-5 shadow-[0_4px_20px_rgba(0,0,0,0.06)] border border-border"
+              className="bg-surface rounded-2xl p-5 shadow-[0_4px_20px_rgba(0,0,0,0.06)] border border-border"
             >
               <div className="flex items-center gap-3 mb-4">
                 <div className="w-10 h-10 rounded-full bg-accent flex items-center justify-center text-white shadow-md">
@@ -448,7 +486,7 @@ export function ReceptionistMock() {
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: -12, scale: 0.96 }}
               transition={{ duration: 0.35 }}
-              className="bg-white rounded-2xl p-5 shadow-[0_4px_20px_rgba(0,0,0,0.06)] border border-success-dark/20"
+              className="bg-surface rounded-2xl p-5 shadow-[0_4px_20px_rgba(0,0,0,0.06)] border border-success-dark/20"
             >
               <div className="flex items-center gap-3 mb-4">
                 <motion.div
@@ -552,7 +590,7 @@ export function OutboundMock() {
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: -12, scale: 0.96 }}
               transition={{ duration: 0.35 }}
-              className="bg-white rounded-2xl p-5 shadow-[0_4px_20px_rgba(0,0,0,0.06)] border border-border text-center"
+              className="bg-surface rounded-2xl p-5 shadow-[0_4px_20px_rgba(0,0,0,0.06)] border border-border text-center"
             >
               <div className="w-16 h-16 mx-auto mb-4 bg-amber-50 rounded-full flex items-center justify-center text-amber-500 border border-amber-200">
                 <CalendarClock className="w-7 h-7" />
@@ -579,7 +617,7 @@ export function OutboundMock() {
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: -12, scale: 0.96 }}
               transition={{ duration: 0.35 }}
-              className="bg-white rounded-2xl p-4 shadow-[0_4px_20px_rgba(0,0,0,0.06)] border border-border"
+              className="bg-surface rounded-2xl p-4 shadow-[0_4px_20px_rgba(0,0,0,0.06)] border border-border"
             >
               <div className="flex items-center gap-2 mb-3">
                 <div className="w-8 h-8 rounded-lg bg-success-dark flex items-center justify-center text-white">
@@ -630,7 +668,7 @@ export function OutboundMock() {
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: -12, scale: 0.96 }}
               transition={{ duration: 0.35 }}
-              className="bg-white rounded-2xl p-5 shadow-[0_4px_20px_rgba(0,0,0,0.06)] border border-success-dark/20"
+              className="bg-surface rounded-2xl p-5 shadow-[0_4px_20px_rgba(0,0,0,0.06)] border border-success-dark/20"
             >
               <div className="flex items-center gap-3 mb-4">
                 <motion.div

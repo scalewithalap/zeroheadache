@@ -21,8 +21,8 @@ export const caseStudies = [
     action:
       "Enabled 24/7 inbound voice response to confirm active leaking, check insurance claim status, and schedule inspections directly into the CRM.",
     results: {
-      duration: "First 45 Days",
-      appointments: "128 Booked",
+      duration: "First 60 Days",
+      appointments: "112 Booked",
       responseTime: "First Ring",
       answerRate: "100%",
       recoveredRevenue: "$320,000",
@@ -135,11 +135,11 @@ export const caseStudies = [
     action:
       "Deployed an AI-driven chat flow to handle pricing inquiries, confirm new patient status, and schedule appointments straight into the CRM.",
     results: {
-      duration: "First 45 Days",
-      appointments: "112 Booked",
+      duration: "First 60 Days",
+      appointments: "155 Booked",
       responseTime: "Instant",
       answerRate: "99.8%",
-      recoveredRevenue: "$65,000",
+      recoveredRevenue: "$65,500",
     },
     quote:
       "Our highest-intent leads come in at 10 PM. Having an automated system answer their questions and secure their booking has completely changed our baseline revenue.",

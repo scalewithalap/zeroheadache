@@ -103,7 +103,7 @@ export default function Pricing() {
                   </h3>
                   <div className="flex items-baseline gap-1 mt-3">
                     <span className="text-4xl md:text-5xl font-serif font-bold text-main">
-                      {plan.price}
+                      US{plan.price}
                     </span>
                     <span className="text-sm text-muted">/ month</span>
                   </div>
@@ -111,7 +111,7 @@ export default function Pricing() {
                     <div className="flex justify-between mb-1.5">
                       <p className="inline-flex items-center gap-1.25 text-lg font-semibold text-main">
                         <Sparkles className="w-4 h-4" />
-                        One-time setup for {plan.setup} only.
+                        One-time setup for US{plan.setup} only.
                       </p>
                     </div>
                     <p className="text-sm text-muted leading-relaxed">
@@ -209,7 +209,8 @@ export default function Pricing() {
             </span>{" "}
             We agree on an appointment target in onboarding based on your lead
             volume. If we don't hit it in your first 30 days,{" "}
-            <b>your second month is on us</b>.
+            <b>your second month is on us</b> while we continue optimizing your
+            AI agent to ensure you get the most out of it.
           </p>
         </motion.div>
 
@@ -238,9 +239,7 @@ export default function Pricing() {
               $15 per booked appointment
             </span>{" "}
             and{" "}
-            <span className="font-semibold text-main">
-              $5 per conversation
-            </span>
+            <span className="font-semibold text-main">$5 per conversation</span>
             .
           </p>
           <p className="border-t border-border/70 pt-2.5">
