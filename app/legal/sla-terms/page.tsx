@@ -24,11 +24,11 @@ export default function SlaPage() {
         <div className="p-4 bg-brand/5 border border-brand/20 rounded-2xl">
           <h3 className="font-bold text-brand mb-1 text-xl">The Promise:</h3>
           <p className="text-sm">
-            We commit to 99.5% monthly uptime on your connected channels,
-            measured per calendar month. Every call is answered in under 10
-            seconds while a contracted call line is available. Every lead that
-            meets your approved qualification rules is booked on your calendar
-            or routed to your team.
+            Every call is answered in under 10 seconds while a contracted call
+            line is available. Every lead that meets your approved qualification
+            rules is booked on your calendar or routed to your team. If we can't
+            match the agreed booked appointments in your first 30 days after
+            going live, your next month is free.
           </p>
         </div>
 
@@ -38,63 +38,35 @@ export default function SlaPage() {
             Your plan includes a fixed number of simultaneous call lines
             (Launch: 10 lines, Scale: 20 lines, Growth: 30 lines; extra lines
             available at $15 per line per month). Concurrency is fixed per your
-            contract and <strong>does not auto-burst</strong>. The SLA does{" "}
-            <strong>not</strong> apply to calls that arrive while all of your
-            contracted lines are simultaneously in use — those callers are
-            queued or captured by voicemail/callback.
+            contract and <strong>does not auto-burst</strong>. The
+            under-10-second call commitment does <strong>not</strong> apply to
+            calls that arrive while all of your contracted lines are
+            simultaneously in use — those callers are queued or captured by
+            voicemail/callback.
           </p>
         </div>
 
         <div className="space-y-3 border-t border-border pt-5">
           <h2 className="text-2xl font-bold text-main">
-            2. Remedy for SLA miss
+            2. First 30-day performance guarantee
           </h2>
           <p>
-            If monthly uptime falls below 99.5% in any calendar month, you
-            receive a pro-rated account credit equal to the downtime percentage
-            of that month's subscription fee. This credit is your sole and
-            exclusive remedy for an uptime miss.
+            Your first deployment comes with a 30-day performance guarantee.
+            During onboarding we agree a target number of booked appointments in
+            writing, based on your historical inbound lead volume and a
+            conservative booking rate. The target is recorded in your deployment
+            agreement. If we can't match the agreed booked appointments in the
+            first 30 days after going live, then next month is free. This is a
+            one-time commitment on your first deployment only. A booked
+            appointment is one confirmed on your connected calendar by a
+            qualified lead; no-shows and cancellations count as booked. The
+            first 5 days after a new channel goes live are excluded from the
+            count.
           </p>
         </div>
 
         <div className="space-y-3 border-t border-border pt-5">
-          <h2 className="text-2xl font-bold text-main">
-            3. First 30-day performance guarantee
-          </h2>
-          <p>
-            Separate from the uptime SLA above, your first deployment comes with
-            a 30-day performance guarantee. During onboarding we agree a target
-            number of booked appointments in writing, based on your historical
-            inbound lead volume and a conservative booking rate. The target is
-            recorded in your deployment agreement. If we book fewer than the
-            target in your first 30 calendar days from production deploy, you
-            choose: (a) your second monthly subscription is waived while we
-            re-tune, or (b) a full refund of your first monthly subscription and
-            the agreement ends. This is a one-time commitment on your first
-            deployment only. A booked appointment is one confirmed on your
-            connected calendar by a qualified lead; no-shows and cancellations
-            count as booked. The first 5 days after a new channel goes live are
-            excluded from the count.
-          </p>
-        </div>
-
-        <div className="space-y-3 border-t border-border pt-5">
-          <h2 className="text-2xl font-bold text-main">
-            4. How SLA is measured
-          </h2>
-          <p>
-            Response metrics are compiled directly from platform logs. "Response
-            time" is defined as the elapsed duration between the inbound
-            message/call arriving on a connected channel and our system sending
-            the first automated acknowledgement/response. Monthly logs are
-            available on request.
-          </p>
-        </div>
-
-        <div className="space-y-3 border-t border-border pt-5">
-          <h2 className="text-2xl font-bold text-main">
-            5. Exclusions (An SLA miss does not include):
-          </h2>
+          <h2 className="text-2xl font-bold text-main">3. Exclusions</h2>
           <ul className="list-disc pl-5 space-y-1.5 text-sm">
             <li>
               Channels or lead sources you have disconnected, disabled, or where
@@ -129,17 +101,17 @@ export default function SlaPage() {
         </div>
 
         <div className="space-y-3 border-t border-border pt-5">
-          <h2 className="text-2xl font-bold text-main">6. Claiming credits</h2>
+          <h2 className="text-2xl font-bold text-main">4. Claiming</h2>
           <p>
-            SLA credits are automatically calculated and applied upon confirming
-            an SLA breach. If you believe your account qualifies for a credit,
-            please notify{" "}
+            If you believe your account qualifies for the 30-day performance
+            guarantee, please notify{" "}
             <Link href="mailto:contact@zeroheadache.co">
               <code className="text-brand font-semibold">
                 contact@zeroheadache.co
               </code>
             </Link>{" "}
-            within <strong>15 days</strong> of the month-end.
+            within <strong>15 days</strong> of the end of your first 30-day
+            window.
           </p>
         </div>
       </div>

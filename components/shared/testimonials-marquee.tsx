@@ -35,7 +35,7 @@ const TESTIMONIALS: Testimonial[] = [
     name: "David Okafor",
     designation: "Founder, Roofing Services Business",
     avatar: "/testimonials/david.webp",
-    title: "Seamless CRM Integration",
+    title: "CRM Integration That Just Works",
     text: "I'll be honest I almost didn't try it because I've been burned before. But we had it running in like 3 days and it connected straight to our CRM. My guys get the lead info on their phone before the customer even hangs up. That alone changed everything for us.",
     rating: 5,
   },
@@ -44,7 +44,7 @@ const TESTIMONIALS: Testimonial[] = [
     designation: "Owner, Landscaping Company",
     avatar: "/testimonials/michael.webp",
     title: "Completely Transformed My Business",
-    text: "I run a crew of 12 guys. I'm on job sites all day — I can't be answering the phone. Used to just let it go to voicemail and hope people called back. Most didn't. Now every call gets designationd and I get a text with the details. Simple as that. Really love this company. Would recommend.",
+    text: "I run a crew of 12 guys. I'm on job sites all day — I can't be answering the phone. Used to just let it go to voicemail and hope people called back. Most didn't. Now every call gets answered and I get a text with the details. Simple as that. Really love this company. Would recommend.",
     rating: 5,
   },
   {
@@ -60,7 +60,7 @@ const TESTIMONIALS: Testimonial[] = [
     designation: "Owner, Cleaning Services Company",
     avatar: "/testimonials/nina.webp",
     title: "Like Having a Full-Time Receptionist",
-    text: "I started my cleaning business out of my apartment and I still can't afford a full-time receptionist. This designations my calls, sends quotes, books the walkthrough — all while I'm out actually cleaning houses. Best money I spend every month, hands down.",
+    text: "I started my cleaning business out of my apartment and I still can't afford a full-time receptionist. This answers my calls, sends quotes, books the walkthrough — all while I'm out actually cleaning houses. Best money I spend every month, hands down.",
     rating: 5,
   },
   {
@@ -84,7 +84,7 @@ const TESTIMONIALS: Testimonial[] = [
     designation: "Owner, Electrical Services Business",
     avatar: "/testimonials/ryan.webp",
     title: "Unmatched Customer Support",
-    text: "Had a weird issue with how it was syncing to our calendar at like 11 at night. Shot a message to support not expecting anything till morning. Alap himself got back to me in maybe 20 minutes and sorted it out. That kind of support doesn't exist anymore but apparently it does here.",
+    text: "Had a weird issue with how it was syncing to our calendar at like 11 at night. Shot a message to support not expecting anything till morning. The support team got back to me in maybe 20 minutes and sorted it out. That kind of support doesn't exist anymore but apparently it does here.",
     rating: 5,
   },
   {

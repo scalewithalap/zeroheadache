@@ -44,7 +44,7 @@ export async function generateMetadata({
       siteName: "Zero Headache",
       images: [
         {
-          url: "/og-image.jpg",
+          url: "/og.webp",
           width: 1200,
           height: 630,
           alt: `${channel.name} — Zero Headache`,

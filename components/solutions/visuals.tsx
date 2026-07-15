@@ -42,7 +42,7 @@ export function SpeedToLeadSystem() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-2.25 tracking-[-0.5]"
+            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-1 tracking-[-0.5]"
           >
             Stop Losing Customers when{" "}
             <span className="text-gradient-underline">
@@ -367,17 +367,17 @@ export function ReceptionistSystem() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-2.25 tracking-[-0.5]"
+            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-1 tracking-[-0.5]"
           >
-            Answer Every Call on{" "}
-            <span className="text-gradient-underline">the First Ring.</span>
+            Answers Every Call{" "}
+            <span className="text-gradient-underline">Under 10 Seconds.</span>
           </motion.h3>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-4xl md:px-4"
+            className="text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-4xl"
           >
             Your team should be on the job, not triaging calls. A traditional
             answering service means hold times, wrong messages, and high fees
@@ -428,7 +428,7 @@ export function ReceptionistSystem() {
                 {/* Bottom: Simple list */}
                 <div className="flex flex-col gap-3.5 md:gap-4 text-left mt-8 lg:mt-auto leading-0">
                   {[
-                    "Picks up instantly on the very first ring, completely eliminating hold times.",
+                    "Picks up every call in <10 seconds, completely eliminating hold times.",
                     "Securely reads your live service calendar to automatically book new jobs.",
                     "Instantly live-transfers critical emergencies directly to your on-call team.",
                     "Provides 24/7 coverage for after-hours, weekends, and high-volume overflow.",
@@ -697,7 +697,7 @@ export function OutboundSystem() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-2.25 tracking-[-0.5]"
+            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-1 tracking-[-0.5]"
           >
             Recover Dead Leads 24/7{" "}
             <span className="text-gradient-underline">on Autopilot.</span>

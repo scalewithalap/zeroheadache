@@ -23,7 +23,7 @@ export const caseStudies = [
     results: {
       duration: "First 60 Days",
       appointments: "112 Booked",
-      responseTime: "First Ring",
+      responseTime: "<10s",
       answerRate: "100%",
       recoveredRevenue: "$320,000",
     },
@@ -42,7 +42,7 @@ export const caseStudies = [
     results: {
       duration: "First 90 Days",
       appointments: "42 Booked",
-      responseTime: "First Ring",
+      responseTime: "<10s",
       answerRate: "100%",
       recoveredRevenue: "$250,000",
     },
@@ -99,7 +99,7 @@ export const caseStudies = [
     results: {
       duration: "First 90 Days",
       appointments: "38 Booked",
-      responseTime: "First Ring",
+      responseTime: "<10s",
       answerRate: "100%",
       recoveredRevenue: "$114,000",
     },

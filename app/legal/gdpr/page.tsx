@@ -97,9 +97,9 @@ export default function GdprPage() {
             (GDPR Article 6(1)(b)) and our legitimate interests in operating and
             improving the Service (Article 6(1)(f)). We process end-customer
             data on the documented instructions of the client (the controller)
-            and, where applicable, on the basis of the end-customer&apos;s
-            consent. Where we process special-category data, we rely on explicit
-            consent (Article 9(2)(a)) or another applicable exception.
+            and, where applicable, on the basis of the end-customer's consent.
+            Where we process special-category data, we rely on explicit consent
+            (Article 9(2)(a)) or another applicable exception.
           </p>
         </div>
 
@@ -142,12 +142,12 @@ export default function GdprPage() {
                 legal@zeroheadache.co
               </code>
             </Link>{" "}
-            with your request. We
-            respond within one month. If a request is complex or you submit
-            several, we may extend the period by two months, in which case we
-            will tell you within one month and explain why. We do not charge for
-            requests unless they are manifestly unfounded or excessive, in which
-            case we may charge a reasonable fee or decline to act.
+            with your request. We respond within one month. If a request is
+            complex or you submit several, we may extend the period by two
+            months, in which case we will tell you within one month and explain
+            why. We do not charge for requests unless they are manifestly
+            unfounded or excessive, in which case we may charge a reasonable fee
+            or decline to act.
           </p>
         </div>
 

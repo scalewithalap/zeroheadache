@@ -90,9 +90,9 @@ export default function SecurityPage() {
             instructed by the client, or until the end of the service
             relationship. For healthcare clients with the zero-data-retention
             option, recordings and transcripts are purged after CRM sync. On
-            termination, client data is returned or deleted at the client&apos;s
+            termination, client data is returned or deleted at the client's
             direction. Data and traffic logs are retained for at least one year,
-            as required by India&apos;s DPDP Rules 2025.
+            as required by India's DPDP Rules 2025.
           </p>
         </div>
 
@@ -103,7 +103,7 @@ export default function SecurityPage() {
           <p>
             We do not use client or end-customer personal data, call audio, or
             transcripts to train, improve, or fine-tune any AI model, ours or
-            our sub-processors&apos;, without the client&apos;s explicit written
+            our sub-processors', without the client's explicit written
             authorization.
           </p>
         </div>

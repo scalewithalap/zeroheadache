@@ -15,6 +15,7 @@ import {
   BookAndSyncVisual,
   ProveAndProtectVisual,
 } from "./steps-visuals";
+import CurvedLoop from "../shared/curved-text-marquee";
 
 interface StepItem {
   num: string;
@@ -28,7 +29,13 @@ interface StepItem {
   glow: string;
 }
 
-export default function HowItWorks() {
+export default function HowItWorks({
+  className,
+  showMarquee = true,
+}: {
+  className?: string;
+  showMarquee?: boolean;
+}) {
   const steps: StepItem[] = [
     {
       num: "01",
@@ -78,7 +85,7 @@ export default function HowItWorks() {
     {
       num: "04",
       title: "Prove ROI & Protect Revenue",
-      desc: "Stop guessing your ROI. You get a transparent, live dashboard showing every call answered, lead qualified, and high-value job booked. We guarantee our performance with an SLA: if we drop the ball on a response, your next month of service is free.",
+      desc: "Stop guessing your ROI. You get a transparent, live dashboard showing every call answered, lead qualified, and high-value job booked. We back our performance with a 30-day guarantee: if we can't match the agreed booked appointments in your first 30 days after going live, your next month is free.",
       bullets: [
         "Real-time dashboard of every captured lead",
         "Track exact ROI and revenue recovered",
@@ -94,10 +101,26 @@ export default function HowItWorks() {
 
   return (
     <section
-      className="pt-18 pb-22 bg-bg relative overflow-hidden w-full"
+      className={`relative z-10 w-full overflow-hidden ${
+        showMarquee ? "pb-9 md:pb-18" : "py-9 md:py-18"
+      } ${className || "bg-bg"}`}
       id="how-it-works"
     >
-      <div className="mx-auto max-w-7xl px-4 w-full relative z-10">
+      {showMarquee && (
+        <CurvedLoop
+          marqueeText="STOP LOSING REVENUE TO COMPETITORS ✦ NEVER MISS ANOTHER LEAD ✦ BOOK APPOINTMENTS 24/7 WITH AI ✦ TURN MISSED CALLS INTO REVENUE ✦ "
+          speed={1}
+          curveAmount={500}
+          interactive={false}
+          className="text-brand font-sans tracking-tight"
+        />
+      )}
+
+      <div
+        className={`mx-auto max-w-7xl px-2 w-full relative ${
+          showMarquee ? "-mt-40" : ""
+        }`}
+      >
         {/* Section Header */}
         <div className="text-center mx-auto mb-8">
           <motion.div
@@ -118,7 +141,7 @@ export default function HowItWorks() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-2.25 tracking-[-0.5]"
+            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-1 tracking-[-0.5]"
           >
             From First Ring to Booked Job.{" "}
             <span className="text-gradient-underline">Fully Automated.</span>

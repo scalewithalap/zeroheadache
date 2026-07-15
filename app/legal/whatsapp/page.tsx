@@ -22,7 +22,7 @@ export default function WhatsappPage() {
       <div className="space-y-6 leading-relaxed font-medium text-muted text-base">
         <p>
           Zero Headache handles WhatsApp Business messages on behalf of clients.
-          WhatsApp messaging follows Meta&apos;s WhatsApp Business policies, the
+          WhatsApp messaging follows Meta's WhatsApp Business policies, the
           WhatsApp Business Solution Terms, and applicable law. This page sets
           out the rules that apply to clients using WhatsApp through the
           Service.
@@ -72,8 +72,8 @@ export default function WhatsappPage() {
           <p>
             WhatsApp message templates are categorized (utility, authentication,
             marketing). The category affects delivery and cost. The Service uses
-            the correct category for each message based on the client&apos;s
-            configuration and Meta&apos;s rules.
+            the correct category for each message based on the client's
+            configuration and Meta's rules.
           </p>
         </div>
 
@@ -94,9 +94,9 @@ export default function WhatsappPage() {
           <p>
             Clients are responsible for obtaining the required opt-in before the
             Service initiates WhatsApp contact, for ensuring their message
-            content complies with Meta&apos;s commerce and business policies,
-            and for any industry-specific rules that apply to their vertical
-            (for example, healthcare messaging may be subject to HIPAA). See our
+            content complies with Meta's commerce and business policies, and for
+            any industry-specific rules that apply to their vertical (for
+            example, healthcare messaging may be subject to HIPAA). See our
             HIPAA & PHI Position if you handle protected health information over
             WhatsApp.
           </p>

@@ -52,9 +52,10 @@ export default function ContactContent() {
               transition={{ duration: 0.25, delay: 0.2 }}
               className="text-lg md:text-xl text-main font-medium mx-auto max-w-4xl"
             >
-              Call the number below. Zeha AI answers in &lt;5 seconds. Test the
-              voice quality and latency yourself. Need a human to talk with?
-              Email us and we'll reply within 24 business hours.
+              Call the number below. Our AI receptionist answers in &lt;5
+              seconds. Test the voice quality and latency yourself. Need a human
+              to talk with? Email us and we'll get back to you within 24
+              business hours.
             </motion.p>
 
             <motion.div
@@ -126,11 +127,11 @@ export default function ContactContent() {
               className="flex flex-col items-center text-center p-10 md:p-18 rounded-4xl border border-border bg-surface shadow-sm"
             >
               <h2 className="text-3xl sm:text-4xl lg:text-5xl font-sans tracking-tight mb-4 text-brand">
-                Zeha AI
+                Zeha (AI Receptionist)
               </h2>
               <p className="text-base md:text-lg text-muted font-medium mb-6 max-w-md leading-snug">
-                Call our AI receptionist directly from your mobile. She picks up
-                in less than 5 seconds.
+                Call our AI receptionist directly from your mobile. It picks up
+                in under 5 seconds.
               </p>
               <Link
                 href="tel:+14244607084"

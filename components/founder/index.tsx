@@ -32,7 +32,7 @@ export default function FounderNote() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-2.25 tracking-[-0.5]"
+            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-1 tracking-[-0.5]"
           >
             Missed Leads Are Costing You{" "}
             <span className="text-gradient-underline">Thousands.</span>
@@ -86,11 +86,11 @@ export default function FounderNote() {
                 className="text-lg md:text-xl text-muted font-medium leading-relaxed mb-8 space-y-1.5 list-disc pl-6 marker:text-brand/80"
               >
                 <li>
-                  We build, deploy & actively manage your custom AI agent.
+                  We build, deploy and actively manage your custom AI agent.
                 </li>
                 <li>
-                  First it learns, then it books jobs into your calendar & CRM,
-                  24/7.
+                  First it learns, then it books jobs into your calendar and
+                  CRM, 24/7.
                 </li>
                 <li>
                   You do what you do best, the jobs. We handle the incoming

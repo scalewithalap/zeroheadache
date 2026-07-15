@@ -67,7 +67,7 @@ const organizationSchema = {
       url: "https://zeroheadache.co",
       logo: "https://zeroheadache.co/logo.webp",
       description:
-        "Fully managed AI service that answers every inbound lead for local service businesses, qualifies each one, and books the appointment into the CRM. 24/7/365 across 12 channels.",
+        "Fully managed AI service that answers every inbound lead for local service businesses, qualifies each one, and books the appointment into the CRM. 24/7 across 12 channels.",
       founder: {
         "@type": "Person",
         name: "Alap Putatunda",

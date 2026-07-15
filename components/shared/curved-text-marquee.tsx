@@ -18,6 +18,7 @@ interface CurvedLoopProps {
   curveAmount?: number;
   direction?: "left" | "right";
   interactive?: boolean;
+  containerClassName?: string;
 }
 
 const CurvedLoop: FC<CurvedLoopProps> = ({
@@ -27,6 +28,7 @@ const CurvedLoop: FC<CurvedLoopProps> = ({
   curveAmount = 400,
   direction = "left",
   interactive = true,
+  containerClassName = "bg-bg",
 }) => {
   const text = useMemo(() => {
     const hasTrailing = /\s|\u00A0$/.test(marqueeText);
@@ -185,7 +187,7 @@ const CurvedLoop: FC<CurvedLoopProps> = ({
 
   return (
     <div
-      className="flex items-center justify-center w-full"
+      className={`flex items-center justify-center w-full ${containerClassName}`}
       style={{ visibility: ready ? "visible" : "hidden", cursor: cursorStyle }}
       onPointerDown={onPointerDown}
       onPointerMove={onPointerMove}

@@ -34,7 +34,7 @@ export default function IntegrationsContent() {
             >
               <div className="h-px w-8 bg-brand/30" />
               <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
-                We Integrate Seamlessly
+                We Integrate Directly
               </p>
               <div className="h-px w-8 bg-brand/30" />
             </motion.div>

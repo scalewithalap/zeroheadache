@@ -235,7 +235,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "What is your SLA guarantee and how does it work?",
         answer:
-          "Every call is answered in under 10 seconds, 24/7, while a call line is available. We also commit to 99.5% monthly uptime on your connected channels. On top of that, your first deployment comes with a 30-day performance guarantee: we agree an appointment target in onboarding based on your lead volume, and if we don't hit it in your first 30 days, your second month is on us. If all your contracted lines are busy at once, new callers are queued or captured by callback.",
+          "Every call is answered under 10 seconds, 24/7, while a call line is available. On top of that, your first deployment comes with a 30-day performance guarantee: if we can't match the agreed booked appointments in the first 30 days after going live, then your second month is on us. If all your contracted lines are busy at once, new callers are queued or captured by callback.",
       },
       {
         question: "Who owns the data captured during conversations?",

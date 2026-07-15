@@ -180,7 +180,7 @@ export default function Hero() {
               {/* Typography */}
               <div className="flex flex-col py-1 justify-center items-start">
                 <span className="text-base md:text-lg font-sans font-bold uppercase text-white mb-1">
-                  Speak with Zeha AI
+                  Speak with our AI
                 </span>
                 <span className="text-2xl sm:text-3xl font-serif font-bold text-accent leading-none group-hover:from-white group-hover:to-accent-2/80 transition-all duration-300">
                   +1 (424) 460 7084
@@ -190,8 +190,8 @@ export default function Hero() {
 
             {/* Disclaimer Text */}
             <p className="mt-4 text-[10px] sm:text-xs text-main/85 max-w-sm text-center font-medium leading-snug">
-              Call the number from your mobile phone. Zeha AI picks up in under
-              10 seconds. Judge the voice quality and latency yourself.
+              Call the number from your mobile. Our AI receptionist picks up in
+              under 10 seconds. Judge the voice quality and latency yourself.
             </p>
 
             {/* Secondary Action */}

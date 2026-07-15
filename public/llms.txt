@@ -1,6 +1,6 @@
 # Zero Headache
 
-> Fully managed AI service that answers every inbound lead for local service businesses — phone, SMS, email, web chat, lead forms, and social DMs — qualifies each one against the business's own rules, and books the appointment onto the calendar. Runs 24/7/365 in 75+ languages. Pricing starts at $997/month.
+> Fully managed AI service that answers every inbound lead for local service businesses — phone, SMS, email, web chat, lead forms, and social DMs — qualifies each one against the business's own rules, and books the appointment onto the calendar. Runs 24/7 in 75+ languages. Pricing starts at $997/month.
 
 ## Site Index
 
@@ -19,7 +19,7 @@
 
 ### Channels covered
 
-- [Phone/Voice](https://zeroheadache.co/channels/phone-voice): AI answers calls on the first ring
+- [Phone/Voice](https://zeroheadache.co/channels/phone-voice): AI answers calls under 10 seconds
 - [SMS/Text](https://zeroheadache.co/channels/sms-text): Instant text replies and booking
 - [Email](https://zeroheadache.co/channels/email): Inbox triage, reply, and CRM sync
 - [AI Chatbot](https://zeroheadache.co/channels/ai-chatbot): Website chat widget that qualifies and books
@@ -86,14 +86,14 @@ Zero Headache operates as one unified AI agent that powers three interconnected 
 
 ### System 1: Omnichannel Lead Capture (Text & Chat Channels)
 When a customer submits a form, sends an Instagram DM, or opens website chat, they expect an answer immediately.
-- Answers inbound messages across 12 text-based channels in under 60 seconds.
+- Answers inbound messages across multiple channels in under 60 seconds.
 - Qualifies the lead against specific business rules.
 - Books the appointment directly into the CRM.
 - Syncs the full transcript to the CRM.
 
 ### System 2: 24/7 AI Voice Receptionist
 Dispatchers and technicians should focus on the job, not on triaging incoming calls.
-- Picks up every call on the first ring (no hold times or missed calls).
+- Picks up every call in <10 seconds (no hold times or missed calls).
 - Sounds natural and covers after-hours, overflow, and weekends.
 - Checks calendar availability in real time to schedule jobs.
 - Live-transfers specific issue types (like emergencies or complex questions) to human staff.
@@ -112,7 +112,7 @@ If the same lead reaches out on two channels, the agent recognizes them contextu
 
 ## Channels covered (12 total)
 
-- Phone/voice — answers on the first ring, handles after-hours and overflow
+- Phone/voice — answers in <10 seconds, handles after-hours and overflow
 - SMS/text — inbound texts get a reply in seconds with back-and-forth qualification
 - Email — scans the inbox, tells service requests from spam, replies with booking options
 - Web chat — visitor gets greeted, qualifies inside the chat, books without leaving the page
@@ -166,8 +166,8 @@ Outcome-based pricing. Flat monthly subscription. No per-minute charges, no per-
 - 30 concurrent call lines
 
 ### Overages
-- $10 per additional booked appointment
-- $2.50 per additional conversation
+- $15 per additional booked appointment
+- $5 per additional conversation
 - $15/month per additional concurrent call line
 
 ### Add-ons
@@ -182,7 +182,7 @@ Businesses can scale up, down, or cancel at the end of any billing cycle. Cancel
 
 ## The guarantee
 
-Every lead is answered in under 60 seconds, 24/7. First 30-day performance guarantee: we agree on an appointment target, and if we don't hit it in your first 30 days, your second month is on us.
+Every lead is answered in under 60 seconds, 24/7. First 30-day performance guarantee: we agree on an appointment target, and if we don't hit it in your first 30 days, your second month is free.
 
 ---
 
@@ -227,7 +227,7 @@ Alap Putatunda founded and runs Zero Headache. He ran a pharmaceutical company f
 ## FAQ
 
 **What does Zero Headache do?**
-It answers every inbound lead — phone, text, email, web chat, lead forms, social DMs — qualifies each one against the business's own rules, books the appointment onto the calendar, syncs it to the CRM, and then follows up with leads who went quiet, recovers no-shows, and reactivates dormant customers. It runs 24/7/365.
+It answers every inbound lead — phone, text, email, web chat, lead forms, social DMs — qualifies each one against the business's own rules, books the appointment onto the calendar, syncs it to the CRM, and then follows up with leads who went quiet, recovers no-shows, and reactivates dormant customers. It runs 24/7.
 
 **Is this a marketing or lead-generation agency?**
 No. Zero Headache does not run ads, SEO, websites, or lead generation. It makes sure the leads a business already pays for actually get answered, qualified, and booked.
@@ -266,7 +266,7 @@ It never freelances. If a caller asks for medical advice, legal guidance, or any
 Yes. Business associate agreements and zero-data-retention options are available.
 
 **What is the SLA?**
-Every lead is answered in under 60 seconds, 24/7. 99.5% uptime SLA. First 30-day performance guarantee: if we miss the agreed target, your second month is on us.
+Every lead is answered in under 60 seconds, 24/7. 99.5% uptime SLA. First 30-day performance guarantee: if we can't match the agreed booked appointments in the first 30 days after going live, then your second month is on us.
 
 **Who owns the data?**
 The business does. All lead data, transcripts, booking records, and customer details belong to the business.

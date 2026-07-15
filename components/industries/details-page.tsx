@@ -663,11 +663,11 @@ export default function IndustryPageContent({
               <ul className="space-y-3.5 text-xs md:text-sm font-medium text-muted">
                 <li className="flex items-center gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-success shrink-0" />
-                  24/7/365 Persistent Coverage
+                  24/7 Persistent Coverage
                 </li>
                 <li className="flex items-center gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-success shrink-0" />
-                  Under 60-Second SLA Response
+                  Under 10-Second SLA Response
                 </li>
                 <li className="flex items-center gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-success shrink-0" />

@@ -11,12 +11,13 @@ import Faq from "@/components/faq";
 import FounderNote from "@/components/founder";
 import RoiCalculator from "@/components/roi-calculator";
 import { LogoMarquee } from "@/components/shared/logo-marquee";
+import CurvedLoop from "@/components/shared/curved-text-marquee";
 
 export default function PricingContent() {
   return (
     <main className="min-h-screen bg-bg relative overflow-hidden">
       {/* Hero Section */}
-      <section className="relative z-10 pt-22 pb-10 md:pb-20 md:pt-32">
+      <section className="relative z-10 pt-22 md:pt-32">
         {/* Background Gradients */}
         <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
           <div className="absolute top-[-20%] left-[-10%] w-[60%] h-[60%] rounded-full bg-accent-3/30 filter blur-[150px] animate-glow-1" />
@@ -24,7 +25,7 @@ export default function PricingContent() {
           <div className="absolute bottom-[-10%] left-[10%] w-[50%] h-[50%] rounded-full bg-accent-3/15 filter blur-[150px] animate-glow-3" />
         </div>
 
-        <div className="mx-auto max-w-7xl relative z-10">
+        <div className="mx-auto max-w-7xl relative z-10 pb-5 md:pb-10">
           <div className="text-center mx-auto">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -130,10 +131,19 @@ export default function PricingContent() {
       </section>
 
       {/* Interactive ROI Calculator */}
-      <RoiCalculator className="bg-surface" showMarquee={false} />
+      <RoiCalculator className="py-9 md:py-18 bg-surface" />
+
+      <CurvedLoop
+        marqueeText="STOP LOSING REVENUE TO COMPETITORS ✦ NEVER MISS ANOTHER LEAD ✦ BOOK APPOINTMENTS 24/7 WITH AI ✦ TURN MISSED CALLS INTO REVENUE ✦ "
+        speed={1}
+        curveAmount={500}
+        interactive={false}
+        className="text-brand font-sans tracking-tight"
+        containerClassName="bg-surface"
+      />
 
       {/* ─── Testimonials Section ─── */}
-      <TestimonialsSection className="bg-surface" />
+      <TestimonialsSection className="bg-surface -mt-24 md:-mt-46" />
 
       {/* ─── Founder Note Section ─── */}
       <FounderNote />

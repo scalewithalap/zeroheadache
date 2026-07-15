@@ -89,7 +89,7 @@ export const industries: IndustryItem[] = [
       "Hospital discharges don't wait for business hours. Our AI answers with genuine warmth at 2 AM, qualifies the care level, and books the in-home assessment — before the family calls the next agency.",
     useCaseTitle: "2:30 AM — Urgent call after hospital discharge",
     useCaseStory:
-      "A family realizes they need immediate home care after an unexpected discharge. They call your agency. Our AI answers on the first ring with genuine warmth, confirms the care level needed, and schedules tomorrow morning's home care assessment. The family rests easy knowing care is arranged.",
+      "A family realizes they need immediate home care after an unexpected discharge. They call your agency. Our AI answers in <10 seconds with genuine warmth, confirms the care level needed, and schedules tomorrow morning's home care assessment. The family rests easy knowing care is arranged.",
   },
   {
     id: "hvac-repairing-services",
@@ -106,12 +106,12 @@ export const industries: IndustryItem[] = [
     outcome:
       "Routes real emergencies to the next open technician slot — even at 2am.",
     solutionStatement:
-      "No heat in January or no AC in July isn't maintenance — it's an emergency, and the homeowner is calling every HVAC company in town until someone answers. Our AI picks up on the first ring, confirms it's real, checks homeownership and system age, and drops the job into your CRM before your competitor's line even connects.",
+      "No heat in January or no AC in July isn't maintenance — it's an emergency, and the homeowner is calling every HVAC company in town until someone answers. Our AI picks up in <10 seconds, confirms it's real, checks homeownership and system age, and drops the job into your CRM before your competitor's line even connects.",
     headlinePrefix: "No heat in January. No AC in July.",
     headlineHighlight: "Your phone should never go to voicemail.",
     shortName: "HVAC",
     subtitle:
-      "Emergency HVAC calls are worth $450–$2,500. Our AI picks up on the first ring, confirms it's a real emergency, checks homeownership, and dispatches the job — even at 2 AM on a Sunday.",
+      "Emergency HVAC calls are worth $450–$2,500. Our AI picks up in <10 seconds, confirms it's a real emergency, checks homeownership, and dispatches the job — even at 2 AM on a Sunday.",
     useCaseTitle: "8:00 PM — Heating failure emergency call",
     useCaseStory:
       "A homeowner's heat goes out on a freezing Sunday evening. They dial your number. The AI answers immediately, identifies the urgent breakdown, qualifies the property owner, and slots the diagnostic call to your on-call technician's dispatch queue — securing a high-value emergency dispatch.",

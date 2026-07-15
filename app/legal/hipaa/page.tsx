@@ -54,7 +54,7 @@ export default function HipaaPage() {
           </h2>
           <p>
             When a healthcare client (a Covered Entity, or a Business Associate
-            acting on one&apos;s behalf) uses the Service to handle PHI, Zero
+            acting on one's behalf) uses the Service to handle PHI, Zero
             Headache acts as a Business Associate. We offer a signed BAA to
             healthcare clients at no additional cost. The BAA defines our
             permitted uses of PHI, our safeguards, and our breach-notification
@@ -113,12 +113,11 @@ export default function HipaaPage() {
             4. Breach notification
           </h2>
           <p>
-            Under the BAA and HIPAA&apos;s Breach Notification Rule, we will
-            notify you of any breach of unsecured PHI without unreasonable delay
-            and in no case later than 60 calendar days after discovery. The
-            notice will include the information required by 45 CFR
-            &sect;&nbsp;164.410 to allow you to meet your own notification
-            obligations.
+            Under the BAA and HIPAA's Breach Notification Rule, we will notify
+            you of any breach of unsecured PHI without unreasonable delay and in
+            no case later than 60 calendar days after discovery. The notice will
+            include the information required by 45 CFR &sect;&nbsp;164.410 to
+            allow you to meet your own notification obligations.
           </p>
         </div>
 

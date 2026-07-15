@@ -113,7 +113,6 @@ export default function Navbar() {
       name: "Solutions",
       href: "/solutions",
     },
-    { name: "Pricing", href: "/pricing" },
     {
       name: "Industries",
       href: "/#industries",
@@ -123,6 +122,7 @@ export default function Navbar() {
         icon: industryIcons[ind.id] || <Home className="w-4 h-4 shrink-0" />,
       })),
     },
+    { name: "Pricing", href: "/pricing" },
     {
       name: "Case Studies",
       href: "/case-studies",
@@ -251,7 +251,7 @@ export default function Navbar() {
             {/* CTA */}
             <Link
               href="/book-a-call"
-              className="inline-flex items-center justify-center gap-1.5 bg-brand text-white font-semibold text-lg px-6 py-1.75 rounded-full hover:bg-transparent hover:text-brand border-2 border-brand transition-all duration-200 shadow-md group cursor-pointer"
+              className="inline-flex items-center justify-center gap-1.5 bg-brand text-white font-semibold text-lg px-6 py-1.75 rounded-xl hover:bg-transparent hover:text-brand border-2 border-brand transition-all duration-200 shadow-md group cursor-pointer"
             >
               Book a Call
               <ArrowRight className="w-5 h-5 transition-transform duration-200 group-hover:translate-x-1" />

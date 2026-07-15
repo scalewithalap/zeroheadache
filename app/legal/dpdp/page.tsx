@@ -34,9 +34,9 @@ export default function DpdpPage() {
             We act as a Data Fiduciary for the personal data of our clients and
             website visitors, because we determine the purpose and means of
             processing that data. We act as a Data Processor for the personal
-            data of our clients&apos; end customers, because we process it on
-            the documented instructions of the client, who is the Data Fiduciary
-            for that data.
+            data of our clients' end customers, because we process it on the
+            documented instructions of the client, who is the Data Fiduciary for
+            that data.
           </p>
         </div>
 
@@ -120,9 +120,7 @@ export default function DpdpPage() {
         </div>
 
         <div className="space-y-3 border-t border-border pt-5">
-          <h2 className="text-2xl font-bold text-main">
-            7. Grievance officer
-          </h2>
+          <h2 className="text-2xl font-bold text-main">7. Grievance officer</h2>
           <p>
             Under the DPDP Rules, we have appointed a grievance officer to
             handle data-protection complaints. Contact:{" "}
@@ -131,9 +129,9 @@ export default function DpdpPage() {
                 legal@zeroheadache.co
               </code>
             </Link>
-            , Zero Headache, Kolkata, India. We
-            acknowledge complaints within the time required by the Rules and
-            respond within the prescribed period.
+            , Zero Headache, Kolkata, India. We acknowledge complaints within
+            the time required by the Rules and respond within the prescribed
+            period.
           </p>
         </div>
       </div>

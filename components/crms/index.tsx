@@ -29,16 +29,21 @@ export default function CrmPartnersSection() {
     { name: "Salesforce", logo: "/logos/salesforce.svg", color: "#00A1E0" },
     { name: "HubSpot", logo: "/logos/hubspot.svg", color: "#FF7A59" },
     { name: "Zoho CRM", logo: "/logos/zoho.svg", color: "#F4B223" },
-    { name: "Dynamics 365", logo: "/logos/dynamics365.svg", color: "#0078D4" },
-    { name: "Pipedrive", logo: "/logos/pipedrive.svg", color: "#00A343" },
+    {
+      name: "Google Sheets",
+      logo: "/logos/googlesheets.svg",
+      color: "#000000",
+    },
     { name: "GoHighLevel", logo: "/logos/highlevel.svg", color: "#1565D8" },
+    { name: "Jobber", logo: "/logos/jobber.webp", color: "#4E9D2D" },
+    { name: "JobNimbus", logo: "/logos/jobnimbus.svg", color: "#1B4965" },
     {
       name: "Follow Up Boss",
       logo: "/logos/followupboss.svg",
       color: "#0A84FF",
     },
-    { name: "Jobber", logo: "/logos/jobber.webp", color: "#4E9D2D" },
-    { name: "JobNimbus", logo: "/logos/jobnimbus.svg", color: "#1B4965" },
+    { name: "Dynamics 365", logo: "/logos/dynamics365.svg", color: "#0078D4" },
+    { name: "Pipedrive", logo: "/logos/pipedrive.svg", color: "#00A343" },
     { name: "Nutshell", logo: "/logos/nutshell.svg", color: "#F68B1F" },
     { name: "Close", logo: "/logos/close.svg", color: "#4A90E2" },
     { name: "Attio", logo: "/logos/attio.svg", color: "#000000" },
@@ -88,7 +93,7 @@ export default function CrmPartnersSection() {
         >
           <div className="h-px w-8 bg-brand/30" />
           <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
-            Zero-Friction Integration
+            Zero-Friction Integration with 35+ CRMs
           </p>
           <div className="h-px w-8 bg-brand/30" />
         </motion.div>
@@ -97,7 +102,7 @@ export default function CrmPartnersSection() {
           initial={{ opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
           transition={{ duration: 0.25, delay: 0.15 }}
-          className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-2.25 tracking-[-0.5]"
+          className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-1 tracking-[-0.5]"
         >
           Your Existing CRM.{" "}
           <span className="text-gradient-underline">Synced in Seconds.</span>
