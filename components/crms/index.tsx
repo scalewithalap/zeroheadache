@@ -16,6 +16,16 @@ export default function CrmPartnersSection() {
   const [hoveredCrm, setHoveredCrm] = useState<string | null>(null);
 
   const partners: CrmPartner[] = [
+    {
+      name: "ServiceTitan",
+      logo: "/logos/servicetitan.webp",
+      color: "#0073D1",
+    },
+    {
+      name: "Service Fusion",
+      logo: "/logos/servicefusion.webp",
+      color: "#FF5722",
+    },
     { name: "Salesforce", logo: "/logos/salesforce.svg", color: "#00A1E0" },
     { name: "HubSpot", logo: "/logos/hubspot.svg", color: "#FF7A59" },
     { name: "Zoho CRM", logo: "/logos/zoho.svg", color: "#F4B223" },
@@ -27,10 +37,11 @@ export default function CrmPartnersSection() {
       logo: "/logos/followupboss.svg",
       color: "#0A84FF",
     },
+    { name: "Jobber", logo: "/logos/jobber.webp", color: "#4E9D2D" },
+    { name: "JobNimbus", logo: "/logos/jobnimbus.svg", color: "#1B4965" },
     { name: "Nutshell", logo: "/logos/nutshell.svg", color: "#F68B1F" },
     { name: "Close", logo: "/logos/close.svg", color: "#4A90E2" },
     { name: "Attio", logo: "/logos/attio.svg", color: "#000000" },
-    { name: "JobNimbus", logo: "/logos/jobnimbus.svg", color: "#1B4965" },
     { name: "AccuLynx", logo: "/logos/acculynx.svg", color: "#01569B" },
     { name: "Kommo", logo: "/logos/kommo.svg", color: "#313942" },
     { name: "Affinity", logo: "/logos/affinity.svg", color: "#111111" },
@@ -40,6 +51,9 @@ export default function CrmPartnersSection() {
     { name: "Zoho Bigin", logo: "/logos/bigin.svg", color: "#00A389" },
     { name: "Salesflare", logo: "/logos/salesflare.svg", color: "#4A6EAA" },
     { name: "Salesmate", logo: "/logos/salesmate.svg", color: "#0F2E52" },
+
+    { name: "ServiceM8", logo: "/logos/servicem8.svg", color: "#00A4E4" },
+
     { name: "Pipeline CRM", logo: "/logos/pipelinecrm.svg", color: "#00BFFF" },
     { name: "Blackbaud", logo: "/logos/blackbaud.svg", color: "#00828A" },
     { name: "Capsule CRM", logo: "/logos/capsule.svg", color: "#3B3B98" },
@@ -61,7 +75,7 @@ export default function CrmPartnersSection() {
   return (
     <section
       ref={containerRef}
-      id="integrations"
+      id="crms"
       className="relative py-18 overflow-hidden bg-bg w-full"
     >
       {/* Header */}
@@ -83,7 +97,7 @@ export default function CrmPartnersSection() {
           initial={{ opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
           transition={{ duration: 0.25, delay: 0.15 }}
-          className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-2.25 tracking-[-1]"
+          className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-2.25 tracking-[-0.5]"
         >
           Your Existing CRM.{" "}
           <span className="text-gradient-underline">Synced in Seconds.</span>
@@ -185,6 +199,25 @@ export default function CrmPartnersSection() {
               </div>
             </motion.div>
           ))}
+          {/* Coming Soon Card */}
+          <motion.div
+            variants={{
+              hidden: { opacity: 0, y: 15 },
+              visible: { opacity: 1, y: 0 },
+            }}
+            className="group relative"
+          >
+            <div className="relative p-4 rounded-2xl border border-dashed border-border bg-surface/50 transition-all duration-300 flex flex-col items-center justify-center h-28 cursor-default select-none overflow-hidden hover:border-brand hover:bg-surface/80">
+              <div className="relative h-8 w-24 flex items-center justify-center mb-2 mt-1.5">
+                <span className="text-5xl font-light text-muted group-hover:text-brand transition-all duration-300">
+                  +
+                </span>
+              </div>
+              <span className="text-sm text-center font-semibold leading-tight tracking-wide text-muted group-hover:text-brand transition-colors duration-300">
+                More Coming Soon...
+              </span>
+            </div>
+          </motion.div>
         </motion.div>
       </div>
 

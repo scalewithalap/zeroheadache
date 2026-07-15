@@ -1111,12 +1111,21 @@
       "norm_label": "testimonials-marquee.tsx"
     },
     {
+      "label": "visuals.tsx",
+      "file_type": "code",
+      "source_file": "components\\solutions\\visuals.tsx",
+      "source_location": "L1",
+      "id": "components_solutions_visuals_tsx",
+      "community": 69,
+      "norm_label": "visuals.tsx"
+    },
+    {
       "label": "index.tsx",
       "file_type": "code",
       "source_file": "components\\testimonials\\index.tsx",
       "source_location": "L1",
       "id": "components_testimonials_index_tsx",
-      "community": 69,
+      "community": 70,
       "norm_label": "index.tsx"
     },
     {
@@ -1152,7 +1161,7 @@
       "source_file": "components\\use-cases\\use-case-visuals.tsx",
       "source_location": "L1",
       "id": "components_use_cases_use_case_visuals_tsx",
-      "community": 70,
+      "community": 71,
       "norm_label": "use-case-visuals.tsx"
     },
     {
@@ -1161,7 +1170,7 @@
       "source_file": "lib\\case-studies.ts",
       "source_location": "L1",
       "id": "lib_case_studies_ts",
-      "community": 71,
+      "community": 72,
       "norm_label": "case-studies.ts"
     },
     {
@@ -1170,7 +1179,7 @@
       "source_file": "lib\\channels.ts",
       "source_location": "L1",
       "id": "lib_channels_ts",
-      "community": 72,
+      "community": 73,
       "norm_label": "channels.ts"
     },
     {
@@ -1179,7 +1188,7 @@
       "source_file": "lib\\faqs.ts",
       "source_location": "L1",
       "id": "lib_faqs_ts",
-      "community": 73,
+      "community": 74,
       "norm_label": "faqs.ts"
     },
     {
@@ -1188,7 +1197,7 @@
       "source_file": "lib\\industries.ts",
       "source_location": "L1",
       "id": "lib_industries_ts",
-      "community": 74,
+      "community": 75,
       "norm_label": "industries.ts"
     }
   ],

@@ -124,7 +124,7 @@ export default function RoiCalculator({
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-2.25 tracking-[-1]"
+            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-2.25 tracking-[-0.5]"
           >
             How Much Do{" "}
             <span className="text-gradient-underline">
@@ -203,7 +203,8 @@ export default function RoiCalculator({
                       <HelpCircle className="w-3.5 h-3.5" />
                       <span className="absolute left-full top-1/2 -translate-y-1/2 ml-2 w-72 px-4 py-2 bg-main text-bg text-sm rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-left">
                         Total inquiries across phone, SMS, web chat, forms, and
-                        DMs. We assume an average of 2 conversations per lead for plan recommendation calculations.
+                        DMs. We assume an average of 2 conversations per lead
+                        for plan recommendation calculations.
                       </span>
                     </span>
                   </label>

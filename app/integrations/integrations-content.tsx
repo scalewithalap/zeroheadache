@@ -30,11 +30,11 @@ export default function IntegrationsContent() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.25, delay: 0.1 }}
-              className="flex items-center justify-center gap-3 mb-4 md:mb-6"
+              className="flex items-center justify-center gap-3 mb-4 md:mb-6 pointer-events-none"
             >
               <div className="h-px w-8 bg-brand/30" />
               <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
-                Integrations
+                We Integrate Seamlessly
               </p>
               <div className="h-px w-8 bg-brand/30" />
             </motion.div>
@@ -43,7 +43,7 @@ export default function IntegrationsContent() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.25, delay: 0.15 }}
-              className="italic text-4xl sm:text-5xl md:text-7xl font-serif text-main mx-auto mb-2 md:mb-4 leading-none tracking-tight"
+              className="italic text-4xl sm:text-5xl md:text-7xl font-serif text-main mx-auto mb-2 md:mb-4 leading-none tracking-tight pointer-events-none"
             >
               It Integrates Easily.{" "}
               <span className="text-gradient-underline">
@@ -55,7 +55,7 @@ export default function IntegrationsContent() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.25, delay: 0.2 }}
-              className="text-lg md:text-xl text-main font-medium mx-auto max-w-6xl"
+              className="text-lg md:text-xl text-main font-medium mx-auto max-w-6xl pointer-events-none"
             >
               Zero Headache links directly to your existing channels, current
               scheduling software and CRMs. When the AI agent qualifies a lead
@@ -67,7 +67,7 @@ export default function IntegrationsContent() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.25 }}
-              className="flex flex-col sm:flex-row items-center justify-center gap-4 text-center sm:text-left py-6 md:py-8"
+              className="flex flex-col sm:flex-row items-center justify-center gap-4 text-center sm:text-left py-6 md:py-8 pointer-events-none"
             >
               {/* Avatar Stack */}
               <div className="flex -space-x-3 overflow-hidden">
@@ -123,7 +123,7 @@ export default function IntegrationsContent() {
           </div>
 
           {/* Navigation Cards */}
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-7xl mx-auto px-4 relative z-20">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-7xl mx-auto relative z-20 pointer-events-none">
             {/* Card 1: CRM Integrations */}
             <motion.div
               initial={{ opacity: 0, y: 24 }}
@@ -141,12 +141,9 @@ export default function IntegrationsContent() {
                   CRMs.
                 </p>
               </div>
-              <Link
-                href="/integrations#crms"
-                className="inline-block px-6 py-3 rounded-xl bg-brand text-white hover:text-brand border border-brand/50 font-sans text-md font-semibold hover:bg-transparent transition-colors"
-              >
-                Explore Supported CRMs
-              </Link>
+              <div className="inline-block px-6 py-3 rounded-xl bg-brand text-white hover:text-brand border border-brand/50 font-sans text-md font-semibold hover:bg-transparent transition-colors">
+                Supports 35+ CRMs
+              </div>
             </motion.div>
 
             {/* Card 2: Communication Channels */}
@@ -186,13 +183,8 @@ export default function IntegrationsContent() {
                     forms & DMs, WhatsApp etc.
                   </p>
                 </div>
-                <div className="relative z-10">
-                  <Link
-                    href="/integrations#channels"
-                    className="inline-block px-6 py-3 rounded-xl border border-accent-2/50 bg-transparent text-accent-2 hover:text-main font-sans text-md font-semibold hover:bg-accent-2 transition-colors"
-                  >
-                    Explore Supported Channels
-                  </Link>
+                <div className="inline-block px-6 py-3 rounded-xl border border-accent-2/50 bg-transparent text-accent-2 hover:text-main font-sans text-md font-semibold hover:bg-accent-2 transition-colors">
+                  Connects with 12 Channels
                 </div>
               </motion.div>
             </div>
