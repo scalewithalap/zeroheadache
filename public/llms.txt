@@ -13,13 +13,13 @@
 - [Pricing](https://zeroheadache.co/pricing): Three plans from $997/month to $2,997/month — flat-rate, outcome-based billing
 - [Case studies](https://zeroheadache.co/case-studies): Real deployment results from roofing, HVAC, legal, solar, and more
 - [FAQ](https://zeroheadache.co/faq): 60+ answers across general, pricing, technical, compliance, and channel topics
-- [Solutions](https://zeroheadache.co/solutions): What AI solutions Zero Headache offers
+- [Solutions](https://zeroheadache.co/solutions): The three core AI systems Zero Headache offers
 - [Contact](https://zeroheadache.co/contact): Reach the team at contact@zeroheadache.co
 - [Book a call](https://zeroheadache.co/book-a-call): Schedule a discovery call
 
 ### Channels covered
 
-- [Phone/Voice](https://zeroheadache.co/channels/phone-voice): AI answers calls in under 10 seconds
+- [Phone/Voice](https://zeroheadache.co/channels/phone-voice): AI answers calls on the first ring
 - [SMS/Text](https://zeroheadache.co/channels/sms-text): Instant text replies and booking
 - [Email](https://zeroheadache.co/channels/email): Inbox triage, reply, and CRM sync
 - [AI Chatbot](https://zeroheadache.co/channels/ai-chatbot): Website chat widget that qualifies and books
@@ -80,22 +80,39 @@ Hiring people to cover 24/7 across phone, text, email, web chat, and six social 
 
 ---
 
-## How it works
+## The Solution: Three AI Systems, One Platform
 
-Every channel follows the same four-step flow:
+Zero Headache operates as one unified AI agent that powers three interconnected systems:
 
-1. A lead arrives. A customer calls, texts, emails, opens the web chat, submits a form, or sends a DM. The agent picks it up instantly.
-2. The agent qualifies. It asks the questions the business approved for that vertical. For HVAC: are you without heat or cooling right now, do you own or rent, how old is the system. For plumbing: is there an active leak, have you shut off the main valve. For a law firm: have you already retained another attorney, what type of matter.
-3. The booking is confirmed. The agent reads the business's live calendar and offers open times. The customer picks one.
-4. The CRM is synced. The appointment, the contact details, and the full conversation sync into the business's CRM right away.
+### System 1: Omnichannel Lead Capture (Text & Chat Channels)
+When a customer submits a form, sends an Instagram DM, or opens website chat, they expect an answer immediately.
+- Answers inbound messages across 12 text-based channels in under 60 seconds.
+- Qualifies the lead against specific business rules.
+- Books the appointment directly into the CRM.
+- Syncs the full transcript to the CRM.
 
-If the same lead reaches out on two channels, the agent recognizes them and does not re-qualify from scratch.
+### System 2: 24/7 AI Voice Receptionist
+Dispatchers and technicians should focus on the job, not on triaging incoming calls.
+- Picks up every call on the first ring (no hold times or missed calls).
+- Sounds natural and covers after-hours, overflow, and weekends.
+- Checks calendar availability in real time to schedule jobs.
+- Live-transfers specific issue types (like emergencies or complex questions) to human staff.
+
+### System 3: Automated Outbound Follow-Up & Reactivation
+Answering leads is only half the battle. Significant revenue sits in leads that went quiet, customers who canceled, or past clients who need routine maintenance.
+- Follows up with unresponsive quotes via multi-touch text and email sequences.
+- Automatically attempts to reschedule no-shows.
+- Requests reviews after completed jobs.
+- Reactivates dormant customers for seasonal work.
+- Operates strictly within approved schedules and stops the moment a customer replies.
+
+If the same lead reaches out on two channels, the agent recognizes them contextually and does not re-qualify from scratch.
 
 ---
 
 ## Channels covered (12 total)
 
-- Phone/voice — answers in under 10 seconds, handles after-hours and overflow
+- Phone/voice — answers on the first ring, handles after-hours and overflow
 - SMS/text — inbound texts get a reply in seconds with back-and-forth qualification
 - Email — scans the inbox, tells service requests from spam, replies with booking options
 - Web chat — visitor gets greeted, qualifies inside the chat, books without leaving the page
@@ -107,22 +124,6 @@ If the same lead reaches out on two channels, the agent recognizes them and does
 - WhatsApp DMs — replies in the detected language and books inside WhatsApp
 - Google Local Services Ads — calls the lead back within seconds of submission
 - Telegram DMs — handles Telegram messages and books meetings
-
----
-
-## Outbound capabilities
-
-Beyond answering inbound leads, the agent also handles:
-
-- Instant follow-up on form submissions with no inbound channel attached
-- Multi-touch sequences for unresponsive leads (text, email, call on a business-approved schedule)
-- No-show recovery by text, email, and phone to rebook missed appointments
-- Appointment reminders by text and email before the scheduled time
-- Nurture sequences for qualified but unbooked leads
-- Review requests after completed jobs
-- Reactivation campaigns for dormant customers
-
-All outbound messaging respects consent, suppression lists, and quiet-hours rules.
 
 ---
 
@@ -144,24 +145,24 @@ All outbound messaging respects consent, suppression lists, and quiet-hours rule
 
 ## Pricing
 
-Flat monthly subscription. No per-minute charges, no per-text fees, no token costs. Phone number hosting, AI processing, voice synthesis, message delivery, and platform access are bundled in.
+Outcome-based pricing. Flat monthly subscription. No per-minute charges, no per-text fees, no token costs. Phone number hosting, AI processing, voice synthesis, message delivery, and platform access are bundled in.
 
 ### Launch — $997/month
 - One-time $1,997 setup
 - 100 booked appointments, 300 conversations/month
-- 1 location, 3 lead sources, 1 CRM integration + Google Sheets
+- 3 locations, 3 lead sources, 1 CRM integration + Google Sheets
 - 10 concurrent call lines
 
 ### Scale — $1,997/month
 - One-time $3,997 setup
-- 225 booked appointments, 625 conversations/month
-- 3 locations, 6 lead sources, 2 CRM integrations
+- 225 booked appointments, 675 conversations/month
+- 6 locations, 6 lead sources, 2 CRM integrations + Google Sheets
 - 20 concurrent call lines
 
 ### Growth — $2,997/month
 - One-time $5,997 setup
-- 450 booked appointments, 950 conversations/month
-- 6 locations, 10 lead sources, 3 CRM integrations
+- 350 booked appointments, 1,050 conversations/month
+- 10 locations, 10 lead sources, 3 CRM integrations + Google Sheets
 - 30 concurrent call lines
 
 ### Overages
@@ -181,7 +182,7 @@ Businesses can scale up, down, or cancel at the end of any billing cycle. Cancel
 
 ## The guarantee
 
-Every call is answered in under 10 seconds, 24/7. First 30-day performance guarantee: we agree on an appointment target, and if we don't hit it in your first 30 days, your second month is on us.
+Every lead is answered in under 60 seconds, 24/7. First 30-day performance guarantee: we agree on an appointment target, and if we don't hit it in your first 30 days, your second month is on us.
 
 ---
 
@@ -206,7 +207,7 @@ Data syncs in real time, not in batches. The moment a lead books, the booking, t
 
 ## Getting started
 
-Most businesses go live within 7 business days:
+Most businesses go live within up to 7 business days:
 
 1. Discovery call — walk through the platform, learn the business's lead handling
 2. Playbook build — custom qualification playbook from actual operations (not a template)
@@ -214,21 +215,6 @@ Most businesses go live within 7 business days:
 4. Go-live — agent is switched on, team walks in to dispatch-ready booked jobs
 
 No technical knowledge required. The business keeps the number its customers know and the tools its team already uses.
-
----
-
-## Case study results (30-90 day windows)
-
-- Southeast roofing, 15 crew: 128 appointments, 100% answer rate, $320,000 recovered
-- Northeast personal injury firm, 6 attorneys: 42 appointments, 100% answer rate, $250,000 recovered
-- Southwest solar, 5 sales teams: 95 appointments, 100% answer rate, $180,000 recovered
-- Midwest electrical, 22 electricians: 74 appointments, 99.5% answer rate, $120,000 recovered
-- Mid-Atlantic home care, 45 caregivers: 38 appointments, 100% answer rate, $114,000 recovered
-- Southeast HVAC, 18 dispatch vehicles: 145 appointments, 100% answer rate, $87,000 recovered
-- Southeast med spa, 3 locations: 112 appointments, 99.8% answer rate, $65,000 recovered
-- Gulf Coast pest control, 8 route techs: 210 appointments, 98.9% answer rate, $58,000 recovered
-- Northeast wellness clinic, 4 practitioners: 85 appointments, 100% answer rate, $42,500 recovered
-- Midwest plumbing, 10 plumbers: 54 appointments, 100% answer rate, $45,000 recovered
 
 ---
 
@@ -262,7 +248,7 @@ A flat monthly subscription includes a set number of conversations and booked ap
 No. Phone number hosting, AI processing, voice synthesis, message delivery, and platform access are bundled in.
 
 **How fast can we go live?**
-Within 7 business days of the onboarding call.
+Within up to 7 business days of the onboarding call.
 
 **Do we need to change our phone number or software?**
 No. Zero Headache plugs into the existing phone numbers, lead channels, and CRM platforms.
@@ -280,7 +266,7 @@ It never freelances. If a caller asks for medical advice, legal guidance, or any
 Yes. Business associate agreements and zero-data-retention options are available.
 
 **What is the SLA?**
-Every call is answered in under 10 seconds, 24/7. 99.5% uptime SLA. First 30-day performance guarantee: if we miss the agreed target, your second month is on us.
+Every lead is answered in under 60 seconds, 24/7. 99.5% uptime SLA. First 30-day performance guarantee: if we miss the agreed target, your second month is on us.
 
 **Who owns the data?**
 The business does. All lead data, transcripts, booking records, and customer details belong to the business.

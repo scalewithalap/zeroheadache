@@ -56,9 +56,9 @@ export function SpeedToLeadSystem() {
             transition={{ duration: 0.25, delay: 0.2 }}
             className="text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-6xl"
           >
-            An AI agent that responds to your chats, SMS, emails, DMs, etc. in
+            An AI agent that responds to your chats, SMS, emails, and DMs in
             seconds. It asks the right questions, books jobs straight onto your
-            calendar & push the details to your CRM, 24/7.
+            calendar and pushes the details to your CRM, 24/7.
           </motion.p>
         </div>
         <div className="relative z-10">
@@ -92,7 +92,7 @@ export function SpeedToLeadSystem() {
                 {/* Bottom: Simple list */}
                 <div className="flex flex-col gap-3.5 md:gap-4 text-left mt-8 lg:mt-auto leading-0">
                   {[
-                    "Responds to every text SMS, web chats, emails, DMs, etc. in seconds.",
+                    "Responds to text messages, web chats, emails, and DMs in seconds.",
                     "Instantly texts new website form-fills while they still have their phone in hand.",
                     "Asks your exact qualifying questions before allowing them to book a meeting.",
                     "Pushes the full conversation transcript and lead details straight into your CRM.",
@@ -135,7 +135,7 @@ export function SpeedToLeadSystem() {
               <div>
                 <div className="flex items-center justify-between">
                   <span className="text-base font-sans font-bold uppercase tracking-wider text-main leading-none">
-                    155+ Jobs Booked
+                    136+ Jobs Booked
                   </span>
                   <div className="flex gap-0.5 text-accent">
                     {[...Array(5)].map((_, i) => (
@@ -145,12 +145,11 @@ export function SpeedToLeadSystem() {
                 </div>
                 <div className="mt-8">
                   <h3 className="text-5xl md:text-7xl font-serif text-accent font-extrabold tracking-tight">
-                    US$65,500+
+                    US$71,400+
                   </h3>
                   <p className="text-main/90 font-semibold text-md mt-2.5 leading-snug">
-                    One of our customers, Elena, managing partner of a chain of
-                    med spas (3 locations), recovered more than $65,500 in the
-                    first 60 days of going live.
+                    Marcus, the owner of a commercial HVAC company, booked 136
+                    weekend jobs and generated $71,400 in his first 60 days.
                   </p>
                 </div>
                 <div className="mt-4">
@@ -328,13 +327,13 @@ export function SpeedToLeadSystem() {
               {/* CENTER COPY */}
               <div className="relative z-10 max-w-xl mx-auto">
                 <h3 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-[-0.5] italic leading-[1.15] text-brand mb-2">
-                  No new softwares to learn.
+                  No new software to learn.
                 </h3>
                 <p className="text-base md:text-lg text-muted font-medium leading-relaxed">
                   The AI agent connects to multiple channels to answer your SMS,
-                  web chats, emails & DMs. It reads your live calendar for
-                  availability & pushes full conversation transcripts straight
-                  into your CRM. Everything runs 24/7/365.
+                  web chats, emails, and DMs. It reads your live calendar for
+                  availability and pushes full conversation transcripts straight
+                  into your CRM. Everything runs 24/7.
                 </p>
               </div>
             </motion.div>
@@ -431,8 +430,8 @@ export function ReceptionistSystem() {
                   {[
                     "Picks up instantly on the very first ring, completely eliminating hold times.",
                     "Securely reads your live service calendar to automatically book new jobs.",
-                    "Provides 24/7 coverage for after-hours, weekends & high-volume overflow.",
-                    "Instantly live-transfers critical emergencies directly to your human executive.",
+                    "Instantly live-transfers critical emergencies directly to your on-call team.",
+                    "Provides 24/7 coverage for after-hours, weekends, and high-volume overflow.",
                   ].map((item, idx) => (
                     <div key={idx} className="flex items-center gap-3.5">
                       <span className="leading-0 w-6 h-6 rounded-full bg-accent/10 text-accent flex items-center justify-center text-xs font-sans font-bold shrink-0 mt-0.5">
@@ -616,7 +615,7 @@ export function ReceptionistSystem() {
               {/* CENTER COPY */}
               <div className="relative z-10 max-w-xl mx-auto">
                 <h3 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-[-0.5] italic leading-[1.15] text-accent mb-2">
-                  Plugs with your existing number.
+                  Works with your existing number.
                 </h3>
                 <p className="text-base md:text-lg text-muted font-medium leading-relaxed">
                   Keep your current phone number while AI handles every call.
@@ -640,7 +639,7 @@ export function ReceptionistSystem() {
               <div>
                 <div className="flex items-center justify-between">
                   <span className="text-base font-sans font-bold uppercase tracking-wider text-main leading-none">
-                    145+ Emergencies Booked
+                    182+ Estimates Booked
                   </span>
                   <div className="flex gap-0.5 text-brand">
                     {[...Array(5)].map((_, i) => (
@@ -650,13 +649,11 @@ export function ReceptionistSystem() {
                 </div>
                 <div className="mt-8">
                   <h3 className="text-5xl md:text-7xl font-serif text-brand font-extrabold tracking-tight">
-                    US$40,000+
+                    US$92,000+
                   </h3>
                   <p className="text-main/90 font-semibold text-md mt-2.5 leading-snug">
-                    Mark, the owner of a Texas plumbing & HVAC company (12
-                    trucks), booked 145 after-hours emergency calls in his first
-                    month, adding $40k+ in recovered revenue simply by replacing
-                    his traditional answering service.
+                    Dave, the manager of an auto body shop, booked 182 weekend
+                    tow-in estimates and generated $92,000 in his first 90 days.
                   </p>
                 </div>
                 <div className="mt-4">
@@ -734,7 +731,7 @@ export function OutboundSystem() {
                 <div className="space-y-3.5 text-left">
                   <h3 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-[-0.5] italic leading-[1.15] text-brand">
                     Stop wasting your team's time manually chasing down cold
-                    leads and no-shows.
+                    leads & no-shows.
                   </h3>
                   <p className="text-main text-base md:text-lg font-medium leading-relaxed">
                     Answering leads is only half the battle. The real money is
@@ -749,8 +746,8 @@ export function OutboundSystem() {
                 <div className="flex flex-col gap-3.5 md:gap-4 text-left mt-8 lg:mt-auto leading-0">
                   {[
                     "Follows up with cold leads and unbooked quotes on a smart, automated cadence.",
-                    "Relentlessly chases down no-shows across text, email, and ringless voicemail.",
-                    "Automatically collects 5-star reviews immediately after a job is completed.",
+                    "Sends texts, emails, and calls to no-shows until they rebook or opt out.",
+                    "Automatically collects positive reviews immediately after a job is completed.",
                     "Reactivates dormant past clients by pitching seasonal or routine maintenance.",
                   ].map((item, idx) => (
                     <div key={idx} className="flex items-center gap-3.5">
@@ -791,7 +788,7 @@ export function OutboundSystem() {
               <div>
                 <div className="flex items-center justify-between">
                   <span className="text-base font-sans font-bold uppercase tracking-wider text-main leading-none">
-                    210+ Jobs Recovered
+                    315+ Leads Recovered
                   </span>
                   <div className="flex gap-0.5 text-accent">
                     {[...Array(5)].map((_, i) => (
@@ -801,13 +798,11 @@ export function OutboundSystem() {
                 </div>
                 <div className="mt-8">
                   <h3 className="text-5xl md:text-7xl font-serif text-accent font-extrabold tracking-tight">
-                    US$85,000+
+                    US$112,000+
                   </h3>
                   <p className="text-main/90 font-semibold text-md mt-2.5 leading-snug">
-                    A specialized aesthetics clinic recovered 210 no-shows and
-                    cold consultations, adding over $85,000 to their bottom line
-                    in a single quarter just by turning on the automated
-                    recovery sequences.
+                    A family dental practice in Ohio re-engaged 315 overdue
+                    patients and billed $112,000 in services over 120 days.
                   </p>
                 </div>
                 <div className="mt-4">

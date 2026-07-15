@@ -3,10 +3,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import Link from "next/link";
-import {
-  CalendarClock,
-  Star,
-} from "lucide-react";
+import { CalendarClock, Star } from "lucide-react";
 import TestimonialsSection from "@/components/testimonials";
 import FounderNote from "@/components/founder";
 import Faq from "@/components/faq";
@@ -57,11 +54,12 @@ export default function SolutionsContent() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-lg md:text-xl text-main font-medium mx-auto max-w-6xl md:px-4"
+            className="text-lg md:text-xl text-main font-medium mx-auto max-w-6xl md:px-10"
           >
-            Zero Headache isn't just an answering service. It is three
-            interconnected AI systems designed to capture leads, answer calls,
-            and follow up automatically.
+            Zero Headache is one AI agent that does three things: captures leads
+            across every channel, answers every call and follows up
+            automatically. It runs 24/7 while you focus on running your
+            business.
           </motion.p>
 
           <motion.div
@@ -130,7 +128,6 @@ export default function SolutionsContent() {
             <LogoMarquee className="pt-8 md:pt-16 pb-5 md:pb-10 relative z-10" />
           </motion.div>
         </div>
-
       </section>
 
       <SpeedToLeadSystem />

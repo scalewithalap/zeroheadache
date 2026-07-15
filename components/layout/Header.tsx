@@ -81,13 +81,17 @@ export default function Navbar() {
     }
     const timer = setTimeout(() => {
       isInitialScroll.current = false;
-    }, 100);
+    }, 50);
     return () => clearTimeout(timer);
   }, []);
 
   useEffect(() => {
     setIsHidden(false);
-    setIsScrolled(false);
+    if (typeof window !== "undefined") {
+      setIsScrolled(window.scrollY > 20);
+    } else {
+      setIsScrolled(false);
+    }
     upScrollRef.current = 0;
   }, [pathname]);
 
