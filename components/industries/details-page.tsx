@@ -671,7 +671,7 @@ export default function IndustryPageContent({
                 </li>
                 <li className="flex items-center gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-success shrink-0" />
-                  Direct Auto-Sync to 27+ CRMs
+                  Direct Auto-Sync to 35+ CRMs
                 </li>
                 <li className="flex items-center gap-2.5">
                   <CheckCircle2 className="w-4 h-4 text-success shrink-0" />

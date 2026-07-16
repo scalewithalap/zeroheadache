@@ -142,7 +142,7 @@ export const channelPages: Record<string, ChannelPageData> = {
       {
         question: "What CRMs are supported?",
         answer:
-          "We support 27+ CRMs including ServiceTitan, Jobber, and HubSpot. Google Sheets works as a free fallback.",
+          "We support 35+ CRMs including ServiceTitan, Jobber, Salesforce, and HubSpot. Google Sheets works as a free fallback.",
       },
     ],
   },
@@ -359,7 +359,7 @@ export const channelPages: Record<string, ChannelPageData> = {
       {
         question: "What CRMs are supported?",
         answer:
-          "We support 27+ CRMs including HubSpot, Salesforce, and Pipedrive.",
+          "We support 35+ CRMs including HubSpot, Salesforce, and ServiceTitan.",
       },
     ],
   },
