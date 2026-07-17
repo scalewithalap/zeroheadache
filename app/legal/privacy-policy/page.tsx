@@ -21,7 +21,9 @@ export default function PrivacyPolicyPage() {
 
       <div className="space-y-6 leading-relaxed font-medium text-muted text-base">
         <p>
-          Zero Headache ("<strong>Zero Headache</strong>," "<strong>we</strong>
+          Zero Headache is an AI Start-up operated by Alap Putatunda, from
+          India. Zero Headache ("<strong>Zero Headache</strong>," "
+          <strong>we</strong>
           ," "<strong>us</strong>") operates the website{" "}
           <code>zeroheadache.co</code> and provides an AI-native, managed
           lead-capture, qualification, and booking service (the "
@@ -130,14 +132,20 @@ export default function PrivacyPolicyPage() {
         <div className="space-y-3 border-t border-border pt-5">
           <h2 className="text-2xl font-bold text-main">5. Retention</h2>
           <p>
-            We keep personal information only as long as needed. By default,
-            call recordings and transcripts are retained for 6 months after the
-            interaction, or as instructed by the client. Lead and appointment
-            records are retained for the term of the service plus 3 months.
-            Usage logs are retained for at least one year as required by the
-            DPDP Rules. Billing records are retained for 7 years. Clients
-            control retention of their end-customer data and may request
-            deletion at any time.
+            We keep personal information only as long as needed. Default
+            retention for call recordings and transcripts is 6 months unless the
+            client instructs otherwise (see{" "}
+            <Link
+              href="/legal/security"
+              className="text-brand hover:underline font-semibold"
+            >
+              Security and Data Protection
+            </Link>
+            ). Lead and appointment records are retained for the term of the
+            service plus 3 months. Usage logs are retained for at least one year
+            as required by the DPDP Rules. Billing records are retained for 7
+            years. Clients control retention of their end-customer data and may
+            request deletion at any time.
           </p>
         </div>
 

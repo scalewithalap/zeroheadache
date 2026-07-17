@@ -22,7 +22,7 @@ export default function SlaPage() {
 
       <div className="space-y-6 leading-relaxed font-medium text-muted text-base">
         <div className="p-4 bg-brand/5 border border-brand/20 rounded-2xl">
-          <h3 className="font-bold text-brand mb-1 text-xl">The Promise:</h3>
+          <h3 className="font-bold text-brand mb-1 text-xl">The Promise</h3>
           <p className="text-sm">
             Every call is answered in under 10 seconds while a contracted call
             line is available. Every lead that meets your approved qualification
@@ -59,15 +59,13 @@ export default function SlaPage() {
             first 30 days after going live, then next month is free. This is a
             one-time commitment on your first deployment only. A booked
             appointment is one confirmed on your connected calendar by a
-            qualified lead; no-shows and cancellations count as booked. The
-            first 5 days after a new channel goes live are excluded from the
-            count.
+            qualified lead; no-shows and cancellations count as booked.
           </p>
         </div>
 
         <div className="space-y-3 border-t border-border pt-5">
           <h2 className="text-2xl font-bold text-main">3. Exclusions</h2>
-          <ul className="list-disc pl-5 space-y-1.5 text-sm">
+          <ul className="list-disc pl-5 space-y-2.5 text-sm md:text-base leading-snug">
             <li>
               Channels or lead sources you have disconnected, disabled, or where
               API keys/credentials have lapsed.

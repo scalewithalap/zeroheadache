@@ -401,6 +401,7 @@ export const LogoLoop = React.memo<LogoLoopProps>(
             sizes={item.sizes}
             width={item.width ?? 100}
             height={item.height ?? logoHeight}
+            style={{ width: "auto", height: "auto" }}
             alt={item.alt ?? ""}
             title={item.title}
             loading="lazy"

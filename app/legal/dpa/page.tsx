@@ -152,16 +152,18 @@ export default function DpaPage() {
         </div>
 
         <div className="border-t border-border pt-6 mt-8 flex flex-col md:flex-row md:justify-between gap-6 text-sm">
-          <div>
+          <div className="flex flex-col justify-between">
             <p className="font-bold text-main">Controller Signature:</p>
-            <p className="text-muted mt-4 border-b border-border pb-1 w-48 font-serif italic">
-              Subject to digital sign-up
+            <p className="text-muted mt-2 border-b border-border pb-1 w-md italic leading-snug text-sm md:text-base">
+              This DPA is accepted electronically when you sign up for the
+              Service and forms part of the Terms of Service. A countersigned
+              copy is available on request.
             </p>
           </div>
-          <div>
+          <div className="flex flex-col justify-between">
             <p className="font-bold text-main">Processor:</p>
-            <p className="text-main mt-4 border-b border-border pb-1 w-48 font-serif">
-              Zero Headache
+            <p className="text-main mt-2 border-b border-border pb-1 w-48 font-serif font-bold text-xl md:text-2xl italic">
+              Alap Putatunda, from Zero Headache
             </p>
           </div>
         </div>

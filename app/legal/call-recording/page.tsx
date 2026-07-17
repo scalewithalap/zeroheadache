@@ -27,14 +27,16 @@ export default function CallRecordingPage() {
         <ul className="list-disc pl-5 space-y-3.5 text-md">
           <li>
             <strong>Notice & consent:</strong> In all-party-consent
-            jurisdictions (currently California, Connecticut, Delaware, Florida,
-            Illinois, Maryland, Massachusetts, Montana, New Hampshire, Oregon,
-            Pennsylvania, and Washington), and in any call where a participant
-            is in one of those states, recording and transcription begin only
-            after all parties have consented. If a party declines, the call
-            continues without recording. For calls crossing state or national
-            borders, the stricter jurisdiction's consent standard applies. We
-            maintain an up-to-date state list.
+            jurisdictions, recording and transcription begin only after all
+            parties have consented. The states generally recognized as requiring
+            all-party consent for phone calls include California, Connecticut,
+            Delaware, Florida, Illinois, Maryland, Massachusetts, Montana,
+            Nevada, New Hampshire, Pennsylvania, and Washington. If a party
+            declines, the call continues without recording. For calls crossing
+            state or national borders, the stricter jurisdiction's consent
+            standard applies. State recording laws change; we monitor them and
+            update this list. Do not rely on this list alone for a specific
+            deployment, confirm the current rules for the states you operate in.
           </li>
           <li>
             <strong>Why we record:</strong> Recordings are used to verify lead
@@ -56,12 +58,15 @@ export default function CallRecordingPage() {
 
         <div className="p-4 bg-brand/5 border border-brand/20 rounded-2xl">
           <h4 className="font-bold text-brand mb-2 text-xl">
-            Client responsibility:
+            Client responsibility
           </h4>
           <p className="text-sm">
             Clients of Zero Headache are responsible for ensuring that all
             call-recording disclosures and caller contact scripts comply with
-            the regulations in the jurisdictions where they operate.
+            the regulations in the jurisdictions where they operate. We provide
+            the recording infrastructure and the consent prompt configuration.
+            You are responsible for confirming the prompt satisfies the rules in
+            each state and country where your callers are located.
           </p>
         </div>
       </div>

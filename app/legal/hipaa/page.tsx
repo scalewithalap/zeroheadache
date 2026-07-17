@@ -36,11 +36,12 @@ export default function HipaaPage() {
           <p className="text-sm">
             Do not route protected health information through the Service until
             a Business Associate Agreement (BAA) has been signed and a
-            HIPAA-aligned configuration has been enabled on your account.
-            Contact us at{" "}
-            <Link href="mailto:legal@zeroheadache.co">
+            HIPAA-aligned configuration has been enabled on your account. The
+            BAA and the zero-data-retention option are paid add-ons, scoped and
+            priced during your onboarding call. Contact us at{" "}
+            <Link href="mailto:contact@zeroheadache.co">
               <code className="text-brand font-semibold">
-                legal@zeroheadache.co
+                contact@zeroheadache.co
               </code>
             </Link>{" "}
             before your go-live date if you operate in a regulated healthcare
@@ -55,10 +56,11 @@ export default function HipaaPage() {
           <p>
             When a healthcare client (a Covered Entity, or a Business Associate
             acting on one's behalf) uses the Service to handle PHI, Zero
-            Headache acts as a Business Associate. We offer a signed BAA to
-            healthcare clients at no additional cost. The BAA defines our
-            permitted uses of PHI, our safeguards, and our breach-notification
-            obligations under 45 CFR Part 164.
+            Headache acts as a Business Associate. A signed BAA is available to
+            healthcare clients as a paid add-on. The BAA defines our permitted
+            uses of PHI, our safeguards, and our breach-notification obligations
+            under 45 CFR Part 164. Pricing is confirmed during the onboarding
+            call.
           </p>
         </div>
 
@@ -67,8 +69,10 @@ export default function HipaaPage() {
             2. HIPAA-aligned configuration
           </h2>
           <p>
-            A HIPAA-aligned account configuration includes the following. Each
-            is enabled before the account processes any PHI.
+            A HIPAA-aligned account configuration includes the following. The
+            BAA and zero-data-retention are paid add-ons; pricing is confirmed
+            during the onboarding call. Each item is enabled before the account
+            processes any PHI.
           </p>
           <ul className="list-disc pl-5 space-y-1.5 text-sm">
             <li>
@@ -76,7 +80,7 @@ export default function HipaaPage() {
               (AES-256).
             </li>
             <li>
-              Zero-data-retention option: call audio and transcripts are purged
+              Zero-data-retention add-on: call audio and transcripts are purged
               from our systems after they have been synced to your CRM, and no
               PHI is retained for model training or service improvement.
             </li>
@@ -117,7 +121,11 @@ export default function HipaaPage() {
             you of any breach of unsecured PHI without unreasonable delay and in
             no case later than 60 calendar days after discovery. The notice will
             include the information required by 45 CFR &sect;&nbsp;164.410 to
-            allow you to meet your own notification obligations.
+            allow you to meet your own notification obligations. We provide the
+            information you need to meet your own individual-notification
+            obligations under 45 CFR 164.404, including the individuals affected
+            and the data involved, to the extent available at the time of
+            notice.
           </p>
         </div>
 
@@ -156,7 +164,8 @@ export default function HipaaPage() {
                 legal@zeroheadache.co
               </code>
             </Link>
-            .
+            . BAA and zero-data-retention pricing is confirmed during the
+            onboarding call.
           </p>
         </div>
       </div>

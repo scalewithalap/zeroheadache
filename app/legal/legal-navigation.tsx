@@ -152,7 +152,7 @@ export default function LegalNavigation() {
       </div>
 
       {/* DESKTOP SIDEBAR NAVIGATION */}
-      <aside className="hidden lg:block lg:col-span-4 sticky top-28 bg-surface border border-border p-4 rounded-3xl shadow-xs space-y-2">
+      <aside className="hidden lg:block lg:col-span-4 sticky bg-surface border border-border p-4 rounded-3xl shadow-xs space-y-2">
         <nav className="flex flex-col gap-1">
           {legalLinks.map((link) => {
             const LinkIcon = link.icon;

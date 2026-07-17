@@ -96,9 +96,16 @@ export default function WhatsappPage() {
             Service initiates WhatsApp contact, for ensuring their message
             content complies with Meta's commerce and business policies, and for
             any industry-specific rules that apply to their vertical (for
-            example, healthcare messaging may be subject to HIPAA). See our
-            HIPAA & PHI Position if you handle protected health information over
-            WhatsApp.
+            example, healthcare messaging may be subject to HIPAA). WhatsApp is
+            not a HIPAA-default channel. If you handle protected health
+            information over WhatsApp, you must have a signed BAA with us and a
+            HIPAA-aligned configuration enabled, and you should confirm that
+            your use of WhatsApp Business is permitted under your HIPAA
+            compliance program. See our{" "}
+            <Link href="/legal/hipaa" className="text-brand">
+              HIPAA & PHI Position
+            </Link>{" "}
+            if you handle protected health information over WhatsApp.
           </p>
         </div>
 

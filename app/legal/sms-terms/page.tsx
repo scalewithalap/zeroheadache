@@ -61,12 +61,14 @@ export default function SmsTermsPage() {
             If you are a Client using Zero Headache to message your customers,
             you must comply with the following:
           </p>
-          <ul className="list-disc pl-5 space-y-1.5 text-sm mt-3">
+          <ul className="list-disc pl-5 space-y-2.5 text-sm md:text-base leading-snug mt-3">
             <li>
               <strong>A2P 10DLC Registration:</strong> US-bound SMS requires
               valid A2P 10DLC brand and campaign registration through our
               telephony sub-processors. You must maintain an active, accurate
               registration that reflects your actual messaging use case.
+              Messages from unregistered or non-compliant campaigns may be
+              filtered or blocked by US carriers.
             </li>
             <li>
               <strong>WhatsApp Compliance:</strong> If integrating WhatsApp, you

@@ -36,7 +36,7 @@ export default function AcceptableUsePage() {
             Do not configure your AI agents or use our infrastructure to do any
             of the following:
           </p>
-          <ul className="list-disc pl-5 space-y-2 text-md">
+          <ul className="list-disc pl-5 space-y-2.5 leading-snug text-sm md:text-base">
             <li>
               Contact people who have not opted in. You must follow TCPA and A2P
               messaging rules.
@@ -48,9 +48,12 @@ export default function AcceptableUsePage() {
             </li>
             <li>
               Process protected health information (PHI) unless you have signed
-              a Business Associate Agreement with us for a{" "}
-              <Link href="/legal/hipaa">HIPAA & PHI Position</Link>
-              HIPAA-compliant workspace.
+              a Business Associate Agreement with us and we have enabled a
+              HIPAA-aligned workspace on your account. See our{" "}
+              <Link href="/legal/hipaa" className="text-brand">
+                HIPAA and PHI Position
+              </Link>
+              .
             </li>
             <li>
               Break the terms of service of the third-party platforms you

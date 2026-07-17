@@ -125,18 +125,33 @@ export default function CcpaPage() {
                 legal@zeroheadache.co
               </code>
             </Link>{" "}
-            with your request. We
-            verify your identity before responding. We respond to verified
-            requests within 45 days. If we need more time, we will tell you
-            within the first 45 days and explain why, up to an additional 45
-            days.
+            with your request. We verify your identity before responding. We
+            respond to verified requests within 45 days. If we need more time,
+            we will tell you within the first 45 days and explain why, up to an
+            additional 45 days.
           </p>
         </div>
 
         <div className="space-y-3 border-t border-border pt-5">
           <h2 className="text-2xl font-bold text-main">
-            6. Authorized agents
+            6. Automated decisionmaking technology
           </h2>
+          <p>
+            The Service uses automated processing to qualify leads and book
+            appointments on behalf of our clients. If you are a California
+            resident and want information about how ADMT is used in connection
+            with your data, contact us at{" "}
+            <Link href="mailto:legal@zeroheadache.co">
+              <code className="text-brand font-semibold">
+                legal@zeroheadache.co
+              </code>
+            </Link>
+            .
+          </p>
+        </div>
+
+        <div className="space-y-3 border-t border-border pt-5">
+          <h2 className="text-2xl font-bold text-main">7. Authorized agents</h2>
           <p>
             You may authorize an agent to submit a request on your behalf. We
             may require the agent to provide proof of authorization and may
@@ -145,7 +160,7 @@ export default function CcpaPage() {
         </div>
 
         <div className="space-y-3 border-t border-border pt-5">
-          <h2 className="text-2xl font-bold text-main">7. Contact</h2>
+          <h2 className="text-2xl font-bold text-main">8. Contact</h2>
           <p>
             California privacy requests and questions can be sent to{" "}
             <Link href="mailto:legal@zeroheadache.co">

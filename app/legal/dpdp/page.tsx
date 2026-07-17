@@ -21,11 +21,16 @@ export default function DpdpPage() {
 
       <div className="space-y-6 leading-relaxed font-medium text-muted text-base">
         <p>
-          Zero Headache is an Indian company. We comply with the Digital
-          Personal Data Protection Act 2023 (DPDP Act) and the Digital Personal
-          Data Protection Rules 2025, as notified in November 2025. This page
-          explains how we meet our obligations as a Data Fiduciary and Data
-          Processor under Indian law.
+          Zero Headache is an AI Start-up operated by Alap Putatunda, from
+          India. We comply with the Digital Personal Data Protection Act 2023
+          (DPDP Act) and the Digital Personal Data Protection Rules 2025,
+          notified on November 13, 2025. The Rules take effect in phases:
+          institutional provisions and the Data Protection Board of India began
+          in November 2025, consent-manager provisions take effect in November
+          2026, and the substantive notice, consent, rights, and cross-border
+          obligations take effect in May 2027. We are building to the full
+          standard now and this page explains how we meet our obligations as a
+          Data Fiduciary and Data Processor.
         </p>
 
         <div className="space-y-3">
@@ -113,9 +118,11 @@ export default function DpdpPage() {
           <p>
             The DPDP Act permits the transfer of personal data outside India
             unless the Central Government has restricted transfers to a specific
-            country. No restricted list has been notified as of this date. Where
-            we transfer personal data outside India, we do so under contractual
-            safeguards no less protective than those required by the DPDP Act.
+            country. As of this date, no restricted list has been notified by
+            the Central Government, and the substantive cross-border provisions
+            take effect in May 2027. Where we transfer personal data outside
+            India, we do so under contractual safeguards no less protective than
+            those required by the DPDP Act.
           </p>
         </div>
 
@@ -130,8 +137,8 @@ export default function DpdpPage() {
               </code>
             </Link>
             , Zero Headache, Kolkata, India. We acknowledge complaints within
-            the time required by the Rules and respond within the prescribed
-            period.
+            the period required by the DPDP Rules and resolve them within 90
+            days, as required by Rule 9.
           </p>
         </div>
       </div>

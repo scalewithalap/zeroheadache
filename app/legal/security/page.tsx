@@ -88,11 +88,13 @@ export default function SecurityPage() {
           <p>
             Call recordings and transcripts are retained for the period
             instructed by the client, or until the end of the service
-            relationship. For healthcare clients with the zero-data-retention
-            option, recordings and transcripts are purged after CRM sync. On
-            termination, client data is returned or deleted at the client's
-            direction. Data and traffic logs are retained for at least one year,
-            as required by India's DPDP Rules 2025.
+            relationship. The default retention period for call recordings and
+            transcripts is 6 months unless you instruct us otherwise, and the
+            zero-data-retention option, available as a paid add-on, for
+            healthcare clients purges them after CRM sync. On termination,
+            client data is returned or deleted at the client's direction. Data
+            and traffic logs are retained for at least one year, as required by
+            India's DPDP Rules 2025.
           </p>
         </div>
 

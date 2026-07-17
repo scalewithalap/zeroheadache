@@ -23,7 +23,7 @@ export default function RefundPolicyPage() {
         <div className="space-y-3">
           <h2 className="text-2xl font-bold text-main">1. Billing structure</h2>
           <p>Zero Headache operates on a structured pricing model:</p>
-          <ul className="list-disc pl-5 space-y-1 text-sm">
+          <ul className="list-disc pl-5 space-y-2.5 leading-snug text-sm md:text-base">
             <li>
               <strong>Setup fees:</strong> Billed at sign-up. Setup fees cover
               custom AI configuration, onboarding, integrations, and channel
@@ -80,7 +80,7 @@ export default function RefundPolicyPage() {
           <h2 className="text-2xl font-bold text-main">
             4. Refund eligibility
           </h2>
-          <ul className="list-disc pl-5 space-y-1.5 text-md">
+          <ul className="list-disc pl-5 space-y-2.5 leading-snug text-sm md:text-base">
             <li>
               <strong>Setup fees:</strong> Non-refundable once onboarding
               workflows or system configurations have commenced.
@@ -91,8 +91,8 @@ export default function RefundPolicyPage() {
               Agreement (SLA) credits.
             </li>
             <li>
-              <strong>Overage fees:</strong> Non-refundable. Please monitor your
-              usage dashboard to track your conversational volume.
+              <strong>Overage fees:</strong> Non-refundable. You can track your
+              conversation volume in your usage dashboard.
             </li>
           </ul>
         </div>

@@ -32,7 +32,10 @@ export default function AiDisclosurePage() {
           as the interaction. In jurisdictions that require it (including under
           the EU AI Act, and state laws in Utah, California, Colorado, and
           others), the disclosure is given before any qualification or booking
-          conversation begins.
+          conversation begins. This satisfies the transparency obligation in
+          Article 50 of the EU AI Act, which requires that individuals be
+          informed at the latest at the time of their first interaction with an
+          AI system.
         </p>
 
         <ul className="list-disc pl-5 space-y-3.5 text-md">

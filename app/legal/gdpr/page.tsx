@@ -158,7 +158,12 @@ export default function GdprPage() {
             people at the start of any call, chat, or message handled by our AI
             that they are interacting with an AI system, not a human. The
             disclosure is delivered in the same channel and language as the
-            interaction. See our AI Disclosure Statement for more.
+            interaction. The transparency obligations in Article 50 apply from
+            August 2, 2026. See our{" "}
+            <Link href="/legal/ai-disclosure" className="text-brand">
+              AI Disclosure Statement
+            </Link>{" "}
+            for more.
           </p>
         </div>
 

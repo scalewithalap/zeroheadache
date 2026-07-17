@@ -27,12 +27,6 @@ export default function SubprocessorsPage() {
       region: "US",
     },
     {
-      name: "Hermes Agent",
-      purpose: "Custom AI reasoning & orchestration",
-      data: "Conversation text & intents",
-      region: "US",
-    },
-    {
       name: "ElevenAgents",
       purpose: "Conversational AI voice generation",
       data: "Call audio generation",
