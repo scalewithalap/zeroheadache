@@ -131,7 +131,7 @@ export default function ChannelsGrid() {
         </div>
       ),
       description:
-        "Capture leads from Facebook ads and instantly trigger qualify workflows.",
+        "The second a Facebook lead form is submitted, we text the lead back. We qualify and book before they close the tab.",
       bgImage:
         "https://images.pexels.com/photos/3850254/pexels-photo-3850254.jpeg",
       gradient: "from-blue-900/95 via-blue-900/60 to-blue-500/20",
@@ -199,8 +199,7 @@ export default function ChannelsGrid() {
           />
         </div>
       ),
-      description:
-        "Automate lead capture and booking inside Telegram direct messages.",
+      description: "Answer and book Telegram DMs the moment they come in.",
       bgImage:
         "https://images.pexels.com/photos/16841808/pexels-photo-16841808.jpeg",
       gradient: "from-sky-900/95 via-sky-900/60 to-sky-500/20",
@@ -223,7 +222,7 @@ export default function ChannelsGrid() {
         </div>
       ),
       description:
-        "Synchronize Instagram ad leads to qualify and book automatically.",
+        "Instagram ad leads get a reply within seconds, qualified and booked before they scroll away.",
       bgImage:
         "https://images.pexels.com/photos/27552013/pexels-photo-27552013.jpeg",
       gradient: "from-fuchsia-900/95 via-fuchsia-900/60 to-fuchsia-500/20",
@@ -246,7 +245,7 @@ export default function ChannelsGrid() {
         </div>
       ),
       description:
-        "Direct messaging for international or mobile-first customer demographics.",
+        "Reply to and book WhatsApp leads instantly, especially for international and mobile-first customers.",
       bgImage:
         "https://images.pexels.com/photos/267392/pexels-photo-267392.jpeg",
       gradient: "from-emerald-900/95 via-emerald-900/60 to-emerald-500/20",
@@ -272,7 +271,7 @@ export default function ChannelsGrid() {
           >
             <div className="h-px w-8 bg-brand/30" />
             <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
-              Omnichannel Coverage
+              Twelve channels, one AI
             </p>
             <div className="h-px w-8 bg-brand/30" />
           </motion.div>
@@ -281,7 +280,7 @@ export default function ChannelsGrid() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-1 tracking-[-0.5]"
+            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-2 tracking-[-0.5]"
           >
             Any Channel. Any Time.{" "}
             <span className="text-gradient-underline">Booked Instantly.</span>
@@ -291,12 +290,12 @@ export default function ChannelsGrid() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-base md:text-lg text-muted max-w-5xl mx-auto leading-snug font-medium"
+            className="text-base md:text-lg text-muted max-w-6xl mx-auto leading-snug font-medium md:px-12"
           >
-            Your customers don't just call anymore. They message you across 12
-            inbound channels like SMS, social media DMs, emails, lead forms, web
-            forms, AI chat, etc. If a lead reaches out, we answer them —
-            instantly.
+            Your customers do not just call anymore. They text, DM, email, and
+            fill out forms, and they expect an answer now. We cover 12 inbound
+            channels with the same AI, the same qualification, the same instant
+            booking. If a lead reaches out, we answer.
           </motion.p>
         </div>
 
@@ -309,7 +308,7 @@ export default function ChannelsGrid() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{
-                duration: 0.5,
+                duration: 0.25,
                 delay: idx * 0.05,
                 ease: "easeOut",
               }}
@@ -322,7 +321,7 @@ export default function ChannelsGrid() {
                   alt={channel.name}
                   fill
                   sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 25vw"
-                  className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
+                  className="object-cover group-hover:scale-105 transition-transform duration-200 ease-out"
                 />
               </div>
 

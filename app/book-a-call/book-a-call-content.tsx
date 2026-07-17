@@ -31,7 +31,7 @@ export default function BookACallContent() {
           >
             <div className="h-px w-8 bg-brand/30" />
             <p className="text-sm font-sans font-semibold uppercase tracking-[0.2em] text-brand">
-              Infrastructure Review
+              Free 30-minute intake audit
             </p>
             <div className="h-px w-8 bg-brand/30" />
           </motion.div>
@@ -41,19 +41,19 @@ export default function BookACallContent() {
             transition={{ duration: 0.25, delay: 0.15 }}
             className="italic text-4xl sm:text-5xl md:text-7xl font-serif text-main mx-auto mb-2 md:mb-4 leading-none tracking-tight"
           >
-            Find the Gaps in Your{" "}
-            <span className="text-gradient-underline">Leads Intake Flow.</span>
+            Find Where You're{" "}
+            <span className="text-gradient-underline">Losing Leads.</span>
           </motion.h1>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-lg md:text-xl text-muted font-medium mx-auto max-w-6xl md:px-6"
+            className="text-lg md:text-xl text-muted font-medium mx-auto max-w-4xl"
           >
-            We audit your current intake flow, mapping everything from your
-            marketing channels to your CRM. Then we build a custom AI system
-            that integrates with your existing tools to answer every inquiry and
-            book appointments automatically.
+            We map your current lead flow end to end, from your ads and website
+            to your phone, your inbox, and your CRM, and show you exactly where
+            leads are slipping through. Then we show you what a custom AI agent
+            would capture instead. No pressure & no obligations.
           </motion.p>
 
           <motion.div
@@ -88,7 +88,7 @@ export default function BookACallContent() {
                   <Star key={i} className="w-4 h-4 fill-accent text-accent" />
                 ))}
                 <span className="text-base font-sans font-bold text-muted ml-1.5">
-                  Rated 5.0 by the top operators
+                  Operators who stopped missing calls.
                 </span>
               </div>
               <p className="text-sm font-sans font-semibold text-main leading-tight">

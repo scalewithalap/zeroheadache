@@ -17,6 +17,7 @@ import {
   RotateCcw,
   Star,
   ExternalLink,
+  ShieldCheck,
 } from "lucide-react";
 import {
   SpeedToLeadMock,
@@ -38,19 +39,19 @@ const USE_CASES: UseCase[] = [
     id: "speed-to-lead",
     name: "AI Speed-to-Lead System",
     pitch:
-      "Answers every call in under 10 seconds and responds to every SMS, DM, web chat, and form fill. Qualifies the lead, answers questions, and books the appointment across 12 channels, 24/7.",
+      "Responds to every text, DM, web chat, and form fill-ups within seconds. It qualifies the leads against your rules, answers the callers' questions, and books the appointments across 12 channels, day and night.",
     bullets: [
       {
         icon: <Zap className="w-4 h-4" />,
-        text: "Under-10s answer on calls",
+        text: "Replies to every text, DM & chat — 24/7",
       },
       {
         icon: <Target className="w-4 h-4" />,
-        text: "Auto-qualifies & books to your calendar",
+        text: "Auto-qualifies & books into your calendar",
       },
       {
         icon: <RefreshCw className="w-4 h-4" />,
-        text: "Pushes leads and conversation to your CRM",
+        text: "Feeds qualified leads directly into your CRM",
       },
     ],
   },
@@ -58,19 +59,19 @@ const USE_CASES: UseCase[] = [
     id: "ai-receptionist",
     name: "AI Receptionist System",
     pitch:
-      "Answers every inbound call like your best employee. Handles scheduling, rescheduling, and customer inquiries with natural voice AI — no hold music, no missed calls.",
+      "Answers every inbound call in a natural voice trained on your services. It books, reschedules, and confirms appointments, handles common questions, and live-transfers emergencies to your on-call person.",
     bullets: [
       {
         icon: <Phone className="w-4 h-4" />,
-        text: "Picks up every call, 24/7/365",
+        text: "Picks up every call under 10s — 24/7",
       },
       {
         icon: <Link2 className="w-4 h-4" />,
-        text: "Live-transfers hot leads to your team",
+        text: "Live-transfers hot leads to your on-call team",
       },
       {
         icon: <CalendarCheck className="w-4 h-4" />,
-        text: "Books, reschedules & confirms appointments",
+        text: "Books, reschedules, and confirms appointments",
       },
     ],
   },
@@ -78,7 +79,7 @@ const USE_CASES: UseCase[] = [
     id: "ai-outbound",
     name: "AI Outbound System",
     pitch:
-      "Contacts leads who went quiet, recovers no-shows, and reactivates dormant customers. The system runs multi-touch sequences over text and email to get appointments back on the calendar.",
+      "The leads you have already paid for do not disappear when they go quiet. This system calls, texts & emails leads who stopped responding, and requests reviews after a job is done. It runs on a schedule you approve.",
     bullets: [
       {
         icon: <Send className="w-4 h-4" />,
@@ -124,7 +125,7 @@ export default function UseCases() {
           >
             <div className="h-px w-8 bg-brand/30" />
             <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
-              One AI Agent, Three Important Systems
+              ONE AI AGENT, THREE SYSTEMS THAT PAY FOR THEMSELVES
             </p>
             <div className="h-px w-8 bg-brand/30" />
           </motion.div>
@@ -134,10 +135,10 @@ export default function UseCases() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-1 tracking-[-0.5]"
+            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-2 tracking-[-0.5]"
           >
             Never Lose Another Lead to{" "}
-            <span className="text-gradient-underline">Slow Response.</span>
+            <span className="text-gradient-underline">Slow Responses.</span>
           </motion.h3>
 
           <motion.p
@@ -145,11 +146,11 @@ export default function UseCases() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-5xl"
+            className="text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-5xl md:px-6"
           >
-            Whether they call, text, DM, or fill out a form — your AI agent
-            answers instantly, pre-qualifies, and books directly into your CRM
-            while you stay focused on the job.
+            Whether they call, text, DM, or fill out a form, your AI agent
+            answers instantly, pre-qualifies, and books directly into your CRM.
+            You stay on the job. It keeps the calendar full.
           </motion.p>
         </div>
 
@@ -205,7 +206,7 @@ export default function UseCases() {
                       {USE_CASES[activeIdx].name}
                     </h3>
 
-                    <p className="text-lg text-muted leading-snug font-medium mb-6">
+                    <p className="text-lg text-muted font-medium mb-5">
                       {USE_CASES[activeIdx].pitch}
                     </p>
 
@@ -239,7 +240,7 @@ export default function UseCases() {
                       className="inline-flex items-center justify-center gap-1.5 hover:bg-brand hover:text-white font-semibold text-lg px-6 py-1.75 rounded-full bg-transparent text-brand border-2 border-brand transition-color duration-200 shadow-md cursor-pointer"
                     >
                       Learn more
-                      <ExternalLink className="w-4 h-4" />
+                      <ExternalLink className="w-4 h-4" strokeWidth={2.25} />
                     </Link>
                   </div>
                 </div>
@@ -261,6 +262,39 @@ export default function UseCases() {
             <ChevronRight className="w-5 h-5 md:w-6 md:h-6" />
           </button>
         </div>
+
+        {/* Guarantee Callout */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5, delay: 0.3 }}
+          className="mt-6 md:mt-8 mx-auto max-w-7xl px-4 md:px-8 w-full"
+        >
+          <div className="shadow-sm bg-surface border border-accent/20 rounded-3xl p-5 md:p-6 flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left">
+            <div className="shrink-0 w-12 h-12 rounded-full bg-accent/5 border border-accent/15 flex items-center justify-center text-accent">
+              <ShieldCheck className="w-6 h-6" />
+            </div>
+            <p className="text-base md:text-lg text-main font-medium leading-snug">
+              <span className="font-bold text-accent">
+                30-Day Performance Guarantee
+              </span>{" "}
+              — We mutually agree on an appointments target during onboarding.
+              If we don't meet that target in the first 30 days after going
+              live, your next month is free.{" "}
+              <Link
+                href="/legal/sla-terms"
+                className="inline-flex items-center text-brand font-medium underline gap-1.25 cursor-pointer"
+              >
+                Learn more
+                <ExternalLink
+                  className="w-3.5 h-3.5 mt-0.25"
+                  strokeWidth={2.25}
+                />
+              </Link>
+            </p>
+          </div>
+        </motion.div>
       </div>
     </section>
   );

@@ -97,7 +97,7 @@ export const industries: IndustryItem[] = [
     image:
       "https://images.pexels.com/photos/7347538/pexels-photo-7347538.jpeg?auto=compress&cs=tinysrgb&w=1000",
     tagline:
-      "No heat, no cooling, no ventilation, no excuse — booked in seconds, day or night.",
+      "No heat. No cooling. No ventilation. No excuse. Booked in seconds, day or night.",
     questions: [
       "Are you completely without heat or cooling right now?",
       "Do you own the property, or are you renting?",

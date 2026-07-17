@@ -7,7 +7,6 @@ import {
   Star,
   ChevronLeft,
   ChevronRight,
-  UserRound,
   BriefcaseBusiness,
   CircleCheckBig,
   Clock,
@@ -73,7 +72,7 @@ export default function CaseStudiesContent() {
             >
               <div className="h-px w-8 bg-brand/30" />
               <p className="text-sm font-sans font-semibold uppercase tracking-[0.2em] text-brand">
-                Numbers Don't Lie
+                Real deployments, real numbers
               </p>
               <div className="h-px w-8 bg-brand/30" />
             </motion.div>
@@ -94,10 +93,11 @@ export default function CaseStudiesContent() {
               transition={{ duration: 0.25, delay: 0.2 }}
               className="text-lg md:text-xl text-muted font-medium mx-auto max-w-5xl"
             >
-              See how our AI answers off-hours inquiries and schedules qualified
-              appointments directly into our clients' calendars & CRMs. We track
-              the approximate revenue recovered by responding before competitors
-              do.
+              See how our AI answers after-hours inquiries and books qualified
+              appointments directly into our clients' calendars and CRMs. Every
+              figure below is the approximate revenue recovered by responding
+              before the competitor did, tracked from the day each agent went
+              live.
             </motion.p>
 
             <motion.div
@@ -132,7 +132,7 @@ export default function CaseStudiesContent() {
                     <Star key={i} className="w-4 h-4 fill-accent text-accent" />
                   ))}
                   <span className="text-base font-sans font-bold text-muted ml-1.5">
-                    Rated 5.0 by the top operators
+                    Operators who stopped missing calls.
                   </span>
                 </div>
                 <p className="text-sm font-sans font-semibold text-main leading-tight">
@@ -165,7 +165,7 @@ export default function CaseStudiesContent() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.5, delay: 0.1 }}
-            className="w-full relative"
+            className="relative w-full max-w-7xl mx-auto flex items-center"
           >
             <motion.div
               initial={{ opacity: 0 }}
@@ -196,6 +196,23 @@ export default function CaseStudiesContent() {
                 }}
                 className="w-full relative group"
               >
+                {/* Left Arrow Button */}
+                <button
+                  onClick={handlePrev}
+                  className="absolute left-0 md:-left-6 z-20 p-2.5 rounded-full border border-border bg-surface hover:bg-bg text-main shadow-md transition-all cursor-pointer flex items-center justify-center size-10 md:size-12 top-1/2 -translate-y-1/2"
+                  aria-label="Previous Case Study"
+                >
+                  <ChevronLeft className="w-5 h-5 md:w-6 md:h-6" />
+                </button>
+
+                {/* Right Arrow Button */}
+                <button
+                  onClick={handleNext}
+                  className="absolute right-0 md:-right-6 z-20 p-2.5 rounded-full border border-border bg-surface hover:bg-bg text-main shadow-md transition-all cursor-pointer flex items-center justify-center size-10 md:size-12 top-1/2 -translate-y-1/2"
+                  aria-label="Next Case Study"
+                >
+                  <ChevronRight className="w-5 h-5 md:w-6 md:h-6" />
+                </button>
                 {/* The Dark Base Card */}
                 <div className="bg-zinc-950 shadow-xl shadow-brand/20 border border-border rounded-4xl grid grid-cols-1 lg:grid-cols-12 items-stretch text-left hover:border-brand/40 transition-all duration-500 relative">
                   {/* Inner wrapper for hidden overflows (keeps mesh glows contained) */}
@@ -208,26 +225,18 @@ export default function CaseStudiesContent() {
                   {/* Info and narrative column */}
                   <div className="md:col-span-8 p-8 md:p-12 flex flex-col justify-start space-y-4 md:space-y-8 relative">
                     <div>
-                      <span className="text-sm font-sans font-medium text-white/90 uppercase tracking-wider mb-2.5 md:mb-5 flex items-center">
+                      <span className="text-sm md:text-base font-sans font-medium text-white/90 uppercase tracking-wider mb-2.5 md:mb-5 flex items-center">
                         <span className="flex items-center gap-1.25">
-                          <BriefcaseBusiness className="h-3.5 w-3.5 text-accent-3" />{" "}
+                          <BriefcaseBusiness className="h-4 w-4 text-accent-3" />{" "}
                           {caseStudies[currentIndex].vertical}
                         </span>
                         <span className="mx-1.5">—</span>{" "}
                         <span className="flex items-center gap-1">
                           <CircleCheckBig
-                            className="h-3.5 w-3.5 text-accent-3"
+                            className="h-4 w-4 text-accent-3"
                             strokeWidth={2.5}
                           />{" "}
                           {caseStudies[currentIndex].size}
-                        </span>
-                        <span className="mx-1.5">—</span>{" "}
-                        <span className="flex items-center gap-1">
-                          <UserRound
-                            className="h-3.5 w-3.5 text-accent-3"
-                            strokeWidth={2.5}
-                          />{" "}
-                          {caseStudies[currentIndex].author}
                         </span>
                       </span>
                       <h3 className="text-4xl md:text-6xl font-serif font-bold text-accent tracking-tight leading-none flex items-center gap-2">
@@ -267,8 +276,11 @@ export default function CaseStudiesContent() {
                         <span className="text-[8rem] mt-0.25 font-serif text-accent select-none pointer-events-none leading-none">
                           “
                         </span>
-                        <p className="relative text-xl sm:text-2xl md:text-3xl font-serif tracking-[0.5px] italic text-accent-3 leading-normal">
-                          {caseStudies[currentIndex].quote}
+                        <p className="relative text-xl sm:text-2xl md:text-3xl font-serif tracking-[0.5px] italic text-white leading-normal wrap-break-word">
+                          {caseStudies[currentIndex].quote} <br />
+                          <span className="text-accent-3">
+                            — {caseStudies[currentIndex].author}
+                          </span>
                         </p>
                       </div>
                     </blockquote>
@@ -390,27 +402,6 @@ export default function CaseStudiesContent() {
                 </div>
               </motion.div>
             </AnimatePresence>
-
-            <div className="flex items-center justify-center gap-4 mt-4 md:mt-8">
-              <button
-                onClick={handlePrev}
-                className="p-3 rounded-full bg-surface border border-border/80 text-main hover:text-brand hover:border-brand/50 hover:bg-brand/5 transition-all duration-200 cursor-pointer shadow-sm"
-                aria-label="Previous Case Study"
-              >
-                <ChevronLeft className="w-5 h-5" />
-              </button>
-              <span className="text-xs font-bold text-muted">
-                {String(currentIndex + 1).padStart(2, "0")} /{" "}
-                {String(caseStudies.length).padStart(2, "0")}
-              </span>
-              <button
-                onClick={handleNext}
-                className="p-3 rounded-full bg-surface border border-border/80 text-main hover:text-brand hover:border-brand/50 hover:bg-brand/5 transition-all duration-200 cursor-pointer shadow-sm"
-                aria-label="Next Case Study"
-              >
-                <ChevronRight className="w-5 h-5" />
-              </button>
-            </div>
           </motion.div>
         </div>
       </section>

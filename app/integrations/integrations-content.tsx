@@ -34,7 +34,7 @@ export default function IntegrationsContent() {
             >
               <div className="h-px w-8 bg-brand/30" />
               <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
-                We Integrate Directly
+                Plugs into what you already use
               </p>
               <div className="h-px w-8 bg-brand/30" />
             </motion.div>
@@ -45,9 +45,9 @@ export default function IntegrationsContent() {
               transition={{ duration: 0.25, delay: 0.15 }}
               className="italic text-4xl sm:text-5xl md:text-7xl font-serif text-main mx-auto mb-2 md:mb-4 leading-none tracking-tight pointer-events-none"
             >
-              It Integrates Easily.{" "}
+              No New Tools to Learn.{" "}
               <span className="text-gradient-underline">
-                No New Tools to Learn.
+                Nothing to Replace.
               </span>
             </motion.h1>
 
@@ -57,10 +57,10 @@ export default function IntegrationsContent() {
               transition={{ duration: 0.25, delay: 0.2 }}
               className="text-lg md:text-xl text-main font-medium mx-auto max-w-6xl pointer-events-none"
             >
-              Zero Headache links directly to your existing channels, current
-              scheduling software and CRMs. When the AI agent qualifies a lead
-              and books an appointment, it places the event on your calendar and
-              updates your customer records automatically.
+              Zero Headache links directly to your existing phone numbers, lead
+              channels, calendar, and CRM. The moment the AI qualifies and books
+              a lead, the appointment lands on your calendar and the customer
+              record updates in your CRM, automatically and in real time.
             </motion.p>
 
             <motion.div
@@ -95,7 +95,7 @@ export default function IntegrationsContent() {
                     <Star key={i} className="w-4 h-4 fill-accent text-accent" />
                   ))}
                   <span className="text-base font-sans font-bold text-muted ml-1.5">
-                    Rated 5.0 by the top operators
+                    Operators who stopped missing calls.
                   </span>
                 </div>
                 <p className="text-sm font-sans font-semibold text-main leading-tight">

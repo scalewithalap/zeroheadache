@@ -50,11 +50,12 @@ export default function AboutContent() {
               transition={{ duration: 0.25, delay: 0.2 }}
               className="text-lg md:text-xl text-main font-medium mx-auto max-w-6xl md:px-8"
             >
-              After running a pharmaceutical company for six years and building
-              AI systems, I saw local service businesses losing money simply
-              because they couldn't answer the phone. I built Zero Headache to
-              answer your phones the second they ring and put the job directly
-              on your calendar.
+              We ran a pharmaceutical company for six years, then spent years
+              building AI systems for clients. The whole time, we kept watching
+              local service businesses lose booked jobs for one reason: they
+              could not get to the phone. Zero Headache answers the second it
+              rings, qualifies the lead and puts the job straight on your
+              calendar.
             </motion.p>
 
             <motion.div
@@ -89,13 +90,11 @@ export default function AboutContent() {
                     <Star key={i} className="w-4 h-4 fill-accent text-accent" />
                   ))}
                   <span className="text-base font-sans font-bold text-muted ml-1.5">
-                    Rated 5.0 by the top operators
+                    100+ Operators
                   </span>
                 </div>
-                <p className="text-sm font-sans font-semibold text-main leading-tight">
-                  Trusted by the{" "}
-                  <span className="text-brand font-bold">fastest growing</span>{" "}
-                  service businesses.
+                <p className="text-base font-sans font-semibold text-main leading-tight">
+                  Stopped Missing Calls.
                 </p>
               </div>
             </motion.div>
@@ -150,10 +149,10 @@ export default function AboutContent() {
                 whileInView={{ opacity: 1 }}
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ duration: 0.5, delay: 0.15 }}
-                className="absolute -top-21 -right-21 z-10 scale-75 hidden md:block pointer-events-none"
+                className="absolute -top-21 -right-21 z-10 scale-70 hidden md:block"
               >
                 <CircularText
-                  text="OUR VISION • ZERO MISSED CALLS • "
+                  text="ZERO MISSED LEADS • BOOK MORE JOBS • "
                   onHover="speedUp"
                   spinDuration={20}
                   className="text-accent"
@@ -233,8 +232,9 @@ export default function AboutContent() {
                 <p className="text-muted leading-relaxed font-medium text-lg">
                   Businesses pay to drive traffic to their websites and phone
                   numbers. When a lead reaches voicemail, they usually hang up
-                  and call a competitor. A lead answered within five minutes has
-                  a 10x higher booking rate than one answered in thirty minutes.
+                  and call a competitor. A lead answered within two minutes is
+                  far more likely to book than one called back in thirty. Speed
+                  is the single biggest factor in who gets the job.
                 </p>
               </div>
 
@@ -245,7 +245,9 @@ export default function AboutContent() {
                 <p className="text-muted leading-relaxed font-medium text-lg">
                   Customers prioritize immediate communication when hiring local
                   services. The first business to answer the phone and schedule
-                  the job wins the contract 80% of the time.
+                  the job wins it 80% of the time. Speed beats price. Speed
+                  beats brand. Speed beats everything except being already on
+                  the roof.
                 </p>
               </div>
             </div>

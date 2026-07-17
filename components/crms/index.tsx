@@ -16,6 +16,8 @@ export default function CrmPartnersSection() {
   const [hoveredCrm, setHoveredCrm] = useState<string | null>(null);
 
   const partners: CrmPartner[] = [
+    { name: "HubSpot", logo: "/logos/hubspot.svg", color: "#FF7A59" },
+    { name: "Zoho CRM", logo: "/logos/zoho.svg", color: "#F4B223" },
     {
       name: "ServiceTitan",
       logo: "/logos/servicetitan.webp",
@@ -26,9 +28,6 @@ export default function CrmPartnersSection() {
       logo: "/logos/servicefusion.webp",
       color: "#FF5722",
     },
-    { name: "Salesforce", logo: "/logos/salesforce.svg", color: "#00A1E0" },
-    { name: "HubSpot", logo: "/logos/hubspot.svg", color: "#FF7A59" },
-    { name: "Zoho CRM", logo: "/logos/zoho.svg", color: "#F4B223" },
     {
       name: "Google Sheets",
       logo: "/logos/googlesheets.svg",
@@ -36,6 +35,7 @@ export default function CrmPartnersSection() {
     },
     { name: "GoHighLevel", logo: "/logos/highlevel.svg", color: "#1565D8" },
     { name: "Jobber", logo: "/logos/jobber.webp", color: "#4E9D2D" },
+    { name: "Salesforce", logo: "/logos/salesforce.svg", color: "#00A1E0" },
     { name: "JobNimbus", logo: "/logos/jobnimbus.svg", color: "#1B4965" },
     {
       name: "Follow Up Boss",
@@ -102,7 +102,7 @@ export default function CrmPartnersSection() {
           initial={{ opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
           transition={{ duration: 0.25, delay: 0.15 }}
-          className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-1 tracking-[-0.5]"
+          className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-2 tracking-[-0.5]"
         >
           Your Existing CRM.{" "}
           <span className="text-gradient-underline">Synced in Seconds.</span>
@@ -114,9 +114,9 @@ export default function CrmPartnersSection() {
           transition={{ duration: 0.25, delay: 0.2 }}
           className="text-base md:text-lg text-muted max-w-5xl mx-auto leading-snug font-medium md:px-12"
         >
-          Every lead your AI agent qualifies drops instantly into your existing
-          CRM. No manual data entry, no new tools to learn, and no new software
-          to configure — just an automated flow of booked revenue.
+          Every lead your AI qualifies lands in your CRM the moment it books. No
+          manual entry, no new software to learn, no second dashboard to check.
+          The booked job shows up where your team already works.
         </motion.p>
       </div>
 
@@ -227,18 +227,18 @@ export default function CrmPartnersSection() {
       </div>
 
       {/* Google Sheets Highlight Card */}
-      <div className="relative z-10 max-w-3xl mx-auto px-4">
+      <div className="relative z-10 max-w-3xl mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 25 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 25 }}
           transition={{ duration: 0.6, delay: 0.5 }}
-          className="relative p-6 rounded-2xl border border-emerald-500/20 bg-emerald-500/5 hover:bg-emerald-500/10 transition-colors duration-300 flex flex-col sm:flex-row items-center gap-4 sm:gap-6 text-center sm:text-left overflow-hidden group"
+          className="relative p-6 rounded-3xl border border-success-dark/20 bg-success-dark/3 hover:bg-success-dark/5 transition-colors duration-300 flex flex-col sm:flex-row items-center gap-4 sm:gap-6 text-center sm:text-left overflow-hidden group"
         >
           {/* Animated decorative pulse */}
-          <div className="absolute -right-16 -top-16 w-32 h-32 bg-emerald-500/10 rounded-full blur-2xl group-hover:scale-150 transition-transform duration-500 pointer-events-none" />
+          <div className="absolute -right-16 -top-16 w-32 h-32 bg-success-dark/10 rounded-full blur-2xl group-hover:scale-150 transition-transform duration-500 pointer-events-none" />
 
           {/* Google Sheets Icon Container */}
-          <div className="relative shrink-0 w-16 h-16 flex items-center justify-center bg-white rounded-xl shadow-md border border-emerald-500/10 transition-transform duration-300">
+          <div className="relative shrink-0 w-16 h-16 flex items-center justify-center bg-white rounded-xl shadow-md border border-success-dark/10 transition-transform duration-300">
             <Image
               src="/logos/googlesheets.svg"
               alt="Google Sheets"
@@ -249,16 +249,17 @@ export default function CrmPartnersSection() {
           </div>
 
           <div className="flex-1">
-            <h4 className="text-2xl font-bold text-brand mb-0.75">
-              No CRM? No problem.{" "}
-              <span className="underline underline-offset-2 decoration-accent">
+            <h4 className="text-2xl md:text-3xl font-bold text-brand mb-1">
+              No real CRM yet? No problem.{" "}
+              <span className="underline underline-offset-2 decoration-accent decoration-[1.75px]">
                 We've got you covered.
               </span>
               🤝
             </h4>
-            <p className="text-md text-muted font-medium">
-              We provide Google Sheets as a free fallback CRM with every single
-              plan.
+            <p className="text-md text-muted font-medium leading-snug">
+              Every plan includes Google Sheets as a free fallback. Your
+              bookings land in a Sheets file from day one, and we wire up a real
+              CRM whenever you are ready.
             </p>
           </div>
         </motion.div>

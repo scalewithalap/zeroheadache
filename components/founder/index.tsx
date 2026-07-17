@@ -32,7 +32,7 @@ export default function FounderNote() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-1 tracking-[-0.5]"
+            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-2 tracking-[-0.5]"
           >
             Missed Leads Are Costing You{" "}
             <span className="text-gradient-underline">Thousands.</span>
@@ -58,7 +58,7 @@ export default function FounderNote() {
             className="bg-surface border border-border rounded-4xl shadow-xl overflow-hidden grid grid-cols-1 md:grid-cols-12 items-stretch"
           >
             {/* Text Half */}
-            <div className="p-8 md:p-12 md:col-span-7 flex flex-col justify-center text-left relative">
+            <div className="p-8 sm:p-9 md:p-10 md:col-span-7 flex flex-col justify-center text-left relative">
               {/* Relative quote block with overlapping background quotation mark */}
               <motion.div
                 initial={{ opacity: 0, y: 15 }}
@@ -71,10 +71,11 @@ export default function FounderNote() {
                   “
                 </span>
                 <blockquote className="relative z-10 text-2xl md:text-3xl lg:text-4xl font-serif text-main leading-snug italic font-medium">
-                  I saw so many local service businesses lose thousands in
-                  booked jobs simply because they were busy working when the
-                  phone rang. When a client calls, they need an answer right
-                  then. To solve this I built Zero Headache.
+                  I kept watching local businesses lose booked jobs for one
+                  reason. The phone rang while they were on a roof, under a
+                  sink, or with a patient. When a customer calls, they need an
+                  answer in that moment, not a callback in an hour. We built
+                  Zero Headache to be that answer.
                 </blockquote>
               </motion.div>
 
@@ -83,17 +84,18 @@ export default function FounderNote() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ duration: 0.4, delay: 0.3 }}
-                className="text-lg md:text-xl text-muted font-medium leading-relaxed mb-8 space-y-1.5 list-disc pl-6 marker:text-brand/80"
+                className="text-base md:text-lg text-muted font-medium leading-snug mb-8 space-y-3 list-disc pl-5.5 marker:text-brand/80 marker:text-xl"
               >
                 <li>
-                  We build, deploy and actively manage your custom AI agent.
+                  We build, deploy, and actively manage a custom AI agent for
+                  your business.
                 </li>
                 <li>
-                  First it learns, then it books jobs into your calendar and
-                  CRM, 24/7.
+                  After learning your business, it books jobs into your calendar
+                  & CRM, 24/7.
                 </li>
                 <li>
-                  You do what you do best, the jobs. We handle the incoming
+                  You handle the jobs & your business. We handle the incoming
                   leads.
                 </li>
               </motion.ul>
@@ -110,7 +112,7 @@ export default function FounderNote() {
                     Alap Putatunda
                   </div>
                   <div className="text-sm uppercase tracking-wider text-muted font-sans font-medium -ml-0.75 leading-none">
-                    Founder, Zero Headache
+                    Co-Founder, Zero Headache
                   </div>
                 </div>
                 <div className="flex flex-col items-start sm:items-end justify-center gap-1 md:pt-1.25">

@@ -20,7 +20,7 @@ const TESTIMONIALS: Testimonial[] = [
     designation: "Owner, Weight-loss & Wellness Clinic",
     avatar: "/testimonials/marcus.webp",
     title: "Full Schedule on Autopilot",
-    text: "Look I'm not a tech person at all. My front desk girl quit and I was answering phones between patients. Set this up on a Friday and by Monday it was picking up calls, booking appointments, the whole thing. I still don't fully understand how it works but my schedule's been full ever since.",
+    text: "I'm not a tech person. We set this up on a Friday and by Monday it was booking appointments on its own. I still don't fully understand how it works, but my schedule's been full since.",
     rating: 5,
   },
   {

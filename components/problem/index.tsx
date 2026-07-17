@@ -62,11 +62,11 @@ function ProblemInteractive() {
 
     const missedTimeout = setTimeout(() => {
       setAnimStep("missed");
-    }, 2500);
+    }, 2000);
 
     const bookedTimeout = setTimeout(() => {
       setAnimStep("booked");
-    }, 5500);
+    }, 5000);
 
     return () => {
       clearTimeout(missedTimeout);
@@ -78,7 +78,7 @@ function ProblemInteractive() {
   useEffect(() => {
     const interval = setInterval(() => {
       setActiveIdx((prev) => (prev + 1) % TRADES.length);
-    }, 9000);
+    }, 7000);
     return () => clearInterval(interval);
   }, []);
 
@@ -250,7 +250,7 @@ function ProblemInteractive() {
         whileInView={{ opacity: 1, x: 0 }}
         viewport={{ once: true, margin: "-100px" }}
         transition={{ duration: 0.5, delay: 0.1 }}
-        className="z-10 flex-1 w-full relative p-6 md:p-8 rounded-3xl bg-zinc-900 border border-zinc-800 shadow-xl overflow-hidden flex flex-col justify-between h-full"
+        className="z-10 flex-1 w-full relative p-6 md:p-7 rounded-3xl bg-zinc-900 border border-zinc-800 shadow-xl overflow-hidden flex flex-col justify-between h-full"
       >
         {/* Mesh glowing accents */}
         <div className="absolute -bottom-20 -right-20 w-64 h-64 bg-brand/35 rounded-full blur-[90px] pointer-events-none" />
@@ -259,8 +259,8 @@ function ProblemInteractive() {
         <div className="relative z-10 flex flex-col h-full justify-between gap-6">
           <div>
             {" "}
-            <h4 className="font-semibold text-2xl md:text-4xl relative z-10 mb-4.5 leading-snug text-white">
-              Every time your customers dial the{" "}
+            <h4 className="font-semibold text-2xl md:text-[38px] relative z-10 mb-4.5 leading-snug text-white tracking-[-0.5]">
+              Every time a customer dials the{" "}
               <span className="inline-block relative text-accent-2">
                 next{" "}
                 <AnimatePresence mode="wait">
@@ -276,11 +276,11 @@ function ProblemInteractive() {
                   </motion.span>
                 </AnimatePresence>
               </span>{" "}
-              on Google, about{" "}
+              on Google, you lose{" "}
               <span className="underline underline-offset-3 decoration-2 decoration-accent">
-                $15,000/month
+                booked jobs
               </span>{" "}
-              in booked jobs is lost! This isn't a{" "}
+              you already paid to generate. This isn't a{" "}
               <span className="line-through decoration-accent decoration-4 text-white/85">
                 lead generation
               </span>{" "}
@@ -288,7 +288,7 @@ function ProblemInteractive() {
               <span className="underline underline-offset-3 decoration-2 decoration-accent">
                 lead capture
               </span>{" "}
-              problem.
+              problem. And that is fixable this week.
             </h4>
             <div className="flex flex-col gap-5 mt-6">
               {/* Reality vs Solution Side-by-Side */}
@@ -359,9 +359,9 @@ export default function ProblemTimeline() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-1 tracking-[-0.5]"
+            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-2 tracking-[-0.5]"
           >
-            Your Best Leads Call while{" "}
+            Your Best Leads Call when{" "}
             <span className="text-gradient-underline">
               Your Hands are Full.
             </span>
@@ -374,10 +374,10 @@ export default function ProblemTimeline() {
             transition={{ duration: 0.25, delay: 0.2 }}
             className="text-base md:text-lg text-muted max-w-6xl mx-auto leading-snug font-medium md:px-6"
           >
-            Under the hood, mid-treatment, on a roof, with a client — that's
-            when the phone rings, and rolls to voicemail. When a lead bounces to
-            voicemail, they just hang up & dial the next business. Studies show
-            8 out of 10 callers book with whoever picks up first.
+            Under the hood. Mid-treatment. On a roof. With a client. That is
+            when the phone rings, and it goes to voicemail. When a caller hits
+            voicemail, they hang up and dial the next name on Google. Eight out
+            of ten of them book with whoever picks up first.
           </motion.p>
         </div>
 
@@ -391,7 +391,7 @@ export default function ProblemTimeline() {
             initial={{ opacity: 0, y: 50 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-80px" }}
-            transition={{ duration: 0.5, delay: 0.15 }}
+            transition={{ duration: 0.35, delay: 0.15 }}
             className="flex items-start gap-4 p-6 rounded-3xl bg-surface border border-border shadow-lg transition-all duration-300"
           >
             <div className="shrink-0 p-2.5 rounded-xl bg-brand/5 border border-brand/10 text-brand">
@@ -401,10 +401,11 @@ export default function ProblemTimeline() {
               <h4 className="text-3xl font-bold text-brand">
                 Stop Wasting Ad Spend.
               </h4>
-              <p className="text-md font-medium text-muted leading-snug mt-1.5 max-w-[95%]">
-                Keep your ads, website, and SEO exactly as they are. Connect
-                directly to Google LSA, Facebook Lead Ads, your website forms,
-                etc. so leads are actually captured.
+              <p className="text-md font-medium text-muted leading-snug mt-1.5 max-w-[96%]">
+                Keep your ads, website, and SEO exactly as they are. We plug
+                into Google LSA, Facebook and Instagram lead ads, your website
+                forms, and your web chat. The leads you are already paying for
+                get captured instead of bouncing to competitors.
               </p>
             </div>
           </motion.div>
@@ -414,7 +415,7 @@ export default function ProblemTimeline() {
             initial={{ opacity: 0, y: 50 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-80px" }}
-            transition={{ duration: 0.5, delay: 0.15 }}
+            transition={{ duration: 0.35, delay: 0.15 }}
             className="flex items-start gap-4 p-6 rounded-3xl bg-surface border border-border shadow-lg transition-all duration-300"
           >
             <div className="shrink-0 p-2.5 rounded-xl bg-brand/5 border border-brand/10 text-brand">
@@ -422,12 +423,13 @@ export default function ProblemTimeline() {
             </div>
             <div>
               <h4 className="text-3xl font-bold text-brand">
-                Pay For Results, Not Minutes.
+                Pay for Booked Jobs, Not Minutes.
               </h4>
-              <p className="text-md font-medium text-muted leading-snug mt-1.5">
-                Predictable monthly tiers based purely on booked appointments.
-                No sneaky API fees, zero per-minute charges, and no paying for
-                missed calls — you only pay for the qualified engagements.
+              <p className="text-md font-medium text-muted leading-snug mt-1.5 max-w-[96%]">
+                One flat monthly price, based on how many appointments land on
+                your calendar. There are no per-minute charges and no per-text
+                fees. You pay for qualified bookings. You pay for qualified
+                booked appointments, not for the phone ringing.
               </p>
             </div>
           </motion.div>

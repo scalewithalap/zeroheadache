@@ -3,13 +3,13 @@
 import React, { useState } from "react";
 import { motion } from "motion/react";
 import {
-  Check,
   X,
   Sparkles,
   PhoneOff,
   UsersRound,
   MessageCircle,
   Bot,
+  CircleCheckBig,
 } from "lucide-react";
 import CurvedLoop from "../shared/curved-text-marquee";
 
@@ -24,43 +24,43 @@ interface CompareRow {
 
 const colVariants = {
   col1: {
-    hidden: { opacity: 0, x: 100 },
+    hidden: { opacity: 0, y: 12 },
     visible: {
       opacity: 1,
-      x: 0,
-      transition: { duration: 0.4, delay: 0.25, ease: "easeOut" },
+      y: 0,
+      transition: { duration: 0.35, delay: 0.15, ease: "easeOut" },
     },
   },
   col2: {
-    hidden: { opacity: 0, x: 100 },
+    hidden: { opacity: 0, y: 12 },
     visible: {
       opacity: 1,
-      x: 0,
-      transition: { duration: 0.4, delay: 0.2, ease: "easeOut" },
+      y: 0,
+      transition: { duration: 0.35, delay: 0.12, ease: "easeOut" },
     },
   },
   col3: {
-    hidden: { opacity: 0, x: 100 },
+    hidden: { opacity: 0, y: 12 },
     visible: {
       opacity: 1,
-      x: 0,
-      transition: { duration: 0.4, delay: 0.15, ease: "easeOut" },
+      y: 0,
+      transition: { duration: 0.35, delay: 0.09, ease: "easeOut" },
     },
   },
   col4: {
-    hidden: { opacity: 0, x: 100 },
+    hidden: { opacity: 0, y: 12 },
     visible: {
       opacity: 1,
-      x: 0,
-      transition: { duration: 0.4, delay: 0.1, ease: "easeOut" },
+      y: 0,
+      transition: { duration: 0.35, delay: 0.06, ease: "easeOut" },
     },
   },
   col5: {
-    hidden: { opacity: 0, x: 100 },
+    hidden: { opacity: 0, y: 12 },
     visible: {
       opacity: 1,
-      x: 0,
-      transition: { duration: 0.4, delay: 0.05, ease: "easeOut" },
+      y: 0,
+      transition: { duration: 0.35, delay: 0.03, ease: "easeOut" },
     },
   },
 } as const;
@@ -72,6 +72,48 @@ export default function ComparisonTable() {
 
   const comparisonData: CompareRow[] = [
     {
+      feature: "Fully Managed Setup",
+      zeroHeadache: "Yes (100% Done-For-You)",
+      voicemail: "N/A",
+      receptionist: "You hire & train",
+      diyBot: "No (DIY Builder)",
+      aiCompetitor: "No (DIY Builder or Huge Setup Cost)",
+    },
+    {
+      feature: "Pay for Outcomes",
+      zeroHeadache: "Yes (Booked meetings, never minutes)",
+      voicemail: "Free (but loses jobs)",
+      receptionist: "No (Hourly salary + overhead)",
+      diyBot: "No (Fixed fee + API costs)",
+      aiCompetitor: "Most bill per minute or seat",
+    },
+
+    {
+      feature: "Languages Supported",
+      zeroHeadache: "75+, auto-detected",
+      voicemail: "English only",
+      receptionist: "Limited",
+      diyBot: "EN only or limited",
+      aiCompetitor: "Limited",
+    },
+    {
+      feature: "Ongoing AI Optimization",
+      zeroHeadache:
+        "Included, we review your calls monthly and refine the qualification logic",
+      voicemail: "N/A",
+      receptionist: "Requires constant management",
+      diyBot: "No (Set it and forget it)",
+      aiCompetitor: "No (You have to A/B test & tune yourself)",
+    },
+    {
+      feature: "Qualifies on Custom Rules",
+      zeroHeadache: "Yes, custom rules you approve",
+      voicemail: false,
+      receptionist: "Basic",
+      diyBot: "No (Flowchart bots)",
+      aiCompetitor: "Yes (But limited languages/nuance)",
+    },
+    {
       feature: "Instant Omnichannel Response",
       zeroHeadache: "Yes (Phone, SMS, Email, Forms, Social DMs)",
       voicemail: false,
@@ -80,36 +122,12 @@ export default function ComparisonTable() {
       aiCompetitor: "Voice & SMS only",
     },
     {
-      feature: "Fully Managed Setup",
-      zeroHeadache: "Yes (100% Done-For-You)",
-      voicemail: "N/A",
-      receptionist: "You hire & train",
-      diyBot: "No (DIY Builder)",
-      aiCompetitor: "No (DIY Builder or Huge Onboarding Fees)",
-    },
-    {
       feature: "Actually Books Calendar",
       zeroHeadache: true,
       voicemail: false,
       receptionist: "Yes (If trained & paid)",
-      diyBot: "No (Links out, low rate)",
+      diyBot: "No (External links)",
       aiCompetitor: true,
-    },
-    {
-      feature: "Qualifies on Custom Rules",
-      zeroHeadache: "Yes (Strict checklists in 75+ languages)",
-      voicemail: false,
-      receptionist: "Basic",
-      diyBot: "No (Flowchart bots)",
-      aiCompetitor: "Yes (But limited languages/nuance)",
-    },
-    {
-      feature: "Ongoing AI Optimization",
-      zeroHeadache: "Included (We constantly tune prompts & analyze calls)",
-      voicemail: "N/A",
-      receptionist: "Requires constant management",
-      diyBot: "No (Set it and forget it)",
-      aiCompetitor: "No (You have to A/B test & tune yourself)",
     },
     {
       feature: "Direct CRM Auto-Sync",
@@ -118,14 +136,6 @@ export default function ComparisonTable() {
       receptionist: "No (Email logs only)",
       diyBot: "No (Zapier mess)",
       aiCompetitor: true,
-    },
-    {
-      feature: "Pay for Outcomes",
-      zeroHeadache: "Yes (Booked appointments, never minutes)",
-      voicemail: "Free (but loses jobs)",
-      receptionist: "No (Hourly salary + overhead)",
-      diyBot: "No (Fixed fee + API costs)",
-      aiCompetitor: "Most bill per minute or seat",
     },
   ];
 
@@ -147,11 +157,14 @@ export default function ComparisonTable() {
     if (typeof val === "boolean") {
       return val ? (
         <div className="flex items-center justify-center">
-          <Check className="w-5 h-5 text-success-dark" strokeWidth={3.5} />
+          <CircleCheckBig
+            className="w-5 h-5 text-success-dark"
+            strokeWidth={2.5}
+          />
         </div>
       ) : (
         <div className="flex items-center justify-center">
-          <X className="w-5 h-5 text-accent" strokeWidth={3.5} />
+          <X className="w-5 h-5 text-accent" strokeWidth={3} />
         </div>
       );
     }
@@ -178,37 +191,37 @@ export default function ComparisonTable() {
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-100px" }}
+            viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.1 }}
             className="flex items-center justify-center gap-3 mb-4"
           >
             <div className="h-px w-8 bg-brand/20" />
             <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
-              Competitive Matrix
+              How we compare?
             </p>
             <div className="h-px w-8 bg-brand/20" />
           </motion.div>
           <motion.h3
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-100px" }}
+            viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-1 tracking-[-0.5]"
+            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-2 tracking-[-0.5]"
           >
-            The Old Way is Broken.{" "}
-            <span className="text-gradient-underline">See Why We Win!</span>
+            The Old Way Keeps Charging You{" "}
+            <span className="text-gradient-underline">for Nothing.</span>
           </motion.h3>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-100px" }}
+            viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-base md:text-lg text-muted max-w-5xl mx-auto leading-snug font-medium px-4"
+            className="text-base md:text-lg text-muted max-w-5xl mx-auto leading-snug font-medium"
           >
-            Most solutions drain your budget by charging for minutes answered,
-            software seats, or empty clicks — whether they deliver results or
-            not. We operate purely on outcomes! You only pay when a fully
-            qualified lead drops an appointment directly onto your calendar.
+            Most answering services and AI tools bill by the minute, by the
+            seat, or by the message, whether you book a single job or not. We
+            bill one way: by the booked appointment. You pay when a qualified
+            lead lands on your calendar.
           </motion.p>
         </div>
 
@@ -217,17 +230,17 @@ export default function ComparisonTable() {
           <motion.table
             initial="hidden"
             whileInView="visible"
-            viewport={{ once: true, margin: "-100px" }}
+            viewport={{ once: true }}
             className="w-full border-separate border-spacing-0 text-center"
           >
             <thead>
               <tr>
-                <th className="p-5 text-left text-xs font-bold uppercase tracking-wider text-muted/65 w-1/4 align-bottom pb-8 border-b border-border/80">
+                <th className="p-4 text-left text-xs font-bold uppercase tracking-wider text-muted/65 w-1/4 align-bottom pb-8 border-b border-border/80">
                   Comparison Criteria
                 </th>
                 <motion.th
                   variants={colVariants.col1}
-                  className="p-5 bg-brand/2 border border-brand/15 rounded-t-2xl w-1/5 relative overflow-hidden align-bottom pb-8"
+                  className="p-4 bg-brand/2 border border-brand/15 rounded-t-2xl w-1/5 relative overflow-hidden align-bottom pb-8"
                 >
                   <div className="absolute inset-x-0 top-0 h-1.5 bg-brand" />
                   <div className="flex flex-col items-center gap-3">
@@ -241,7 +254,7 @@ export default function ComparisonTable() {
                 </motion.th>
                 <motion.th
                   variants={colVariants.col2}
-                  className="p-5 text-sm font-sans uppercase tracking-wider text-muted w-1/5 border-b border-border/80 align-bottom pb-8"
+                  className="p-4 text-sm font-sans uppercase tracking-wider text-muted w-1/5 border-b border-border/80 align-bottom pb-8"
                 >
                   <div className="flex flex-col items-center gap-3">
                     <div className="w-12 h-12 rounded-2xl bg-muted/5 border border-border/70 flex items-center justify-center text-muted/50">
@@ -254,7 +267,7 @@ export default function ComparisonTable() {
                 </motion.th>
                 <motion.th
                   variants={colVariants.col3}
-                  className="p-5 text-sm font-sans uppercase tracking-wider text-muted w-1/5 border-b border-border/80 align-bottom pb-8"
+                  className="p-4 text-sm font-sans uppercase tracking-wider text-muted w-1/5 border-b border-border/80 align-bottom pb-8"
                 >
                   <div className="flex flex-col items-center gap-3">
                     <div className="w-12 h-12 rounded-2xl bg-muted/5 border border-border/70 flex items-center justify-center text-muted/50">
@@ -267,7 +280,7 @@ export default function ComparisonTable() {
                 </motion.th>
                 <motion.th
                   variants={colVariants.col4}
-                  className="p-5 text-sm font-sans uppercase tracking-wider text-muted w-1/5 border-b border-border/80 align-bottom pb-8"
+                  className="p-4 text-sm font-sans uppercase tracking-wider text-muted w-1/5 border-b border-border/80 align-bottom pb-8"
                 >
                   <div className="flex flex-col items-center gap-3">
                     <div className="w-12 h-12 rounded-2xl bg-muted/5 border border-border/70 flex items-center justify-center text-muted/50">
@@ -280,7 +293,7 @@ export default function ComparisonTable() {
                 </motion.th>
                 <motion.th
                   variants={colVariants.col5}
-                  className="p-5 text-sm font-sans uppercase tracking-wider text-muted w-1/5 border-b border-border/80 align-bottom pb-8"
+                  className="p-4 text-sm font-sans uppercase tracking-wider text-muted w-1/5 border-b border-border/80 align-bottom pb-8"
                 >
                   <div className="flex flex-col items-center gap-3">
                     <div className="w-12 h-12 rounded-2xl bg-muted/5 border border-border/70 flex items-center justify-center text-muted/50">
@@ -302,7 +315,7 @@ export default function ComparisonTable() {
                     className="hover:bg-surface-2/10 transition-all duration-150 group"
                   >
                     <td
-                      className={`p-5 text-left text-sm font-semibold text-main pr-8 ${
+                      className={`p-4 text-left text-sm font-semibold text-main pr-8 ${
                         isLast ? "border-b-0" : "border-b border-border/85"
                       }`}
                     >
@@ -310,7 +323,7 @@ export default function ComparisonTable() {
                     </td>
                     <motion.td
                       variants={colVariants.col1}
-                      className={`p-5 bg-brand/2 border-x border-brand/15 text-brand font-medium group-hover:bg-brand/5 transition-colors duration-150 ${
+                      className={`p-4 bg-brand/2 border-x border-brand/15 text-brand font-medium group-hover:bg-brand/5 transition-colors duration-150 ${
                         isLast
                           ? "border-b border-brand/15 rounded-b-2xl"
                           : "border-b border-brand/8"
@@ -320,7 +333,7 @@ export default function ComparisonTable() {
                     </motion.td>
                     <motion.td
                       variants={colVariants.col2}
-                      className={`p-5 text-muted/85 ${
+                      className={`p-4 text-muted/85 ${
                         isLast ? "border-b-0" : "border-b border-border/85"
                       }`}
                     >
@@ -328,7 +341,7 @@ export default function ComparisonTable() {
                     </motion.td>
                     <motion.td
                       variants={colVariants.col3}
-                      className={`p-5 text-muted/85 ${
+                      className={`p-4 text-muted/85 ${
                         isLast ? "border-b-0" : "border-b border-border/85"
                       }`}
                     >
@@ -336,7 +349,7 @@ export default function ComparisonTable() {
                     </motion.td>
                     <motion.td
                       variants={colVariants.col4}
-                      className={`p-5 text-muted/85 ${
+                      className={`p-4 text-muted/85 ${
                         isLast ? "border-b-0" : "border-b border-border/85"
                       }`}
                     >
@@ -344,7 +357,7 @@ export default function ComparisonTable() {
                     </motion.td>
                     <motion.td
                       variants={colVariants.col5}
-                      className={`p-5 text-muted/85 ${
+                      className={`p-4 text-muted/85 ${
                         isLast ? "border-b-0" : "border-b border-border/85"
                       }`}
                     >
@@ -442,13 +455,21 @@ export default function ComparisonTable() {
         </div>
       </div>
 
-      <CurvedLoop
-        marqueeText="ZERO MISSED CALLS ✦ FASTER THAN CALL CENTERS ✦ SMARTER THAN AUTORESPONDERS ✦ FULLY MANAGED LEAD CAPTURE WITH AI ✦ "
-        speed={1}
-        curveAmount={500}
-        interactive={false}
-        className="text-brand font-sans tracking-tight"
-      />
+      <motion.div
+        initial={{ opacity: 0, y: 10 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.35, ease: "easeOut" }}
+      >
+        <CurvedLoop
+          marqueeText="ZERO MISSED CALLS ✦ FASTER THAN CALL CENTERS ✦ SMARTER THAN AUTORESPONDERS ✦ FULLY MANAGED LEAD CAPTURE WITH AI ✦ "
+          speed={1}
+          curveAmount={500}
+          interactive={false}
+          className="text-brand font-sans tracking-tight"
+          containerClassName="bg-surface"
+        />
+      </motion.div>
     </section>
   );
 }

@@ -47,19 +47,21 @@ export default function SolutionsContent() {
             transition={{ duration: 0.25, delay: 0.15 }}
             className="italic text-4xl sm:text-5xl md:text-7xl font-serif text-main mx-auto mb-2 md:mb-4 leading-none tracking-tight ml-2.5"
           >
-            One Platform. One AI Agent.{" "}
-            <span className="text-gradient-underline">One Mission.</span>
+            One Agent, Three Jobs.{" "}
+            <span className="text-gradient-underline">
+              Done Better than Humans.
+            </span>
           </motion.h1>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-lg md:text-xl text-main font-medium mx-auto max-w-6xl md:px-10"
+            className="text-lg md:text-xl text-main font-medium mx-auto max-w-7xl md:px-4"
           >
-            Zero Headache is one AI agent that does three things: captures leads
-            across every channel, answers every call and follows up
-            automatically. It runs 24/7 while you focus on running your
-            business.
+            Zero Headache is one AI agent that captures leads across every
+            channel, answers every call, and follows up with the ones who went
+            quiet. It runs 24/7, books straight into your CRM, and never sends a
+            customer to voicemail.
           </motion.p>
 
           <motion.div
@@ -94,7 +96,7 @@ export default function SolutionsContent() {
                   <Star key={i} className="w-4 h-4 fill-accent text-accent" />
                 ))}
                 <span className="text-base font-sans font-bold text-muted ml-1.5">
-                  Rated 5.0 by the top operators
+                  Operators who stopped missing calls.
                 </span>
               </div>
               <p className="text-sm font-sans font-semibold text-main leading-tight">

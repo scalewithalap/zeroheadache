@@ -41,7 +41,7 @@ export default function IndustryCarousel() {
           >
             <div className="h-px w-8 bg-brand/30" />
             <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
-              Purposefully-built for your industry
+              Built for your trade, not a template
             </p>
             <div className="h-px w-8 bg-brand/30" />
           </motion.div>
@@ -50,23 +50,25 @@ export default function IndustryCarousel() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-1 tracking-[-0.5]"
+            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-2 tracking-[-0.5]"
           >
-            Your Revenue Engine.{" "}
-            <span className="text-gradient-underline">Supercharged by AI.</span>
+            Trained on{" "}
+            <span className="text-gradient-underline">
+              How Your Customers Actually Buy.
+            </span>
           </motion.h3>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-5xl"
+            className="text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-6xl md:px-10"
           >
-            Your business isn't generic, and your AI employee shouldn't be
-            either. We train your AI agent on your industry's exact buying
-            triggers or vocabulary. If your average service is{" "}
-            <span className="font-semibold text-main">$100 or more</span>, we
-            will transform how you capture revenue.
+            Your business is not generic, and your AI should not be either. We
+            train it on your industry's exact questions, emergencies, and
+            booking logic, not a one-size script. If your average job is{" "}
+            <span className="font-semibold text-main">$100 or more</span> , this
+            pays for itself fast.
           </motion.p>
         </div>
 
@@ -170,7 +172,7 @@ export default function IndustryCarousel() {
                   {/* How We Solve Your Lead Capture Problem */}
                   <div className="space-y-1 mb-4 animate-fade-in-up">
                     <div className="text-md font-sans font-bold uppercase tracking-wider text-brand">
-                      How We Solve Your Lead Capture?
+                      How we fix your lead capture?
                     </div>
                     <p className="text-sm text-muted font-medium">
                       {industries[activeIdx].solutionStatement}
@@ -180,7 +182,7 @@ export default function IndustryCarousel() {
                   {/* Checklists */}
                   <div className="space-y-2 animate-fade-in-up">
                     <div className="text-md font-sans font-bold uppercase tracking-wider text-brand">
-                      Some Examples of Approved Qualification Questions
+                      Examples of questions it asks (you approve every one).
                     </div>
                     <div className="space-y-2">
                       {industries[activeIdx].questions.map((q, qidx) => (

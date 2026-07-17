@@ -52,10 +52,10 @@ export default function ContactContent() {
               transition={{ duration: 0.25, delay: 0.2 }}
               className="text-lg md:text-xl text-main font-medium mx-auto max-w-4xl"
             >
-              Call the number below. Our AI receptionist answers in &lt;5
-              seconds. Test the voice quality and latency yourself. Need a human
-              to talk with? Email us and we'll get back to you within 24
-              business hours.
+              Call the number below. Our AI receptionist picks up in under 10
+              seconds, the same speed it answers for your customers. Test the
+              voice and the latency yourself. Want a human instead? Email or
+              WhatsApp us and we will reply within one business day.
             </motion.p>
 
             <motion.div
@@ -90,7 +90,7 @@ export default function ContactContent() {
                     <Star key={i} className="w-4 h-4 fill-accent text-accent" />
                   ))}
                   <span className="text-base font-sans font-bold text-muted ml-1.5">
-                    Rated 5.0 by the top operators
+                    Operators who stopped missing calls.
                   </span>
                 </div>
                 <p className="text-sm font-sans font-semibold text-main leading-tight">
@@ -178,7 +178,7 @@ export default function ContactContent() {
                   </p>
                   <div className="flex flex-col md:flex-row md:items-center gap-2.5 md:gap-4">
                     <Link
-                      href="mailto: contact@zeroheadache.co"
+                      href="mailto:contact@zeroheadache.co"
                       className="inline-block px-6 py-3 rounded-xl border border-success/50 bg-transparent text-success hover:text-main font-sans text-md font-semibold hover:bg-success transition-colors"
                     >
                       contact@zeroheadache.co

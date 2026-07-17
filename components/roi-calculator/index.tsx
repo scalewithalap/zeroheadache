@@ -91,7 +91,7 @@ export default function RoiCalculator({ className }: { className?: string }) {
           >
             <div className="h-px w-8 bg-brand/30" />
             <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
-              Calculate Your Potential ROI
+              WHAT IT'S COSTING YOU?
             </p>
             <div className="h-px w-8 bg-brand/30" />
           </motion.div>
@@ -101,7 +101,7 @@ export default function RoiCalculator({ className }: { className?: string }) {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-1 tracking-[-0.5]"
+            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-2 tracking-[-0.5]"
           >
             How Much Do{" "}
             <span className="text-gradient-underline">
@@ -116,14 +116,10 @@ export default function RoiCalculator({ className }: { className?: string }) {
             transition={{ duration: 0.25, delay: 0.2 }}
             className="text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-5xl"
           >
-            Every missed call is a missed paycheck! Adjust the sliders below to
-            uncover the revenue quietly bleeding from your business each month.
-            The upside?{" "}
-            <span className="text-main font-semibold">
-              AI front-desk agents have already recovered $42,000+ in lost
-              revenue annually
-            </span>{" "}
-            for businesses just like yours.
+            Move the sliders to match your business. You will see the revenue
+            slipping out the back door every month, and the plan that fits your
+            lead volume. If the recovered number is bigger than the plan price,
+            the decision makes itself.
           </motion.p>
         </div>
 
@@ -427,22 +423,22 @@ export default function RoiCalculator({ className }: { className?: string }) {
                   <p className="text-accent-3 text-xl font-semibold mb-3">
                     Included on all plans
                   </p>
-                  <div className="grid grid-cols-2 gap-x-4 gap-y-2 text-lg text-white/85">
-                    <div className="flex items-center gap-2">
+                  <div className="grid grid-cols-2 w-fit items-center gap-y-3 gap-x-8 text-lg">
+                    <div className="flex items-center gap-1.5">
                       <CircleCheckBig className="w-4 h-4 text-white/85 shrink-0" />
-                      <span>24/7 Availability</span>
+                      <span>24/7 availability</span>
                     </div>
-                    <div className="flex items-center gap-2">
+                    <div className="flex items-center gap-1.5">
                       <CircleCheckBig className="w-4 h-4 text-white/85 shrink-0" />
-                      <span>Picks every call in &lt;10s</span>
+                      <span>Picks up calls in &lt;10s</span>
                     </div>
-                    <div className="flex items-center gap-2">
+                    <div className="flex items-center gap-1.5">
                       <CircleCheckBig className="w-4 h-4 text-white/85 shrink-0" />
-                      <span>Instant CRM Sync</span>
+                      <span>Instant CRM sync</span>
                     </div>
-                    <div className="flex items-center gap-2">
+                    <div className="flex items-center gap-1.5">
                       <CircleCheckBig className="w-4 h-4 text-white/85 shrink-0" />
-                      <span>Outbound Follow-ups</span>
+                      <span>Outbound follow-ups</span>
                     </div>
                   </div>
                 </div>
@@ -512,6 +508,29 @@ export default function RoiCalculator({ className }: { className?: string }) {
             </div>
           </motion.div>
         </div>
+
+        {/* Guarantee Callout */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5, delay: 0.3 }}
+          className="mt-6 md:mt-8 w-full"
+        >
+          <div className="shadow-sm bg-surface border border-success-dark/20 rounded-3xl p-5 md:p-6 flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left">
+            <div className="shrink-0 w-12 h-12 rounded-full bg-success-dark/5 border border-success-dark/20 flex items-center justify-center text-success-dark">
+              <TrendingUp className="w-6 h-6" />
+            </div>
+            <p className="text-base md:text-lg text-main font-medium leading-snug">
+              <b>
+                AI agents have recovered an average of over $42,000 in lost
+                annual revenue for businesses like yours.
+              </b>{" "}
+              They achieve this by answering after-hours calls, following up
+              with leads instantly, and scheduling appointments automatically.
+            </p>
+          </div>
+        </motion.div>
       </div>
     </section>
   );

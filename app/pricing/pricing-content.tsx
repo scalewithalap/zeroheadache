@@ -46,17 +46,20 @@ export default function PricingContent() {
               className="italic text-4xl sm:text-5xl md:text-7xl font-serif text-main mx-auto mb-2 md:mb-4 leading-none tracking-tight"
             >
               Outcome-based Pricing.{" "}
-              <span className="text-gradient-underline">Built for ROI.</span>
+              <span className="text-gradient-underline">
+                Based on Booked Jobs.
+              </span>
             </motion.h1>
             <motion.p
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.25, delay: 0.2 }}
-              className="text-lg md:text-xl text-muted font-medium mx-auto max-w-5xl"
+              className="text-lg md:text-xl text-muted font-medium mx-auto max-w-6xl"
             >
-              Instead of charging for raw usage, token consumption, or software
-              seats, Zero Headache operates purely on an outcome-based model.
-              You pay for qualified engagements.
+              No per-minute charges. No per-text fees. No software seats. One
+              flat monthly price that includes a set number of booked
+              appointments and conversations. You pay for results. You do not
+              pay for the phone ringing.
             </motion.p>
 
             <motion.div
@@ -91,7 +94,7 @@ export default function PricingContent() {
                     <Star key={i} className="w-4 h-4 fill-accent text-accent" />
                   ))}
                   <span className="text-base font-sans font-bold text-muted ml-1.5">
-                    Rated 5.0 by the top operators
+                    Operators who stopped missing calls.
                   </span>
                 </div>
                 <p className="text-sm font-sans font-semibold text-main leading-tight">

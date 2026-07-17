@@ -1,7 +1,6 @@
 "use client";
 
 import { memo } from "react";
-import { motion } from "motion/react";
 import {
   OpenAI,
   Claude,
@@ -12,13 +11,10 @@ import {
   GoogleCloud,
   Aws,
 } from "@lobehub/icons";
-import Image from "next/image";
+import LogoLoop, { LogoItem } from "./ui-logo-marquee";
 
 const iconClass =
   "h-5 w-auto shrink-0 sm:h-6 md:h-9 object-contain pointer-events-none";
-
-const logoWrapperClass =
-  "flex items-center justify-center px-5 sm:px-6 md:px-8 transition-all duration-300";
 
 const PARTNER_LOGOS = [
   { name: "AccuLynx", src: "/logos/acculynx.svg" },
@@ -65,93 +61,61 @@ const PARTNER_LOGOS = [
   { name: "Zoho CRM", src: "/logos/zoho.svg" },
 ];
 
-function LogoSet() {
-  return (
-    <>
-      {/* Other Partner Integrations */}
-      {PARTNER_LOGOS.map((logo) => (
-        <div key={logo.name} className={logoWrapperClass}>
-          <Image
-            width={100}
-            height={100}
-            src={logo.src}
-            alt={logo.name}
-            className={iconClass}
-          />
-        </div>
-      ))}
+const partnerLogoItems: LogoItem[] = PARTNER_LOGOS.map((logo) => ({
+  src: logo.src,
+  alt: logo.name,
+  title: logo.name,
+}));
 
-      {/* LobeHub LLMs & Utilities */}
-      <div className={logoWrapperClass}>
-        <Claude.Color size={32} className={iconClass} />
-      </div>
-      <div className={logoWrapperClass}>
-        <OpenAI size={32} className={iconClass} />
-      </div>
-      <div className={logoWrapperClass}>
-        <Gemini.Color size={32} className={iconClass} />
-      </div>
-      <div className={logoWrapperClass}>
-        <Grok size={32} className={iconClass} />
-      </div>
-      <div className={logoWrapperClass}>
-        <Meta.Color size={32} className={iconClass} />
-      </div>
-      <div className={logoWrapperClass}>
-        <Notion size={32} className={iconClass} />
-      </div>
-      <div className={logoWrapperClass}>
-        <Aws.Color size={32} className={iconClass} />
-      </div>
-      <div className={logoWrapperClass}>
-        <GoogleCloud.Color size={32} className={iconClass} />
-      </div>
-    </>
-  );
-}
+const iconItems: LogoItem[] = [
+  { node: <Claude.Color size={32} className={iconClass} />, title: "Claude" },
+  { node: <OpenAI size={32} className={iconClass} />, title: "OpenAI" },
+  { node: <Gemini.Color size={32} className={iconClass} />, title: "Gemini" },
+  { node: <Grok size={32} className={iconClass} />, title: "Grok" },
+  { node: <Meta.Color size={32} className={iconClass} />, title: "Meta" },
+  { node: <Notion size={32} className={iconClass} />, title: "Notion" },
+  { node: <Aws.Color size={32} className={iconClass} />, title: "AWS" },
+  {
+    node: <GoogleCloud.Color size={32} className={iconClass} />,
+    title: "Google Cloud",
+  },
+];
+
+const ALL_MARQUEE_LOGOS: LogoItem[] = [...partnerLogoItems, ...iconItems];
 
 interface LogoMarqueeProps {
   className?: string;
+  speed?: number;
+  pauseOnHover?: boolean;
 }
 
 export const LogoMarquee = memo(function LogoMarquee({
   className,
+  speed = 60,
+  pauseOnHover = true,
 }: LogoMarqueeProps) {
   return (
     <div
-      className={`w-full flex flex-col items-center justify-center ${className || "md:py-4 py-2"}`}
+      className={`w-screen relative left-1/2 -translate-x-1/2 overflow-x-hidden flex flex-col items-center justify-center ${className || "md:py-4 py-2"}`}
+      style={{
+        maskImage:
+          "linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%)",
+        WebkitMaskImage:
+          "linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%)",
+      }}
     >
-      {/* Structured horizontal band with soft top and bottom borders */}
-      <div className="w-full">
-        <div
-          className="relative w-full overflow-hidden"
-          style={{
-            maskImage:
-              "linear-gradient(to right, transparent, black 12%, black 88%, transparent)",
-            WebkitMaskImage:
-              "linear-gradient(to right, transparent, black 12%, black 88%, transparent)",
-          }}
-        >
-          <motion.div
-            initial={{ x: "0%" }}
-            animate={{ x: "-50%" }}
-            transition={{
-              ease: "linear",
-              duration: 50,
-              repeat: Infinity,
-            }}
-            className="flex w-max items-center"
-          >
-            {/* Double copies for seamless infinite loop */}
-            <div className="flex items-center">
-              <LogoSet />
-            </div>
-            <div className="flex items-center">
-              <LogoSet />
-            </div>
-          </motion.div>
-        </div>
-      </div>
+      <LogoLoop
+        logos={ALL_MARQUEE_LOGOS}
+        speed={speed}
+        direction="left"
+        logoHeight={36}
+        gap={48}
+        width="100%"
+        pauseOnHover={pauseOnHover}
+        ariaLabel="Integrations and AI partner logos"
+      />
     </div>
   );
 });
+
+export default LogoMarquee;

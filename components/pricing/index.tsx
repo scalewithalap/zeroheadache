@@ -66,7 +66,7 @@ export default function Pricing() {
 
   return (
     <section
-      className="pt-16 md:pt-22 pb-5 md:pb-10 overflow-hidden relative w-full"
+      className="pt-20 md:pt-28 pb-5 md:pb-10 overflow-x-clip relative w-full"
       id="pricing"
     >
       <div className="mx-auto max-w-7xl px-2 w-full z-10">
@@ -91,9 +91,23 @@ export default function Pricing() {
             >
               {/* Popular flag */}
               {plan.popular && (
-                <span className="mt-0.25 absolute -top-3.5 left-1/2 -translate-x-1/2 bg-success-dark text-white text-xs font-sans font-bold tracking-wider uppercase px-4 py-1 rounded-full shadow-sm">
-                  ★ Most popular
-                </span>
+                <div className="group absolute -top-3.5 left-1/2 -translate-x-1/2 z-30 cursor-pointer">
+                  <span className="mt-0.25 bg-success-dark text-white text-xs font-sans font-bold tracking-wider uppercase px-4 py-1 rounded-full shadow-sm flex items-center gap-1 transition-all">
+                    ★ Most popular
+                  </span>
+
+                  {/* Fancy Tooltip */}
+                  <div className="absolute bottom-full left-1/2 -translate-x-1/2 mb-3 w-lg md:w-xl p-4 rounded-2xl bg-muted backdrop-blur-md border border-muted/60 text-white shadow-2xl opacity-0 scale-95 pointer-events-none group-hover:opacity-100 group-hover:scale-100 group-hover:pointer-events-auto transition-all duration-200 ease-out z-50 text-left">
+                    <p className="text-sm md:text-base text-white font-normal leading-snug tracking-normal normal-case">
+                      Scale is chosen by 3 to 6 location operators who want
+                      headroom for growth without jumping to Growth-tier
+                      pricing. The 225 booked appointments cover most busy
+                      single-trade businesses.
+                    </p>
+                    {/* Tooltip Arrow */}
+                    <div className="absolute -bottom-1.5 left-1/2 -translate-x-1/2 w-3 h-3 bg-muted border-r border-b border-muted/60 rotate-45" />
+                  </div>
+                </div>
               )}
 
               <div>
@@ -112,13 +126,16 @@ export default function Pricing() {
                     <div className="flex justify-between mb-1.5">
                       <p className="inline-flex items-center gap-1.25 text-lg font-semibold text-main">
                         <Sparkles className="w-4 h-4" />
-                        One-time setup for US{plan.setup} only.
+                        One-time setup for US{plan.setup}.
                       </p>
                     </div>
-                    <p className="text-sm text-muted leading-relaxed">
-                      Covers building your AI agent, connecting your channels,
-                      calendar & CRM, writing custom scripts, prompts & rules,
-                      and live testing before go-live.
+                    <p
+                      className={`text-sm ${plan.popular ? "text-main" : "text-muted"} leading-relaxed`}
+                    >
+                      Covers the full custom build: your channels, your
+                      calendar, your CRM, and a qualification playbook written
+                      around your actual services and locations. We test it live
+                      with you before it ever answers a real customer.
                     </p>
                   </div>
                 </div>
@@ -209,11 +226,10 @@ export default function Pricing() {
               First 30-day Performance Guarantee.
               <sup className="text-xs">##</sup>
             </span>
-            <br /> We agree on an appointment target in onboarding based on your
-            lead volume. If we can't match the agreed booked appointments in
-            your first 30 days after going live, <b>your next month is free</b>.
-            In the mean-time we continue optimizing your AI agent to ensure you
-            get the most out of it.
+            <br /> We agree on an appointment target during onboarding, based on
+            your actual lead volume. If we do not hit it in your first 30 days
+            live, <b>your second month is free</b>. We keep tuning the agent in
+            the meantime until we do.
           </p>
         </motion.div>
 
@@ -312,13 +328,14 @@ export default function Pricing() {
                 <ShieldCheck className="w-7 h-7 text-brand" />
                 <span>Enterprise or Regulated Practice?</span>
               </h3>
-              <p className="text-lg text-main leading-snug font-medium mb-6">
-                Operating more than 10 locations, or a regulated practice? We
-                sign BAAs for healthcare, configure zero-data-retention for
+              <p className="text-lg text-main leading-snug font-medium mb-8">
+                Running more than 10 locations, or a regulated practice? We sign
+                BAAs for healthcare, configure zero-data-retention for
                 high-security verticals, and pin data to your required region.
                 Multi-location billing and per-location analytics are included
                 today. Per-location access controls and a unified franchise
-                dashboard are on our roadmap.
+                dashboard are on our roadmap. We will tell you the exact date
+                before you sign.
               </p>
 
               <ul className="grid grid-cols-1 md:grid-cols-2 gap-x-3 gap-y-3 text-[17px] text-main mb-4 font-medium">

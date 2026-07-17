@@ -54,7 +54,7 @@ export default function HowItWorks({
     },
     {
       num: "02",
-      title: "Answer to Leads & Qualify Them",
+      title: "Answer Every Lead & Qualify It",
       desc: "Every inbound call is answered in under 10 seconds, 24/7. Texts, DMs, and form submissions get a response right away. Our AI agent speaks in a natural, conversational voice trained on your playbook to triage emergencies, qualify job types, and capture the lead. Anything outside its scope is escalated to your team.",
       bullets: [
         "Zero missed calls while you are on the job",
@@ -85,7 +85,7 @@ export default function HowItWorks({
     {
       num: "04",
       title: "Prove ROI & Protect Revenue",
-      desc: "Stop guessing your ROI. You get a transparent, live dashboard showing every call answered, lead qualified, and high-value job booked. We back our performance with a 30-day guarantee: if we can't match the agreed booked appointments in your first 30 days after going live, your next month is free.",
+      desc: "Stop guessing your ROI. You get a transparent, live dashboard showing every call answered, lead qualified, and high-value job booked. We back our performance with a 30-day guarantee. We agree on an appointment target in onboarding. If we don't hit it in the first 30 days, your next month is free.",
       bullets: [
         "Real-time dashboard of every captured lead",
         "Track exact ROI and revenue recovered",
@@ -107,13 +107,20 @@ export default function HowItWorks({
       id="how-it-works"
     >
       {showMarquee && (
-        <CurvedLoop
-          marqueeText="STOP LOSING REVENUE TO COMPETITORS ✦ NEVER MISS ANOTHER LEAD ✦ BOOK APPOINTMENTS 24/7 WITH AI ✦ TURN MISSED CALLS INTO REVENUE ✦ "
-          speed={1}
-          curveAmount={500}
-          interactive={false}
-          className="text-brand font-sans tracking-tight"
-        />
+        <motion.div
+          initial={{ opacity: 0, y: 10 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5, ease: "easeOut" }}
+        >
+          <CurvedLoop
+            marqueeText="STOP LOSING REVENUE TO COMPETITORS ✦ NEVER MISS ANOTHER LEAD ✦ BOOK APPOINTMENTS 24/7 WITH AI ✦ TURN MISSED CALLS INTO REVENUE ✦ "
+            speed={1}
+            curveAmount={500}
+            interactive={false}
+            className="text-brand font-sans tracking-tight"
+          />
+        </motion.div>
       )}
 
       <div
@@ -132,7 +139,7 @@ export default function HowItWorks({
           >
             <div className="h-px w-8 bg-brand/30" />
             <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
-              No Guesswork Before You Buy
+              NO SETUP ON YOUR END
             </p>
             <div className="h-px w-8 bg-brand/30" />
           </motion.div>
@@ -141,22 +148,22 @@ export default function HowItWorks({
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-1 tracking-[-0.5]"
+            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-2 tracking-[-0.5]"
           >
-            From First Ring to Booked Job.{" "}
-            <span className="text-gradient-underline">Fully Automated.</span>
+            From First Ring to Booked Job,{" "}
+            <span className="text-gradient-underline">Done for You.</span>
           </motion.h3>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-base md:text-lg text-muted max-w-6xl leading-snug font-medium mx-auto md:px-4"
+            className="text-base md:text-lg text-muted max-w-5xl leading-snug font-medium mx-auto"
           >
-            Zero guesswork. Zero manual setup — 100% done-for-you. We integrate
-            your AI agent directly with your existing channels, calendar & CRM,
-            transforming your lead flow into a fully automated revenue engine in
-            just days.
+            We do the whole build. Your AI agent gets wired into your existing
+            phone numbers, lead channels, calendar, and CRM. Nothing to rip out,
+            nothing for you to configure. Most businesses are live in under 7
+            business days.
           </motion.p>
         </div>
 

@@ -134,23 +134,22 @@ export default function Faq({ className, faqs = homeFaqs }: FaqProps) {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-1 tracking-[-0.5]"
+            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-2 tracking-[-0.5]"
           >
-            No Secrets Kept.{" "}
-            <span className="text-gradient-underline">
-              Crystal Clear Answers.
-            </span>
+            Straight Answers,{" "}
+            <span className="text-gradient-underline">No Fine Print.</span>
           </motion.h3>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-5xl md:px-10"
+            className="text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-4xl md:px-14"
           >
-            Got questions? We've got answers. Explore everything from
-            lightning-fast setup to how our AI answers & books leads straight
-            into your calendar & CRM.
+            Setup, pricing, what the AI can and cannot say, who owns your data,
+            and how the guarantee actually works. If something here does not
+            answer your question, ask us directly. We will tell you the truth,
+            including when we are not the right fit.
           </motion.p>
 
           {/* Search bar */}

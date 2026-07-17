@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { Instrument_Serif, Bricolage_Grotesque } from "next/font/google";
 import "./globals.css";
-import Navbar from "../components/layout/header";
-import Footer from "../components/layout/footer";
+import Header from "@/components/layout/header";
+import Footer from "@/components/layout/footer";
 import ScrollToTop from "../components/shared/scroll-to-top";
 import SmoothScroll from "../components/shared/smooth-scroll";
 
@@ -115,11 +115,11 @@ export default function RootLayout({
         />
       </head>
       <body
-        className="min-h-full flex flex-col font-sans text-main relative overflow-x-hidden"
+        className="min-h-full flex flex-col font-sans text-main relative overflow-x-hidden select-none"
         suppressHydrationWarning
       >
         <SmoothScroll>
-          <Navbar />
+          <Header />
           {children}
           <Footer />
           <ScrollToTop />

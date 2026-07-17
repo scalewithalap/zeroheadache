@@ -36,15 +36,14 @@
 
 - [Weight-loss & wellness clinics](https://zeroheadache.co/industries/weight-loss-wellness-clinics)
 - [Med spas & aesthetics](https://zeroheadache.co/industries/medspas-aesthetics-centers)
-- [HVAC](https://zeroheadache.co/industries/hvac-heating-cooling)
-- [Plumbing](https://zeroheadache.co/industries/plumbing-services)
-- [Roofing](https://zeroheadache.co/industries/roofing-exterior-contractors)
-- [Electrical](https://zeroheadache.co/industries/electrical-contractors)
-- [Pest control](https://zeroheadache.co/industries/pest-termite-control)
-- [Solar](https://zeroheadache.co/industries/solar-installers)
-- [Law firms](https://zeroheadache.co/industries/law-firms-legal-practices)
-- [Dental](https://zeroheadache.co/industries/dental-practices)
-- [Elderly care](https://zeroheadache.co/industries/elderly-care-home-services)
+- [Elderly care & in-home services](https://zeroheadache.co/industries/elderly-care-in-home-services)
+- [HVAC & repairing services](https://zeroheadache.co/industries/hvac-repairing-services)
+- [Electricians & electrical services](https://zeroheadache.co/industries/electricians-electrical-services)
+- [Pest & termite control services](https://zeroheadache.co/industries/pest-termite-control-services)
+- [Solar panel installation services](https://zeroheadache.co/industries/solar-panel-installation-services)
+- [Roofing & exterior services](https://zeroheadache.co/industries/roofing-exteriors-services)
+- [Plumbing & cleaning services](https://zeroheadache.co/industries/plumbing-cleaning-services)
+- [Law firms & legal practices](https://zeroheadache.co/industries/law-firms-legal-practices)
 
 ### Integrations
 
@@ -182,7 +181,7 @@ Businesses can scale up, down, or cancel at the end of any billing cycle. Cancel
 
 ## The guarantee
 
-Every lead is answered in under 60 seconds, 24/7. First 30-day performance guarantee: we agree on an appointment target, and if we don't hit it in your first 30 days, your second month is free.
+Every phone call is answered in under 10 seconds, 24/7, while a call line is available. Text, email, DM, and form inquiries get a response in under 60 seconds. First 30-day performance guarantee: we agree on an appointment target in onboarding, and if we do not hit it in your first 30 days live, your second month is free.
 
 ---
 

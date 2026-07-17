@@ -840,7 +840,7 @@ export function ProveAndProtectVisual() {
           </div>
           <div className="flex items-center gap-1.25 bg-brand/5 border border-brand/20 px-2 py-1 rounded-md text-xs font-bold text-brand shadow-sm">
             <ShieldCheck className="size-3.25" />
-            <span>Performance Guaranteed</span>
+            <span>30-Day Performance Guarantee</span>
           </div>
         </div>
 

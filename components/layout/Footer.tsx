@@ -52,7 +52,7 @@ export default function Footer() {
           >
             <span className="inline-flex items-center gap-1.5 bg-brand/5 px-3.5 py-1 rounded-full text-sm font-sans uppercase tracking-widest text-brand mb-6">
               <Zap className="w-3.5 h-3.5 fill-brand/20" />
-              Fully Managed AI System
+              Fully managed: we build it, we tune it. You do not touch it.
             </span>
           </motion.div>
 
@@ -88,10 +88,10 @@ export default function Footer() {
             }}
             className="text-lg md:text-xl font-medium max-w-3xl mx-auto mb-6 text-muted"
           >
-            Local service businesses lose 40% of leads to missed calls and slow
-            answers. We deploy a custom AI agent that answers every inbound lead
-            in under 10 seconds, qualifies it and books the leads directly onto
-            your calendar.
+            Local service businesses lose an average of 40% inbound leads to
+            missed calls and slow replies. We deploy a custom AI agent that
+            responds to every lead, qualifies it, and books the appointment
+            straight onto your calendar & CRM, 24/7.
           </motion.p>
 
           <motion.div
@@ -131,23 +131,22 @@ export default function Footer() {
           >
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-brand" />
-              Picks every call in &lt;10s
+              Picks up every call in &lt;10s
             </span>
             <span className="text-black/50">•</span>
             <span className="flex items-center gap-1.5">
               <Zap className="w-3.5 h-3.5 text-brand" />
-              Outbound Follow-ups
+              Outbound follow-ups included
             </span>
             <span className="text-black/50">•</span>
             <span className="flex items-center gap-1.5">
               <CircleDollarSign className="w-3.5 h-3.5 text-brand" />
               Zero Surprise Fees
             </span>
-
             <span className="text-black/50">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-brand" />
-              Go Live in &lt;7 Business Days
+              Live in &lt;7 Business Days
             </span>
           </motion.div>
         </motion.div>

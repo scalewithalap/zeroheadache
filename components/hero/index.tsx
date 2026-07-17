@@ -26,7 +26,7 @@ export default function Hero() {
         <div className="absolute bottom-[-20%] left-[0%] w-[60%] h-[60%] rounded-full bg-accent-3/20 filter blur-[150px] animate-glow-3" />
       </div>
 
-      <div className="relative mx-auto px-2 w-full z-10 flex flex-col items-center justify-center md:pt-32 md:pb-10 min-h-screen">
+      <div className="relative mx-auto px-2 w-full z-10 flex flex-col items-center justify-center pt-15 pb-5 md:pt-30 md:pb-10 min-h-screen">
         {/* Background Video (Constrained to this content block only) */}
         <div className="absolute inset-0 z-0 w-full h-full pointer-events-none opacity-30">
           <video
@@ -70,9 +70,11 @@ export default function Hero() {
               />
             </svg>
             <h3 className="text-sm leading-tight text-main font-semibold md:text-3xl font-serif italic">
-              <span>Turn Missed Leads into Revenue.</span>
+              <span>Stop Losing Jobs & Turn Them into Revenue.</span>
               <br />
-              <span className="font-bold">Qualify & Book with AI.</span>
+              <span className="font-bold">
+                We Answer, Qualify, and Book — 24/7.
+              </span>
             </h3>
             <svg
               xmlns="http://www.w3.org/2000/svg"
@@ -96,7 +98,7 @@ export default function Hero() {
               type: "spring",
               bounce: 0.3,
             }}
-            className="text-5xl sm:text-6xl md:text-8xl font-serif text-main leading-none tracking-tight mb-6 italic"
+            className="text-5xl sm:text-6xl md:text-8xl font-serif text-main leading-none tracking-tight mb-3 md:mb-6 italic"
           >
             You Didn't Build Your Business to{" "}
             <span className="text-gradient">Babysit Your Phone.</span>
@@ -111,12 +113,13 @@ export default function Hero() {
               type: "spring",
               bounce: 0.3,
             }}
-            className="text-lg md:text-xl text-main mb-6 font-medium mx-auto max-w-4xl"
+            className="text-lg md:text-xl text-main mb-3 md:mb-6 font-medium mx-auto max-w-5xl"
           >
-            That missed call at 8 PM? Your competitor answered it. Our AI
-            answers calls in &lt;10 seconds, qualifies leads on every channel
-            24/7, and books appointments straight into your calendar & CRM. So
-            that you and your team can focus on the work that matters.
+            That missed call at 8 PM? Your competitor answered it. Our AI picks
+            up in under 10 seconds, qualifies the lead, and books the
+            appointment straight into your calendar and CRM. It works on every
+            channel, day and night. You stay on the job. The schedule stays
+            full.
           </motion.p>
 
           {/* Hero Pill CTA */}
@@ -179,31 +182,32 @@ export default function Hero() {
 
               {/* Typography */}
               <div className="flex flex-col py-1 justify-center items-start">
-                <span className="text-base md:text-lg font-sans font-bold uppercase text-white mb-1">
-                  Speak with our AI
+                <span className="text-lg md:text-xl font-sans font-semibold text-white mb-1">
+                  Hear it Answer Your Call
                 </span>
-                <span className="text-2xl sm:text-3xl font-serif font-bold text-accent leading-none group-hover:from-white group-hover:to-accent-2/80 transition-all duration-300">
+                <span className="text-2xl sm:text-3xl md:text-[38px] font-serif font-bold text-accent leading-none group-hover:from-white group-hover:to-accent-2/80 transition-all duration-300">
                   +1 (424) 460 7084
                 </span>
               </div>
             </motion.a>
 
             {/* Disclaimer Text */}
-            <p className="mt-4 text-[10px] sm:text-xs text-main/85 max-w-sm text-center font-medium leading-snug">
-              Call the number from your mobile. Our AI receptionist picks up in
-              under 10 seconds. Judge the voice quality and latency yourself.
+            <p className="mt-3.25 text-[10px] sm:text-xs text-main/85 max-w-md text-center font-medium leading-snug">
+              Call from your mobile. It picks up in &lt;10 seconds. If you would
+              not let it answer your phones, neither would we. Judge the voice
+              and the latency for yourself.
             </p>
 
             {/* Secondary Action */}
             <p className="mt-6 md:mt-8 text-base sm:text-lg text-main font-medium leading-snug">
-              Ready to deploy your own?
+              Like what you hear? Let's see if it fits your business.
               <br />
               Book a{" "}
               <Link
                 href="/book-a-call"
                 className="underline decoration-muted decoration-1 hover:decoration-brand hover:text-brand transition-colors duration-200 underline-offset-4"
               >
-                discovery call.
+                30-minute intake call.
               </Link>
             </p>
           </motion.div>

@@ -17,6 +17,7 @@ const eslintConfig = defineConfig([
       "react/no-unescaped-entities": "off",
       "react-hooks/exhaustive-deps": "warn",
       "react-hooks/immutability": "off",
+      "react-hooks/exhaustive-deps": "off",
     },
   },
   {

@@ -28,7 +28,7 @@ export const caseStudies = [
       recoveredRevenue: "$320,000",
     },
     quote:
-      "The first roofer to inspect a storm damage lead wins the insurance claim. By answering every call instantly, we secure the inspection before the homeowner dials the next company.",
+      "First roofer on the roof wins the claim. Now every storm call gets answered instantly and the inspection is on my calendar before the homeowner dials the next guy.",
     author: "Thomas, Owner",
   },
   {
@@ -199,7 +199,7 @@ export const caseStudies = [
       recoveredRevenue: "$45,000",
     },
     quote:
-      "Our AI talks the homeowner through stopping the flooding while dispatching the truck. We save the customer thousands in water damage and guarantee the job.",
+      "The AI walks the homeowner through shutting off the main valve while it dispatches my truck. The customer saves thousands in water damage, and I get the job.",
     author: "Daniel, Head Dispatcher",
   },
 ];
