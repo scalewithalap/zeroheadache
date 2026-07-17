@@ -175,6 +175,7 @@ export default function CrmPartnersSection() {
                     alt={partner.name}
                     width={100}
                     height={40}
+                    style={{ width: "auto", height: "auto" }}
                     className={`object-contain max-h-full w-auto transition-all duration-300 ${
                       partner.name === "GoHighLevel"
                         ? "scale-[1.25] group-hover:scale-[1.35]"

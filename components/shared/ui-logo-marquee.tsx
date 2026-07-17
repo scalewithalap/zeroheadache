@@ -33,7 +33,6 @@ export interface LogoLoopProps {
   speed?: number;
   direction?: "left" | "right" | "up" | "down";
   width?: number | string;
-  logoHeight?: number;
   gap?: number;
   pauseOnHover?: boolean;
   hoverSpeed?: number;
@@ -45,6 +44,8 @@ export interface LogoLoopProps {
   className?: string;
   style?: React.CSSProperties;
 }
+
+const LOGO_HEIGHT = 36;
 
 const ANIMATION_CONFIG = {
   SMOOTH_TAU: 0.25,
@@ -224,7 +225,6 @@ export const LogoLoop = React.memo<LogoLoopProps>(
     speed = 120,
     direction = "left",
     width = "100%",
-    logoHeight = 28,
     gap = 32,
     pauseOnHover,
     hoverSpeed,
@@ -302,13 +302,12 @@ export const LogoLoop = React.memo<LogoLoopProps>(
     useResizeObserver(
       updateDimensions,
       [containerRef, seqRef],
-      [logos, gap, logoHeight, isVertical],
+      [logos, gap, isVertical],
     );
 
     useImageLoader(seqRef, updateDimensions, [
       logos,
       gap,
-      logoHeight,
       isVertical,
     ]);
 
@@ -326,9 +325,9 @@ export const LogoLoop = React.memo<LogoLoopProps>(
       () =>
         ({
           "--logoloop-gap": `${gap}px`,
-          "--logoloop-logoHeight": `${logoHeight}px`,
+          "--logoloop-logoHeight": `${LOGO_HEIGHT}px`,
         }) as React.CSSProperties,
-      [gap, logoHeight],
+      [gap],
     );
 
     const rootClasses = useMemo(
@@ -339,7 +338,7 @@ export const LogoLoop = React.memo<LogoLoopProps>(
             ? "overflow-hidden h-full inline-block"
             : "overflow-x-hidden",
           "[--logoloop-gap:32px]",
-          "[--logoloop-logoHeight:28px]",
+          "[--logoloop-logoHeight:36px]",
           "[--logoloop-fadeColorAuto:#ffffff]",
           "dark:[--logoloop-fadeColorAuto:#0b0b0b]",
           scaleOnHover && "py-[calc(var(--logoloop-logoHeight)*0.1)]",
@@ -378,7 +377,7 @@ export const LogoLoop = React.memo<LogoLoopProps>(
         const content = isNodeItem ? (
           <span
             className={cx(
-              "inline-flex items-center",
+              "inline-flex items-center justify-center h-(--logoloop-logoHeight)",
               "motion-reduce:transition-none",
               scaleOnHover &&
                 "transition-transform duration-300 ease-in-out group-hover/item:scale-120",
@@ -400,8 +399,8 @@ export const LogoLoop = React.memo<LogoLoopProps>(
             src={item.src}
             sizes={item.sizes}
             width={item.width ?? 100}
-            height={item.height ?? logoHeight}
-            style={{ width: "auto", height: "auto" }}
+            height={item.height ?? LOGO_HEIGHT}
+            style={{ width: "auto" }}
             alt={item.alt ?? ""}
             title={item.title}
             loading="lazy"
@@ -446,7 +445,7 @@ export const LogoLoop = React.memo<LogoLoopProps>(
           </li>
         );
       },
-      [isVertical, scaleOnHover, renderItem, logoHeight],
+      [isVertical, scaleOnHover, renderItem],
     );
 
     const logoLists = useMemo(

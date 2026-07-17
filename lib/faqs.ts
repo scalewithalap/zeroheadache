@@ -69,7 +69,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "What are the pricing tiers and what do they include?",
         answer:
-          "Three plans. Launch is $997 a month plus a one-time $1,997 setup, and includes 100 booked appointments and 300 conversations a month, three locations, three lead sources, one native CRM integration plus Google Sheets, and 10 concurrent call lines. Scale is $1,997 a month plus a one-time $3,997 setup, and includes 225 booked appointments and 675 conversations a month, six locations, six lead sources, two native CRM integrations, and 20 concurrent call lines. Growth is $2,997 a month plus a one-time $5,997 setup, and includes 350 booked appointments and 1,050 conversations a month, 10 locations, 10 lead sources, three native CRM integrations, and 30 concurrent call lines.",
+          "Three plans. Launch is $997 a month plus a one-time $1,997 setup, and includes 100 booked appointments and 300 conversations a month, three locations, three lead sources, one native CRM integration plus Google Sheets, and 10 concurrent call lines. Scale is $1,997 a month plus a one-time $3,997 setup, and includes 225 booked appointments and 675 conversations a month, six locations, six lead sources, two native CRM integrations, and 20 concurrent call lines. Growth is $2,997 a month plus a one-time $5,997 setup, and includes 350 booked appointments and 1,050 conversations a month, 10 locations, 12 lead sources, three native CRM integrations, and 30 concurrent call lines.",
       },
       {
         question:
@@ -165,7 +165,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "How many lead sources and CRM integrations are included?",
         answer:
-          "The Launch plan includes up to 3 lead sources and 1 native CRM integration (plus Google Sheets). Scale includes 6 lead sources and 2 CRM integrations. Growth includes 10 lead sources and 3 CRM integrations. Extra lead sources can be added for $195 each (one-time), and extra CRM integrations for $495 each (one-time).",
+          "The Launch plan includes up to 3 lead sources and 1 native CRM integration (plus Google Sheets). Scale includes 6 lead sources and 2 CRM integrations. Growth includes 12 lead sources and 3 CRM integrations. Extra lead sources can be added for $195 each (one-time), and extra CRM integrations for $495 each (one-time).",
       },
       {
         question: "Does the data sync happen in real time or in batches?",

@@ -13,8 +13,7 @@ import {
 } from "@lobehub/icons";
 import LogoLoop, { LogoItem } from "./ui-logo-marquee";
 
-const iconClass =
-  "h-5 w-auto shrink-0 sm:h-6 md:h-9 object-contain pointer-events-none";
+const iconClass = "h-full w-auto shrink-0 object-contain pointer-events-none";
 
 const PARTNER_LOGOS = [
   { name: "AccuLynx", src: "/logos/acculynx.svg" },
@@ -68,15 +67,15 @@ const partnerLogoItems: LogoItem[] = PARTNER_LOGOS.map((logo) => ({
 }));
 
 const iconItems: LogoItem[] = [
-  { node: <Claude.Color size={32} className={iconClass} />, title: "Claude" },
-  { node: <OpenAI size={32} className={iconClass} />, title: "OpenAI" },
-  { node: <Gemini.Color size={32} className={iconClass} />, title: "Gemini" },
-  { node: <Grok size={32} className={iconClass} />, title: "Grok" },
-  { node: <Meta.Color size={32} className={iconClass} />, title: "Meta" },
-  { node: <Notion size={32} className={iconClass} />, title: "Notion" },
-  { node: <Aws.Color size={32} className={iconClass} />, title: "AWS" },
+  { node: <Claude.Color size={34} className={iconClass} />, title: "Claude" },
+  { node: <OpenAI size={34} className={iconClass} />, title: "OpenAI" },
+  { node: <Gemini.Color size={34} className={iconClass} />, title: "Gemini" },
+  { node: <Grok size={34} className={iconClass} />, title: "Grok" },
+  { node: <Meta.Color size={34} className={iconClass} />, title: "Meta" },
+  { node: <Notion size={34} className={iconClass} />, title: "Notion" },
+  { node: <Aws.Color size={34} className={iconClass} />, title: "AWS" },
   {
-    node: <GoogleCloud.Color size={32} className={iconClass} />,
+    node: <GoogleCloud.Color size={34} className={iconClass} />,
     title: "Google Cloud",
   },
 ];
@@ -108,8 +107,7 @@ export const LogoMarquee = memo(function LogoMarquee({
         logos={ALL_MARQUEE_LOGOS}
         speed={speed}
         direction="left"
-        logoHeight={36}
-        gap={48}
+        gap={64}
         width="100%"
         pauseOnHover={pauseOnHover}
         ariaLabel="Integrations and AI partner logos"

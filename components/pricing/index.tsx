@@ -57,7 +57,7 @@ export default function Pricing() {
       bookings: "350",
       convos: "1,050",
       locations: "10",
-      sources: "10",
+      sources: "12",
       crms: "3",
       calls: "30",
       popular: false,

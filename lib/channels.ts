@@ -38,7 +38,7 @@ export const channelPages: Record<string, ChannelPageData> = {
     iconName: "Phone",
     headline: "Your phone rings. Nobody answers. That customer is gone.",
     subheadline:
-      "Missed calls cost you revenue. Our AI voice agent answers every call in under 10 seconds, qualifies the caller based on your rules, and books the appointment directly into your calendar.",
+      "Every unanswered call is a customer who books with someone else. Our AI picks up in under 10 seconds, qualifies the caller, and puts the appointment on your calendar.",
     workflowSteps: [
       {
         label: "Lead arrives",
@@ -96,7 +96,7 @@ export const channelPages: Record<string, ChannelPageData> = {
     headline:
       "A text sits unread for 45 minutes. The job goes to someone else.",
     subheadline:
-      "Text leads expect an immediate reply. Our AI responds to inbound SMS in seconds, asks your qualifying questions, and schedules the job while you drive to your next site.",
+      "A lead who texts you expects a reply right now. Our AI responds in seconds, asks your qualifying questions, and books the job while you're on your way to the next one.",
     workflowSteps: [
       {
         label: "Lead arrives",
@@ -154,7 +154,7 @@ export const channelPages: Record<string, ChannelPageData> = {
     iconName: "Mail",
     headline: "Three roofers got the same email. One replied in 12 seconds.",
     subheadline:
-      "Inbound emails pile up in your inbox while competitors respond faster. Our AI scans incoming service requests, identifies the need, and replies with a booking link instantly.",
+      "Service requests pile up in your inbox while competitors reply faster. Our AI reads each inquiry, identifies the need, and sends a booking link before anyone else responds.",
     workflowSteps: [
       {
         label: "Lead arrives",
@@ -209,7 +209,7 @@ export const channelPages: Record<string, ChannelPageData> = {
     headline:
       "Your website gets 200 visitors a day. How many leave without saying a word?",
     subheadline:
-      "Most visitors bounce if they don't find answers quickly. The AI chatbot engages them immediately, answers questions, and books appointments directly inside the chat window.",
+      "Most visitors leave your site without reaching out. Our AI chatbot starts the conversation, answers their questions, and books the appointment right inside the chat.",
     workflowSteps: [
       {
         label: "Lead arrives",
@@ -266,7 +266,7 @@ export const channelPages: Record<string, ChannelPageData> = {
     iconName: "Form",
     headline: "A form submission is a race against your competitors.",
     subheadline:
-      "Forms submitted on your website go to an inbox that gets checked hours later. Our system texts or emails the lead within seconds to qualify them and secure the booking.",
+      "Form submissions sit in an inbox until someone checks. Our AI follows up by text or email within seconds, qualifies the lead, and locks in the booking.",
     workflowSteps: [
       {
         label: "Lead arrives",
@@ -319,7 +319,7 @@ export const channelPages: Record<string, ChannelPageData> = {
     headline:
       "You spend thousands on Facebook ads to generate leads that go cold.",
     subheadline:
-      "Facebook lead forms capture interest, but delays in follow-up kill the conversion. The AI captures the Meta lead instantly and texts them while they are still holding their phone.",
+      "The lead filled out your ad while scrolling. In five minutes they won't remember your name. Our AI texts them within seconds and books the appointment before they scroll past a competitor.",
     workflowSteps: [
       {
         label: "Lead arrives",
@@ -372,7 +372,7 @@ export const channelPages: Record<string, ChannelPageData> = {
     headline:
       "A customer messages your Facebook page. Your team checks it tomorrow.",
     subheadline:
-      "Direct messages on Facebook require fast answers. Our AI responds to every Messenger inquiry in seconds, qualifying the lead and booking the job before they message the next business.",
+      "A customer messages your page and waits. The longer they wait, the more likely they message someone else. Our AI replies in seconds, qualifies the lead, and books the job.",
     workflowSteps: [
       {
         label: "Lead arrives",
@@ -424,7 +424,7 @@ export const channelPages: Record<string, ChannelPageData> = {
     iconName: "/logos/instagram.svg",
     headline: "Instagram ad clicks don't pay the bills. Completed jobs do.",
     subheadline:
-      "When users fill out your Instagram lead form, they are ready to buy. The AI captures the submission from Meta and texts the lead immediately to secure the booking.",
+      "Someone just filled out your Instagram ad form. They're interested right now — not tomorrow. Our AI texts them instantly and books the appointment while the interest is still there.",
     workflowSteps: [
       {
         label: "Lead arrives",
@@ -477,7 +477,7 @@ export const channelPages: Record<string, ChannelPageData> = {
     iconName: "/logos/instagram.svg",
     headline: "Someone DMs you about a service. They get silence.",
     subheadline:
-      "Instagram direct messages often sit unread during busy workdays. Our AI answers every DM in seconds, runs through your qualification questions, and schedules the appointment.",
+      "DMs pile up while you're busy running the business. Our AI answers each one in seconds, asks your qualification questions, and books the appointment.",
     workflowSteps: [
       {
         label: "Lead arrives",
@@ -530,7 +530,7 @@ export const channelPages: Record<string, ChannelPageData> = {
     iconName: "/logos/whatsapp.svg",
     headline: "Your WhatsApp is full of inquiries. You are too busy to reply.",
     subheadline:
-      "For mobile-first customer bases, WhatsApp is the primary channel. Our AI manages every inbound WhatsApp message, qualifies the lead conversationally, and books the job.",
+      "Customers message you on WhatsApp expecting a fast reply. Our AI responds instantly, qualifies the lead through a natural conversation, and books the job.",
     workflowSteps: [
       {
         label: "Lead arrives",
@@ -582,7 +582,7 @@ export const channelPages: Record<string, ChannelPageData> = {
     iconName: "/logos/google.svg",
     headline: "You pay $30 per Google lead. Most of them never hear back.",
     subheadline:
-      "Google Local Services Ads generate high-intent leads, but speed is the only advantage. Our AI calls Google leads back within seconds of submission, qualifying them and booking the job while competitors are still checking their email.",
+      "You pay $30+ per Google lead. The first business to respond usually wins the job. Our AI calls the lead back within seconds and books the appointment before competitors even check their inbox.",
     workflowSteps: [
       {
         label: "Lead arrives",
@@ -636,7 +636,7 @@ export const channelPages: Record<string, ChannelPageData> = {
     headline:
       "A customer messages you on Telegram. Your team checks it tomorrow.",
     subheadline:
-      "For crypto, tech, and international audiences, Telegram is the standard. Our AI handles inbound Telegram messages instantly, qualifies users, and schedules calls or meetings.",
+      "Telegram messages from leads sit unread for hours. Our AI replies instantly, qualifies the lead, and books the appointment — same speed, same process as every other channel.",
     workflowSteps: [
       {
         label: "Lead arrives",
