@@ -20,27 +20,27 @@ export const faqSections: FaqSection[] = [
       {
         question: "What exactly does Zero Headache do?",
         answer:
-          "Zero Headache is a fully managed, AI-native service that answers every inbound lead — phone calls, texts, emails, web chat, lead forms, social DMs — qualifies them against your custom business rules, and books confirmed appointments directly onto your calendar. Every booking, transcript, and customer detail then syncs straight into your CRM. We also reach back out to leads who went quiet, recover customers who no-showed, and reactivate clients who haven't been seen in a while. We operate 24/7/365 so you never miss a lead, even at 9 PM on a Sunday.",
+          "Zero Headache is a fully managed, AI-native service that answers every inbound lead (phone calls, texts, emails, web chat, lead forms, social DMs), qualifies them against your custom business rules, and books confirmed appointments directly onto your calendar. Every booking, transcript, and customer detail then syncs straight into your CRM. We also reach back out to leads who went quiet, recover customers who no-showed, and reactivate clients who haven't been seen in a while. We operate 24/7/365 so you never miss a lead, even at 9 PM on a Sunday.",
       },
       {
         question: "Is Zero Headache a marketing or lead-generation agency?",
         answer:
-          "No. We do not run ads, manage SEO campaigns, build websites, or promise new clicks. We are strictly a managed lead capture, qualification, calendar booking, and follow-up service. Our job is to make sure the leads you already pay to generate actually get answered, qualified, and converted into booked jobs — instead of bouncing to voicemail.",
+          "No. We do not run ads, manage SEO campaigns, build websites, or promise new clicks. We are strictly a managed lead capture, qualification, calendar booking, and follow-up service. Our job is to make sure the leads you already pay to generate actually get answered, qualified, and converted into booked jobs, instead of bouncing to voicemail.",
       },
       {
         question: "Who is this service designed for?",
         answer:
-          "Zero Headache is built for service-based businesses that depend on inbound leads — HVAC contractors, plumbers, roofers, dental practices, law firms, med spas, real estate agents, insurance agencies, and similar verticals. If your revenue depends on answering the phone and booking appointments, and you are losing leads to missed calls or slow follow-ups, this service is built for you.",
+          "Zero Headache is built for service-based businesses that depend on inbound leads: HVAC contractors, plumbers, roofers, dental practices, law firms, med spas, real estate agents, insurance agencies, and similar verticals. If your revenue depends on answering the phone and booking appointments, and you are losing leads to missed calls or slow follow-ups, this service is built for you.",
       },
       {
         question: "Will this replace my receptionist or existing office staff?",
         answer:
-          "Absolutely not. Our system is designed to back up your team, not replace them. We catch the overflow calls when your receptionist is already on the line, handle after-hours inquiries at 9 PM, and cover weekends and holidays so your staff can rest. When your team is in the office, they can focus on high-priority tasks instead of triaging every inbound call.",
+          "Our system is designed to back up your team. We catch the overflow calls when your receptionist is already on the line, handle after-hours inquiries at 9 PM, and cover weekends and holidays so your staff can rest. When your team is in the office, they can focus on high-priority tasks instead of triaging every inbound call.",
       },
       {
         question: "What is specifically not included in the service?",
         answer:
-          "We do not run marketing campaigns, manage Google Ads or Facebook Ads, build websites, perform SEO optimizations, or generate new leads. We also do not provide medical, legal, or financial advice to callers — if a caller asks for subject-matter guidance, the system immediately routes them to a human on your team.",
+          "We do not run marketing campaigns, manage Google Ads or Facebook Ads, build websites, perform SEO optimizations, or generate new leads. We also do not provide medical, legal, or financial advice to callers. If a caller asks for subject-matter guidance, the system immediately routes them to a human on your team.",
       },
       {
         question: "Is this a traditional call center?",
@@ -50,215 +50,215 @@ export const faqSections: FaqSection[] = [
       {
         question: "Will my customers know they are talking to an AI?",
         answer:
-          "Our AI sounds incredibly natural, but more importantly, it's fast. It answers almost instantly and gets the job scheduled without putting anyone on hold. Most customers are just happy they can book a service in under a minute.",
+          "Our AI sounds natural, but more importantly, it's fast. It answers almost instantly and gets the job scheduled without putting anyone on hold. Most customers are just happy they can book a service in under a minute.",
       },
     ],
   },
 
-  // ── Pricing & Billing ─────────────────────────────────────────────────
+  // ── Pricing and billing ─────────────────────────────────────────────────
   {
-    name: "Pricing & Billing",
+    name: "Pricing and billing",
     slug: "pricing-billing",
     icon: "CircleDollarSign",
     faqs: [
       {
         question: "How does the outcome-based pricing model work?",
         answer:
-          "Instead of charging for raw AI tokens, per-minute call durations, SMS segments, or software seats, Zero Headache uses a pure outcome-based model. You pay a flat monthly subscription that includes a set number of conversations and booked appointments. You are only billed for qualified engagements — never for empty minutes or failed connections. Outbound touches, like follow-ups and no-show recovery, count toward your conversation allotment, so there is no separate outbound module to buy.",
+          "Zero Headache uses an outcome-based model rather than charging for AI tokens, call minutes, or SMS segments. You pay a flat monthly subscription that includes a set number of conversations and booked appointments. You are billed for qualified engagements; outbound follow-ups count toward your conversation allotment.",
       },
       {
         question: "What are the pricing tiers and what do they include?",
         answer:
-          "Three plans. Launch is $997 a month plus a one-time $1,997 setup, and includes 100 booked appointments and 300 conversations a month, three locations, three lead sources, one native CRM integration plus Google Sheets, and 10 concurrent call lines. Scale is $1,997 a month plus a one-time $3,997 setup, and includes 225 booked appointments and 675 conversations a month, six locations, six lead sources, two native CRM integrations, and 20 concurrent call lines. Growth is $2,997 a month plus a one-time $5,997 setup, and includes 350 booked appointments and 1,050 conversations a month, 10 locations, 12 lead sources, three native CRM integrations, and 30 concurrent call lines.",
+          "Our tiers start with Launch at $997/mo (plus $1,997 setup), which includes 100 appointments, 300 conversations, 3 locations, and 3 lead sources. Scale is $1,997/mo (plus $3,997 setup) with 225 appointments and 675 conversations. Growth is $2,997/mo (plus $5,997 setup) with 350 appointments and 1,050 conversations. Each plan includes concurrent call lines and native CRM integrations.",
       },
       {
         question:
           "What happens if I exceed my monthly conversation or appointment limits?",
         answer:
-          "Your service continues. Overage volume beyond your plan's monthly allocation is billed at a flat rate of $15 per additional booked appointment, $5 per additional conversation, and $15 per month for each additional concurrent call line. These charges are added to your next billing cycle. There are no hidden multipliers or surprise fees.",
+          "Your service continues without interruption. Overage volume is billed at a flat rate of $15 per additional booked appointment, $5 per additional conversation, and $15 per month for each additional concurrent call line. These charges are applied to your next billing cycle.",
       },
       {
         question:
-          "Are there any hidden fees, per-minute charges, or token costs?",
+          "Are there hidden fees, per-minute charges, or token costs?",
         answer:
-          "None. Everything is bundled into your monthly subscription — phone number hosting, AI processing, voice synthesis, SMS delivery, email delivery, and platform access. You never pay for raw AI tokens, per-minute call durations, SMS segments, or platform licensing fees separately.",
+          "No. Your subscription covers phone number hosting, AI processing, voice synthesis, SMS delivery, email delivery, and platform access. You are never billed for raw AI tokens, per-minute call durations, or SMS segments separately.",
       },
       {
         question: "What does the one-time setup fee cover?",
         answer:
-          "The setup fee covers the end-to-end design, training, and deployment of your custom AI agent. Our AI experts build qualification playbooks tailored to your business, map your CRM integrations, set up telephony trunk lines, construct webhook routing, and perform real-world testing before launch. This is not a template — it is a custom-built system for your specific operations.",
+          "The setup fee covers the design, training, and deployment of your custom AI agent. Our team builds qualification playbooks, maps CRM integrations, configures telephony lines, constructs webhook routing, and performs testing before launch.",
       },
       {
         question:
           "Can I add more locations, lead sources, or CRM integrations?",
         answer:
-          "Yes. Extra locations can be configured for a flat $995 one-time setup fee per location. Extra lead sources can be added for $195 each (one-time). Extra native CRM integrations can be added for $495 each (one-time). All conversation and appointment allotments are shared dynamically across every location on your account. Google Sheets is free on every plan.",
+          "Yes. Additional locations can be configured for a $995 one-time setup fee each. Extra lead sources are $195 each, and extra native CRM integrations are $495 each. Conversation and appointment allotments are shared across all locations.",
       },
       {
         question: "Can I upgrade, downgrade, or cancel my plan?",
         answer:
-          "Yes. You can scale your subscription up or down at the end of any billing cycle. Cancellations require a 7-day written notice (sent to legal@zeroheadache.co) prior to your next renewal date. One-time setup fees are non-refundable since they cover custom developer configurations that are completed before your agent goes live.",
+          "Yes. You can adjust your subscription at the end of any billing cycle. Cancellations require a 7-day written notice sent to legal@zeroheadache.co prior to your next renewal date. Setup fees are non-refundable as they cover custom configurations completed during onboarding.",
       },
     ],
   },
 
-  // ── Setup & Onboarding ────────────────────────────────────────────────
+  // ── Setup and onboarding ────────────────────────────────────────────────
   {
-    name: "Setup & Onboarding",
+    name: "Setup and onboarding",
     slug: "setup-onboarding",
     icon: "Rocket",
     faqs: [
       {
         question: "How do I sign up for Zero Headache?",
         answer:
-          "Start by scheduling a demo. On the call, we'll walk you through the platform, learn how your business handles leads, and map out exactly how the AI system will fit into your daily operations. Since this is a fully managed service, we handle all the technical setup for you. If it's a good fit, we can usually have you live and taking calls within up to 7 business days.",
+          "Schedule a demo to discuss how your business handles leads and how we can integrate our AI into your operations. As a managed service, we handle the technical setup for you. We typically have clients live within 7 business days.",
       },
       {
         question: "How fast can we go live after signing up?",
         answer:
-          "Most businesses go live within up to 7 business days from the initial onboarding call. Our AI experts design, build, and deploy your custom agent flow — including CRM sync, qualification rules, and telephony routing — within that window. Complex multi-location or custom-CRM setups may take slightly longer.",
+          "Most businesses go live within 7 business days of the initial onboarding call. Our team handles the design, construction, and deployment of your custom agent—including CRM sync, qualification rules, and telephony routing—within that timeframe.",
       },
       {
         question: "Do I need to change my phone number or existing software?",
         answer:
-          "No. Zero Headache plugs directly into your existing phone numbers, lead channels, and CRM platforms. There is nothing to rip out, migrate, or replace. You keep the number your customers already know and the tools your team already uses.",
+          "No. Zero Headache integrates with your existing phone numbers, lead channels, and CRM software. There is no need to migrate data or replace the tools your team currently uses.",
       },
       {
-        question: "What do you actually build during the onboarding process?",
+        question: "What do you build during the onboarding process?",
         answer:
-          "We build a custom qualification playbook mapped to your real business operations — not a generic template. This includes defining your service areas, job types, qualification criteria, scheduling rules, emergency triage logic, and CRM field mappings. We also configure telephony trunk lines, webhook routing, and perform live testing before go-live.",
+          "We build a custom qualification playbook based on your business operations, including service areas, job types, qualification criteria, scheduling rules, and CRM mappings. We also configure telephony trunk lines and webhook routing and perform testing before go-live.",
       },
       {
         question: "What if I have multiple locations?",
         answer:
-          "Our Launch plan includes 3 locations, Scale includes 6, and Growth includes 10. If you need more, additional locations can be configured for a flat $995 one-time setup fee per location. All conversation and appointment allotments are shared dynamically across every location on your account.",
+          "Our plans scale based on location count. If you need more locations than your current plan allows, they can be added for a $995 one-time setup fee per location. All conversation and appointment allotments are shared across your account.",
       },
       {
         question: "Do I need any technical knowledge to get started?",
         answer:
-          "None. This is a 100% done-for-you managed service. Our team handles all the technical work — CRM integration, telephony setup, AI agent configuration, and testing. Your only job during onboarding is a brief discovery call so we can understand your business rules, service areas, and scheduling preferences.",
+          "No. This is a managed service. Our team handles CRM integration, telephony setup, and AI configuration. Your only requirement is a discovery call so we can understand your business rules and scheduling preferences.",
       },
     ],
   },
 
-  // ── CRM & Integrations ────────────────────────────────────────────────
+  // ── CRM and integrations ────────────────────────────────────────────────
   {
-    name: "CRM & Integrations",
+    name: "CRM and integrations",
     slug: "crm-integrations",
     icon: "Database",
     faqs: [
       {
         question: "Which CRMs do you integrate with?",
         answer:
-          "We natively support major CRMs including Salesforce, HubSpot, Zoho CRM, Pipedrive, GoHighLevel, ServiceTitan, Jobber, JobNimbus, AccuLynx, Dentrix, Clio, Follow Up Boss, Close, Dynamics 365, and many more. Once a lead qualifies and books an appointment, all customer details and call transcripts are pushed straight to your database with zero manual entry.",
+          "We natively support major CRMs including Salesforce, HubSpot, Zoho, Pipedrive, GoHighLevel, ServiceTitan, Jobber, JobNimbus, AccuLynx, Dentrix, Clio, Follow Up Boss, Close, and Dynamics 365. Once a lead books an appointment, all details and transcripts are pushed to your database.",
       },
       {
         question: "What if I use a CRM that is not on your supported list?",
         answer:
-          "Every plan includes Google Sheets as a free fallback CRM integration. For custom or legacy CRM databases not in our native list, our team can construct custom webhook integrations starting at a one-time $495 setup fee.",
+          "All plans include Google Sheets as a fallback integration. For custom or legacy CRM databases, our team can construct custom webhook integrations starting at a $495 one-time setup fee.",
       },
       {
         question: "How does the calendar booking integration work?",
         answer:
-          "Once the AI agent qualifies a lead, it offers open time slots pulled directly from your live calendar — whether that is Google Calendar, your CRM's native scheduler, or another scheduling tool your team already uses. The confirmed appointment syncs instantly.",
+          "Once the AI qualifies a lead, it offers open time slots pulled from your live calendar (e.g., Google Calendar or your CRM scheduler). The confirmed appointment syncs automatically.",
       },
       {
         question: "How many lead sources and CRM integrations are included?",
         answer:
-          "The Launch plan includes up to 3 lead sources and 1 native CRM integration (plus Google Sheets). Scale includes 6 lead sources and 2 CRM integrations. Growth includes 12 lead sources and 3 CRM integrations. Extra lead sources can be added for $195 each (one-time), and extra CRM integrations for $495 each (one-time).",
+          "The Launch plan includes 3 lead sources and 1 native CRM integration (plus Google Sheets). Scale includes 6 lead sources and 2 integrations, while Growth includes 12 lead sources and 3 integrations. Additional sources and integrations can be added for one-time fees.",
       },
       {
-        question: "Does the data sync happen in real time or in batches?",
+        question: "Does the data sync happen in real time?",
         answer:
-          "Real time. The moment a lead books an appointment, the confirmed booking, full conversation transcript, and all captured customer details are pushed to your CRM instantly via direct API integration or webhooks. There is no batch delay or manual export step.",
+          "Yes. The moment a lead books an appointment, the details and full conversation transcript are pushed to your CRM via API or webhooks.",
       },
     ],
   },
 
-  // ── AI & Voice Quality ────────────────────────────────────────────────
+  // ── AI and voice quality ────────────────────────────────────────────────
   {
-    name: "AI & Voice Quality",
+    name: "AI and voice quality",
     slug: "ai-voice-quality",
     icon: "AudioLines",
     faqs: [
       {
         question: "Does the AI sound robotic or artificial on phone calls?",
         answer:
-          "No. Zero Headache uses advanced voice synthesis. The AI speaks with the natural cadence of a trained receptionist. Most callers have no idea they are speaking to an AI — it sounds like a real person who knows your business.",
+          "No. We use voice synthesis to provide the natural cadence of a trained receptionist, ensuring most callers do not distinguish the AI from a human.",
       },
       {
         question: "How many languages does the AI support?",
         answer:
-          "Over 75 languages are supported automatically. The AI detects the language the customer is using — whether on a phone call, text, or DM — and responds in that same language instantly without any delay or manual switching.",
+          "The AI supports over 75 languages. It automatically detects the language used by the caller—whether via phone, text, or DM—and responds in that same language.",
       },
       {
         question:
           "What happens if the AI encounters a question it cannot answer?",
         answer:
-          "The system is designed to never freelance on answers. If a caller asks something outside the AI's trained scope — such as medical advice, legal guidance, or a highly specific technical question — the system immediately escalates the call to a human on your team. The AI qualifies and books based strictly on rules you approve, nothing more.",
+          "The system is restricted to your trained scope. If a caller asks something outside that scope—such as specific medical or legal advice—the system escalates the conversation to your team.",
       },
       {
         question: "How is the AI trained for my specific business?",
         answer:
-          "During onboarding, our AI engineers build a custom qualification playbook based on your actual business operations — your service areas, job types, pricing tiers, emergency triage criteria, and scheduling rules. The AI is not running on a generic template. We also continuously tune prompts and analyze conversation logs to improve performance over time.",
+          "During onboarding, our engineers build a custom qualification playbook based on your specific business operations, including service areas, job types, and scheduling rules. We continuously analyze conversation logs to optimize performance.",
       },
       {
         question: "Can callers tell they are speaking with an AI?",
         answer:
-          "In the vast majority of cases, no. The voice synthesis is designed to sound indistinguishable from a human receptionist. If a caller directly asks whether they are speaking to an AI, the system will answer honestly per your configuration preferences.",
+          "Typically, no. The voice synthesis is designed to sound like a human receptionist. If a caller explicitly asks, the system will answer honestly per your preferences.",
       },
       {
         question: "What if customers want to speak to a person?",
         answer:
-          "Zero Headache detects when callers prefer to speak with a human by analyzing tone, hesitation, and repeated questions. The AI agent transfers them to your pre-configured human executive when needed.",
+          "The AI identifies cues, such as tone or repeated questions, indicating a preference for human interaction and will transfer the call to your team.",
       },
     ],
   },
 
-  // ── Compliance & Security ─────────────────────────────────────────────
+  // ── Compliance and security ─────────────────────────────────────────────
   {
-    name: "Compliance & Security",
+    name: "Compliance and security",
     slug: "compliance-security",
     icon: "ShieldCheck",
     faqs: [
       {
         question: "Can Zero Headache operate in HIPAA-regulated environments?",
         answer:
-          "Yes. We offer HIPAA business associate agreements (BAAs) and zero-data-retention options for healthcare practices. The AI agent qualifies and books appointments based strictly on rules you approve — it never advises, prescribes, or freelances on medical subject matter. If a caller asks for medical advice, the system routes them to a human immediately.",
+          "Yes. We offer HIPAA business associate agreements (BAAs) and zero-data-retention as paid add-ons for healthcare practices, scoped and priced during the onboarding call. The AI qualifies and books appointments based on your approved rules and does not provide medical advice. If medical questions arise, the system escalates to a human.",
       },
       {
         question:
           "Is the service safe for law firms and other regulated fields?",
         answer:
-          "Yes. The AI agent operates strictly within the qualification and booking rules you define. It never provides legal advice or opinions. For calls that require professional judgment, the system escalates to your human team instantly. Zero-data-retention configurations are available for high-security environments.",
+          "Yes. The AI operates within your defined rules and does not provide legal advice. For matters requiring professional judgment, the system escalates to your team. Zero-data-retention configurations are available for high-security requirements.",
       },
       {
-        question: "What is your SLA guarantee and how does it work?",
+        question: "What is your SLA guarantee?",
         answer:
-          "Every call is answered under 10 seconds, 24/7, while a call line is available. On top of that, your first deployment comes with a 30-day performance guarantee: if we can't match the agreed booked appointments in the first 30 days after going live, then your second month is on us. If all your contracted lines are busy at once, new callers are queued or captured by callback.",
+          "Every call is answered in under 10 seconds, provided a call line is available. We offer a 30-day performance guarantee: if we do not meet the agreed number of booked appointments in your first 30 days, your second month is free.",
       },
       {
         question: "Who owns the data captured during conversations?",
         answer:
-          "You do. All lead data, conversation transcripts, booking records, and customer details captured through Zero Headache are your business data. They sync to your CRM and remain fully under your control. We do not sell, share, or repurpose your customer data.",
+          "You do. All lead data, transcripts, and booking records are your property. They sync to your CRM and remain under your control. We do not sell or share your data.",
       },
       {
         question:
           "What security options are available for sensitive industries?",
         answer:
-          "Beyond standard encryption and access controls, we offer zero-data-retention configurations where conversation data is purged after CRM sync, HIPAA BAA signing for healthcare, and franchise configurations with unified billing dashboards and per-location access controls. Enterprise and franchise organizations with custom compliance needs can contact us for tailored security arrangements.",
+          "We offer encryption, zero-data-retention configurations, and HIPAA BAA signing as a paid add-on for healthcare. Franchise and enterprise organizations can request custom compliance arrangements.",
       },
       {
-        question: "How does Zero Headache ensure I never miss a new lead?",
+        question: "How does Zero Headache ensure I never miss a lead?",
         answer:
-          "We run multiple backups for our system across the globe. If a server ever goes down, another takes over instantly so all of the incoming leads are always answered.",
+          "We operate with redundant infrastructure across multiple regions to ensure continuous service, even if one server experiences an issue.",
       },
     ],
   },
 
-  // ── Channels & Coverage ───────────────────────────────────────────────
+  // ── Channels and coverage ───────────────────────────────────────────────
   {
-    name: "Channels & Coverage",
+    name: "Channels and coverage",
     slug: "channels-coverage",
     icon: "Globe",
     faqs: [
@@ -270,7 +270,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "Does the service operate after business hours?",
         answer:
-          "Yes — 24 hours a day, 7 days a week, 365 days a year. The AI agent handles inquiries outside of standard business hours with the same speed and quality as it does at noon on a Tuesday.",
+          "Yes, 24 hours a day, 7 days a week, 365 days a year. The AI agent handles inquiries outside of standard business hours with the same speed and quality as it does at noon on a Tuesday.",
       },
       {
         question: "How do concurrent call lines work?",

@@ -203,7 +203,7 @@ export const channelPages: Record<string, ChannelPageData> = {
 
   "ai-chatbot": {
     slug: "ai-chatbot",
-    name: "AI Chatbot on Website",
+    name: "AI chatbot on website",
     eyebrow: "CHATBOT",
     iconName: "BotMessageSquare",
     headline:
@@ -221,7 +221,7 @@ export const channelPages: Record<string, ChannelPageData> = {
         label: "AI qualifies",
         heading: "The bot asks about the project",
         description:
-          "The visitor asks a question, and the AI answers it while seamlessly moving into your qualification questions, verifying location and service type.",
+          "The visitor asks a question, and the AI answers it, then moves into your qualification questions.",
       },
       {
         label: "Booking confirmed",
@@ -250,7 +250,7 @@ export const channelPages: Record<string, ChannelPageData> = {
       {
         question: "How does it integrate with my website?",
         answer:
-          "We embed a lightweight chat script on your site. Setup typically takes up to 7 business days.",
+          "We embed a lightweight chat script on your site. Setup typically takes within 7 business days.",
       },
       {
         question: "What if a visitor asks a question outside my service scope?",
@@ -261,7 +261,7 @@ export const channelPages: Record<string, ChannelPageData> = {
 
   "contact-form": {
     slug: "contact-form",
-    name: "Contact Form on Website",
+    name: "Contact form on website",
     eyebrow: "FORM",
     iconName: "Form",
     headline: "A form submission is a race against your competitors.",
@@ -623,7 +623,7 @@ export const channelPages: Record<string, ChannelPageData> = {
       {
         question: "Will this improve my Google LSA ranking?",
         answer:
-          "Google LSA rankings heavily factor in responsiveness. Instant follow-ups ensure your response metrics remain at the top tier.",
+          "Google LSA rankings factor in responsiveness. Instant follow-ups ensure your response metrics remain at the top tier.",
       },
     ],
   },
