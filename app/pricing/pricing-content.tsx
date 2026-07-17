@@ -1,6 +1,6 @@
 "use client";
 
-import { Star, CalendarClock } from "lucide-react";
+import { CalendarClock } from "lucide-react";
 import Pricing from "@/components/pricing";
 import { motion } from "motion/react";
 import Link from "next/link";
@@ -68,39 +68,48 @@ export default function PricingContent() {
               transition={{ duration: 0.5, delay: 0.25 }}
               className="flex flex-col sm:flex-row items-center justify-center gap-4 text-center sm:text-left py-6 md:py-8"
             >
-              {/* Avatar Stack */}
+              {/* Operator avatars */}
               <div className="flex -space-x-3 overflow-hidden">
                 {[
-                  "/testimonials/alex.webp",
-                  "/testimonials/chloe.webp",
-                  "/testimonials/david.webp",
-                  "/testimonials/james.webp",
-                  "/testimonials/nina.webp",
-                ].map((src, idx) => (
+                  {
+                    src: "/testimonials/david.webp",
+                    label: "Sipho Mahlangu, roofing, Johannesburg",
+                  },
+                  {
+                    src: "/testimonials/james.webp",
+                    label: "Hamish Caldwell, auto repair, Manchester",
+                  },
+                  {
+                    src: "/testimonials/alex.webp",
+                    label: "Sander de Vries, dental practices, Amsterdam",
+                  },
+                  {
+                    src: "/testimonials/chloe.webp",
+                    label: "Camille Laurent, med spas, Paris",
+                  },
+                  {
+                    src: "/testimonials/nina.webp",
+                    label: "Lucía Vargas, cleaning services, Madrid",
+                  },
+                ].map((avatar) => (
                   <Image
-                    key={src}
-                    src={src}
-                    alt={`Client Avatar ${idx + 1}`}
+                    key={avatar.src}
+                    src={avatar.src}
+                    alt={avatar.label}
+                    title={avatar.label}
                     width={48}
                     height={48}
-                    className="inline-block h-12 w-12 rounded-full border-brand/50 border-2 object-cover"
+                    className="inline-block h-12 w-12 rounded-full border-brand/30 border-2 object-cover"
                   />
                 ))}
               </div>
-              {/* Trust Text & Stars */}
+              {/* Trust line */}
               <div className="flex flex-col items-center sm:items-start gap-1">
-                <div className="flex items-center gap-0.5">
-                  {Array.from({ length: 5 }).map((_, i) => (
-                    <Star key={i} className="w-4 h-4 fill-accent text-accent" />
-                  ))}
-                  <span className="text-base font-sans font-bold text-muted ml-1.5">
-                    Operators who stopped missing calls.
-                  </span>
-                </div>
-                <p className="text-sm font-sans font-semibold text-main leading-tight">
-                  Trusted by the{" "}
-                  <span className="text-brand font-bold">fastest growing</span>{" "}
-                  service businesses.
+                <p className="text-base font-sans font-bold text-main leading-tight">
+                  100+ Operators have stopped missing leads.
+                </p>
+                <p className="text-sm font-sans font-medium text-muted leading-tight">
+                  HVAC, roofing, dental, law firms, med spas, and more.
                 </p>
               </div>
             </motion.div>

@@ -1,6 +1,6 @@
 # Zero Headache
 
-> Fully managed AI service that answers every inbound lead for local service businesses — phone, SMS, email, web chat, lead forms, and social DMs — qualifies each one against the business's own rules, and books the appointment onto the calendar. Runs 24/7 in 75+ languages. Pricing starts at $997/month.
+> Fully managed AI service that answers every inbound lead for local service businesses. Phone, SMS, email, web chat, lead forms, and social DMs. Qualifies each one against the business's own rules, and books the appointment onto the calendar. Runs 24/7 in 75+ languages. Pricing starts at $997/month.
 
 ## Site Index
 
@@ -10,8 +10,8 @@
 ### Company info
 
 - [About](https://zeroheadache.co/about): Who we are, the founder, and why this exists
-- [Pricing](https://zeroheadache.co/pricing): Three plans from $997/month to $2,997/month — flat-rate, outcome-based billing
-- [Case studies](https://zeroheadache.co/case-studies): Real deployment results from roofing, HVAC, legal, solar, and more
+- [Pricing](https://zeroheadache.co/pricing): Three plans from $997/month to $2,997/month, flat-rate and outcome-based billing
+- [Case studies](https://zeroheadache.co/case-studies): Real deployment results from roofing, HVAC, legal, solar, dental, and more
 - [FAQ](https://zeroheadache.co/faq): 60+ answers across general, pricing, technical, compliance, and channel topics
 - [Solutions](https://zeroheadache.co/solutions): The three core AI systems Zero Headache offers
 - [Contact](https://zeroheadache.co/contact): Reach the team at contact@zeroheadache.co
@@ -19,7 +19,7 @@
 
 ### Channels covered
 
-- [Phone/Voice](https://zeroheadache.co/channels/phone-voice): AI answers calls under 10 seconds
+- [Phone/Voice](https://zeroheadache.co/channels/phone-voice): AI answers calls in under 10 seconds
 - [SMS/Text](https://zeroheadache.co/channels/sms-text): Instant text replies and booking
 - [Email](https://zeroheadache.co/channels/email): Inbox triage, reply, and CRM sync
 - [AI Chatbot](https://zeroheadache.co/channels/ai-chatbot): Website chat widget that qualifies and books
@@ -27,7 +27,7 @@
 - [Facebook leads](https://zeroheadache.co/channels/facebook-leads): Instant follow-up on Meta lead form submissions
 - [Messenger DMs](https://zeroheadache.co/channels/messenger-dms): Qualify and book inside Messenger
 - [Instagram leads](https://zeroheadache.co/channels/instagram-leads): Same instant follow-up as Facebook
-- [Instagram DMs](https://zeroheadache.co/channels/instagram-dms): Reply, qualify, book from Stories/Reels/posts
+- [Instagram DMs](https://zeroheadache.co/channels/instagram-dms): Reply, qualify, book from Stories, Reels, and posts
 - [WhatsApp DMs](https://zeroheadache.co/channels/whatsapp-dms): Language-detected replies and booking
 - [Google LSA](https://zeroheadache.co/channels/google-lsa): Callback within seconds of ad submission
 - [Telegram DMs](https://zeroheadache.co/channels/telegram-dms): International and tech audiences
@@ -70,7 +70,7 @@
 Most local service businesses lose leads to speed. A customer calls at 9 PM, gets voicemail, and dials the next name on the list. A DM sits unread until morning. A form submission goes to an inbox someone checks at lunch. The lead cools in minutes.
 
 Real examples from deployments:
-- A wellness clinic lost 40% of after-hours GLP-1 inquiries because DMs went unanswered until morning.
+- A wellness clinic lost roughly 40% of after-hours GLP-1 inquiries because DMs went unanswered until morning.
 - An HVAC contractor dropped more than 20% of emergency repair calls during a heatwave because the dispatch line flooded.
 - A roofing company missed storm-damage calls while crews were on other roofs.
 - A plumber's after-hours answering service sent burst-pipe callers to voicemail.
@@ -81,7 +81,7 @@ Hiring people to cover 24/7 across phone, text, email, web chat, and six social 
 
 ## The Solution: Three AI Systems, One Platform
 
-Zero Headache operates as one unified AI agent that powers three interconnected systems:
+Zero Headache is one unified AI agent that powers three interconnected systems.
 
 ### System 1: Omnichannel Lead Capture (Text & Chat Channels)
 When a customer submits a form, sends an Instagram DM, or opens website chat, they expect an answer immediately.
@@ -92,13 +92,13 @@ When a customer submits a form, sends an Instagram DM, or opens website chat, th
 
 ### System 2: 24/7 AI Voice Receptionist
 Dispatchers and technicians should focus on the job, not on triaging incoming calls.
-- Picks up every call in <10 seconds (no hold times or missed calls).
+- Picks up every call in under 10 seconds. No hold times, no missed calls.
 - Sounds natural and covers after-hours, overflow, and weekends.
 - Checks calendar availability in real time to schedule jobs.
-- Live-transfers specific issue types (like emergencies or complex questions) to human staff.
+- Live-transfers specific issue types, like emergencies or complex questions, to human staff.
 
 ### System 3: Automated Outbound Follow-Up & Reactivation
-Answering leads is only half the battle. Significant revenue sits in leads that went quiet, customers who canceled, or past clients who need routine maintenance.
+Answering leads is only half the work. Significant revenue sits in leads that went quiet, customers who canceled, or past clients who need routine maintenance.
 - Follows up with unresponsive quotes via multi-touch text and email sequences.
 - Automatically attempts to reschedule no-shows.
 - Requests reviews after completed jobs.
@@ -111,7 +111,7 @@ If the same lead reaches out on two channels, the agent recognizes them contextu
 
 ## Channels covered (12 total)
 
-- Phone/voice — answers in <10 seconds, handles after-hours and overflow
+- Phone/voice — answers in under 10 seconds, handles after-hours and overflow
 - SMS/text — inbound texts get a reply in seconds with back-and-forth qualification
 - Email — scans the inbox, tells service requests from spam, replies with booking options
 - Web chat — visitor gets greeted, qualifies inside the chat, books without leaving the page
@@ -128,17 +128,18 @@ If the same lead reaches out on two channels, the agent recognizes them contextu
 
 ## Industries served
 
-- HVAC and heating/cooling — emergency calls worth $450 to $2,500
-- Plumbing — burst pipes cause $10,000/hour in damage; agent walks callers through shutoff
-- Roofing and exterior contractors — first roofer to inspect a storm claim usually wins it
-- Electrical contractors — separates midnight panel emergencies from scheduled rewiring quotes
-- Pest and termite control — books same-day inspections and offers recurring protection plans
-- Solar installers — verifies homeownership, electric bill, and roof shade before dispatch
-- Med spas and aesthetics — books late-night consultations while interest is highest
-- Weight-loss and wellness clinics — qualifies GLP-1 inquiries and books intake consultations
-- Dental practices — after-hours booking with HIPAA-aware handling
-- Law firms — conflict checks, matter qualification, and intake booking (first firm to answer gets the case)
-- Elderly care and in-home services — answers at 2 AM with warmth, qualifies care level, books assessments
+- HVAC and heating/cooling, emergency calls worth $450 to $2,500
+- Plumbing, burst pipes can cause $10,000/hour in damage; the agent walks callers through shutoff
+- Roofing and exterior contractors, first roofer to inspect a storm claim usually wins it
+- Electrical contractors, separates midnight panel emergencies from scheduled rewiring quotes
+- Pest and termite control, books same-day inspections and offers recurring protection plans
+- Solar installers, verifies homeownership, electric bill, and roof shade before dispatch
+- Med spas and aesthetics, books late-night consultations while interest is highest
+- Weight-loss and wellness clinics, qualifies GLP-1 inquiries and books intake consultations
+- Law firms, conflict checks, matter qualification, and intake booking. The first firm to answer gets the case.
+- Elderly care and in-home services, answers at 2 AM with warmth, qualifies care level, books assessments
+
+Dental practices are supported on a case-by-case basis with HIPAA-aware handling and business associate agreements. A dedicated dental industry page is on the roadmap.
 
 ---
 
@@ -206,10 +207,10 @@ Data syncs in real time, not in batches. The moment a lead books, the booking, t
 
 ## Getting started
 
-Most businesses go live within up to 7 business days:
+Most businesses go live within 7 business days:
 
 1. Discovery call — walk through the platform, learn the business's lead handling
-2. Playbook build — custom qualification playbook from actual operations (not a template)
+2. Playbook build — custom qualification playbook from actual operations, not a template
 3. Channel and CRM wiring — connect existing phone number, lead channels, CRM
 4. Go-live — agent is switched on, team walks in to dispatch-ready booked jobs
 
@@ -226,7 +227,7 @@ Alap Putatunda founded and runs Zero Headache. He ran a pharmaceutical company f
 ## FAQ
 
 **What does Zero Headache do?**
-It answers every inbound lead — phone, text, email, web chat, lead forms, social DMs — qualifies each one against the business's own rules, books the appointment onto the calendar, syncs it to the CRM, and then follows up with leads who went quiet, recovers no-shows, and reactivates dormant customers. It runs 24/7.
+It answers every inbound lead, phone, text, email, web chat, lead forms, and social DMs, qualifies each one against the business's own rules, books the appointment onto the calendar, syncs it to the CRM, and then follows up with leads who went quiet, recovers no-shows, and reactivates dormant customers. It runs 24/7.
 
 **Is this a marketing or lead-generation agency?**
 No. Zero Headache does not run ads, SEO, websites, or lead generation. It makes sure the leads a business already pays for actually get answered, qualified, and booked.
@@ -247,7 +248,7 @@ A flat monthly subscription includes a set number of conversations and booked ap
 No. Phone number hosting, AI processing, voice synthesis, message delivery, and platform access are bundled in.
 
 **How fast can we go live?**
-Within up to 7 business days of the onboarding call.
+Within 7 business days of the onboarding call.
 
 **Do we need to change our phone number or software?**
 No. Zero Headache plugs into the existing phone numbers, lead channels, and CRM platforms.
@@ -265,7 +266,7 @@ It never freelances. If a caller asks for medical advice, legal guidance, or any
 Yes. Business associate agreements and zero-data-retention options are available.
 
 **What is the SLA?**
-Every lead is answered in under 60 seconds, 24/7. 99.5% uptime SLA. First 30-day performance guarantee: if we can't match the agreed booked appointments in the first 30 days after going live, then your second month is on us.
+Every phone call is answered in under 10 seconds, 24/7, while a call line is available. Text, email, DM, and form inquiries get a response in under 60 seconds. 99.5% monthly uptime SLA, with a pro-rated credit as the remedy. First 30-day performance guarantee: if we do not match the agreed booked appointments in the first 30 days after going live, your second month is free.
 
 **Who owns the data?**
 The business does. All lead data, transcripts, booking records, and customer details belong to the business.

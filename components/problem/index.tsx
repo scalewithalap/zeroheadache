@@ -232,7 +232,7 @@ function ProblemInteractive() {
       <motion.div
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
-        viewport={{ once: true, margin: "-100px" }}
+        viewport={{ once: true, margin: "-50px" }}
         transition={{ duration: 0.5, delay: 0.15 }}
         className="absolute -top-21.5 -right-21.5 z-10 scale-75 hidden md:block"
       >
