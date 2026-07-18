@@ -8,8 +8,9 @@ import Faq from "@/components/faq";
 import FounderNote from "@/components/founder";
 import Link from "next/link";
 import { contactFaqs } from "@/lib/faqs";
-import Image from "next/image";
+import { TrustLine } from "@/components/shared/trust-line";
 import { CalendarClock } from "lucide-react";
+import LogoMarquee from "@/components/shared/logo-marquee";
 
 export default function ContactContent() {
   return (
@@ -52,78 +53,12 @@ export default function ContactContent() {
               transition={{ duration: 0.25, delay: 0.2 }}
               className="text-lg md:text-xl text-main font-medium mx-auto max-w-4xl"
             >
-              Call the number below. Our AI receptionist picks up in under 10
-              seconds, the same speed it answers for your customers. Test the
-              voice and the latency yourself. Want a human instead? Email or
-              WhatsApp us and we will reply within one business day.
+              Speak with our AI receptionist to test the voice and the latency
+              yourself. Want a human instead? Email or book a call and we will
+              get back to you as soon as possible.
             </motion.p>
 
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.25 }}
-              className="flex flex-col sm:flex-row items-center justify-center gap-4 text-center sm:text-left py-6 md:py-8"
-            >
-              {/* Operator avatars */}
-              <div className="flex -space-x-3 overflow-hidden">
-                {[
-                  {
-                    src: "/testimonials/david.webp",
-                    label: "Sipho Mahlangu, roofing, Johannesburg",
-                  },
-                  {
-                    src: "/testimonials/james.webp",
-                    label: "Hamish Caldwell, auto repair, Manchester",
-                  },
-                  {
-                    src: "/testimonials/alex.webp",
-                    label: "Sander de Vries, dental practices, Amsterdam",
-                  },
-                  {
-                    src: "/testimonials/chloe.webp",
-                    label: "Camille Laurent, med spas, Paris",
-                  },
-                  {
-                    src: "/testimonials/nina.webp",
-                    label: "Lucía Vargas, cleaning services, Madrid",
-                  },
-                ].map((avatar) => (
-                  <Image
-                    key={avatar.src}
-                    src={avatar.src}
-                    alt={avatar.label}
-                    title={avatar.label}
-                    width={48}
-                    height={48}
-                    className="inline-block h-12 w-12 rounded-full border-brand/30 border-2 object-cover"
-                  />
-                ))}
-              </div>
-              {/* Trust line */}
-              <div className="flex flex-col items-center sm:items-start gap-1">
-                <p className="text-base font-sans font-bold text-main leading-tight">
-                  100+ Operators have stopped missing leads.
-                </p>
-                <p className="text-sm font-sans font-medium text-muted leading-tight">
-                  HVAC, roofing, dental, law firms, med spas, and more.
-                </p>
-              </div>
-            </motion.div>
-
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.25, delay: 0.3 }}
-              className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4 w-full sm:w-auto mx-auto"
-            >
-              <Link
-                href="/book-a-call"
-                className="inline-flex items-center justify-center gap-2 bg-brand text-white hover:text-brand font-semibold px-5 py-2.5 rounded-full hover:bg-transparent border-2 border-brand transition-all duration-200 shadow-md hover:shadow-lg group text-base text-center cursor-pointer"
-              >
-                Book a Call
-                <CalendarClock className="w-4 h-4" />
-              </Link>
-            </motion.div>
+            <TrustLine className="pt-6 md:pt-8" />
           </div>
 
           {/* Contact Cards Grid */}
@@ -139,14 +74,14 @@ export default function ContactContent() {
                 Zeha (AI Receptionist)
               </h2>
               <p className="text-base md:text-lg text-muted font-medium mb-6 max-w-md leading-snug">
-                Call our AI receptionist directly from your mobile. It picks up
-                in under 5 seconds.
+                Ask for a callback or call our AI receptionist directly from
+                your mobile. It picks up in &lt;10 seconds.
               </p>
               <Link
-                href="tel:+14244607084"
+                href="/try-our-ai"
                 className="inline-block px-6 py-3 rounded-xl bg-brand text-white hover:text-brand border border-brand/50 font-sans text-md font-semibold hover:bg-transparent transition-colors"
               >
-                +1 (424) 460-7084
+                Talk to Our AI
               </Link>
             </motion.div>
 
@@ -182,22 +117,23 @@ export default function ContactContent() {
                     Sales & Support
                   </h2>
                   <p className="text-base md:text-lg text-white/90 mb-6 max-w-md leading-snug">
-                    Our current & new clients can reach our human team directly
-                    via email or WhatsApp.
+                    Our current & new clients can reach our executives directly
+                    via email or booking a call.
                   </p>
                   <div className="flex flex-col md:flex-row md:items-center gap-2.5 md:gap-4">
                     <Link
                       href="mailto:contact@zeroheadache.co"
-                      className="inline-block px-6 py-3 rounded-xl border border-success/50 bg-transparent text-success hover:text-main font-sans text-md font-semibold hover:bg-success transition-colors"
+                      className="inline-block px-6 py-3 rounded-xl border border-success/50 hover:bg-transparent hover:text-success text-main font-sans text-md font-semibold bg-success transition-colors"
                     >
                       contact@zeroheadache.co
                     </Link>
                     <Link
-                      href="https://wa.me/917980301128"
+                      href="/book-a-call"
                       target="_blank"
-                      className="inline-block px-6 py-3 rounded-xl border border-accent-2/50 bg-transparent text-accent-2 hover:text-main font-sans text-md font-semibold hover:bg-accent-2 transition-colors"
+                      className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl border border-accent-2/50 hover:bg-transparent hover:text-accent-2 text-main font-sans text-md font-semibold bg-accent-2 transition-colors"
                     >
-                      WhatsApp
+                      Book a Call
+                      <CalendarClock className="w-4 h-4" />
                     </Link>
                   </div>
                 </div>
@@ -245,6 +181,14 @@ export default function ContactContent() {
           </div>
         </div>
       </section>
+
+      <motion.div
+        initial={{ opacity: 0, y: 20 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.25, delay: 0.35 }}
+      >
+        <LogoMarquee className="pt-7 md:pt-14 md:pb-1 pb-0.5 bg-surface relative z-10" />
+      </motion.div>
 
       {/* ─── Testimonials Section ─── */}
       <TestimonialsSection className="bg-surface" />

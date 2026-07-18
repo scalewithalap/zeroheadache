@@ -35,10 +35,10 @@
   --surface-2: #f1ebe1;
   --text: #0f0f10;
   --text-muted: #35353a;
-  --brand: #0400da;
+  --brand: #7437ba; /* #0400da */
   --accent: #ff3300;
-  --accent-2: #b3a3ff;
-  --accent-3: #bfe3ff;
+  --accent-2: #d8b6ff; /* #b3a3ff */
+  --accent-3: #ffcdc0; /* #bfe3ff */
   --success: #13e800;
   --success-dark: #12b600;
   --border: rgba(20, 20, 30, 0.1);
@@ -160,7 +160,11 @@ h6 {
 }
 
 .text-gradient {
-  background: linear-gradient(145deg, #0400ff 0%, #ff2a00 100%);
+  background: linear-gradient(
+    145deg,
+    var(--brand) 0%,
+    var(--accent) 100%
+  ); /* linear-gradient(145deg, #7700ff 0%, var(--accent) 100%); */
   -webkit-background-clip: text;
   color: transparent;
   -webkit-text-fill-color: transparent;

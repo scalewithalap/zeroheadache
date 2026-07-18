@@ -96,22 +96,26 @@ export const LogoMarquee = memo(function LogoMarquee({
   return (
     <div
       className={`w-screen relative left-1/2 -translate-x-1/2 overflow-x-hidden flex flex-col items-center justify-center ${className || "md:py-4 py-2"}`}
-      style={{
-        maskImage:
-          "linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%)",
-        WebkitMaskImage:
-          "linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%)",
-      }}
     >
-      <LogoLoop
-        logos={ALL_MARQUEE_LOGOS}
-        speed={speed}
-        direction="left"
-        gap={64}
-        width="100%"
-        pauseOnHover={pauseOnHover}
-        ariaLabel="Integrations and AI partner logos"
-      />
+      <div
+        className="w-full overflow-hidden flex flex-col items-center justify-center"
+        style={{
+          maskImage:
+            "linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%)",
+          WebkitMaskImage:
+            "linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%)",
+        }}
+      >
+        <LogoLoop
+          logos={ALL_MARQUEE_LOGOS}
+          speed={speed}
+          direction="left"
+          gap={64}
+          width="100%"
+          pauseOnHover={pauseOnHover}
+          ariaLabel="Integrations and AI partner logos"
+        />
+      </div>
     </div>
   );
 });

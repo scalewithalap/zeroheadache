@@ -13,7 +13,7 @@ import {
   ReceptionistSystem,
   OutboundSystem,
 } from "@/components/solutions/visuals";
-import Image from "next/image";
+import { TrustLine } from "@/components/shared/trust-line";
 import { LogoMarquee } from "@/components/shared/logo-marquee";
 
 export default function SolutionsContent() {
@@ -45,9 +45,10 @@ export default function SolutionsContent() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl sm:text-5xl md:text-7xl font-serif text-main mx-auto mb-2 md:mb-4 leading-none tracking-tight ml-2.5"
+            className="italic text-4xl sm:text-5xl md:text-7xl font-serif text-main mx-auto mb-2 md:mb-4 leading-20 tracking-tight ml-2.5"
           >
-            One Agent, Three Jobs.{" "}
+            One Agent, Three Jobs.
+            <br />
             <span className="text-gradient-underline">
               Done Better than Humans.
             </span>
@@ -56,7 +57,7 @@ export default function SolutionsContent() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-lg md:text-xl text-main font-medium mx-auto max-w-7xl md:px-4"
+            className="text-lg md:text-xl text-main font-medium mx-auto max-w-4xl md:px-12"
           >
             Zero Headache is one AI agent that captures leads across every
             channel, answers every call, and follows up with the ones who went
@@ -64,67 +65,17 @@ export default function SolutionsContent() {
             customer to voicemail.
           </motion.p>
 
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.25 }}
-            className="flex flex-col sm:flex-row items-center justify-center gap-4 text-center sm:text-left py-6 md:py-8"
-          >
-            {/* Operator avatars */}
-            <div className="flex -space-x-3 overflow-hidden">
-              {[
-                {
-                  src: "/testimonials/david.webp",
-                  label: "Sipho Mahlangu, roofing, Johannesburg",
-                },
-                {
-                  src: "/testimonials/james.webp",
-                  label: "Hamish Caldwell, auto repair, Manchester",
-                },
-                {
-                  src: "/testimonials/alex.webp",
-                  label: "Sander de Vries, dental practices, Amsterdam",
-                },
-                {
-                  src: "/testimonials/chloe.webp",
-                  label: "Camille Laurent, med spas, Paris",
-                },
-                {
-                  src: "/testimonials/nina.webp",
-                  label: "Lucía Vargas, cleaning services, Madrid",
-                },
-              ].map((avatar) => (
-                <Image
-                  key={avatar.src}
-                  src={avatar.src}
-                  alt={avatar.label}
-                  title={avatar.label}
-                  width={48}
-                  height={48}
-                  className="inline-block h-12 w-12 rounded-full border-brand/30 border-2 object-cover"
-                />
-              ))}
-            </div>
-            {/* Trust line */}
-            <div className="flex flex-col items-center sm:items-start gap-1">
-              <p className="text-base font-sans font-bold text-main leading-tight">
-                100+ Operators have stopped missing leads.
-              </p>
-              <p className="text-sm font-sans font-medium text-muted leading-tight">
-                HVAC, roofing, dental, law firms, med spas, and more.
-              </p>
-            </div>
-          </motion.div>
+          <TrustLine className="py-6 md:py-8" />
 
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.25, delay: 0.3 }}
-            className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4 w-full sm:w-auto mx-auto"
+            className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4 w-full sm:w-auto mx-auto pt-1.5 md:pt-3"
           >
             <Link
               href="/book-a-call"
-              className="inline-flex items-center justify-center gap-2 bg-brand text-white hover:text-brand font-semibold px-5 py-2.5 rounded-full hover:bg-transparent border-2 border-brand transition-all duration-200 shadow-md hover:shadow-lg group text-base text-center cursor-pointer"
+              className="inline-flex items-center justify-center gap-2 bg-brand text-white hover:text-brand font-semibold px-5 py-2.5 rounded-xl hover:bg-transparent border-2 border-brand transition-all duration-200 shadow-md hover:shadow-lg group text-base md:text-lg text-center cursor-pointer"
             >
               Book a Call
               <CalendarClock className="w-4 h-4" />
@@ -136,7 +87,7 @@ export default function SolutionsContent() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.25, delay: 0.35 }}
           >
-            <LogoMarquee className="pt-8 md:pt-16 pb-5 md:pb-10 relative z-10" />
+            <LogoMarquee className="pt-6 md:pt-12 pb-4 md:pb-8 relative z-10" />
           </motion.div>
         </div>
       </section>

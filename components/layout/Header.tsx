@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useEffect, useRef } from "react";
+import React, { useState, useEffect } from "react";
 import {
   ArrowRight,
   Menu,
@@ -20,79 +20,29 @@ import {
   ShieldCheck,
   UsersRound,
 } from "lucide-react";
-import {
-  motion,
-  AnimatePresence,
-  useScroll,
-  useMotionValueEvent,
-} from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-
 import Image from "next/image";
 import { industries } from "@/lib/industries";
 
 export default function Navbar() {
   const pathname = usePathname();
-  const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-  const [isHidden, setIsHidden] = useState(false);
-  const [mounted, setMounted] = useState(false);
-  const isInitialScroll = useRef(true);
-  const upScrollRef = useRef<number>(0);
-
-  const { scrollY } = useScroll();
-
-  useMotionValueEvent(scrollY, "change", (latest) => {
-    if (isInitialScroll.current) return;
-    const previous = scrollY.getPrevious() ?? 0;
-    const diff = latest - previous;
-
-    if (latest > 20) {
-      setIsScrolled(true);
-    } else {
-      setIsScrolled(false);
-    }
-
-    // Ignore huge jumps from page refresh
-    if (Math.abs(diff) > 150) return;
-
-    if (diff > 0) {
-      // Scrolling down: reset accumulator and hide if past threshold
-      upScrollRef.current = 0;
-      if (latest > 150) {
-        setIsHidden(true);
-      }
-    } else if (diff < 0) {
-      // Scrolling up: accumulate distance
-      upScrollRef.current += Math.abs(diff);
-
-      // Reveal if accumulated > 150px or back near the top
-      if (upScrollRef.current > 150 || latest <= 50) {
-        setIsHidden(false);
-      }
-    }
-  });
+  const [isScrolled, setIsScrolled] = useState(false);
 
   useEffect(() => {
-    setMounted(true);
-    if (typeof window !== "undefined") {
+    const handleScroll = () => {
       setIsScrolled(window.scrollY > 20);
-    }
-    const timer = setTimeout(() => {
-      isInitialScroll.current = false;
-    }, 50);
-    return () => clearTimeout(timer);
+    };
+
+    handleScroll();
+    window.addEventListener("scroll", handleScroll);
+    return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
   useEffect(() => {
-    setIsHidden(false);
-    if (typeof window !== "undefined") {
-      setIsScrolled(window.scrollY > 20);
-    } else {
-      setIsScrolled(false);
-    }
-    upScrollRef.current = 0;
+    setIsMobileMenuOpen(false);
   }, [pathname]);
 
   const industryIcons: Record<string, React.ReactNode> = {
@@ -157,27 +107,14 @@ export default function Navbar() {
 
   return (
     <>
-      <motion.header
-        initial="visible"
-        variants={{
-          visible: { y: 0 },
-          hidden: { y: "-100%" },
-        }}
-        animate={isHidden ? "hidden" : "visible"}
-        transition={{ type: "spring", stiffness: 300, damping: 30, mass: 1 }}
-        className={`fixed top-0 left-0 right-0 z-50 ${mounted ? "transition-all duration-300" : ""} ${
+      <header
+        className={`fixed top-0 left-0 border-b right-0 z-50 transition-all duration-300 ${
           isScrolled
-            ? "py-1.25 backdrop-blur-md border border-transparent"
-            : "py-1 border-b border-border/80 backdrop-blur-md"
+            ? "bg-surface shadow-sm backdrop-blur-lg border-transparent py-2 md:py-2.5"
+            : "bg-transparent border-border/80 backdrop-blur-md py-3 md:py-3.5"
         }`}
       >
-        <div
-          className={`mx-auto max-w-7xl rounded-full flex items-center justify-between py-2 border ${mounted ? "transition-all duration-300" : ""} ${
-            isScrolled
-              ? "bg-surface pl-4 pr-2.5 md:pl-6 md:pr-3.5 shadow-xl border-border/50"
-              : "bg-transparent border-transparent"
-          }`}
-        >
+        <div className="mx-auto max-w-7xl flex items-center justify-between px-4 sm:px-6 lg:px-8">
           {/* Logo */}
           <Link href="/" className="flex items-center">
             <Image
@@ -185,9 +122,7 @@ export default function Navbar() {
               alt="Zero Headache Logo"
               width={250}
               height={100}
-              className={`w-auto object-contain transition-all duration-300 ${
-                isScrolled ? "h-7 sm:h-8 md:h-9" : "h-9 sm:h-10 md:h-11"
-              }`}
+              className={`w-auto object-contain ${isScrolled ? "h-7.5 sm:h-8.5 md:h-9.5" : "h-8 sm:h-9 md:h-10"} transition-all duration-300`}
               priority
             />
           </Link>
@@ -203,10 +138,9 @@ export default function Navbar() {
                   >
                     <Link
                       href={link.href}
-                      className="relative font-serif flex items-center gap-1 text-2xl font-medium text-main hover:text-brand transition-colors duration-200 cursor-pointer group/nav py-0.5"
+                      className="relative flex items-center gap-1 text-lg font-medium text-main hover:text-brand transition-colors duration-200 cursor-pointer group/nav py-0.5"
                     >
                       <span>{link.name}</span>
-
                       <span className="absolute bottom-0 left-0 w-full h-[2px] bg-brand translate-y-1 opacity-0 group-hover/dropdown:translate-y-0 group-hover/dropdown:opacity-100 transition-all duration-300 pointer-events-none" />
                     </Link>
                     {/* Dropdown Menu Panel */}
@@ -237,7 +171,7 @@ export default function Navbar() {
                 <Link
                   key={link.name}
                   href={link.href}
-                  className="relative font-serif text-2xl font-medium text-main hover:text-brand transition-colors duration-200 group/nav py-0.5"
+                  className="relative text-lg font-medium text-main hover:text-brand transition-colors duration-200 group/nav py-0.5"
                 >
                   <span>{link.name}</span>
                   <span className="absolute bottom-0 left-0 w-full h-[2px] bg-brand translate-y-1 opacity-0 group-hover/nav:translate-y-0 group-hover/nav:opacity-100 transition-all duration-300 pointer-events-none" />
@@ -251,7 +185,7 @@ export default function Navbar() {
             {/* CTA */}
             <Link
               href="/book-a-call"
-              className={`inline-flex items-center justify-center gap-1.5 bg-brand text-white font-semibold text-lg px-6 py-1.75 ${isScrolled ? "rounded-full" : "rounded-xl"} hover:bg-transparent hover:text-brand border-2 border-brand transition-all duration-200 shadow-md group cursor-pointer`}
+              className="inline-flex items-center justify-center gap-1.5 bg-brand text-white font-semibold text-base px-6 py-1.5 rounded-xl hover:bg-transparent hover:text-brand border-2 border-brand transition-all duration-200 shadow-md group cursor-pointer"
             >
               Book a Call
               <ArrowRight className="w-5 h-5 transition-transform duration-200 group-hover:translate-x-1" />
@@ -273,7 +207,7 @@ export default function Navbar() {
             </button>
           </div>
         </div>
-      </motion.header>
+      </header>
 
       {/* Mobile Menu Panel */}
       <AnimatePresence>
@@ -283,7 +217,7 @@ export default function Navbar() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
             transition={{ duration: 0.2 }}
-            className="fixed top-[76px] left-4 right-4 z-40 bg-surface border border-border/50 rounded-2xl shadow-xl p-6 md:hidden flex flex-col gap-6"
+            className="fixed top-[72px] left-4 right-4 z-40 bg-surface border border-border/50 rounded-2xl shadow-xl p-6 md:hidden flex flex-col gap-6"
           >
             <nav className="flex flex-col gap-4">
               {navLinks.map((link) => (
@@ -323,14 +257,14 @@ export default function Navbar() {
               <Link
                 href="/pricing"
                 onClick={() => setIsMobileMenuOpen(false)}
-                className="flex items-center justify-center border border-border/50 text-main py-3 rounded-full font-semibold text-base"
+                className="flex items-center justify-center border border-border/50 text-main py-3 rounded-xl font-semibold text-base"
               >
                 Get Started
               </Link>
               <Link
                 href="/book-a-call"
                 onClick={() => setIsMobileMenuOpen(false)}
-                className="flex items-center justify-center gap-2 bg-brand text-white py-3 rounded-full font-semibold text-base"
+                className="flex items-center justify-center gap-2 bg-brand text-white py-3 rounded-xl font-semibold text-base"
               >
                 Book a Call
                 <ArrowRight className="w-4.5 h-4.5" />

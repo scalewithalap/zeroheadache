@@ -1,14 +1,14 @@
 "use client";
 
-import { useState, useRef, useEffect } from "react";
-import { PhoneIncoming } from "lucide-react";
+import { useRef, useEffect } from "react";
 import { motion } from "motion/react";
 import Link from "next/link";
 import { TestimonialMarquee } from "../shared/testimonials-marquee";
 import { LogoMarquee } from "../shared/logo-marquee";
+import { TrustLine } from "../shared/trust-line";
+import { CalendarClock, PhoneIncoming } from "lucide-react";
 
 export default function Hero() {
-  const [isHovered, setIsHovered] = useState(false);
   const videoRef = useRef<HTMLVideoElement>(null);
 
   useEffect(() => {
@@ -26,9 +26,9 @@ export default function Hero() {
         <div className="absolute bottom-[-20%] left-[0%] w-[60%] h-[60%] rounded-full bg-accent-3/20 filter blur-[150px] animate-glow-3" />
       </div>
 
-      <div className="relative mx-auto px-2 w-full z-10 flex flex-col items-center justify-center pt-15 pb-5 md:pt-30 md:pb-10 min-h-screen">
+      <div className="relative mx-auto px-2 w-full z-10 flex flex-col items-center justify-center pt-16 pb-4 md:pt-32 md:pb-8 min-h-screen">
         {/* Background Video (Constrained to this content block only) */}
-        <div className="absolute inset-0 z-0 w-full h-full pointer-events-none opacity-30">
+        <div className="absolute inset-0 z-0 w-full h-full pointer-events-none opacity-25">
           <video
             ref={videoRef}
             className="absolute inset-0 w-full h-full object-cover min-h-screen"
@@ -98,9 +98,10 @@ export default function Hero() {
               type: "spring",
               bounce: 0.3,
             }}
-            className="text-5xl sm:text-6xl md:text-8xl font-serif text-main leading-none tracking-tight mb-3 md:mb-6 italic"
+            className="text-5xl sm:text-6xl md:text-[92px] font-serif text-main leading-23 tracking-[-3.5px] mb-3 md:mb-6 italic"
           >
-            You Didn't Build Your Business to{" "}
+            You Didn't Build Your Business to
+            <br />
             <span className="text-gradient">Babysit Your Phone.</span>
           </motion.h1>
 
@@ -113,16 +114,14 @@ export default function Hero() {
               type: "spring",
               bounce: 0.3,
             }}
-            className="text-lg md:text-xl text-main mb-3 md:mb-6 font-medium mx-auto max-w-5xl"
+            className="text-base sm:text-lg md:text-xl text-main mb-3.5 md:mb-7 font-medium mx-auto max-w-5xl md:px-6 leading-snug"
           >
-            That missed call at 8 PM? Your competitor answered it. Our AI picks
-            up in under 10 seconds, qualifies the lead, and books the
-            appointment straight into your calendar and CRM. It works on every
-            channel, day and night. You stay on the job. The schedule stays
-            full.
+            AI agents for local service businesses that responds to every call,
+            text, DM & form; qualifies the leads, and books the appointments
+            straight into your calendar & CRM. You & your team focus on the
+            jobs. We'll keep your schedule full.
           </motion.p>
 
-          {/* Hero Pill CTA */}
           <motion.div
             initial={{ opacity: 0, y: 30, scale: 0.9 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
@@ -132,84 +131,28 @@ export default function Hero() {
               type: "spring",
               bounce: 0.5,
             }}
-            className="w-full flex flex-col items-center justify-center mb-8"
+            className="w-full flex flex-col items-center justify-center mb-4 md:mb-8"
           >
-            <motion.a
-              href="tel:+14244607084"
-              onMouseEnter={() => setIsHovered(true)}
-              onMouseLeave={() => setIsHovered(false)}
-              whileHover={{ scale: 1.03, y: -2 }}
-              whileTap={{ scale: 0.97, y: 1 }}
-              className="relative flex items-center gap-4 sm:gap-6 bg-linear-to-br from-[#12121a] to-[#050508] border border-white/5 rounded-full p-2.5 sm:p-3 pr-8 sm:pr-12 shadow-[0_20px_40px_-10px_rgba(4,0,225,0.3),0_4px_12px_rgba(0,0,0,0.5)] overflow-hidden group w-auto max-w-full cursor-pointer"
-            >
-              {/* Inner highlight for a premium 3D glass effect */}
-              <div className="absolute inset-0 rounded-full border-t border-white/10 pointer-events-none" />
+            <TrustLine />
 
-              {/* Subtle hover glow sweeping across */}
-              <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-700 pointer-events-none">
-                <div className="absolute inset-0 bg-linear-to-r from-transparent via-brand/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000 ease-in-out" />
-                <div className="absolute inset-0 rounded-full ring-1 ring-accent-2/30 shadow-[inset_0_0_20px_rgba(179,163,255,0.1)]" />
-              </div>
-
-              {/* Organic Glowing Icon Container */}
-              <div className="relative flex items-center justify-center w-16 h-16 sm:w-[72px] sm:h-[72px] rounded-full shrink-0">
-                {/* Complex mesh glow */}
-                <motion.div
-                  className="absolute inset-0 rounded-full"
-                  animate={{ rotate: 360 }}
-                  transition={{ duration: 8, repeat: Infinity, ease: "linear" }}
-                >
-                  <div className="absolute top-0 -left-2 w-10 h-10 bg-brand/80 rounded-full mix-blend-screen blur-[10px]" />
-                  <div className="absolute bottom-0 -right-2 w-10 h-10 bg-accent-2/80 rounded-full mix-blend-screen blur-[10px]" />
-                  <div className="absolute top-2 right-0 w-8 h-8 bg-accent/60 rounded-full mix-blend-screen blur-sm" />
-                </motion.div>
-
-                {/* Active hover pulse */}
-                <motion.div
-                  className="absolute inset-0 rounded-full bg-brand/40 blur-[15px]"
-                  animate={{
-                    scale: isHovered ? [1, 1.4, 1] : 1,
-                    opacity: isHovered ? [0.5, 0.8, 0.5] : 0,
-                  }}
-                  transition={{ duration: 2, repeat: Infinity }}
-                />
-
-                {/* Inner sleek button housing the icon */}
-                <div className="relative z-10 flex items-center justify-center w-12 h-12 sm:w-[52px] sm:h-[52px] bg-linear-to-b from-[#1a1b26] to-[#0d0e15] border border-white/10 rounded-full shadow-[inset_0_2px_4px_rgba(255,255,255,0.1),0_4px_10px_rgba(0,0,0,0.5)] group-hover:border-accent-2/30 transition-colors duration-300">
-                  <PhoneIncoming className="w-5 h-5 sm:w-6 sm:h-6 text-white group-hover:text-accent-2 transition-colors duration-300" />
-                </div>
-              </div>
-
-              {/* Typography */}
-              <div className="flex flex-col py-1 justify-center items-start">
-                <span className="text-lg md:text-xl font-sans font-semibold text-white mb-1">
-                  Hear it Answer Your Call
-                </span>
-                <span className="text-2xl sm:text-3xl md:text-[38px] font-serif font-bold text-accent leading-none group-hover:from-white group-hover:to-accent-2/80 transition-all duration-300">
-                  +1 (424) 460 7084
-                </span>
-              </div>
-            </motion.a>
-
-            {/* Disclaimer Text */}
-            <p className="mt-3.25 text-[10px] sm:text-xs text-main/85 max-w-md text-center font-medium leading-snug">
-              Call from your mobile. It picks up in &lt;10 seconds. If you would
-              not let it answer your phones, neither would we. Judge the voice
-              and the latency for yourself.
-            </p>
-
-            {/* Secondary Action */}
-            <p className="mt-6 md:mt-8 text-base sm:text-lg text-main font-medium leading-snug">
-              Like what you hear? Let's see if it fits your business.
-              <br />
-              Book a{" "}
+            {/* Hero Pill CTA */}
+            <div className="flex flex-col sm:flex-row items-center justify-center gap-3.5 mt-3.5 md:mt-7 w-full max-w-xl px-4">
               <Link
                 href="/book-a-call"
-                className="underline decoration-muted decoration-1 hover:decoration-brand hover:text-brand transition-colors duration-200 underline-offset-4"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brand text-white font-semibold text-lg md:text-xl px-6 py-2.75 rounded-xl border-2 border-brand transition-all duration-300 shadow-md hover:shadow-lg hover:border-accent hover:bg-accent hover:-translate-y-0.5 group cursor-pointer text-center"
               >
-                30-minute intake call.
+                <span className="mt-px">Book a Free Audit</span>
+                <CalendarClock size={19} strokeWidth={2.5} />
               </Link>
-            </p>
+
+              <Link
+                href="/try-our-ai"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-surface border-2 border-accent hover:border-brand hover:text-brand text-accent font-semibold text-lg md:text-xl px-6 py-2.75 rounded-xl transition-all duration-300 shadow-md hover:shadow-lg hover:-translate-y-0.5 group cursor-pointer text-center"
+              >
+                <PhoneIncoming size={19} strokeWidth={2.5} />
+                <span className="mt-px">Talk to Our AI</span>
+              </Link>
+            </div>
           </motion.div>
         </div>
         {/* Seamless Transition Gradient to Next Section */}

@@ -4,6 +4,7 @@ import React, { useRef, useState } from "react";
 import { motion, useInView } from "motion/react";
 import Image from "next/image";
 import Link from "next/link";
+import { TrustLine } from "../shared/trust-line";
 import {
   Sparkles,
   Plus,
@@ -327,57 +328,7 @@ export default function IndustryPageContent({
             {industry.subtitle}
           </motion.p>
 
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.25 }}
-            className="flex flex-col sm:flex-row items-center justify-center gap-4 text-center sm:text-left py-6 md:py-8"
-          >
-            {/* Operator avatars */}
-            <div className="flex -space-x-3 overflow-hidden">
-              {[
-                {
-                  src: "/testimonials/david.webp",
-                  label: "Sipho Mahlangu, roofing, Johannesburg",
-                },
-                {
-                  src: "/testimonials/james.webp",
-                  label: "Hamish Caldwell, auto repair, Manchester",
-                },
-                {
-                  src: "/testimonials/alex.webp",
-                  label: "Sander de Vries, dental practices, Amsterdam",
-                },
-                {
-                  src: "/testimonials/chloe.webp",
-                  label: "Camille Laurent, med spas, Paris",
-                },
-                {
-                  src: "/testimonials/nina.webp",
-                  label: "Lucía Vargas, cleaning services, Madrid",
-                },
-              ].map((avatar) => (
-                <Image
-                  key={avatar.src}
-                  src={avatar.src}
-                  alt={avatar.label}
-                  title={avatar.label}
-                  width={48}
-                  height={48}
-                  className="inline-block h-12 w-12 rounded-full border-brand/30 border-2 object-cover"
-                />
-              ))}
-            </div>
-            {/* Trust line */}
-            <div className="flex flex-col items-center sm:items-start gap-1">
-              <p className="text-base font-sans font-bold text-main leading-tight">
-                100+ Operators have stopped missing leads.
-              </p>
-              <p className="text-sm font-sans font-medium text-muted leading-tight">
-                HVAC, roofing, dental, law firms, med spas, and more.
-              </p>
-            </div>
-          </motion.div>
+          <TrustLine className="py-6 md:py-8" />
 
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -387,7 +338,7 @@ export default function IndustryPageContent({
           >
             <Link
               href="/book-a-call"
-              className="inline-flex items-center justify-center gap-2 bg-brand text-white hover:text-brand font-semibold px-5 py-2.5 rounded-full hover:bg-transparent border-2 border-brand transition-all duration-200 shadow-md hover:shadow-lg group text-base text-center cursor-pointer"
+              className="inline-flex items-center justify-center gap-2 bg-brand text-white hover:text-brand font-semibold px-5 py-2.5 rounded-xl hover:bg-transparent border-2 border-brand transition-all duration-200 shadow-md hover:shadow-lg group text-base text-center cursor-pointer"
             >
               Book a Call
               <CalendarClock className="w-4 h-4" />

@@ -411,7 +411,7 @@ export default function ChannelPageContent({
 
           <Link
             href="/book-a-call"
-            className="inline-flex items-center justify-center gap-2 bg-brand text-white font-semibold px-8 py-4 rounded-full border-2 border-brand transition-all duration-200 shadow-md hover:shadow-lg hover:-translate-y-0.5 text-lg cursor-pointer"
+            className="inline-flex items-center justify-center gap-2 bg-brand text-white font-semibold px-8 py-4 rounded-xl border-2 border-brand transition-all duration-200 shadow-md hover:shadow-lg hover:-translate-y-0.5 text-lg cursor-pointer"
           >
             Book a Call
             <CalendarClock className="w-5 h-5 ml-1" />

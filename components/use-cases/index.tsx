@@ -230,14 +230,14 @@ export default function UseCases() {
                   <div className="border-t border-border pt-5 flex flex-wrap items-center gap-3">
                     <Link
                       href="/book-a-call"
-                      className="inline-flex items-center justify-center gap-1.5 bg-brand text-white font-semibold text-lg px-6 py-1.75 rounded-full hover:bg-transparent hover:text-brand border-2 border-brand transition-color duration-200 shadow-md cursor-pointer"
+                      className="inline-flex items-center justify-center gap-1.5 bg-brand text-white font-semibold text-lg px-6 py-1.75 rounded-xl hover:bg-transparent hover:text-brand border-2 border-brand transition-color duration-200 shadow-md cursor-pointer"
                     >
                       Book a Call
                       <CalendarPlus className="w-4 h-4" />
                     </Link>
                     <Link
                       href="/solutions"
-                      className="inline-flex items-center justify-center gap-1.5 hover:bg-brand hover:text-white font-semibold text-lg px-6 py-1.75 rounded-full bg-transparent text-brand border-2 border-brand transition-color duration-200 shadow-md cursor-pointer"
+                      className="inline-flex items-center justify-center gap-1.5 hover:bg-brand hover:text-white font-semibold text-lg px-6 py-1.75 rounded-xl bg-transparent text-brand border-2 border-brand transition-color duration-200 shadow-md cursor-pointer"
                     >
                       Learn more
                       <ExternalLink className="w-4 h-4" strokeWidth={2.25} />

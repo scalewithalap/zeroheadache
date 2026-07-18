@@ -376,3 +376,47 @@ export const solutionsFaqs: FaqItem[] = [
   faqSections[4].faqs[5], // What if customers want to speak to a person?
   faqSections[4].faqs[2], // What happens if the AI encounters a question it cannot answer?
 ];
+
+/** FAQs for the /try-our-ai page */
+export const tryOurAiFaqs: FaqItem[] = [
+  {
+    question: "What does the AI sound like?",
+    answer:
+      "Our AI sounds natural and conversational. It uses advanced voice synthesis to match the tone and cadence of a professional receptionist, avoiding the robotic feel of older automated systems.",
+  },
+  {
+    question: "How fast does it pick up?",
+    answer:
+      "The AI answers calls in under 10 seconds. You can test this latency yourself by calling the agent—it responds as quickly as it would for your real customers.",
+  },
+  {
+    question: "What information does it collect?",
+    answer:
+      "During this demo, the AI is programmed to collect standard lead qualification details like the service needed, location, and the caller's name and phone number. In a real deployment, we customize these questions to match your exact business requirements.",
+  },
+  {
+    question: "Is this the same AI that would answer my business calls?",
+    answer:
+      "Yes. The underlying technology, speed, and voice quality are exactly what we deploy for our clients. The only difference is the specific script, which we tailor for each business during onboarding.",
+  },
+  {
+    question: "What happens after the demo call?",
+    answer:
+      "Your test appointment will be logged into a demo calendar. We do not use this information to spam you. If you like what you hear, you can book a free intake audit to see how we'd build an agent for your specific workflows.",
+  },
+  {
+    question: "Does it work with my CRM?",
+    answer:
+      "Yes. While this demo just books a test appointment, the actual service natively integrates with Salesforce, HubSpot, ServiceTitan, GoHighLevel, Jobber, and many other CRMs to push the lead data and transcript immediately after the call.",
+  },
+  {
+    question: "Is this a sales call in disguise?",
+    answer:
+      "No. You are talking to an AI agent, not a salesperson. The agent's only goal is to demonstrate its voice, speed, and ability to book a calendar slot.",
+  },
+  {
+    question: "What if I want to test it in Spanish (or another language)?",
+    answer:
+      "Our AI supports over 75 languages. Simply start speaking to it in Spanish, French, or another supported language, and the agent will automatically switch to match your language.",
+  },
+];

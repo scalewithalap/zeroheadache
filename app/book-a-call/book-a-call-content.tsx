@@ -1,14 +1,13 @@
 "use client";
 
-import React from "react";
 import { motion } from "framer-motion";
 import { CircleQuestionMark } from "lucide-react";
-import CalEmbed from "@/components/shared/cal-com";
-import Image from "next/image";
+import { TrustLine } from "@/components/shared/trust-line";
 import TestimonialsSection from "@/components/testimonials";
 import Link from "next/link";
 import Faq from "@/components/faq";
 import { bookACallFaqs } from "@/lib/faqs";
+import TallyEmbed from "@/components/shared/tally-embed";
 
 export default function BookACallContent() {
   return (
@@ -56,62 +55,12 @@ export default function BookACallContent() {
             would capture instead. No pressure & no obligations.
           </motion.p>
 
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.25 }}
-            className="flex flex-col sm:flex-row items-center justify-center gap-4 text-center sm:text-left py-6 md:py-8"
-          >
-            {/* Operator avatars */}
-            <div className="flex -space-x-3 overflow-hidden">
-              {[
-                {
-                  src: "/testimonials/david.webp",
-                  label: "Sipho Mahlangu, roofing, Johannesburg",
-                },
-                {
-                  src: "/testimonials/james.webp",
-                  label: "Hamish Caldwell, auto repair, Manchester",
-                },
-                {
-                  src: "/testimonials/alex.webp",
-                  label: "Sander de Vries, dental practices, Amsterdam",
-                },
-                {
-                  src: "/testimonials/chloe.webp",
-                  label: "Camille Laurent, med spas, Paris",
-                },
-                {
-                  src: "/testimonials/nina.webp",
-                  label: "Lucía Vargas, cleaning services, Madrid",
-                },
-              ].map((avatar) => (
-                <Image
-                  key={avatar.src}
-                  src={avatar.src}
-                  alt={avatar.label}
-                  title={avatar.label}
-                  width={48}
-                  height={48}
-                  className="inline-block h-12 w-12 rounded-full border-brand/30 border-2 object-cover"
-                />
-              ))}
-            </div>
-            {/* Trust line */}
-            <div className="flex flex-col items-center sm:items-start gap-1">
-              <p className="text-base font-sans font-bold text-main leading-tight">
-                100+ Operators have stopped missing leads.
-              </p>
-              <p className="text-sm font-sans font-medium text-muted leading-tight">
-                HVAC, roofing, dental, law firms, med spas, and more.
-              </p>
-            </div>
-          </motion.div>
+          <TrustLine className="pt-4 md:pt-8" />
         </div>
 
-        {/* Calendar Section (Full Width, centered) */}
-        <div className="w-full mx-auto relative z-10 text-center bg-transparent">
-          <CalEmbed />
+        {/* Tally Form Section (Full Width, centered) */}
+        <div className="w-full max-w-4xl mx-auto relative z-10 px-4 mt-4">
+          <TallyEmbed formId="Meq9M8" title="Book a Call" height={520} />
         </div>
       </div>
 

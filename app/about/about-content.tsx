@@ -1,24 +1,42 @@
 "use client";
 
+import { useState, useEffect } from "react";
 import Image from "next/image";
-import { motion } from "framer-motion";
+import { TrustLine } from "@/components/shared/trust-line";
+import { motion, AnimatePresence } from "framer-motion";
 import FounderNote from "@/components/founder";
 import Faq from "@/components/faq";
 import { aboutFaqs } from "@/lib/faqs";
 import TestimonialsSection from "@/components/testimonials";
 import Link from "next/link";
 import CircularText from "@/components/shared/circular-text";
-import { CalendarClock } from "lucide-react";
+import LogoMarquee from "@/components/shared/logo-marquee";
+
+const ABOUT_IMAGES = [
+  "https://images.pexels.com/photos/7876144/pexels-photo-7876144.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "https://images.pexels.com/photos/16442684/pexels-photo-16442684.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "https://images.pexels.com/photos/27928761/pexels-photo-27928761.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "https://images.pexels.com/photos/3985332/pexels-photo-3985332.jpeg?auto=compress&cs=tinysrgb&w=800",
+];
 
 export default function AboutContent() {
+  const [currentImageIndex, setCurrentImageIndex] = useState(0);
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setCurrentImageIndex((prev) => (prev + 1) % ABOUT_IMAGES.length);
+    }, 2500); // changes every 2.5 seconds
+    return () => clearInterval(interval);
+  }, []);
+
   return (
     <main className="min-h-screen bg-bg relative overflow-hidden">
       <section className="relative z-10 pt-22 pb-10 md:pb-20 md:pt-32">
         {/* Background Gradients */}
         <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
           <div className="absolute top-[-20%] left-[-10%] w-[60%] h-[60%] rounded-full bg-accent-3/30 filter blur-[150px] animate-glow-1" />
-          <div className="absolute top-[30%] right-[-20%] w-[70%] h-[70%] rounded-full bg-accent-2/20 filter blur-[150px] animate-glow-2" />
-          <div className="absolute bottom-[-10%] left-[10%] w-[50%] h-[50%] rounded-full bg-accent-3/15 filter blur-[150px] animate-glow-3" />
+          <div className="absolute bottom-[-10%] left-[10%] w-[50%] h-[50%] rounded-full bg-accent-2/20 filter blur-[150px] animate-glow-2" />
+          <div className="absolute top-[30%] right-[-20%] w-[70%] h-[70%] rounded-full bg-accent-3/15 filter blur-[150px] animate-glow-3" />
         </div>
 
         <div className="mx-auto max-w-7xl relative z-10">
@@ -58,92 +76,27 @@ export default function AboutContent() {
               calendar.
             </motion.p>
 
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.25 }}
-              className="flex flex-col sm:flex-row items-center justify-center gap-4 text-center sm:text-left py-6 md:py-8"
-            >
-              {/* Operator avatars */}
-              <div className="flex -space-x-3 overflow-hidden">
-                {[
-                  {
-                    src: "/testimonials/david.webp",
-                    label: "Sipho Mahlangu, roofing, Johannesburg",
-                  },
-                  {
-                    src: "/testimonials/james.webp",
-                    label: "Hamish Caldwell, auto repair, Manchester",
-                  },
-                  {
-                    src: "/testimonials/alex.webp",
-                    label: "Sander de Vries, dental practices, Amsterdam",
-                  },
-                  {
-                    src: "/testimonials/chloe.webp",
-                    label: "Camille Laurent, med spas, Paris",
-                  },
-                  {
-                    src: "/testimonials/nina.webp",
-                    label: "Lucía Vargas, cleaning services, Madrid",
-                  },
-                ].map((avatar) => (
-                  <Image
-                    key={avatar.src}
-                    src={avatar.src}
-                    alt={avatar.label}
-                    title={avatar.label}
-                    width={48}
-                    height={48}
-                    className="inline-block h-12 w-12 rounded-full border-brand/30 border-2 object-cover"
-                  />
-                ))}
-              </div>
-              {/* Trust line */}
-              <div className="flex flex-col items-center sm:items-start gap-1">
-                <p className="text-base font-sans font-bold text-main leading-tight">
-                  100+ Operators have stopped missing leads.
-                </p>
-                <p className="text-sm font-sans font-medium text-muted leading-tight">
-                  HVAC, roofing, dental, law firms, med spas, and more.
-                </p>
-              </div>
-            </motion.div>
-
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.25, delay: 0.3 }}
-              className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4 w-full sm:w-auto mx-auto"
-            >
-              <Link
-                href="/book-a-call"
-                className="inline-flex items-center justify-center gap-2 bg-brand text-white hover:text-brand font-semibold px-5 py-2.5 rounded-full hover:bg-transparent border-2 border-brand transition-all duration-200 shadow-md hover:shadow-lg group text-base text-center cursor-pointer"
-              >
-                Book a Call
-                <CalendarClock className="w-4 h-4" />
-              </Link>
-            </motion.div>
+            <TrustLine className="pt-4 md:pt-8" />
           </div>
 
           {/* Contact Cards Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 mb-12 md:mb-16">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 pt-2 mb-12 md:mb-16">
             {/* AI Agent Card */}
             <motion.div
               initial={{ opacity: 0, y: 24 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.25 }}
-              className="flex flex-col items-center text-center p-10 md:p-16 rounded-4xl border border-border bg-surface shadow-sm"
+              className="flex flex-col items-center text-center p-6 md:p-12 rounded-4xl border border-border bg-surface shadow-sm"
             >
               <h2 className="text-3xl sm:text-4xl lg:text-5xl font-sans tracking-tight mb-6 text-brand">
                 Our Mission
               </h2>
               <p className="text-lg md:text-xl text-muted font-medium mb-8 leading-normal">
-                Zero Headache stops missed calls for local service businesses.
-                We build AI agents that answer the phone, qualify the lead, book
-                the job, and sync everything to your CRM. Operators focus on the
-                actual work instead of the phone lines. This setup ensures every
-                marketing dollar spent actually results in a conversation.
+                Zero Headache stops missing leads for local service businesses.
+                We build AI agents that responds to leads, qualify the leads,
+                book the appointments, and sync everything to your CRM. So
+                business owners can focus on the actual work instead of the
+                phone.
               </p>
               <Link
                 href="/pricing"
@@ -174,7 +127,7 @@ export default function AboutContent() {
                 initial={{ opacity: 0, y: 24 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: 0.35 }}
-                className="flex z-15 flex-col items-center text-center p-10 md:p-16 rounded-4xl bg-zinc-950 text-white border border-border shadow-xl relative overflow-hidden h-full"
+                className="flex z-15 flex-col items-center text-center p-6 md:p-12 rounded-4xl bg-zinc-950 text-white border border-border shadow-xl relative overflow-hidden h-full"
               >
                 {/* Mesh glowing accents */}
                 <div className="absolute -bottom-20 -right-20 w-64 h-64 bg-brand/35 rounded-full blur-[90px] pointer-events-none z-0" />
@@ -214,12 +167,27 @@ export default function AboutContent() {
                 transition={{ duration: 0.4, delay: 0.2 }}
                 className="relative w-full flex-1 aspect-4/3 lg:aspect-auto rounded-3xl overflow-hidden border border-border/60 shadow-sm"
               >
-                <Image
-                  src="https://images.pexels.com/photos/37704240/pexels-photo-37704240.jpeg?auto=compress&cs=tinysrgb&w=800"
-                  alt="Woodworker workshop"
-                  fill
-                  className="object-cover object-[center_60%] scale-150"
-                />
+                <AnimatePresence mode="popLayout">
+                  <motion.div
+                    key={currentImageIndex}
+                    initial={{ opacity: 0, scale: 1.1 }}
+                    animate={{ opacity: 1, scale: 1.18 }}
+                    exit={{ opacity: 0 }}
+                    transition={{
+                      opacity: { duration: 0.8 },
+                      scale: { duration: 5.3, ease: "easeOut" },
+                    }}
+                    className="absolute inset-0 w-full h-full"
+                  >
+                    <Image
+                      src={ABOUT_IMAGES[currentImageIndex]}
+                      alt="Local business trades"
+                      fill
+                      className="object-cover object-center"
+                      priority={currentImageIndex === 0}
+                    />
+                  </motion.div>
+                </AnimatePresence>
               </motion.div>
             </div>
 
@@ -265,6 +233,14 @@ export default function AboutContent() {
           </div>
         </div>
       </section>
+
+      <motion.div
+        initial={{ opacity: 0, y: 20 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.25, delay: 0.35 }}
+      >
+        <LogoMarquee className="pt-7 md:pt-14 pb-1 bg-surface relative z-10" />
+      </motion.div>
 
       {/* ─── Testimonials Section ─── */}
       <TestimonialsSection className="bg-surface" />

@@ -66,7 +66,7 @@ export default function Pricing() {
 
   return (
     <section
-      className="pt-20 md:pt-28 pb-5 md:pb-10 overflow-x-clip relative w-full"
+      className="pt-12 md:pt-22 overflow-x-clip relative w-full"
       id="pricing"
     >
       <div className="mx-auto max-w-7xl px-2 w-full z-10">
@@ -193,7 +193,7 @@ export default function Pricing() {
               <div className="space-y-2">
                 <Link
                   href={`/pricing?plan=${plan.name.toLowerCase()}`}
-                  className={`w-full flex items-center justify-center gap-2 font-semibold text-lg px-6 py-3 rounded-full transition-all duration-200 text-center cursor-pointer ${
+                  className={`w-full flex items-center justify-center gap-2 font-semibold text-lg px-6 py-3 rounded-xl transition-all duration-200 text-center cursor-pointer ${
                     plan.popular
                       ? "bg-brand hover:bg-transparent text-white hover:text-brand border border-brand shadow-lg"
                       : "bg-transparent border border-muted/50 text-main hover:text-white hover:bg-brand"

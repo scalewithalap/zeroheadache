@@ -1,0 +1,67 @@
+"use client";
+
+import Image from "next/image";
+import { motion } from "motion/react";
+
+interface TrustLineProps {
+  className?: string;
+  delay?: number;
+}
+
+export function TrustLine({ className = "", delay = 0.25 }: TrustLineProps) {
+  const avatars = [
+    {
+      src: "/testimonials/david.webp",
+      label: "Sipho Mahlangu, roofing, Johannesburg",
+    },
+    {
+      src: "/testimonials/james.webp",
+      label: "Hamish Caldwell, auto repair, Manchester",
+    },
+    {
+      src: "/testimonials/alex.webp",
+      label: "Sander de Vries, dental practices, Amsterdam",
+    },
+    {
+      src: "/testimonials/chloe.webp",
+      label: "Camille Laurent, med spas, Paris",
+    },
+    {
+      src: "/testimonials/nina.webp",
+      label: "Lucía Vargas, cleaning services, Madrid",
+    },
+  ];
+
+  return (
+    <motion.div
+      initial={{ opacity: 0, y: 20 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.5, delay }}
+      className={`flex flex-col sm:flex-row items-center justify-center gap-3 text-center sm:text-left ${className}`}
+    >
+      {/* Operator avatars */}
+      <div className="flex -space-x-3 overflow-hidden">
+        {avatars.map((avatar) => (
+          <Image
+            key={avatar.src}
+            src={avatar.src}
+            alt={avatar.label}
+            title={avatar.label}
+            width={48}
+            height={48}
+            className="inline-block h-12 w-12 rounded-full border-brand/30 border-2 object-cover"
+          />
+        ))}
+      </div>
+      {/* Trust line */}
+      <div className="flex flex-col items-center sm:items-start gap-0.75">
+        <p className="text-base md:text-lg font-sans font-semibold text-main leading-tight">
+          Trusted by 250+ Leaders
+        </p>
+        <p className="text-sm md:text-base font-sans font-medium text-main/85 leading-tight">
+          AI Agents for Service Businesses.
+        </p>
+      </div>
+    </motion.div>
+  );
+}
