@@ -1,7 +1,7 @@
+/* eslint-disable @next/next/no-img-element */
 "use client";
 
 import React, { useRef, useState } from "react";
-import Image from "next/image";
 import { motion, useInView } from "motion/react";
 
 interface CrmPartner {
@@ -170,12 +170,9 @@ export default function CrmPartnersSection() {
 
                 {/* Logo Image */}
                 <div className="relative h-12 w-24 flex items-center justify-center mb-2.5 mt-0.5">
-                  <Image
+                  <img
                     src={partner.logo}
                     alt={partner.name}
-                    width={100}
-                    height={40}
-                    style={{ width: "auto", height: "auto" }}
                     className={`object-contain max-h-full w-auto transition-all duration-300 ${
                       partner.name === "GoHighLevel"
                         ? "scale-[1.25] group-hover:scale-[1.35]"
@@ -240,12 +237,10 @@ export default function CrmPartnersSection() {
 
           {/* Google Sheets Icon Container */}
           <div className="relative shrink-0 w-16 h-16 flex items-center justify-center bg-white rounded-xl shadow-md border border-success-dark/10 transition-transform duration-300">
-            <Image
+            <img
               src="/logos/googlesheets.svg"
               alt="Google Sheets"
-              width={40}
-              height={40}
-              className="object-contain group-hover:scale-105"
+              className="object-contain group-hover:scale-105 w-10 h-10"
             />
           </div>
 

@@ -147,7 +147,7 @@ export default function Hero() {
 
               <Link
                 href="/try-our-ai"
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-surface border-2 border-accent hover:border-brand hover:text-brand text-accent font-semibold text-lg md:text-xl px-6 py-2.75 rounded-xl transition-all duration-300 shadow-md hover:shadow-lg hover:-translate-y-0.5 group cursor-pointer text-center"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-surface border-2 border-brand hover:border-accent hover:text-accent text-brand font-semibold text-lg md:text-xl px-6 py-2.75 rounded-xl transition-all duration-300 shadow-md hover:shadow-lg hover:-translate-y-0.5 group cursor-pointer text-center"
               >
                 <PhoneIncoming size={19} strokeWidth={2.5} />
                 <span className="mt-px">Talk to Our AI</span>

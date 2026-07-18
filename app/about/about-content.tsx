@@ -157,7 +157,7 @@ export default function AboutContent() {
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 pt-8 md:pt-12 border-t border-border items-stretch">
             <div className="lg:col-span-5 flex flex-col h-full">
-              <h2 className="text-3xl md:text-5xl font-serif text-main font-semibold mb-4 md:mb-6 leading-13.5 tracking-tight italic">
+              <h2 className="text-3xl md:text-5xl font-serif text-main font-semibold mb-2 md:mb-4 leading-13.5 tracking-tight italic">
                 Three things we know to be true about local businesses.
               </h2>
               <motion.div

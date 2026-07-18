@@ -1,4 +1,4 @@
-import Image from "next/image";
+
 import React, {
   useCallback,
   useEffect,
@@ -387,7 +387,8 @@ export const LogoLoop = React.memo<LogoLoopProps>(
             {item.node}
           </span>
         ) : (
-          <Image
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
             className={cx(
               "h-(--logoloop-logoHeight) w-auto block object-contain",
               "[-webkit-user-drag:none] pointer-events-none",
@@ -397,10 +398,6 @@ export const LogoLoop = React.memo<LogoLoopProps>(
                 "transition-transform duration-300 ease-in-out group-hover/item:scale-120",
             )}
             src={item.src}
-            sizes={item.sizes}
-            width={item.width ?? 100}
-            height={item.height ?? LOGO_HEIGHT}
-            style={{ width: "auto" }}
             alt={item.alt ?? ""}
             title={item.title}
             loading="lazy"

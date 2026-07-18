@@ -240,10 +240,10 @@ export default function ComparisonTable() {
                 </th>
                 <motion.th
                   variants={colVariants.col1}
-                  className="p-4 bg-brand/2 border border-brand/15 rounded-t-2xl w-1/5 relative overflow-hidden align-bottom pb-8"
+                  className="p-4 bg-brand/2 border border-brand/15 rounded-t-2xl w-1/5 relative overflow-hidden align-bottom pb-4"
                 >
                   <div className="absolute inset-x-0 top-0 h-1.5 bg-brand" />
-                  <div className="flex flex-col items-center gap-3">
+                  <div className="flex flex-col items-center gap-3 mt-2">
                     <div className="w-12 h-12 rounded-2xl border border-brand/10 bg-brand/5 flex items-center justify-center text-brand shadow-xs">
                       <Sparkles className="w-6 h-6 fill-brand/10 text-brand" />
                     </div>
@@ -254,7 +254,7 @@ export default function ComparisonTable() {
                 </motion.th>
                 <motion.th
                   variants={colVariants.col2}
-                  className="p-4 text-sm font-sans uppercase tracking-wider text-muted w-1/5 border-b border-border/80 align-bottom pb-8"
+                  className="p-4 text-sm font-sans uppercase tracking-wider text-muted w-1/5 border-b border-border/80 align-bottom pb-5"
                 >
                   <div className="flex flex-col items-center gap-3">
                     <div className="w-12 h-12 rounded-2xl bg-muted/5 border border-border/70 flex items-center justify-center text-muted/50">
@@ -267,7 +267,7 @@ export default function ComparisonTable() {
                 </motion.th>
                 <motion.th
                   variants={colVariants.col3}
-                  className="p-4 text-sm font-sans uppercase tracking-wider text-muted w-1/5 border-b border-border/80 align-bottom pb-8"
+                  className="p-4 text-sm font-sans uppercase tracking-wider text-muted w-1/5 border-b border-border/80 align-bottom pb-5"
                 >
                   <div className="flex flex-col items-center gap-3">
                     <div className="w-12 h-12 rounded-2xl bg-muted/5 border border-border/70 flex items-center justify-center text-muted/50">
@@ -280,7 +280,7 @@ export default function ComparisonTable() {
                 </motion.th>
                 <motion.th
                   variants={colVariants.col4}
-                  className="p-4 text-sm font-sans uppercase tracking-wider text-muted w-1/5 border-b border-border/80 align-bottom pb-8"
+                  className="p-4 text-sm font-sans uppercase tracking-wider text-muted w-1/5 border-b border-border/80 align-bottom pb-5"
                 >
                   <div className="flex flex-col items-center gap-3">
                     <div className="w-12 h-12 rounded-2xl bg-muted/5 border border-border/70 flex items-center justify-center text-muted/50">
@@ -293,7 +293,7 @@ export default function ComparisonTable() {
                 </motion.th>
                 <motion.th
                   variants={colVariants.col5}
-                  className="p-4 text-sm font-sans uppercase tracking-wider text-muted w-1/5 border-b border-border/80 align-bottom pb-8"
+                  className="p-4 text-sm font-sans uppercase tracking-wider text-muted w-1/5 border-b border-border/80 align-bottom pb-5"
                 >
                   <div className="flex flex-col items-center gap-3">
                     <div className="w-12 h-12 rounded-2xl bg-muted/5 border border-border/70 flex items-center justify-center text-muted/50">

@@ -25,7 +25,7 @@ export default function TestimonialsSection({
         >
           <div className="h-px w-8 bg-brand/30" />
           <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
-            What Our Customers Say
+            What Our Customers Say?
           </p>
           <div className="h-px w-8 bg-brand/30" />
         </motion.div>

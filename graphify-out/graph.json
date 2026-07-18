@@ -952,7 +952,7 @@
       "label": "handleScroll()",
       "file_type": "code",
       "source_file": "components\\layout\\header.tsx",
-      "source_location": "L35",
+      "source_location": "L36",
       "id": "layout_header_handlescroll",
       "community": 36,
       "norm_label": "handlescroll()"
@@ -1872,7 +1872,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "components\\layout\\header.tsx",
-      "source_location": "L35",
+      "source_location": "L36",
       "weight": 1.0,
       "_src": "components_layout_header_tsx",
       "_tgt": "layout_header_handlescroll",

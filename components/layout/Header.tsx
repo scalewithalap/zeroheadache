@@ -30,14 +30,29 @@ export default function Navbar() {
   const pathname = usePathname();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
+  const [isOverDarkSection, setIsOverDarkSection] = useState(false);
 
   useEffect(() => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 20);
+
+      const darkElements = document.querySelectorAll(
+        ".bg-zinc-950, .bg-zinc-900, .bg-main, .bg-muted",
+      );
+      let overDark = false;
+      const headerHeight = 80;
+
+      darkElements.forEach((el) => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top <= headerHeight && rect.bottom >= 0) {
+          overDark = true;
+        }
+      });
+      setIsOverDarkSection(overDark);
     };
 
     handleScroll();
-    window.addEventListener("scroll", handleScroll);
+    window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
@@ -109,12 +124,14 @@ export default function Navbar() {
     <>
       <header
         className={`fixed top-0 left-0 border-b right-0 z-50 transition-all duration-300 ${
-          isScrolled
-            ? "bg-surface shadow-sm backdrop-blur-lg border-transparent py-2 md:py-2.5"
-            : "bg-transparent border-border/80 backdrop-blur-md py-3 md:py-3.5"
+          isOverDarkSection
+            ? "bg-surface shadow-sm border-transparent py-2 md:py-2.5"
+            : isScrolled
+              ? "bg-surface/30 shadow-sm backdrop-blur-lg border-transparent py-2 md:py-2.5"
+              : "bg-transparent border-border/80 backdrop-blur-md py-3 md:py-3.5"
         }`}
       >
-        <div className="mx-auto max-w-7xl flex items-center justify-between px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-7xl flex items-center justify-between px-2 md:px-0">
           {/* Logo */}
           <Link href="/" className="flex items-center">
             <Image

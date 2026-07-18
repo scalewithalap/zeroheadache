@@ -78,15 +78,14 @@ export const faqSections: FaqSection[] = [
           "Your service continues without interruption. Overage volume is billed at a flat rate of $15 per additional booked appointment, $5 per additional conversation, and $15 per month for each additional concurrent call line. These charges are applied to your next billing cycle.",
       },
       {
-        question:
-          "Are there hidden fees, per-minute charges, or token costs?",
+        question: "Are there hidden fees, per-minute charges, or token costs?",
         answer:
-          "No. Your subscription covers phone number hosting, AI processing, voice synthesis, SMS delivery, email delivery, and platform access. You are never billed for raw AI tokens, per-minute call durations, or SMS segments separately.",
+          "No. Your subscription covers phone number integration, AI processing, voice synthesis, SMS/email/DM delivery, and platform access. You are never billed for raw AI tokens, per-minute call durations, or SMS segments separately.",
       },
       {
         question: "What does the one-time setup fee cover?",
         answer:
-          "The setup fee covers the design, training, and deployment of your custom AI agent. Our team builds qualification playbooks, maps CRM integrations, configures telephony lines, constructs webhook routing, and performs testing before launch.",
+          "The setup fee covers the design, training, and deployment of your custom AI agent. Our team builds qualification playbooks, maps CRM integrations, configures telephony trunk lines, constructs webhook routing, and performs testing before launch.",
       },
       {
         question:
@@ -116,7 +115,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "How fast can we go live after signing up?",
         answer:
-          "Most businesses go live within 7 business days of the initial onboarding call. Our team handles the design, construction, and deployment of your custom agent—including CRM sync, qualification rules, and telephony routing—within that timeframe.",
+          "Most businesses go live within 7 business days of the initial onboarding call. Our team handles the design, construction, and deployment of your custom agent (including CRM sync, qualification rules, and telephony routing) within that timeframe.",
       },
       {
         question: "Do I need to change my phone number or existing software?",
@@ -126,7 +125,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "What do you build during the onboarding process?",
         answer:
-          "We build a custom qualification playbook based on your business operations, including service areas, job types, qualification criteria, scheduling rules, and CRM mappings. We also configure telephony trunk lines and webhook routing and perform testing before go-live.",
+          "We build a custom qualification playbook based on your business operations, including service areas, job types, qualification criteria, scheduling rules, and CRM mappings. We also configure telephony trunk lines and webhook routing, and perform testing before go-live.",
       },
       {
         question: "What if I have multiple locations?",
@@ -150,7 +149,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "Which CRMs do you integrate with?",
         answer:
-          "We natively support major CRMs including Salesforce, HubSpot, Zoho, Pipedrive, GoHighLevel, ServiceTitan, Jobber, JobNimbus, AccuLynx, Dentrix, Clio, Follow Up Boss, Close, and Dynamics 365. Once a lead books an appointment, all details and transcripts are pushed to your database.",
+          "We natively support 35+ CRMs including Salesforce, HubSpot, Zoho, Pipedrive, GoHighLevel, ServiceTitan, Jobber, JobNimbus, AccuLynx, Service Fusion, Close, and Dynamics 365. Once a lead books an appointment, all details and transcripts are pushed to your CRM.",
       },
       {
         question: "What if I use a CRM that is not on your supported list?",
@@ -160,7 +159,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "How does the calendar booking integration work?",
         answer:
-          "Once the AI qualifies a lead, it offers open time slots pulled from your live calendar (e.g., Google Calendar or your CRM scheduler). The confirmed appointment syncs automatically.",
+          "Once the AI qualifies a lead, it offers open time slots pulled from your live calendar (e.g. Google Calendar or Cal.com). The confirmed appointment syncs automatically.",
       },
       {
         question: "How many lead sources and CRM integrations are included?",
@@ -184,18 +183,18 @@ export const faqSections: FaqSection[] = [
       {
         question: "Does the AI sound robotic or artificial on phone calls?",
         answer:
-          "No. We use voice synthesis to provide the natural cadence of a trained receptionist, ensuring most callers do not distinguish the AI from a human.",
+          "No. We use voice synthesis to provide the natural cadence of a trained receptionist. Most callers do not distinguish the AI from a human.",
       },
       {
         question: "How many languages does the AI support?",
         answer:
-          "The AI supports over 75 languages. It automatically detects the language used by the caller—whether via phone, text, or DM—and responds in that same language.",
+          "The AI supports over 75 languages. It automatically detects the language used by the caller (phone, text, or DM) and responds in that same language.",
       },
       {
         question:
           "What happens if the AI encounters a question it cannot answer?",
         answer:
-          "The system is restricted to your trained scope. If a caller asks something outside that scope—such as specific medical or legal advice—the system escalates the conversation to your team.",
+          "The system is restricted to your trained scope. If a caller asks something outside that scope (such as specific medical or legal advice), the system escalates the conversation to your team.",
       },
       {
         question: "How is the AI trained for my specific business?",
@@ -211,6 +210,26 @@ export const faqSections: FaqSection[] = [
         question: "What if customers want to speak to a person?",
         answer:
           "The AI identifies cues, such as tone or repeated questions, indicating a preference for human interaction and will transfer the call to your team.",
+      },
+      {
+        question: "How fast does the AI pick up?",
+        answer:
+          "The agent answers in under 10 seconds. The speed you experience on this call is the exact speed your customers will experience when they call your business line.",
+      },
+      {
+        question: "What information does the AI collect?",
+        answer:
+          "On the call, the AI asks for your name, company, industry, location count, and current CRM, along with a few other relevant details. We use these to prepare for our meeting. When we build your custom agent, we map the questions to exactly what your team currently asks callers.",
+      },
+      {
+        question: "Is this the same AI that would answer my business calls?",
+        answer:
+          "Yes. The quality of the voice, latency, and underlying technology are identical to what we deploy for clients. We can change the tone, gender, accent, and other voice characteristics based on your preferences. We build an entire playbook with scripts, questions, and workflows personalized for your business during the onboarding process.",
+      },
+      {
+        question: "What happens after your call with the AI?",
+        answer:
+          "The agent schedules a 30-minute meeting on our calendar and sends you a confirmation by email or SMS. Our team will call you at that scheduled time. We do not use the information you provide to spam you in any way.",
       },
     ],
   },
@@ -281,7 +300,7 @@ export const faqSections: FaqSection[] = [
         question:
           "Can the AI handle leads from web forms and social media DMs?",
         answer:
-          "Yes. Contact form submissions, lead form submissions, Messenger messages, Instagram DMs, and WhatsApp messages are all captured and processed by the same AI agent. The lead is qualified using your custom rules and booked onto your calendar — the same way a phone call would be handled, just across a different channel.",
+          "Yes. Contact form submissions, lead form submissions, Messenger messages, Instagram DMs, and WhatsApp messages are all captured and processed by the same AI agent. The lead is qualified using your custom rules and booked onto your calendar. It works the same way a phone call would, just across a different channel.",
       },
       {
         question:
@@ -379,44 +398,11 @@ export const solutionsFaqs: FaqItem[] = [
 
 /** FAQs for the /try-our-ai page */
 export const tryOurAiFaqs: FaqItem[] = [
-  {
-    question: "What does the AI sound like?",
-    answer:
-      "Our AI sounds natural and conversational. It uses advanced voice synthesis to match the tone and cadence of a professional receptionist, avoiding the robotic feel of older automated systems.",
-  },
-  {
-    question: "How fast does it pick up?",
-    answer:
-      "The AI answers calls in under 10 seconds. You can test this latency yourself by calling the agent—it responds as quickly as it would for your real customers.",
-  },
-  {
-    question: "What information does it collect?",
-    answer:
-      "During this demo, the AI is programmed to collect standard lead qualification details like the service needed, location, and the caller's name and phone number. In a real deployment, we customize these questions to match your exact business requirements.",
-  },
-  {
-    question: "Is this the same AI that would answer my business calls?",
-    answer:
-      "Yes. The underlying technology, speed, and voice quality are exactly what we deploy for our clients. The only difference is the specific script, which we tailor for each business during onboarding.",
-  },
-  {
-    question: "What happens after the demo call?",
-    answer:
-      "Your test appointment will be logged into a demo calendar. We do not use this information to spam you. If you like what you hear, you can book a free intake audit to see how we'd build an agent for your specific workflows.",
-  },
-  {
-    question: "Does it work with my CRM?",
-    answer:
-      "Yes. While this demo just books a test appointment, the actual service natively integrates with Salesforce, HubSpot, ServiceTitan, GoHighLevel, Jobber, and many other CRMs to push the lead data and transcript immediately after the call.",
-  },
-  {
-    question: "Is this a sales call in disguise?",
-    answer:
-      "No. You are talking to an AI agent, not a salesperson. The agent's only goal is to demonstrate its voice, speed, and ability to book a calendar slot.",
-  },
-  {
-    question: "What if I want to test it in Spanish (or another language)?",
-    answer:
-      "Our AI supports over 75 languages. Simply start speaking to it in Spanish, French, or another supported language, and the agent will automatically switch to match your language.",
-  },
+  faqSections[4].faqs[0], // Does the AI sound robotic or artificial on phone calls?
+  faqSections[4].faqs[6], // How fast does it pick up?
+  faqSections[4].faqs[7], // What information does it collect?
+  faqSections[4].faqs[8], // Is this the same AI that would answer my business calls?
+  faqSections[4].faqs[9], // What happens after the demo call?
+  faqSections[3].faqs[0], // Which CRMs do you integrate with?
+  faqSections[4].faqs[1], // How many languages does the AI support?
 ];

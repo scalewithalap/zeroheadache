@@ -90,7 +90,7 @@ interface LogoMarqueeProps {
 
 export const LogoMarquee = memo(function LogoMarquee({
   className,
-  speed = 60,
+  speed = 80,
   pauseOnHover = true,
 }: LogoMarqueeProps) {
   return (
