@@ -6,9 +6,10 @@ import { motion } from "motion/react";
 interface TrustLineProps {
   className?: string;
   delay?: number;
+  align?: "center" | "left";
 }
 
-export function TrustLine({ className = "", delay = 0.25 }: TrustLineProps) {
+export function TrustLine({ className = "", delay = 0.25, align = "center" }: TrustLineProps) {
   const avatars = [
     {
       src: "/testimonials/david.webp",
@@ -37,7 +38,11 @@ export function TrustLine({ className = "", delay = 0.25 }: TrustLineProps) {
       initial={{ opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.5, delay }}
-      className={`flex flex-col sm:flex-row items-center justify-center gap-3 text-center sm:text-left ${className}`}
+      className={`flex ${
+        align === "left"
+          ? "flex-row items-center justify-start text-left"
+          : "flex-col sm:flex-row items-center justify-center text-center sm:text-left"
+      } gap-3 ${className}`}
     >
       {/* Operator avatars */}
       <div className="flex -space-x-3 overflow-hidden">
@@ -54,7 +59,11 @@ export function TrustLine({ className = "", delay = 0.25 }: TrustLineProps) {
         ))}
       </div>
       {/* Trust line */}
-      <div className="flex flex-col items-center sm:items-start gap-0.75">
+      <div
+        className={`flex flex-col ${
+          align === "left" ? "items-start" : "items-center sm:items-start"
+        } gap-0.75`}
+      >
         <p className="text-base md:text-lg font-sans font-semibold text-main leading-tight">
           Trusted by 250+ Leaders
         </p>

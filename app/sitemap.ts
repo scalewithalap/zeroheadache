@@ -1,6 +1,5 @@
 import type { MetadataRoute } from "next";
 import { industries } from "@/lib/industries";
-import { allChannelSlugs } from "@/lib/channels";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://zeroheadache.co";
@@ -12,15 +11,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: "weekly" as const,
   }));
 
-  const channelRoutes = allChannelSlugs.map((slug) => ({
-    url: `/channels/${slug}`,
-    priority: 0.8,
-    changeFrequency: "weekly" as const,
-  }));
-
   const routes = [
     ...industryRoutes,
-    ...channelRoutes,
     { url: "", priority: 1.0, changeFrequency: "daily" as const },
     { url: "/about", priority: 0.6, changeFrequency: "monthly" as const },
     { url: "/contact", priority: 0.6, changeFrequency: "monthly" as const },

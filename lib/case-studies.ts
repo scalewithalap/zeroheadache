@@ -16,7 +16,7 @@ import {
 export const caseStudies = [
   {
     client: "Gulf Coast Roofing Company",
-    vertical: "Roofing & Exterior Services",
+    vertical: "Roofing",
     icon: ShieldCheck,
     size: "15 Crew Members",
     leak: "After storms, homeowners call five roofers in the same hour. Calls were missed while crews were on active roofs, and the first roofer to inspect a storm-damage claim usually won it.",
@@ -35,7 +35,7 @@ export const caseStudies = [
   },
   {
     client: "North of England Personal Injury Firm",
-    vertical: "Law Firms & Legal Practices",
+    vertical: "Law firms",
     icon: Scale,
     size: "6 Attorneys",
     leak: "Accident victims calling at 9 PM stopped dialing the moment someone picked up, and the firm was losing high-value cases to larger 24/7 firms.",
@@ -54,7 +54,7 @@ export const caseStudies = [
   },
   {
     client: "Australian Capital Solar Installer",
-    vertical: "Solar Panel Installation Services",
+    vertical: "Solar",
     icon: Sun,
     size: "5 Sales Teams",
     leak: "Sales reps were wasting 15 hours a week driving to homes that were rented, heavily shaded, or had electric bills too low to qualify.",
@@ -73,7 +73,7 @@ export const caseStudies = [
   },
   {
     client: "Canadian Prairies Electrical Contractor",
-    vertical: "Electricians & Electrical Services",
+    vertical: "Electrical",
     icon: Zap,
     size: "22 Electricians",
     leak: "Technicians were dispatched to low-value residential quotes while urgent, high-value commercial jobs were lost to missed calls.",
@@ -92,7 +92,7 @@ export const caseStudies = [
   },
   {
     client: "Scottish Highlands Home Care Agency",
-    vertical: "Elderly Care & In-Home Services",
+    vertical: "Home care",
     icon: Home,
     size: "45 Caregivers",
     leak: "Families calling for urgent post-hospital discharge care at 2 AM were reaching voicemail and calling the next agency on Google.",
@@ -111,7 +111,7 @@ export const caseStudies = [
   },
   {
     client: "Texas HVAC Contractor",
-    vertical: "HVAC & Repairing Services",
+    vertical: "HVAC",
     icon: Wind,
     size: "18 Dispatch Vehicles",
     leak: "Extreme weather events caused more than 20% of emergency repair calls to drop because the dispatch line flooded.",
@@ -130,7 +130,7 @@ export const caseStudies = [
   },
   {
     client: "Catalan Med Spa Group",
-    vertical: "Med Spas & Aesthetics Centers",
+    vertical: "Med spas",
     icon: Sparkles,
     size: "3 Locations",
     leak: "Prospective patients asking for aesthetic treatment pricing late at night abandoned the chat when forced to wait for morning staff replies.",
@@ -149,7 +149,7 @@ export const caseStudies = [
   },
   {
     client: "Benelux Pest Control Company",
-    vertical: "Pest & Termite Control Services",
+    vertical: "Pest control",
     icon: Bug,
     size: "8 Route Techs",
     leak: "Customers spotting active termite activity called competitors if forced to wait on hold for more than 90 seconds.",
@@ -168,7 +168,7 @@ export const caseStudies = [
   },
   {
     client: "Lombardy Wellness Clinic",
-    vertical: "Weight-Loss & Wellness Clinics",
+    vertical: "Weight loss",
     icon: HeartPlus,
     size: "4 Practitioners",
     leak: "High-intent GLP-1 inquiries arriving via Instagram DMs after 5 PM were going unanswered until the next day, with roughly 40% of those leads dropping off.",
@@ -187,7 +187,7 @@ export const caseStudies = [
   },
   {
     client: "Greater Toronto Plumbing Company",
-    vertical: "Plumbing & Cleaning Services",
+    vertical: "Plumbing",
     icon: Droplets,
     size: "10 Plumbers",
     leak: "Frantic callers dealing with burst pipes were hanging up and calling competitors when sent to an after-hours answering service.",
@@ -206,7 +206,7 @@ export const caseStudies = [
   },
   {
     client: "Swiss Lakeside Dental Group",
-    vertical: "Dental Practices",
+    vertical: "Dental",
     icon: Stethoscope,
     size: "4 Dentists, 2 Locations",
     leak: "After-hours implant and Invisalign inquiries from working professionals were going to voicemail, and patients were booking with chain clinics that had online scheduling.",
@@ -225,7 +225,7 @@ export const caseStudies = [
   },
   {
     client: "Singapore Commercial Facilities Firm",
-    vertical: "Electricians & Electrical Services",
+    vertical: "Electrical",
     icon: Building2,
     size: "9 Site Engineers",
     leak: "Facility managers at office towers reported tripped panels and riser faults outside business hours, and the on-call engineer was missing calls while already on a job.",
@@ -244,7 +244,7 @@ export const caseStudies = [
   },
   {
     client: "Rhine-Ruhr HVAC Contractor",
-    vertical: "HVAC & Repairing Services",
+    vertical: "HVAC",
     icon: Wind,
     size: "24 Technicians",
     leak: "During a summer heatwave, the office could not answer fast enough and callers were booking with the next installer on Google within minutes.",
@@ -263,7 +263,7 @@ export const caseStudies = [
   },
   {
     client: "Nordic Family Law Practice",
-    vertical: "Law Firms & Legal Practices",
+    vertical: "Law firms",
     icon: Scale,
     size: "5 Attorneys",
     leak: "Potential clients calling about divorce and custody matters outside office hours were leaving voicemails that went unanswered until the next day, by which point they had spoken to another firm.",

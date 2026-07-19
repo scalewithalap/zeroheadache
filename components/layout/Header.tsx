@@ -19,12 +19,28 @@ import {
   GitFork,
   ShieldCheck,
   UsersRound,
+  BotMessageSquare,
+  PhoneIncoming,
+  Send,
 } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import Image from "next/image";
 import { industries } from "@/lib/industries";
+
+type DropdownItem = {
+  name: string;
+  href: string;
+  icon?: React.ReactNode;
+  subtitle?: string;
+};
+
+type NavLink = {
+  name: string;
+  href: string;
+  dropdown?: DropdownItem[];
+};
 
 export default function Navbar() {
   const pathname = usePathname();
@@ -61,22 +77,42 @@ export default function Navbar() {
   }, [pathname]);
 
   const industryIcons: Record<string, React.ReactNode> = {
-    "weight-loss-wellness-clinics": <HeartPlus className="w-4 h-4 shrink-0" />,
-    "medspas-aesthetics-centers": <Sparkles className="w-4 h-4 shrink-0" />,
-    "elderly-care-in-home-services": <Home className="w-4 h-4 shrink-0" />,
-    "hvac-repairing-services": <Wind className="w-4 h-4 shrink-0" />,
-    "electricians-electrical-services": <Zap className="w-4 h-4 shrink-0" />,
-    "pest-termite-control-services": <Bug className="w-4 h-4 shrink-0" />,
-    "solar-panel-installation-services": <Sun className="w-4 h-4 shrink-0" />,
-    "roofing-exteriors-services": <ShieldCheck className="w-4 h-4 shrink-0" />,
-    "plumbing-cleaning-services": <Droplets className="w-4 h-4 shrink-0" />,
-    "law-firms-legal-practices": <Scale className="w-4 h-4 shrink-0" />,
+    "weight-loss": <HeartPlus className="w-4 h-4 shrink-0" />,
+    "med-spas": <Sparkles className="w-4 h-4 shrink-0" />,
+    "home-care": <Home className="w-4 h-4 shrink-0" />,
+    hvac: <Wind className="w-4 h-4 shrink-0" />,
+    electrical: <Zap className="w-4 h-4 shrink-0" />,
+    "pest-control": <Bug className="w-4 h-4 shrink-0" />,
+    solar: <Sun className="w-4 h-4 shrink-0" />,
+    roofing: <ShieldCheck className="w-4 h-4 shrink-0" />,
+    plumbing: <Droplets className="w-4 h-4 shrink-0" />,
+    "law-firms": <Scale className="w-4 h-4 shrink-0" />,
   };
 
-  const navLinks = [
+  const navLinks: NavLink[] = [
     {
       name: "Solutions",
       href: "/solutions",
+      dropdown: [
+        {
+          name: "Speed-to-Lead",
+          href: "/solutions#speed-to-lead",
+          icon: <BotMessageSquare className="w-4 h-4 shrink-0" />,
+          subtitle: "Responds to every lead, 24/7",
+        },
+        {
+          name: "AI Receptionist",
+          href: "/solutions#receptionist",
+          icon: <PhoneIncoming className="w-4 h-4 shrink-0" />,
+          subtitle: "Answer, qualify & book, 24/7",
+        },
+        {
+          name: "Outbound Campaigns",
+          href: "/solutions#outbound",
+          icon: <Send className="w-4 h-4 shrink-0" />,
+          subtitle: "Recover dead leads, 24/7",
+        },
+      ],
     },
     {
       name: "Industries",
@@ -85,6 +121,7 @@ export default function Navbar() {
         name: ind.name,
         href: `/industries/${ind.id}`,
         icon: industryIcons[ind.id] || <Home className="w-4 h-4 shrink-0" />,
+        subtitle: ind.subtitle,
       })),
     },
     { name: "Pricing", href: "/pricing" },
@@ -100,21 +137,25 @@ export default function Navbar() {
           name: "Integrations",
           href: "/integrations",
           icon: <GitFork className="w-4 h-4 shrink-0" />,
+          subtitle: "CRMs & Channels",
         },
         {
           name: "Contact Us",
           href: "/contact",
           icon: <Mail className="w-4 h-4 shrink-0" />,
+          subtitle: "Get in touch with us",
         },
         {
           name: "About Us",
           href: "/about",
           icon: <UsersRound className="w-4 h-4 shrink-0" />,
+          subtitle: "Our story & mission",
         },
         {
           name: "FAQs",
           href: "/faq",
           icon: <HelpCircle className="w-4 h-4 shrink-0" />,
+          subtitle: "Common questions answered",
         },
       ],
     },
@@ -164,20 +205,37 @@ export default function Navbar() {
                     <div
                       className={`absolute top-[calc(100%-5px)] -left-0.5 mt-2 bg-surface border border-border/60 rounded-2xl shadow-xl opacity-0 invisible group-hover/dropdown:opacity-100 group-hover/dropdown:visible transition-all duration-250 z-50 transform origin-top scale-95 group-hover/dropdown:scale-100 ${
                         link.name === "Resources"
-                          ? "w-48 p-2 flex flex-col gap-0.5"
-                          : "w-max max-w-[90vw] p-3.5 grid grid-cols-2 gap-x-6 gap-y-0.5"
+                          ? "w-64 p-2 flex flex-col gap-0.5"
+                          : link.name === "Solutions"
+                            ? "w-72 p-2 flex flex-col gap-0.5"
+                            : "w-max max-w-[90vw] p-3.5 grid grid-cols-2 gap-x-6 gap-y-0.5"
                       }`}
                     >
                       {link.dropdown.map((subLink) => (
                         <Link
                           key={subLink.name}
                           href={subLink.href}
-                          className="group flex items-center gap-3 px-3.5 py-2 rounded-xl hover:bg-brand/5 text-base font-semibold text-main hover:text-brand transition-colors duration-150"
+                          className={`group flex ${
+                            subLink.subtitle
+                              ? "items-start gap-3.5 py-2.5"
+                              : "items-center gap-3 py-2"
+                          } px-3.5 rounded-xl hover:bg-brand/5 text-base font-semibold text-main hover:text-brand transition-colors duration-150`}
                         >
-                          <div className="w-8 h-8 rounded-lg bg-brand/5 flex items-center justify-center text-brand shrink-0 group-hover:bg-brand/10 transition-all duration-200">
+                          <div
+                            className={`w-10 h-10 rounded-lg bg-brand/5 flex items-center justify-center text-brand group-hover:text-white shrink-0 group-hover:bg-brand transition-all duration-200 ${
+                              subLink.subtitle ? "mt-0.5" : ""
+                            }`}
+                          >
                             {subLink.icon}
                           </div>
-                          <span>{subLink.name}</span>
+                          <div className="flex flex-col items-start justify-center h-full">
+                            <span>{subLink.name}</span>
+                            {subLink.subtitle && (
+                              <span className="text-xs font-normal text-muted line-clamp-1 group-hover:text-main/90 transition-colors leading-none">
+                                {subLink.subtitle}
+                              </span>
+                            )}
+                          </div>
                         </Link>
                       ))}
                     </div>
@@ -250,10 +308,25 @@ export default function Navbar() {
                             key={subLink.name}
                             href={subLink.href}
                             onClick={() => setIsMobileMenuOpen(false)}
-                            className="flex items-center gap-2.5 text-base font-semibold text-muted hover:text-brand transition-colors duration-150"
+                            className={`flex ${
+                              subLink.subtitle
+                                ? "items-start gap-3"
+                                : "items-center gap-2.5"
+                            } text-base font-semibold text-muted hover:text-brand transition-colors duration-150`}
                           >
-                            {subLink.icon}
-                            <span>{subLink.name}</span>
+                            <div
+                              className={`${subLink.subtitle ? "mt-1" : ""}`}
+                            >
+                              {subLink.icon}
+                            </div>
+                            <div className="flex flex-col">
+                              <span>{subLink.name}</span>
+                              {subLink.subtitle && (
+                                <span className="text-xs font-normal text-muted/70 line-clamp-1">
+                                  {subLink.subtitle}
+                                </span>
+                              )}
+                            </div>
                           </Link>
                         ))}
                       </div>

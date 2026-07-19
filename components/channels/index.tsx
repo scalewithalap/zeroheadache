@@ -354,7 +354,7 @@ export default function ChannelsGrid() {
                     {channel.description}
                   </p>
                   <Link
-                    href={`/channels/${channel.slug}`}
+                    href="/faq#channels-coverage"
                     className={`bg-surface text-main border border-border px-5 py-2.5 rounded-xl ${getHoverClass(channel.slug)} text-sm font-semibold transition-all shadow-sm w-fit inline-block`}
                   >
                     Learn more

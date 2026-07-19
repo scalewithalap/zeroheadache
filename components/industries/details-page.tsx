@@ -1,191 +1,27 @@
 "use client";
 
-import React, { useRef, useState } from "react";
+import React, { useRef } from "react";
 import { motion, useInView } from "motion/react";
 import Image from "next/image";
 import Link from "next/link";
-import { TrustLine } from "../shared/trust-line";
 import {
-  Sparkles,
-  Plus,
-  Minus,
-  CheckCircle2,
-  Zap,
-  BookOpen,
-  ChevronRight,
-  ShieldCheck,
+  XCircle,
   CalendarClock,
+  ChevronRight,
+  BookOpen,
+  CircleCheckBig,
 } from "lucide-react";
 import { IndustryItem, industries } from "@/lib/industries";
-import { homeFaqs } from "@/lib/faqs";
+import { caseStudies } from "@/lib/case-studies";
+import { bookACallFaqs } from "@/lib/faqs";
 import TestimonialsSection from "../testimonials";
+import Faq from "../faq";
 
-// ─────────────────────────────────────────────────────────────────────────────
-// Gradient color helpers — extract the primary accent from Tailwind gradient
-// ─────────────────────────────────────────────────────────────────────────────
-interface ColorAccent {
-  ring: string;
-  bg: string;
-  text: string;
-  bgSubtle: string;
-  border: string;
-  hoverBg: string;
-  sidebarActive: string;
+// Pull the first matching case study for an industry by vertical name.
+function caseStudyFor(industry: IndustryItem) {
+  return caseStudies.find((c) => c.vertical === industry.name);
 }
 
-const gradientColorMap: Record<string, ColorAccent> = {
-  teal: {
-    ring: "ring-teal-400/30",
-    bg: "bg-teal-500",
-    text: "text-teal-600",
-    bgSubtle: "bg-teal-50/70",
-    border: "border-teal-200/60",
-    hoverBg: "hover:bg-teal-50/40",
-    sidebarActive: "bg-teal-50/50 border-teal-200/80 text-teal-700",
-  },
-  indigo: {
-    ring: "ring-indigo-400/30",
-    bg: "bg-indigo-500",
-    text: "text-indigo-600",
-    bgSubtle: "bg-indigo-50/70",
-    border: "border-indigo-200/60",
-    hoverBg: "hover:bg-indigo-50/40",
-    sidebarActive: "bg-indigo-50/50 border-indigo-200/80 text-indigo-700",
-  },
-  purple: {
-    ring: "ring-purple-400/30",
-    bg: "bg-purple-500",
-    text: "text-purple-600",
-    bgSubtle: "bg-purple-50/70",
-    border: "border-purple-200/60",
-    hoverBg: "hover:bg-purple-50/40",
-    sidebarActive: "bg-purple-50/50 border-purple-200/80 text-purple-700",
-  },
-  sky: {
-    ring: "ring-sky-400/30",
-    bg: "bg-sky-500",
-    text: "text-sky-600",
-    bgSubtle: "bg-sky-50/70",
-    border: "border-sky-200/60",
-    hoverBg: "hover:bg-sky-50/40",
-    sidebarActive: "bg-sky-50/50 border-sky-200/80 text-sky-700",
-  },
-  rose: {
-    ring: "ring-rose-400/30",
-    bg: "bg-rose-500",
-    text: "text-rose-600",
-    bgSubtle: "bg-rose-50/70",
-    border: "border-rose-200/60",
-    hoverBg: "hover:bg-rose-50/40",
-    sidebarActive: "bg-rose-50/50 border-rose-200/80 text-rose-700",
-  },
-  blue: {
-    ring: "ring-blue-400/30",
-    bg: "bg-blue-500",
-    text: "text-blue-600",
-    bgSubtle: "bg-blue-50/70",
-    border: "border-blue-200/60",
-    hoverBg: "hover:bg-blue-50/40",
-    sidebarActive: "bg-blue-50/50 border-blue-200/80 text-blue-700",
-  },
-  cyan: {
-    ring: "ring-cyan-400/30",
-    bg: "bg-cyan-500",
-    text: "text-cyan-600",
-    bgSubtle: "bg-cyan-50/70",
-    border: "border-cyan-200/60",
-    hoverBg: "hover:bg-cyan-50/40",
-    sidebarActive: "bg-cyan-50/50 border-cyan-200/80 text-cyan-700",
-  },
-  fuchsia: {
-    ring: "ring-fuchsia-400/30",
-    bg: "bg-fuchsia-500",
-    text: "text-fuchsia-600",
-    bgSubtle: "bg-fuchsia-50/70",
-    border: "border-fuchsia-200/60",
-    hoverBg: "hover:bg-fuchsia-50/40",
-    sidebarActive: "bg-fuchsia-50/50 border-fuchsia-200/80 text-fuchsia-700",
-  },
-  pink: {
-    ring: "ring-pink-400/30",
-    bg: "bg-pink-500",
-    text: "text-pink-600",
-    bgSubtle: "bg-pink-50/70",
-    border: "border-pink-200/60",
-    hoverBg: "hover:bg-pink-50/40",
-    sidebarActive: "bg-pink-50/50 border-pink-200/80 text-pink-700",
-  },
-  emerald: {
-    ring: "ring-emerald-400/30",
-    bg: "bg-emerald-500",
-    text: "text-emerald-600",
-    bgSubtle: "bg-emerald-50/70",
-    border: "border-emerald-200/60",
-    hoverBg: "hover:bg-emerald-50/40",
-    sidebarActive: "bg-emerald-50/50 border-emerald-200/80 text-emerald-700",
-  },
-};
-
-// Industry configuration mappings
-const industryAccents: Record<
-  string,
-  { gradient: string; accentKey: string; icon: React.ReactNode }
-> = {
-  "weight-loss-wellness-clinics": {
-    gradient: "from-emerald-900/95 via-emerald-900/60 to-emerald-500/20",
-    accentKey: "emerald",
-    icon: <Sparkles className="w-5 h-5" />,
-  },
-  "medspas-aesthetics-centers": {
-    gradient: "from-rose-900/95 via-rose-900/60 to-rose-500/20",
-    accentKey: "rose",
-    icon: <Sparkles className="w-5 h-5" />,
-  },
-  "elderly-care-in-home-services": {
-    gradient: "from-sky-900/95 via-sky-900/60 to-sky-500/20",
-    accentKey: "sky",
-    icon: <ShieldCheck className="w-5 h-5" />,
-  },
-  "hvac-repairing-services": {
-    gradient: "from-teal-900/95 via-teal-900/60 to-teal-500/20",
-    accentKey: "teal",
-    icon: <Zap className="w-5 h-5" />,
-  },
-  "electricians-electrical-services": {
-    gradient: "from-indigo-900/95 via-indigo-900/60 to-indigo-500/20",
-    accentKey: "indigo",
-    icon: <Zap className="w-5 h-5" />,
-  },
-  "pest-termite-control-services": {
-    gradient: "from-purple-900/95 via-purple-900/60 to-purple-500/20",
-    accentKey: "purple",
-    icon: <ShieldCheck className="w-5 h-5" />,
-  },
-  "solar-panel-installation-services": {
-    gradient: "from-emerald-900/95 via-emerald-900/60 to-emerald-500/20",
-    accentKey: "emerald",
-    icon: <Zap className="w-5 h-5" />,
-  },
-  "roofing-exteriors-services": {
-    gradient: "from-sky-900/95 via-sky-900/60 to-sky-500/20",
-    accentKey: "sky",
-    icon: <ShieldCheck className="w-5 h-5" />,
-  },
-  "plumbing-cleaning-services": {
-    gradient: "from-blue-900/95 via-blue-900/60 to-blue-500/20",
-    accentKey: "blue",
-    icon: <Zap className="w-5 h-5" />,
-  },
-  "law-firms-legal-practices": {
-    gradient: "from-indigo-900/95 via-indigo-900/60 to-indigo-500/20",
-    accentKey: "indigo",
-    icon: <ShieldCheck className="w-5 h-5" />,
-  },
-};
-
-// ─────────────────────────────────────────────────────────────────────────────
-// Animated section wrapper
-// ─────────────────────────────────────────────────────────────────────────────
 function AnimatedSection({
   children,
   className,
@@ -211,82 +47,16 @@ function AnimatedSection({
   );
 }
 
-// ─────────────────────────────────────────────────────────────────────────────
-// FAQ Accordion
-// ─────────────────────────────────────────────────────────────────────────────
-function IndustryFaqAccordion({
-  faqs,
-  accent,
-}: {
-  faqs: { question: string; answer: string }[];
-  accent: ColorAccent;
-}) {
-  const [openIdx, setOpenIdx] = useState<number | null>(0);
-
-  return (
-    <div className="space-y-4">
-      {faqs.map((faq, idx) => {
-        const isOpen = openIdx === idx;
-        return (
-          <div
-            key={idx}
-            className="border border-border rounded-2xl bg-surface overflow-hidden transition-all duration-200 shadow-xs"
-          >
-            <button
-              onClick={() => setOpenIdx(isOpen ? null : idx)}
-              className="w-full flex justify-between items-center p-5 text-left cursor-pointer group"
-              aria-expanded={isOpen}
-            >
-              <span className="text-base md:text-lg font-semibold text-main group-hover:text-brand transition-colors duration-200">
-                {faq.question}
-              </span>
-              <div
-                className={`p-1.5 rounded-full shrink-0 ml-4 transition-colors duration-200 ${isOpen ? `${accent.bg} text-white` : "bg-surface-2 border border-border text-main"}`}
-              >
-                {isOpen ? (
-                  <Minus className="w-3.5 h-3.5" />
-                ) : (
-                  <Plus className="w-3.5 h-3.5" />
-                )}
-              </div>
-            </button>
-
-            {isOpen && (
-              <motion.div
-                initial={{ opacity: 0, height: 0 }}
-                animate={{ opacity: 1, height: "auto" }}
-                transition={{ duration: 0.2 }}
-                className="px-5 pb-5 text-sm md:text-base text-muted leading-relaxed font-medium border-t border-border/60 pt-4"
-              >
-                {faq.answer}
-              </motion.div>
-            )}
-          </div>
-        );
-      })}
-    </div>
-  );
-}
-
-// ─────────────────────────────────────────────────────────────────────────────
-// Main Page Content
-// ─────────────────────────────────────────────────────────────────────────────
 export default function IndustryPageContent({
   industry,
 }: {
   industry: IndustryItem;
 }) {
-  const config = industryAccents[industry.id] || {
-    gradient: "from-teal-900/95 via-teal-900/60 to-teal-500/20",
-    accentKey: "teal",
-    icon: <Sparkles className="w-5 h-5" />,
-  };
-
-  const accent = gradientColorMap[config.accentKey] || gradientColorMap.teal;
+  const caseStudy = caseStudyFor(industry);
   const otherIndustries = industries.filter((ind) => ind.id !== industry.id);
 
   return (
-    <main className="overflow-hidden flex flex-col w-full relative pt-36 bg-bg min-h-screen">
+    <main className="overflow-hidden flex flex-col w-full relative pt-22 md:pt-32 bg-bg">
       {/* Background Gradients */}
       <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
         <div className="absolute top-[-20%] left-[-10%] w-[60%] h-[60%] rounded-full bg-accent-3/30 filter blur-[150px] animate-glow-1" />
@@ -294,378 +64,235 @@ export default function IndustryPageContent({
         <div className="absolute bottom-[-10%] left-[10%] w-[50%] h-[50%] rounded-full bg-accent-3/15 filter blur-[150px] animate-glow-3" />
       </div>
 
-      <div className="relative z-10 w-full max-w-7xl mx-auto px-4">
-        <div className="text-center mx-auto mb-6 md:mb-12">
+      {/* Split hero: text left, image right */}
+      <section className="relative z-10 w-full max-w-7xl mx-auto mb-9 md:mb-18">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 items-start">
+          {/* Left: text */}
           <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.25, delay: 0.1 }}
-            className="flex items-center justify-center gap-3 mb-4 md:mb-6"
+            initial={{ opacity: 0, x: -20 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.4 }}
           >
-            <div className="h-px w-8 bg-brand/30" />
-            <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
-              For {industry.name}
+            <div className="flex items-center gap-3 mb-5">
+              <div className="h-px w-8 bg-brand/30" />
+              <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
+                For {industry.name}
+              </p>
+            </div>
+
+            <h1 className="italic text-4xl sm:text-5xl md:text-6xl font-serif text-main mb-5 leading-[1.15] tracking-tight">
+              {industry.headlinePrefix}{" "}
+              <span className="text-gradient-underline">
+                {industry.headlineHighlight}
+              </span>
+            </h1>
+
+            <p className="text-lg md:text-xl text-muted font-medium mb-4 leading-relaxed max-w-xl">
+              {industry.tagline}
             </p>
-            <div className="h-px w-8 bg-brand/30" />
-          </motion.div>
-          <motion.h1
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl sm:text-6xl md:text-7xl max-w-5xl font-serif text-main mx-auto mb-2 md:mb-4 leading-20.5"
-          >
-            {industry.headlinePrefix}{" "}
-            <span className="text-gradient-underline">
-              {industry.headlineHighlight}
-            </span>
-          </motion.h1>
-          <motion.p
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-lg md:text-xl text-main font-medium mx-auto max-w-6xl"
-          >
-            {industry.subtitle}
-          </motion.p>
 
-          <TrustLine className="py-6 md:py-8" />
+            <p className="text-base text-main font-semibold mb-8">
+              {industry.subtitle}.
+            </p>
 
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.25, delay: 0.3 }}
-            className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4 w-full sm:w-auto mx-auto"
-          >
             <Link
               href="/book-a-call"
-              className="inline-flex items-center justify-center gap-2 bg-brand text-white hover:text-brand font-semibold px-5 py-2.5 rounded-xl hover:bg-transparent border-2 border-brand transition-all duration-200 shadow-md hover:shadow-lg group text-base text-center cursor-pointer"
+              className="inline-flex items-center justify-center gap-2 bg-brand text-white hover:text-brand font-semibold px-6 py-3 rounded-full hover:bg-transparent border-2 border-brand transition-all duration-200 shadow-md hover:shadow-lg text-base cursor-pointer"
             >
-              Book a Call
+              Book a call
               <CalendarClock className="w-4 h-4" />
             </Link>
           </motion.div>
-        </div>
 
-        {/* Featured Hero Card */}
-        <section className="mb-16">
-          <div className="relative w-full aspect-video mx-auto rounded-3xl overflow-hidden border border-border shadow-md">
+          {/* Right: image */}
+          <motion.div
+            initial={{ opacity: 0, scale: 0.97 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.5, delay: 0.15 }}
+            className="relative w-full aspect-4/3 lg:aspect-square rounded-3xl overflow-hidden border border-border shadow-md"
+          >
             <Image
               src={industry.image}
               alt={industry.name}
               fill
               priority
-              sizes="(max-width: 1200px) 100vw, 1200px"
-              className="object-cover animate-fade-in"
+              sizes="(max-width: 1024px) 100vw, 50vw"
+              className="object-cover"
             />
-            {/* Gradient Overlays */}
-            <div
-              className={`absolute inset-0 bg-linear-to-t ${config.gradient} mix-blend-multiply opacity-50`}
-            />
-            <div
-              className={`absolute inset-0 bg-linear-to-t ${config.gradient} opacity-25`}
-            />
-
-            {/* Floating Badge */}
-            <div className="absolute bottom-6 left-6 z-10 flex items-center gap-3 bg-white/10 backdrop-blur-md border border-white/20 px-4 py-2.5 rounded-2xl shadow-sm text-white">
-              <div className="w-8 h-8 rounded-xl bg-white/10 flex items-center justify-center border border-white/15">
-                {config.icon}
-              </div>
-              <span className="text-sm font-semibold tracking-wide uppercase">
+            <div className="absolute inset-0 bg-linear-to-t from-black/40 via-transparent to-transparent" />
+            <div className="absolute bottom-5 left-5 z-10 bg-white/10 backdrop-blur-md border border-white/20 px-4 py-2 rounded-2xl text-white">
+              <span className="text-sm font-semibold tracking-wide">
                 {industry.name}
               </span>
             </div>
-          </div>
-        </section>
-      </div>
+          </motion.div>
+        </div>
+      </section>
 
-      <div className="relative z-10 w-full max-w-7xl mx-auto px-4">
-        {/* Two-column layout */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start pb-24">
-          {/* Left Column (Main Content) */}
-          <div className="lg:col-span-8 space-y-16">
-            {/* Overview & Objective */}
-            <AnimatedSection>
-              <div className="flex items-center gap-3 mb-4">
-                <div
-                  className={`p-2 rounded-lg ${accent.bgSubtle} ${accent.text}`}
-                >
-                  <Sparkles className="w-5 h-5" />
-                </div>
-                <h2 className="text-2xl md:text-3xl font-serif text-main">
-                  Overview & Core Objective
-                </h2>
-              </div>
-              <div className="prose text-base md:text-lg text-muted space-y-5 leading-relaxed font-medium bg-surface p-6 md:p-8 rounded-3xl border border-border shadow-xs">
-                <p>{industry.solutionStatement}</p>
-                <div className="flex items-center gap-4 mt-6 pt-6 border-t border-border">
-                  <div className="flex -space-x-3">
-                    {[1, 2, 3, 4].map((i) => (
-                      <div
-                        key={i}
-                        className="w-10 h-10 rounded-full border-2 border-surface bg-surface-2 overflow-hidden relative"
-                      >
-                        <Image
-                          src={`https://i.pravatar.cc/100?img=${i + 10}`}
-                          alt="User"
-                          fill
-                          sizes="40px"
-                          className="object-cover"
-                        />
+      {/* Body */}
+      <section className="relative z-10 w-full bg-surface py-9 md:py-18">
+        <div className="max-w-7xl mx-auto px-4">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+            {/* Main column */}
+            <div className="lg:col-span-8 space-y-14">
+              {/* Before / After, pulled from the matching case study */}
+              {caseStudy && (
+                <AnimatedSection>
+                  <h2 className="text-2xl md:text-3xl font-serif text-main mb-6">
+                    The difference
+                  </h2>
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div className="rounded-2xl border border-accent/20 bg-accent/5 p-6">
+                      <div className="flex items-center gap-2 mb-3">
+                        <XCircle className="w-4 h-4 text-accent" />
+                        <span className="text-base font-bold uppercase tracking-wider text-accent">
+                          Today (Without Zero Headache)
+                        </span>
                       </div>
-                    ))}
-                  </div>
-                  <p className="text-sm text-main font-semibold">
-                    Trusted by 100+{" "}
-                    <span className={accent.text}>{industry.name}</span>{" "}
-                    leaders.
-                  </p>
-                </div>
-              </div>
-            </AnimatedSection>
-
-            {/* How We Automate (Timeline) */}
-            <AnimatedSection>
-              <div className="mb-8">
-                <h3 className="text-2xl md:text-3xl font-serif text-main mb-2">
-                  The <span className={accent.text}>Automation</span> Workflow
-                </h3>
-                <p className="text-sm md:text-base text-muted font-medium">
-                  A persistent, intelligent lead response system designed to
-                  convert prospects instantly, eliminating administrative
-                  bottleneck and lost revenue.
-                </p>
-              </div>
-
-              <div className="relative pl-6 md:pl-8 border-l-2 border-border/50 space-y-12">
-                {[
-                  {
-                    step: "01",
-                    title: "Instant Inbound Ingestion",
-                    description:
-                      "Customers reach out via calls, SMS, web chat, or forms. Our AI monitors every channel 24/7, answers calls in under 10 seconds, and engages every lead. Zero missed opportunities.",
-                    icon: <Zap className="w-4 h-4" />,
-                  },
-                  {
-                    step: "02",
-                    title: "Smart Conversational Qualification",
-                    description:
-                      "The AI conducts a natural, human-like exchange to qualify intent, service area, and criteria based strictly on your custom business rules.",
-                    icon: <ShieldCheck className="w-4 h-4" />,
-                  },
-                  {
-                    step: "03",
-                    title: "Direct Calendar & CRM Booking",
-                    description:
-                      "Pre-qualified leads are booked directly onto your dispatch calendar. Full transcripts and details sync instantly to your CRM. You just wake up to booked jobs.",
-                    icon: <CheckCircle2 className="w-4 h-4" />,
-                  },
-                ].map((step, idx) => (
-                  <div key={idx} className="relative group">
-                    <div
-                      className={`absolute left-[calc(-1.5rem-9px)] md:left-[calc(-2rem-9px)] top-1 w-5 h-5 rounded-full border-4 border-bg bg-white shadow-xs ${accent.bg} transition-transform duration-300 group-hover:scale-125`}
-                    />
-                    <div className="space-y-3 bg-surface p-6 rounded-2xl border border-border hover:border-brand/30 transition-all duration-300 shadow-xs group-hover:shadow-md">
-                      <div className="flex items-center gap-3">
-                        <div
-                          className={`p-2 rounded-lg ${accent.bgSubtle} ${accent.text}`}
-                        >
-                          {step.icon}
-                        </div>
-                        <h4 className="text-lg md:text-xl font-semibold text-main">
-                          {step.title}
-                        </h4>
+                      <p className="text-base md:text-lg text-main font-medium leading-snug">
+                        {caseStudy.leak}
+                      </p>
+                    </div>
+                    <div className="rounded-2xl border border-success-dark/20 bg-success-dark/5 p-6">
+                      <div className="flex items-center gap-2 mb-3">
+                        <CircleCheckBig className="w-4 h-4 text-success-dark" />
+                        <span className="text-base font-bold uppercase tracking-wider text-success-dark">
+                          With Zero Headache
+                        </span>
                       </div>
-                      <p className="text-sm md:text-base text-muted leading-relaxed font-medium pl-11">
-                        {step.description}
+                      <p className="text-base md:text-lg text-main font-medium leading-snug">
+                        {caseStudy.action}
                       </p>
                     </div>
                   </div>
-                ))}
-              </div>
-            </AnimatedSection>
+                </AnimatedSection>
+              )}
 
-            {/* Approved Qualification Criteria */}
-            <AnimatedSection>
-              <div className="mb-8">
-                <h3 className="text-2xl md:text-3xl font-serif text-main mb-2">
-                  Precision <span className={accent.text}>Qualification</span>
-                </h3>
-                <p className="text-sm md:text-base text-muted font-medium">
-                  We pre-train the AI with strict guardrails to ask these exact
-                  questions, ensuring you only spend time on high-intent,
-                  qualified leads.
-                </p>
-              </div>
-
-              <div className="grid grid-cols-1 gap-4">
-                {industry.questions.map((question, idx) => (
-                  <div
-                    key={idx}
-                    className="flex gap-4 p-5 md:p-6 rounded-2xl bg-surface border border-border shadow-xs hover:border-brand/30 transition-all duration-300 group"
-                  >
-                    <div
-                      className={`w-10 h-10 rounded-full flex items-center justify-center font-bold text-sm ${accent.bgSubtle} ${accent.text} shrink-0 group-hover:scale-110 transition-transform`}
-                    >
-                      0{idx + 1}
+              {/* Real-world impact with numbers */}
+              {caseStudy && (
+                <AnimatedSection>
+                  <div className="relative overflow-hidden bg-linear-to-br from-surface to-surface-2 border border-border p-7 md:p-9 rounded-3xl shadow-md space-y-5">
+                    <div className="absolute -right-20 -top-20 w-64 h-64 rounded-full bg-brand opacity-5 blur-[80px] pointer-events-none" />
+                    <div className="flex items-center gap-3">
+                      <div className="p-2 rounded-lg bg-brand/10 text-brand">
+                        <BookOpen className="w-5 h-5" />
+                      </div>
+                      <span className="text-sm uppercase font-bold tracking-widest text-brand">
+                        Real-world impact
+                      </span>
                     </div>
-                    <div className="flex items-center">
-                      <p className="text-base md:text-lg text-main leading-snug font-medium italic">
+
+                    <p className="text-base md:text-lg text-main leading-relaxed font-medium italic">
+                      &ldquo;{caseStudy.quote}&rdquo;
+                    </p>
+                    <p className="text-sm text-muted font-medium">
+                      {caseStudy.author}, {caseStudy.client}
+                    </p>
+
+                    <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4 border-t border-border">
+                      <div>
+                        <div className="text-lg md:text-xl font-serif font-bold text-brand">
+                          {caseStudy.results.appointments}
+                        </div>
+                        <div className="text-[11px] text-muted font-medium uppercase tracking-wider">
+                          Booked
+                        </div>
+                      </div>
+                      <div>
+                        <div className="text-lg md:text-xl font-serif font-bold text-brand">
+                          {caseStudy.results.responseTime}
+                        </div>
+                        <div className="text-[11px] text-muted font-medium uppercase tracking-wider">
+                          Response
+                        </div>
+                      </div>
+                      <div>
+                        <div className="text-lg md:text-xl font-serif font-bold text-brand">
+                          {caseStudy.results.answerRate}
+                        </div>
+                        <div className="text-[11px] text-muted font-medium uppercase tracking-wider">
+                          Answered
+                        </div>
+                      </div>
+                      <div>
+                        <div className="text-lg md:text-xl font-serif font-bold text-brand">
+                          {caseStudy.results.recoveredRevenue}
+                        </div>
+                        <div className="text-[11px] text-muted font-medium uppercase tracking-wider">
+                          Recovered
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </AnimatedSection>
+              )}
+
+              {/* Three examples of qualifying questions */}
+              <AnimatedSection>
+                <h2 className="text-2xl md:text-3xl font-serif text-main mb-2">
+                  Questions it asks
+                </h2>
+                <p className="text-sm md:text-base text-muted font-medium mb-6">
+                  You approve every one. The agent qualifies the lead against
+                  your rules, nothing more.
+                </p>
+                <div className="grid grid-cols-1 gap-3">
+                  {industry.questions.slice(0, 3).map((question, idx) => (
+                    <div
+                      key={idx}
+                      className="flex gap-4 p-5 rounded-2xl bg-surface border border-border shadow-xs hover:border-brand/30 transition-all duration-300"
+                    >
+                      <div className="w-9 h-9 rounded-full flex items-center justify-center font-bold text-sm bg-brand/10 text-brand shrink-0">
+                        {idx + 1}
+                      </div>
+                      <p className="text-base md:text-lg text-main leading-snug font-medium italic flex items-center">
                         "{question}"
                       </p>
                     </div>
-                  </div>
-                ))}
-              </div>
-            </AnimatedSection>
-
-            {/* Real World Scenario */}
-            <AnimatedSection>
-              <div
-                className={`relative overflow-hidden bg-linear-to-br from-surface to-surface-2 border border-border p-8 md:p-10 rounded-3xl shadow-md space-y-6`}
-              >
-                {/* Decorative background accent */}
-                <div
-                  className={`absolute -right-20 -top-20 w-64 h-64 rounded-full ${accent.bg} opacity-5 blur-[80px] pointer-events-none`}
-                />
-
-                <div className="flex items-center gap-3">
-                  <div
-                    className={`p-2 rounded-lg ${accent.bgSubtle} ${accent.text}`}
-                  >
-                    <BookOpen className="w-5 h-5" />
-                  </div>
-                  <span
-                    className={`text-sm uppercase font-bold tracking-widest ${accent.text}`}
-                  >
-                    Real-World Impact
-                  </span>
+                  ))}
                 </div>
-                <h4 className="text-xl md:text-3xl font-serif italic text-main">
-                  "{industry.useCaseTitle}"
-                </h4>
-                <p className="text-sm md:text-base text-muted leading-relaxed font-medium">
-                  {industry.useCaseStory}
+                <p className="text-sm text-muted font-medium mt-4">
+                  {industry.outcome}
                 </p>
-              </div>
-            </AnimatedSection>
+              </AnimatedSection>
+            </div>
 
-            {/* FAQs Section */}
-            <AnimatedSection>
-              <div className="mb-8">
-                <h3 className="text-2xl md:text-3xl font-serif text-main mb-2">
-                  Frequently Asked Questions
-                </h3>
-                <p className="text-sm md:text-base text-muted font-medium">
-                  Everything you need to know about scaling your {industry.name}{" "}
-                  business with AI.
-                </p>
-              </div>
-              <IndustryFaqAccordion faqs={homeFaqs} accent={accent} />
-            </AnimatedSection>
-          </div>
-
-          {/* Right Column (Sidebar) */}
-          <div className="lg:col-span-4 lg:sticky lg:top-28 space-y-6">
-            {/* Other Industries List */}
-            <div className="bg-surface border border-border rounded-3xl p-6 shadow-xs space-y-6">
-              <div>
-                <h3 className="text-xl font-serif text-main">
+            {/* Sticky sidebar */}
+            <aside className="lg:col-span-4 space-y-5">
+              <div className="bg-surface border border-border rounded-3xl p-6 shadow-xs space-y-3">
+                <h4 className="text-xl md:text-2xl font-bold tracking-tight text-main">
                   Other Industries
-                </h3>
-                <p className="text-xs text-muted font-medium mt-1">
-                  Explore integrations across other business verticals.
-                </p>
-              </div>
-
-              <div className="space-y-3 max-h-[400px] overflow-y-auto pr-1 scrollbar-thin">
-                {otherIndustries.map((ind) => {
-                  const itemConfig = industryAccents[ind.id] || {
-                    gradient: "",
-                    accentKey: "teal",
-                    icon: <Sparkles className="w-4 h-4" />,
-                  };
-                  const itemAccent = gradientColorMap[itemConfig.accentKey];
-
-                  return (
+                </h4>
+                <div className="space-y-1.5 max-h-fit overflow-y-auto pr-1">
+                  {otherIndustries.map((ind) => (
                     <Link
                       key={ind.id}
                       href={`/industries/${ind.id}`}
-                      className="flex items-center justify-between p-3.5 rounded-2xl bg-bg border border-border hover:border-brand/35 hover:bg-surface-2/40 transition-all duration-200 group"
+                      className="flex items-center justify-between p-3 rounded-xl bg-bg border border-border hover:border-brand/35 hover:bg-surface-2/40 transition-all duration-200 group"
                     >
-                      <div className="flex items-center gap-3">
-                        <div
-                          className={`w-8.5 h-8.5 rounded-xl bg-white border border-border flex items-center justify-center transition-colors group-hover:${itemAccent.bgSubtle} group-hover:${itemAccent.border}`}
-                        >
-                          <span className="text-muted group-hover:text-main">
-                            {itemConfig.icon}
-                          </span>
-                        </div>
-                        <span className="text-sm font-semibold text-main group-hover:text-brand transition-colors">
+                      <div>
+                        <span className="text-sm font-semibold text-main group-hover:text-brand transition-colors block">
                           {ind.name}
                         </span>
+                        <span className="text-xs text-muted font-medium">
+                          {ind.subtitle}
+                        </span>
                       </div>
-                      <ChevronRight className="w-4 h-4 text-muted/60 group-hover:text-brand transition-all duration-200 group-hover:translate-x-0.5" />
+                      <ChevronRight className="w-4 h-4 text-muted/60 group-hover:text-brand transition-all duration-200 group-hover:translate-x-0.5 shrink-0" />
                     </Link>
-                  );
-                })}
+                  ))}
+                </div>
               </div>
-            </div>
-
-            {/* SLA Trust / Guarantee Card */}
-            <div className="bg-linear-to-br from-surface to-surface-2 border border-border rounded-3xl p-6 shadow-xs space-y-5">
-              <div className="flex items-center gap-2">
-                <ShieldCheck className="w-5 h-5 text-brand" />
-                <h4 className="text-sm font-bold uppercase tracking-wider text-main font-sans">
-                  The Zero Headache Guarantee
-                </h4>
-              </div>
-              <ul className="space-y-3.5 text-xs md:text-sm font-medium text-muted">
-                <li className="flex items-center gap-2.5">
-                  <CheckCircle2 className="w-4 h-4 text-success shrink-0" />
-                  24/7 Persistent Coverage
-                </li>
-                <li className="flex items-center gap-2.5">
-                  <CheckCircle2 className="w-4 h-4 text-success shrink-0" />
-                  Under 10-Second SLA Response
-                </li>
-                <li className="flex items-center gap-2.5">
-                  <CheckCircle2 className="w-4 h-4 text-success shrink-0" />
-                  Direct Auto-Sync to 35+ CRMs
-                </li>
-                <li className="flex items-center gap-2.5">
-                  <CheckCircle2 className="w-4 h-4 text-success shrink-0" />
-                  Outcome-aligned Subscriptions
-                </li>
-              </ul>
-              <div className="border-t border-border pt-4 mt-2">
-                <p className="text-[11px] text-muted/80 leading-normal font-sans">
-                  We don't charge for software configuration. We only succeed
-                  when qualified leads are confirmed on your calendar.
-                </p>
-              </div>
-            </div>
-
-            {/* Sidebar CTA */}
-            <div
-              className={`bg-surface border border-border rounded-3xl p-6 shadow-xs text-center space-y-4`}
-            >
-              <h4 className="text-lg font-serif text-main">Ready to start?</h4>
-              <p className="text-sm text-muted font-medium">
-                Get a custom AI agent built for your {industry.name} business.
-              </p>
-              <Link
-                href="/pricing"
-                className="block w-full py-3 rounded-xl font-semibold text-white shadow-sm transition-all hover:shadow-md bg-brand"
-              >
-                See Pricing
-              </Link>
-            </div>
+            </aside>
           </div>
         </div>
-      </div>
+      </section>
 
-      {/* ─── Testimonials Section ─── */}
-      <TestimonialsSection className="bg-surface" />
+      {/* Testimonials */}
+      <TestimonialsSection className="bg-bg" />
+
+      {/* ─── FAQ Section ─── */}
+      <Faq className="bg-surface" faqs={bookACallFaqs} />
     </main>
   );
 }

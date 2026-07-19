@@ -21,7 +21,10 @@ import {
 
 export function SpeedToLeadSystem() {
   return (
-    <div className="mx-auto py-9 md:py-18 relative bg-bg border-t border-border">
+    <div
+      id="speed-to-lead"
+      className="mx-auto py-9 md:py-18 relative bg-bg border-t border-border"
+    >
       <div className="relative mx-auto max-w-7xl bg-bg">
         <div className="mx-auto text-center mb-3 md:mb-6">
           <motion.div
@@ -33,7 +36,7 @@ export function SpeedToLeadSystem() {
           >
             <div className="h-px w-8 bg-brand/30" />
             <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
-              System 01: Speed-to-Lead
+              System 01: Speed-to-Lead System
             </p>
             <div className="h-px w-8 bg-brand/30" />
           </motion.div>
@@ -346,7 +349,10 @@ export function SpeedToLeadSystem() {
 
 export function ReceptionistSystem() {
   return (
-    <div className="mx-auto py-9 md:py-18 relative bg-surface border-t border-border">
+    <div
+      id="receptionist"
+      className="mx-auto py-9 md:py-18 relative bg-surface border-t border-border"
+    >
       <div className="relative mx-auto max-w-7xl bg-surface">
         <div className="mx-auto text-center mb-3 md:mb-6">
           <motion.div
@@ -358,7 +364,7 @@ export function ReceptionistSystem() {
           >
             <div className="h-px w-8 bg-brand/30" />
             <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
-              System 02: AI Voice Receptionist
+              System 02: AI Receptionist
             </p>
             <div className="h-px w-8 bg-brand/30" />
           </motion.div>
@@ -676,7 +682,10 @@ export function ReceptionistSystem() {
 
 export function OutboundSystem() {
   return (
-    <div className="mx-auto py-9 md:py-18 relative bg-bg border-t border-border">
+    <div
+      id="outbound"
+      className="mx-auto py-9 md:py-18 relative bg-bg border-t border-border"
+    >
       <div className="relative mx-auto max-w-7xl bg-bg">
         <div className="mx-auto text-center mb-3 md:mb-6">
           <motion.div
@@ -688,7 +697,7 @@ export function OutboundSystem() {
           >
             <div className="h-px w-8 bg-brand/30" />
             <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
-              System 03: Outbound Automation
+              System 03: Outbound Campaigns
             </p>
             <div className="h-px w-8 bg-brand/30" />
           </motion.div>
