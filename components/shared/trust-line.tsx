@@ -16,23 +16,23 @@ export function TrustLine({
 }: TrustLineProps) {
   const avatars = [
     {
-      src: "/testimonials/david.webp",
+      src: "/testimonials/sipho.webp",
       label: "Sipho Mahlangu, roofing, Johannesburg",
     },
     {
-      src: "/testimonials/james.webp",
+      src: "/testimonials/hamish.webp",
       label: "Hamish Caldwell, auto repair, Manchester",
     },
     {
-      src: "/testimonials/alex.webp",
+      src: "/testimonials/sander.webp",
       label: "Sander de Vries, dental practices, Amsterdam",
     },
     {
-      src: "/testimonials/chloe.webp",
+      src: "/testimonials/camille.webp",
       label: "Camille Laurent, med spas, Paris",
     },
     {
-      src: "/testimonials/nina.webp",
+      src: "/testimonials/lucia.webp",
       label: "Lucía Vargas, cleaning services, Madrid",
     },
   ];
