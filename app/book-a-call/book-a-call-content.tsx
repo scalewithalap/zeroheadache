@@ -112,7 +112,7 @@ export default function BookACallContent() {
                 </span>
               </div>
               <div className="transform group-hover:translate-x-1 transition-transform duration-500">
-                <h4 className="text-3xl font-serif font-bold text-brand mb-2 group-hover:text-brand transition-colors duration-300">
+                <h4 className="italic text-3xl font-serif font-bold text-brand mb-2 group-hover:text-brand transition-colors duration-300">
                   Identify the drop-off.
                 </h4>
                 <p className="text-md text-muted font-medium leading-snug">
@@ -130,12 +130,12 @@ export default function BookACallContent() {
                 </span>
               </div>
               <div className="transform group-hover:translate-x-1 transition-transform duration-500">
-                <h4 className="text-3xl font-serif font-bold text-accent mb-2 group-hover:text-accent transition-colors duration-300">
+                <h4 className="italic text-3xl font-serif font-bold text-accent mb-2 group-hover:text-accent transition-colors duration-300">
                   Map the infrastructure.
                 </h4>
                 <p className="text-md text-muted font-medium leading-snug">
-                  Build the exact inbound routing, SMS follow-ups & CRM syncs
-                  required for your specific field.
+                  Build the exact inbound routing, automated follow-ups & CRM
+                  syncs required for your business.
                 </p>
               </div>
             </div>
@@ -148,7 +148,7 @@ export default function BookACallContent() {
                 </span>
               </div>
               <div className="transform group-hover:translate-x-1 transition-transform duration-500">
-                <h4 className="text-3xl font-serif font-bold text-success-dark mb-2 group-hover:text-success-dark transition-colors duration-300">
+                <h4 className="italic text-3xl font-serif font-bold text-success-dark mb-2 group-hover:text-success-dark transition-colors duration-300">
                   Compare the margins.
                 </h4>
                 <p className="text-md text-muted font-medium leading-snug">
@@ -161,7 +161,7 @@ export default function BookACallContent() {
 
           {/* Fallback Email Notice */}
           <div className="flex items-center justify-center gap-2 text-lg text-muted font-semibold pt-4">
-            <CircleQuestionMark className="w-4 h-4 text-brand mt-0.25" />
+            <CircleQuestionMark className="w-4 h-4 text-brand mt-px" />
             <span>
               Want other ways to contact us? Then check out{" "}
               <Link

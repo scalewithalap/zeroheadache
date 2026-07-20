@@ -34,6 +34,25 @@ export const caseStudies = [
     author: "Tom, Owner",
   },
   {
+    client: "Pacific Northwest Realty Brokerage",
+    vertical: "Realtors",
+    icon: Building2,
+    size: "14 Agents",
+    leak: "Buyers texting after open houses and sellers submitting web inquiries at night were going unanswered until morning, by which point they had booked a showing with the next agent who replied.",
+    action:
+      "Deployed an inbound SMS and web chat flow that qualifies buyer or seller intent, timeline, and pre-approval status, then books the showing or listing consultation directly into the CRM.",
+    results: {
+      duration: "First 60 Days",
+      appointments: "93 Booked",
+      responseTime: "<9s in avg.",
+      answerRate: "99.6%",
+      recoveredRevenue: "$210,000",
+    },
+    quote:
+      "The buyer who texts at 9 PM is not waiting till morning, they are texting the next agent. Now the inquiry gets a reply in seconds, the showing goes on my calendar, and I walk in to a full day instead of an empty inbox.",
+    author: "Priya, Managing Broker",
+  },
+  {
     client: "North of England Personal Injury Firm",
     vertical: "Law firms",
     icon: Scale,

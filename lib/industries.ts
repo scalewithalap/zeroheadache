@@ -49,6 +49,45 @@ export const industries: IndustryItem[] = [
     subtitle: "Botox, injectables & aesthetics",
   },
   {
+    id: "dental",
+    name: "Dentists & Dental Clinics",
+    image:
+      "https://images.pexels.com/photos/5355924/pexels-photo-5355924.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    tagline:
+      "After-hours implant and Invisalign inquiries book with whoever answers first.",
+    questions: [
+      "Is this for a routine cleaning, a specific treatment like implants or Invisalign, or a dental emergency?",
+      "Are you an existing patient, or would this be your first visit?",
+      "Would you like to book a consultation, or do you have questions about pricing and financing first?",
+    ],
+    outcome:
+      "Books the consultation while the patient is still on the call, and routes anything clinical to the on-call dentist.",
+    headlinePrefix:
+      "The patient who calls at 7 PM books with the clinic that picks up.",
+    headlineHighlight: "Be that clinic.",
+    subtitle: "Implants, Invisalign & cleanings",
+  },
+
+  {
+    id: "realtors",
+    name: "Realtors & Contractors",
+    image:
+      "https://images.pexels.com/photos/7641860/pexels-photo-7641860.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    tagline:
+      "The buyer who texts at 9 PM is touring with whoever replies first.",
+    questions: [
+      "Are you looking to buy, sell, or book a new-construction site visit?",
+      "What is your timeline, and have you been pre-approved for financing?",
+      "Which area or neighborhood are you focused on?",
+    ],
+    outcome:
+      "Books the showing or the site visit while the lead is still on the message, and logs the budget and timeline into your CRM.",
+    headlinePrefix:
+      "A buyer or seller who reaches out after hours tours with the first agent who replies.",
+    headlineHighlight: "Make sure that is you.",
+    subtitle: "Buyers, sellers & new builds",
+  },
+  {
     id: "home-care",
     name: "Home & Elder Care",
     image:
@@ -72,7 +111,7 @@ export const industries: IndustryItem[] = [
     image:
       "https://images.pexels.com/photos/7347538/pexels-photo-7347538.jpeg?auto=compress&cs=tinysrgb&w=1000",
     tagline:
-      "No heat, no cooling or no ventilation. Booked in seconds, day or night.",
+      "No heat, no cooling, or no ventilation. Booked in seconds, day or night.",
     questions: [
       "Are you completely without heat or cooling right now?",
       "Do you own the property, or are you renting?",

@@ -129,7 +129,7 @@ export default function IndustryCarousel() {
           {/* Right Arrow Button */}
           <button
             onClick={() => scroll("right")}
-            className="absolute right-0 top-[5px] z-10 p-1.5 rounded-full border border-border bg-surface hover:bg-surface-2/50 text-main shadow-xs transition-all cursor-pointer flex items-center justify-center size-8"
+            className="absolute right-0 top-1.25 z-10 p-1.5 rounded-full border border-border bg-surface hover:bg-surface-2/50 text-main shadow-xs transition-all cursor-pointer flex items-center justify-center size-8"
             aria-label="Scroll right"
           >
             <ChevronRight className="w-4.5 h-4.5" />
@@ -154,7 +154,7 @@ export default function IndustryCarousel() {
               className="bg-surface-2/50 border border-border rounded-3xl overflow-hidden grid grid-cols-1 md:grid-cols-12 h-full animate-fade-in-up"
             >
               {/* Image side (md:col-span-6) */}
-              <div className="relative min-h-[350px] md:min-h-full w-full bg-surface-3 md:col-span-6">
+              <div className="relative min-h-87.5 md:min-h-full w-full bg-surface-3 md:col-span-6">
                 <Image
                   src={industries[activeIdx].image}
                   alt={industries[activeIdx].name}
@@ -170,7 +170,7 @@ export default function IndustryCarousel() {
               <div className="px-4 md:px-8 py-3 md:py-6 flex flex-col justify-between h-full md:col-span-6">
                 <div>
                   <span className="hidden md:inline-block text-xs font-sans font-bold uppercase tracking-wider text-brand bg-brand/5 px-2.5 py-1 rounded-md border border-brand/20 mb-4 animate-fade-in-up">
-                    AI Front Desk for Sevice Businesses
+                    AI Front Desk for Service Businesses
                   </span>
                   <h3 className="hidden md:block text-4xl md:text-5xl font-bold text-accent mb-2 animate-fade-in-up italic">
                     {industries[activeIdx].name}

@@ -21,6 +21,8 @@ import {
   Scale,
   ArrowUpLeft,
   Headset,
+  Stethoscope,
+  Building2,
 } from "lucide-react";
 import { IndustryItem, industries } from "@/lib/industries";
 import { caseStudies } from "@/lib/case-studies";
@@ -46,6 +48,8 @@ const industryIcons: Record<string, React.ReactNode> = {
   roofing: <ShieldCheck className="w-4 h-4 shrink-0" />,
   plumbing: <Droplets className="w-4 h-4 shrink-0" />,
   "law-firms": <Scale className="w-4 h-4 shrink-0" />,
+  dental: <Stethoscope className="w-4 h-4 shrink-0" />,
+  realtors: <Building2 className="w-4 h-4 shrink-0" />,
 };
 
 function AnimatedSection({
@@ -154,7 +158,7 @@ export default function IndustryPageContent({
             <div className="absolute inset-0 bg-linear-to-t from-black/40 via-transparent to-transparent" />
             <div className="absolute bottom-5 left-5 z-10 bg-white/10 backdrop-blur-md border border-white/20 px-4 py-1.5 rounded-2xl text-white">
               <span className="text-sm md:text-base font-semibold tracking-wide">
-                {industry.subtitle}.
+                {industry.subtitle}
               </span>
             </div>
           </motion.div>

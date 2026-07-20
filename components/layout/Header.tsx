@@ -22,6 +22,8 @@ import {
   BotMessageSquare,
   PhoneIncoming,
   Send,
+  Stethoscope,
+  Building2,
 } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
 import Link from "next/link";
@@ -77,16 +79,18 @@ export default function Navbar() {
   }, [pathname]);
 
   const industryIcons: Record<string, React.ReactNode> = {
-    "weight-loss": <HeartPlus className="w-4 h-4 shrink-0" />,
-    "med-spas": <Sparkles className="w-4 h-4 shrink-0" />,
-    "home-care": <Home className="w-4 h-4 shrink-0" />,
-    hvac: <Wind className="w-4 h-4 shrink-0" />,
-    electrical: <Zap className="w-4 h-4 shrink-0" />,
-    "pest-control": <Bug className="w-4 h-4 shrink-0" />,
-    solar: <Sun className="w-4 h-4 shrink-0" />,
-    roofing: <ShieldCheck className="w-4 h-4 shrink-0" />,
-    plumbing: <Droplets className="w-4 h-4 shrink-0" />,
-    "law-firms": <Scale className="w-4 h-4 shrink-0" />,
+    "weight-loss": <HeartPlus className="w-5 h-5 shrink-0" />,
+    "med-spas": <Sparkles className="w-5 h-5 shrink-0" />,
+    "home-care": <Home className="w-5 h-5 shrink-0" />,
+    hvac: <Wind className="w-5 h-5 shrink-0" />,
+    electrical: <Zap className="w-5 h-5 shrink-0" />,
+    "pest-control": <Bug className="w-5 h-5 shrink-0" />,
+    solar: <Sun className="w-5 h-5 shrink-0" />,
+    roofing: <ShieldCheck className="w-5 h-5 shrink-0" />,
+    plumbing: <Droplets className="w-5 h-5 shrink-0" />,
+    "law-firms": <Scale className="w-5 h-5 shrink-0" />,
+    dental: <Stethoscope className="w-5 h-5 shrink-0" />,
+    realtors: <Building2 className="w-5 h-5 shrink-0" />,
   };
 
   const navLinks: NavLink[] = [
@@ -97,19 +101,19 @@ export default function Navbar() {
         {
           name: "Speed-to-Lead",
           href: "/solutions#speed-to-lead",
-          icon: <BotMessageSquare className="w-4 h-4 shrink-0" />,
+          icon: <BotMessageSquare className="w-5 h-5 shrink-0" />,
           subtitle: "Responds to every lead, 24/7",
         },
         {
           name: "AI Receptionist",
           href: "/solutions#receptionist",
-          icon: <PhoneIncoming className="w-4 h-4 shrink-0" />,
+          icon: <PhoneIncoming className="w-5 h-5 shrink-0" />,
           subtitle: "Answer, qualify & book, 24/7",
         },
         {
           name: "Outbound Campaigns",
           href: "/solutions#outbound",
-          icon: <Send className="w-4 h-4 shrink-0" />,
+          icon: <Send className="w-5 h-5 shrink-0" />,
           subtitle: "Recover dead leads, 24/7",
         },
       ],
@@ -120,7 +124,7 @@ export default function Navbar() {
       dropdown: industries.map((ind) => ({
         name: ind.name,
         href: `/industries/${ind.id}`,
-        icon: industryIcons[ind.id] || <Home className="w-4 h-4 shrink-0" />,
+        icon: industryIcons[ind.id],
         subtitle: ind.subtitle,
       })),
     },
@@ -136,26 +140,26 @@ export default function Navbar() {
         {
           name: "Integrations",
           href: "/integrations",
-          icon: <GitFork className="w-4 h-4 shrink-0" />,
+          icon: <GitFork className="w-5 h-5 shrink-0" />,
           subtitle: "CRMs & Channels",
         },
         {
           name: "Contact Us",
           href: "/contact",
-          icon: <Mail className="w-4 h-4 shrink-0" />,
+          icon: <Mail className="w-5 h-5 shrink-0" />,
           subtitle: "Get in touch with us",
         },
         {
           name: "About Us",
           href: "/about",
-          icon: <UsersRound className="w-4 h-4 shrink-0" />,
+          icon: <UsersRound className="w-5 h-5 shrink-0" />,
           subtitle: "Our story & mission",
         },
         {
           name: "FAQs",
           href: "/faq",
-          icon: <HelpCircle className="w-4 h-4 shrink-0" />,
-          subtitle: "Common questions answered",
+          icon: <HelpCircle className="w-5 h-5 shrink-0" />,
+          subtitle: "Common questions",
         },
       ],
     },
@@ -199,16 +203,20 @@ export default function Navbar() {
                       className="relative flex items-center gap-1 text-lg font-medium text-main hover:text-brand transition-colors duration-200 cursor-pointer group/nav py-0.5"
                     >
                       <span>{link.name}</span>
-                      <span className="absolute bottom-0 left-0 w-full h-[2px] bg-brand translate-y-1 opacity-0 group-hover/dropdown:translate-y-0 group-hover/dropdown:opacity-100 transition-all duration-300 pointer-events-none" />
+                      <span className="absolute bottom-0 left-0 w-full h-0.5 bg-brand translate-y-1 opacity-0 group-hover/dropdown:translate-y-0 group-hover/dropdown:opacity-100 transition-all duration-300 pointer-events-none" />
                     </Link>
                     {/* Dropdown Menu Panel */}
                     <div
-                      className={`absolute top-[calc(100%-5px)] -left-0.5 mt-2 bg-surface border border-border/60 rounded-2xl shadow-xl opacity-0 invisible group-hover/dropdown:opacity-100 group-hover/dropdown:visible transition-all duration-250 z-50 transform origin-top scale-95 group-hover/dropdown:scale-100 ${
+                      className={`absolute top-[calc(100%-5px)] ${
+                        link.name === "Industries"
+                          ? "left-60 -translate-x-1/2"
+                          : "left-1/2 -translate-x-1/2"
+                      } mt-2 bg-surface border border-border/60 rounded-2xl shadow-xl opacity-0 invisible group-hover/dropdown:opacity-100 group-hover/dropdown:visible transition-all duration-250 z-50 transform origin-top scale-95 group-hover/dropdown:scale-100 ${
                         link.name === "Resources"
                           ? "w-64 p-2 flex flex-col gap-0.5"
                           : link.name === "Solutions"
                             ? "w-72 p-2 flex flex-col gap-0.5"
-                            : "w-max max-w-[90vw] p-3.5 grid grid-cols-2 gap-x-6 gap-y-0.5"
+                            : "w-max max-w-[90vw] p-3.5 grid grid-cols-3 gap-x-3 gap-y-0.5"
                       }`}
                     >
                       {link.dropdown.map((subLink) => (
@@ -249,7 +257,7 @@ export default function Navbar() {
                   className="relative text-lg font-medium text-main hover:text-brand transition-colors duration-200 group/nav py-0.5"
                 >
                   <span>{link.name}</span>
-                  <span className="absolute bottom-0 left-0 w-full h-[2px] bg-brand translate-y-1 opacity-0 group-hover/nav:translate-y-0 group-hover/nav:opacity-100 transition-all duration-300 pointer-events-none" />
+                  <span className="absolute bottom-0 left-0 w-full h-0.5 bg-brand translate-y-1 opacity-0 group-hover/nav:translate-y-0 group-hover/nav:opacity-100 transition-all duration-300 pointer-events-none" />
                 </Link>
               );
             })}
@@ -292,7 +300,7 @@ export default function Navbar() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
             transition={{ duration: 0.2 }}
-            className="fixed top-[72px] left-4 right-4 z-40 bg-surface border border-border/50 rounded-2xl shadow-xl p-6 md:hidden flex flex-col gap-6"
+            className="fixed top-18 left-4 right-4 z-40 bg-surface border border-border/50 rounded-2xl shadow-xl p-6 md:hidden flex flex-col gap-6"
           >
             <nav className="flex flex-col gap-4">
               {navLinks.map((link) => (
