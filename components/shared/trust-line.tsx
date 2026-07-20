@@ -9,7 +9,11 @@ interface TrustLineProps {
   align?: "center" | "left";
 }
 
-export function TrustLine({ className = "", delay = 0.25, align = "center" }: TrustLineProps) {
+export function TrustLine({
+  className = "",
+  delay = 0.25,
+  align = "center",
+}: TrustLineProps) {
   const avatars = [
     {
       src: "/testimonials/david.webp",
@@ -65,10 +69,10 @@ export function TrustLine({ className = "", delay = 0.25, align = "center" }: Tr
         } gap-0.75`}
       >
         <p className="text-base md:text-lg font-sans font-semibold text-main leading-tight">
-          Trusted by 250+ Leaders
+          Trusted by <span className="text-brand underline">250+ Founders</span>
         </p>
         <p className="text-sm md:text-base font-sans font-medium text-main/85 leading-tight">
-          AI Agents for Service Businesses.
+          AI Front Desk for Service Businesses.
         </p>
       </div>
     </motion.div>

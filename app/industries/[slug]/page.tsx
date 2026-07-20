@@ -41,7 +41,7 @@ export async function generateMetadata({
           url: "/og.webp",
           width: 1200,
           height: 630,
-          alt: `${industry.name} — Zero Headache`,
+          alt: `${industry.name} — AI Lead Capture & Booking with Zero Headache`,
         },
       ],
       locale: "en_US",

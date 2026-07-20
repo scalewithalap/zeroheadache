@@ -8,8 +8,19 @@ import {
   XCircle,
   CalendarClock,
   ChevronRight,
-  BookOpen,
   CircleCheckBig,
+  HeartPlus,
+  Sparkles,
+  Home,
+  Wind,
+  Zap,
+  Bug,
+  Sun,
+  ShieldCheck,
+  Droplets,
+  Scale,
+  ArrowUpLeft,
+  Headset,
 } from "lucide-react";
 import { IndustryItem, industries } from "@/lib/industries";
 import { caseStudies } from "@/lib/case-studies";
@@ -19,8 +30,23 @@ import Faq from "../faq";
 
 // Pull the first matching case study for an industry by vertical name.
 function caseStudyFor(industry: IndustryItem) {
-  return caseStudies.find((c) => c.vertical === industry.name);
+  return caseStudies.find(
+    (c) => c.vertical.toLowerCase().replace(" ", "-") === industry.id,
+  );
 }
+
+const industryIcons: Record<string, React.ReactNode> = {
+  "weight-loss": <HeartPlus className="w-4 h-4 shrink-0" />,
+  "med-spas": <Sparkles className="w-4 h-4 shrink-0" />,
+  "home-care": <Home className="w-4 h-4 shrink-0" />,
+  hvac: <Wind className="w-4 h-4 shrink-0" />,
+  electrical: <Zap className="w-4 h-4 shrink-0" />,
+  "pest-control": <Bug className="w-4 h-4 shrink-0" />,
+  solar: <Sun className="w-4 h-4 shrink-0" />,
+  roofing: <ShieldCheck className="w-4 h-4 shrink-0" />,
+  plumbing: <Droplets className="w-4 h-4 shrink-0" />,
+  "law-firms": <Scale className="w-4 h-4 shrink-0" />,
+};
 
 function AnimatedSection({
   children,
@@ -66,41 +92,47 @@ export default function IndustryPageContent({
 
       {/* Split hero: text left, image right */}
       <section className="relative z-10 w-full max-w-7xl mx-auto mb-9 md:mb-18">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 lg:gap-8 items-center">
           {/* Left: text */}
           <motion.div
             initial={{ opacity: 0, x: -20 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.4 }}
           >
-            <div className="flex items-center gap-3 mb-5">
-              <div className="h-px w-8 bg-brand/30" />
-              <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
-                For {industry.name}
-              </p>
-            </div>
-
-            <h1 className="italic text-4xl sm:text-5xl md:text-6xl font-serif text-main mb-5 leading-[1.15] tracking-tight">
-              {industry.headlinePrefix}{" "}
-              <span className="text-gradient-underline">
-                {industry.headlineHighlight}
+            {/* Breadcrumb */}
+            <div className="flex items-center gap-2 mb-5 leading-none">
+              <Link
+                href="/industries"
+                className="flex items-center gap-1 text-xs md:text-sm font-sans font-semibold uppercase tracking-wider text-brand hover:text-accent"
+              >
+                <ArrowUpLeft className="w-4 h-4 shrink-0" /> All industries
+              </Link>
+              <span className="text-xs md:text-sm font-sans font-semibold uppercase tracking-wider text-muted/70">
+                /
               </span>
+              <span className="text-xs md:text-sm font-sans font-semibold uppercase tracking-wider text-muted">
+                {industry.name}
+              </span>
+            </div>
+            {/* Headline: the trade-specific pain line, not a template */}
+            <h1 className="italic text-5xl sm:text-6xl md:text-7xl font-serif text-main mb-5 leading-[1.05] tracking-tight">
+              The Best AI Front Desk for{" "}
+              <span className="text-gradient-underline">{industry.name}.</span>
             </h1>
-
-            <p className="text-lg md:text-xl text-muted font-medium mb-4 leading-relaxed max-w-xl">
-              {industry.tagline}
+            {/* Payoff subhead */}
+            <p className="text-lg md:text-xl text-muted font-medium mb-8">
+              {industry.tagline} Our AI{" "}
+              <span>
+                {industry.outcome.charAt(0).toLowerCase() +
+                  industry.outcome.slice(1)}
+              </span>
             </p>
-
-            <p className="text-base text-main font-semibold mb-8">
-              {industry.subtitle}.
-            </p>
-
             <Link
               href="/book-a-call"
-              className="inline-flex items-center justify-center gap-2 bg-brand text-white hover:text-brand font-semibold px-6 py-3 rounded-full hover:bg-transparent border-2 border-brand transition-all duration-200 shadow-md hover:shadow-lg text-base cursor-pointer"
+              className="inline-flex items-center justify-center gap-2 bg-brand text-white hover:text-brand font-semibold px-6 py-3 rounded-xl hover:bg-transparent border-2 border-brand transition-all duration-200 shadow-md hover:shadow-lg text-base md:text-lg cursor-pointer"
             >
-              Book a call
-              <CalendarClock className="w-4 h-4" />
+              Book a Free Audit
+              <CalendarClock className="w-4 h-4" strokeWidth={2.25} />
             </Link>
           </motion.div>
 
@@ -109,7 +141,7 @@ export default function IndustryPageContent({
             initial={{ opacity: 0, scale: 0.97 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.5, delay: 0.15 }}
-            className="relative w-full aspect-4/3 lg:aspect-square rounded-3xl overflow-hidden border border-border shadow-md"
+            className="relative w-full aspect-4/3 md:aspect-4/3 rounded-3xl overflow-hidden border border-border shadow-lg"
           >
             <Image
               src={industry.image}
@@ -120,9 +152,9 @@ export default function IndustryPageContent({
               className="object-cover"
             />
             <div className="absolute inset-0 bg-linear-to-t from-black/40 via-transparent to-transparent" />
-            <div className="absolute bottom-5 left-5 z-10 bg-white/10 backdrop-blur-md border border-white/20 px-4 py-2 rounded-2xl text-white">
-              <span className="text-sm font-semibold tracking-wide">
-                {industry.name}
+            <div className="absolute bottom-5 left-5 z-10 bg-white/10 backdrop-blur-md border border-white/20 px-4 py-1.5 rounded-2xl text-white">
+              <span className="text-sm md:text-base font-semibold tracking-wide">
+                {industry.subtitle}.
               </span>
             </div>
           </motion.div>
@@ -130,34 +162,98 @@ export default function IndustryPageContent({
       </section>
 
       {/* Body */}
-      <section className="relative z-10 w-full bg-surface py-9 md:py-18">
+      <section className="relative z-10 w-full bg-surface pt-6 md:pt-12 pb-9 md:pb-18">
         <div className="max-w-7xl mx-auto px-4">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
             {/* Main column */}
-            <div className="lg:col-span-8 space-y-14">
+            <div className="lg:col-span-8 space-y-8">
+              {/* Real-world impact with numbers */}
+              {caseStudy && (
+                <AnimatedSection>
+                  <div className="relative overflow-hidden bg-linear-to-br from-surface to-bg border border-border p-7 md:p-9 rounded-3xl shadow-md space-y-5">
+                    <div className="absolute -right-20 -top-20 w-64 h-64 rounded-full bg-brand opacity-5 blur-[80px]" />
+                    <div className="flex items-center gap-3">
+                      <div className="p-2.5 rounded-lg bg-accent/3 text-accent border border-accent/25">
+                        <caseStudy.icon className="w-5 h-5" />
+                      </div>
+                      <div className="flex flex-col gap-1 justify-center">
+                        <span className="text-sm md:text-base uppercase font-bold tracking-wide text-accent leading-none">
+                          Proven Results
+                        </span>
+                        <span className="text-xs md:text-sm text-muted font-medium leading-none">
+                          From a {industry.name.toLowerCase()} business.
+                        </span>
+                      </div>
+                    </div>
+
+                    <p className="text-lg md:text-xl text-main leading-snug font-medium italic flex flex-col gap-2.5">
+                      "{caseStudy.quote}"
+                      <span className="text-sm md:text-lg text-muted font-medium">
+                        - {caseStudy.author}, {caseStudy.client}
+                      </span>
+                    </p>
+
+                    <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 pt-4 border-t border-border">
+                      <div>
+                        <div className="text-xl md:text-3xl font-serif font-bold text-brand">
+                          {caseStudy.results.appointments}
+                        </div>
+                        <div className="text-xs md:text-sm text-muted font-medium uppercase">
+                          Within {caseStudy.results.duration}
+                        </div>
+                      </div>
+                      <div className="md:ml-5">
+                        <div className="text-xl md:text-3xl font-serif font-bold text-brand">
+                          {caseStudy.results.responseTime}
+                        </div>
+                        <div className="text-xs md:text-sm text-muted font-medium uppercase">
+                          Response Time
+                        </div>
+                      </div>
+                      <div className="md:ml-2.5">
+                        <div className="text-xl md:text-3xl font-serif font-bold text-brand">
+                          {caseStudy.results.answerRate}
+                        </div>
+                        <div className="text-xs md:text-sm text-muted font-medium uppercase">
+                          Calls Answered
+                        </div>
+                      </div>
+                      <div>
+                        <div className="text-xl md:text-3xl font-serif font-bold text-brand">
+                          {caseStudy.results.recoveredRevenue}
+                        </div>
+                        <div className="text-xs md:text-sm text-muted font-medium uppercase">
+                          Revenue Recovered
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </AnimatedSection>
+              )}
+
               {/* Before / After, pulled from the matching case study */}
               {caseStudy && (
                 <AnimatedSection>
-                  <h2 className="text-2xl md:text-3xl font-serif text-main mb-6">
-                    The difference
+                  <h2 className="text-2xl md:text-3xl font-serif text-main mb-3">
+                    Before & After with Zero Headache
                   </h2>
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                    <div className="rounded-2xl border border-accent/20 bg-accent/5 p-6">
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div className="rounded-2xl border border-accent/20 bg-accent/5 p-6 shadow-md">
                       <div className="flex items-center gap-2 mb-3">
                         <XCircle className="w-4 h-4 text-accent" />
-                        <span className="text-base font-bold uppercase tracking-wider text-accent">
-                          Today (Without Zero Headache)
+                        <span className="text-sm md:text-base font-bold uppercase tracking-wider text-accent">
+                          The Problem
                         </span>
                       </div>
                       <p className="text-base md:text-lg text-main font-medium leading-snug">
                         {caseStudy.leak}
                       </p>
                     </div>
-                    <div className="rounded-2xl border border-success-dark/20 bg-success-dark/5 p-6">
+                    <div className="rounded-2xl border border-success-dark/20 bg-success-dark/5 p-6 shadow-md">
                       <div className="flex items-center gap-2 mb-3">
                         <CircleCheckBig className="w-4 h-4 text-success-dark" />
                         <span className="text-base font-bold uppercase tracking-wider text-success-dark">
-                          With Zero Headache
+                          The Solution
                         </span>
                       </div>
                       <p className="text-base md:text-lg text-main font-medium leading-snug">
@@ -168,73 +264,13 @@ export default function IndustryPageContent({
                 </AnimatedSection>
               )}
 
-              {/* Real-world impact with numbers */}
-              {caseStudy && (
-                <AnimatedSection>
-                  <div className="relative overflow-hidden bg-linear-to-br from-surface to-surface-2 border border-border p-7 md:p-9 rounded-3xl shadow-md space-y-5">
-                    <div className="absolute -right-20 -top-20 w-64 h-64 rounded-full bg-brand opacity-5 blur-[80px] pointer-events-none" />
-                    <div className="flex items-center gap-3">
-                      <div className="p-2 rounded-lg bg-brand/10 text-brand">
-                        <BookOpen className="w-5 h-5" />
-                      </div>
-                      <span className="text-sm uppercase font-bold tracking-widest text-brand">
-                        Real-world impact
-                      </span>
-                    </div>
-
-                    <p className="text-base md:text-lg text-main leading-relaxed font-medium italic">
-                      &ldquo;{caseStudy.quote}&rdquo;
-                    </p>
-                    <p className="text-sm text-muted font-medium">
-                      {caseStudy.author}, {caseStudy.client}
-                    </p>
-
-                    <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4 border-t border-border">
-                      <div>
-                        <div className="text-lg md:text-xl font-serif font-bold text-brand">
-                          {caseStudy.results.appointments}
-                        </div>
-                        <div className="text-[11px] text-muted font-medium uppercase tracking-wider">
-                          Booked
-                        </div>
-                      </div>
-                      <div>
-                        <div className="text-lg md:text-xl font-serif font-bold text-brand">
-                          {caseStudy.results.responseTime}
-                        </div>
-                        <div className="text-[11px] text-muted font-medium uppercase tracking-wider">
-                          Response
-                        </div>
-                      </div>
-                      <div>
-                        <div className="text-lg md:text-xl font-serif font-bold text-brand">
-                          {caseStudy.results.answerRate}
-                        </div>
-                        <div className="text-[11px] text-muted font-medium uppercase tracking-wider">
-                          Answered
-                        </div>
-                      </div>
-                      <div>
-                        <div className="text-lg md:text-xl font-serif font-bold text-brand">
-                          {caseStudy.results.recoveredRevenue}
-                        </div>
-                        <div className="text-[11px] text-muted font-medium uppercase tracking-wider">
-                          Recovered
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </AnimatedSection>
-              )}
-
               {/* Three examples of qualifying questions */}
               <AnimatedSection>
-                <h2 className="text-2xl md:text-3xl font-serif text-main mb-2">
-                  Questions it asks
+                <h2 className="text-2xl md:text-3xl font-serif text-main mb-1">
+                  Questions AI Asks (You approve every one.)
                 </h2>
                 <p className="text-sm md:text-base text-muted font-medium mb-6">
-                  You approve every one. The agent qualifies the lead against
-                  your rules, nothing more.
+                  The agent qualifies the lead against your rules, nothing more.
                 </p>
                 <div className="grid grid-cols-1 gap-3">
                   {industry.questions.slice(0, 3).map((question, idx) => (
@@ -251,16 +287,34 @@ export default function IndustryPageContent({
                     </div>
                   ))}
                 </div>
-                <p className="text-sm text-muted font-medium mt-4">
-                  {industry.outcome}
-                </p>
+                <div className="relative overflow-hidden bg-linear-to-tr from-bg to-surface border border-border py-8 px-12 rounded-3xl mt-8 flex flex-col justify-between gap-4.5 shadow-md">
+                  <div className="absolute -right-20 -top-20 w-64 h-64 rounded-full bg-brand opacity-5 blur-[80px]" />
+                  <h3 className="text-xl md:text-[40px] font-serif text-main leading-tight md:leading-12 italic font-bold tracking-tight">
+                    {industry.headlinePrefix}{" "}
+                    <span className="text-gradient">
+                      {industry.headlineHighlight}
+                    </span>
+                  </h3>
+                  <p className="text-md md:text-xl text-muted font-medium leading-snug">
+                    Don't see your exact industry? Tell us how your business
+                    works, and we'll let you know if a custom build makes sense.
+                  </p>
+
+                  <Link
+                    href="/contact"
+                    className="inline-flex w-fit items-center justify-center gap-2 bg-brand text-white hover:text-brand font-semibold px-5 py-2.5 rounded-xl hover:bg-transparent border-2 border-brand transition-all duration-200 shadow-sm hover:shadow-md text-base shrink-0 relative z-10 cursor-pointer"
+                  >
+                    Contact Us
+                    <Headset className="w-4 h-4" strokeWidth={2.25} />
+                  </Link>
+                </div>
               </AnimatedSection>
             </div>
 
             {/* Sticky sidebar */}
             <aside className="lg:col-span-4 space-y-5">
               <div className="bg-surface border border-border rounded-3xl p-6 shadow-xs space-y-3">
-                <h4 className="text-xl md:text-2xl font-bold tracking-tight text-main">
+                <h4 className="text-2xl md:text-3xl font-serif text-main mb-2">
                   Other Industries
                 </h4>
                 <div className="space-y-1.5 max-h-fit overflow-y-auto pr-1">
@@ -268,15 +322,20 @@ export default function IndustryPageContent({
                     <Link
                       key={ind.id}
                       href={`/industries/${ind.id}`}
-                      className="flex items-center justify-between p-3 rounded-xl bg-bg border border-border hover:border-brand/35 hover:bg-surface-2/40 transition-all duration-200 group"
+                      className="flex items-center justify-between p-3 rounded-xl bg-bg/70 border border-border hover:border-brand/35 hover:bg-bg transition-all duration-200 group gap-3"
                     >
-                      <div>
-                        <span className="text-sm font-semibold text-main group-hover:text-brand transition-colors block">
-                          {ind.name}
-                        </span>
-                        <span className="text-xs text-muted font-medium">
-                          {ind.subtitle}
-                        </span>
+                      <div className="flex items-center gap-3">
+                        <div className="w-8 h-8 rounded-lg bg-brand/5 flex items-center justify-center text-brand shrink-0 group-hover:bg-brand/10 transition-all duration-200">
+                          {industryIcons[ind.id]}
+                        </div>
+                        <div className="flex flex-col gap-0.5">
+                          <span className="text-sm md:text-base font-semibold text-main group-hover:text-brand transition-colors block">
+                            {ind.name}
+                          </span>
+                          <span className="text-xs text-muted font-medium">
+                            {ind.subtitle}
+                          </span>
+                        </div>
                       </div>
                       <ChevronRight className="w-4 h-4 text-muted/60 group-hover:text-brand transition-all duration-200 group-hover:translate-x-0.5 shrink-0" />
                     </Link>

@@ -1,0 +1,298 @@
+"use client";
+
+import React, { useRef } from "react";
+import { motion, useInView } from "motion/react";
+import Image from "next/image";
+import Link from "next/link";
+import {
+  ArrowRight,
+  CalendarClock,
+  CircleCheckBig,
+  ExternalLink,
+  XCircle,
+} from "lucide-react";
+import { industries } from "@/lib/industries";
+import { caseStudies } from "@/lib/case-studies";
+import { TrustLine } from "@/components/shared/trust-line";
+import { LogoMarquee } from "@/components/shared/logo-marquee";
+import {
+  HeartPlus,
+  Sparkles,
+  Home,
+  Wind,
+  Zap,
+  Bug,
+  Sun,
+  ShieldCheck,
+  Droplets,
+  Scale,
+} from "lucide-react";
+import TestimonialsSection from "@/components/testimonials";
+import { homeFaqs } from "@/lib/faqs";
+import Faq from "@/components/faq";
+
+const industryIcons: Record<string, React.ReactNode> = {
+  "weight-loss": <HeartPlus className="w-5 h-5 shrink-0" />,
+  "med-spas": <Sparkles className="w-5 h-5 shrink-0" />,
+  "home-care": <Home className="w-5 h-5 shrink-0" />,
+  hvac: <Wind className="w-5 h-5 shrink-0" />,
+  electrical: <Zap className="w-5 h-5 shrink-0" />,
+  "pest-control": <Bug className="w-5 h-5 shrink-0" />,
+  solar: <Sun className="w-5 h-5 shrink-0" />,
+  roofing: <ShieldCheck className="w-5 h-5 shrink-0" />,
+  plumbing: <Droplets className="w-5 h-5 shrink-0" />,
+  "law-firms": <Scale className="w-5 h-5 shrink-0" />,
+};
+
+function AnimatedSection({
+  children,
+  className,
+  delay = 0,
+}: {
+  children: React.ReactNode;
+  className?: string;
+  delay?: number;
+}) {
+  const ref = useRef<HTMLDivElement>(null);
+  const isInView = useInView(ref, { once: true, margin: "-100px" });
+
+  return (
+    <motion.div
+      ref={ref}
+      initial={{ opacity: 0, y: 25 }}
+      animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 25 }}
+      transition={{ duration: 0.5, delay, ease: "easeOut" }}
+      className={className}
+    >
+      {children}
+    </motion.div>
+  );
+}
+
+export default function IndustriesContent() {
+  return (
+    <main className="min-h-screen relative overflow-hidden flex flex-col w-full">
+      {/* Hero Section */}
+      <section className="relative bg-bg z-10 pt-22 md:pt-32 pb-5 md:pb-10">
+        {/* Background Gradients */}
+        <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
+          <div className="absolute top-[-20%] left-[-10%] w-[60%] h-[60%] rounded-full bg-accent-3/30 filter blur-[150px] animate-glow-1" />
+          <div className="absolute top-[30%] right-[-20%] w-[70%] h-[70%] rounded-full bg-accent-2/20 filter blur-[150px] animate-glow-2" />
+          <div className="absolute bottom-[-10%] left-[10%] w-[50%] h-[50%] rounded-full bg-accent-3/15 filter blur-[150px] animate-glow-3" />
+        </div>
+
+        <div className="mx-auto max-w-7xl relative z-10 pb-5 md:pb-10 px-4">
+          <div className="text-center mx-auto">
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.25, delay: 0.1 }}
+              className="flex items-center justify-center gap-3 mb-4 md:mb-6"
+            >
+              <div className="h-px w-8 bg-brand/30" />
+              <p className="text-sm font-sans font-semibold uppercase tracking-[0.2em] text-brand">
+                Industries We Serve
+              </p>
+              <div className="h-px w-8 bg-brand/30" />
+            </motion.div>
+            <motion.h1
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.25, delay: 0.15 }}
+              className="italic text-4xl sm:text-5xl md:text-7xl font-serif text-main mx-auto mb-2 md:mb-4 leading-none tracking-tight"
+            >
+              Custom-Trained AI.{" "}
+              <span className="text-gradient-underline">
+                Built for Your Industry.
+              </span>
+            </motion.h1>
+            <motion.p
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.25, delay: 0.2 }}
+              className="text-lg md:text-xl text-muted font-medium mx-auto max-w-6xl"
+            >
+              From emergency home repairs to high-ticket medical intake, see how
+              we help businesses book more appointments and answer every
+              critical inquiry instantly.
+            </motion.p>
+
+            <TrustLine className="py-6 md:py-8" />
+
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.25, delay: 0.3 }}
+              className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4 w-full sm:w-auto mx-auto pt-1.75 md:pt-3.5"
+            >
+              <Link
+                href="/book-a-call"
+                className="inline-flex items-center justify-center gap-2 bg-brand text-white hover:text-brand font-semibold px-5 py-2.5 rounded-xl hover:bg-transparent border-2 border-brand transition-all duration-200 shadow-md hover:shadow-lg group text-base md:text-lg text-center cursor-pointer"
+              >
+                Talk to an Expert
+                <CalendarClock className="w-4 h-4" />
+              </Link>
+            </motion.div>
+          </div>
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.25, delay: 0.35 }}
+          >
+            <LogoMarquee className="pt-7 md:pt-14 relative z-10" />
+          </motion.div>
+        </div>
+      </section>
+
+      {/* Industries List */}
+      <section className="relative z-10 w-full max-w-7xl mx-auto px-4 space-y-16 bg-surface md:space-y-32 my-9 md:my-18">
+        {industries.map((industry, index) => {
+          const isEven = index % 2 === 0;
+
+          return (
+            <AnimatedSection key={industry.id}>
+              <div
+                className={`flex flex-col gap-10 lg:gap-16 items-center ${
+                  isEven ? "lg:flex-row" : "lg:flex-row-reverse"
+                }`}
+              >
+                {/* Text Content */}
+                <div className="w-full lg:w-1/2 space-y-4">
+                  <div className="flex items-center gap-3 mb-2">
+                    <div className="w-12 h-12 rounded-xl bg-brand/10 flex items-center justify-center text-brand shrink-0">
+                      {industryIcons[industry.id] || (
+                        <Home className="w-8 h-8 shrink-0" />
+                      )}
+                    </div>
+                    <div>
+                      <h2 className="italic text-3xl md:text-4xl lg:text-5xl font-serif text-main leading-tight tracking-tight">
+                        {industry.name}
+                      </h2>
+                    </div>
+                  </div>
+
+                  <p className="text-lg md:text-xl text-muted font-medium">
+                    {industry.tagline} Our AI{" "}
+                    <span>
+                      {industry.outcome.charAt(0).toLowerCase() +
+                        industry.outcome.slice(1)}
+                    </span>
+                  </p>
+
+                  {(() => {
+                    const caseStudy = caseStudies.find(
+                      (c) =>
+                        c.vertical.toLowerCase().replace(" ", "-") ===
+                        industry.id,
+                    );
+                    if (!caseStudy) return null;
+                    return (
+                      <div className="space-y-4 pt-5 border-t border-border">
+                        <div className="flex items-start gap-3">
+                          <XCircle className="w-4.5 h-4.5 text-accent shrink-0 mt-0.5" />
+
+                          <p className="text-sm md:text-base font-medium leading-snug text-main">
+                            <span className="font-semibold text-accent">
+                              The Problem Our Client had:
+                            </span>{" "}
+                            {caseStudy.leak}
+                          </p>
+                        </div>
+                        <div className="flex items-start gap-3">
+                          <CircleCheckBig className="w-4.5 h-4.5 text-success-dark shrink-0 mt-0.25" />
+
+                          <p className="text-sm md:text-base text-main font-medium leading-snug">
+                            <span className="font-semibold text-success-dark">
+                              How We Fixed it:
+                            </span>{" "}
+                            {caseStudy.action}
+                          </p>
+                        </div>
+                      </div>
+                    );
+                  })()}
+
+                  <div className="pt-4">
+                    <Link
+                      href={`/industries/${industry.id}`}
+                      className="inline-flex items-center justify-center gap-2 bg-brand text-white hover:text-brand font-semibold px-6 py-3 rounded-xl hover:bg-transparent border-2 border-brand transition-all duration-200 shadow-sm hover:shadow-md text-base cursor-pointer group"
+                    >
+                      Learn more
+                      <ExternalLink className="w-4 h-4" strokeWidth={2.25} />
+                    </Link>
+                  </div>
+                </div>
+
+                {/* Image Content */}
+                <div className="w-full lg:w-1/2">
+                  <div className="relative aspect-4/3 rounded-3xl overflow-hidden shadow-2xl border border-border bg-surface">
+                    {/* Badge */}
+                    <div className="absolute bottom-5 left-5 z-10 bg-white/10 backdrop-blur-md border border-white/20 px-4 py-1.5 rounded-2xl text-white">
+                      <span className="text-sm md:text-base font-semibold tracking-wide">
+                        {industry.subtitle}.
+                      </span>
+                    </div>
+                    <Image
+                      src={industry.image}
+                      alt={`${industry.name} illustration`}
+                      fill
+                      className="object-cover"
+                      sizes="(max-width: 1024px) 100vw, 50vw"
+                      priority={index < 2}
+                    />
+                    <div className="absolute inset-0 bg-linear-to-t from-black/40 via-transparent to-transparent" />
+                  </div>
+                </div>
+              </div>
+            </AnimatedSection>
+          );
+        })}
+      </section>
+
+      {/* CTA Section */}
+      <section className="relative z-10 w-full pt-2 md:pt-4 pb-9 md:pb-18 bg-surface">
+        <div className="max-w-7xl mx-auto px-4">
+          <AnimatedSection>
+            <div className="relative overflow-hidden bg-linear-to-tr from-surface to-surface-2 border border-border p-10 md:p-16 rounded-4xl shadow-xl flex flex-col md:flex-row md:items-center justify-between gap-10">
+              {/* Background Glows */}
+              <div className="absolute -right-32 -top-32 w-96 h-96 rounded-full bg-brand opacity-5 blur-[120px] pointer-events-none" />
+              <div className="absolute -left-32 -bottom-32 w-96 h-96 rounded-full bg-accent opacity-5 blur-[120px] pointer-events-none" />
+
+              <div className="space-y-3 relative z-10 text-left">
+                <h2 className="italic text-4xl md:text-6xl font-serif text-main leading-tight font-bold tracking-tight">
+                  Don't see your industry?{" "}
+                  <span className="text-gradient">Let's build it.</span>
+                </h2>
+                <p className="text-base md:text-lg text-muted font-medium">
+                  Our system is fully customizable. If your business depends on
+                  answering customers instantly, qualifying leads, and booking
+                  appointments, we can train an AI specifically for your
+                  workflow.
+                </p>
+              </div>
+
+              <div className="shrink-0 relative z-10">
+                <Link
+                  href="/contact"
+                  className="inline-flex items-center justify-center gap-2 bg-brand text-white hover:text-brand font-semibold px-8 py-4 rounded-xl hover:bg-transparent border-2 border-brand transition-all duration-200 shadow-md hover:shadow-xl text-lg md:text-xl cursor-pointer group"
+                >
+                  Contact Us
+                  <ArrowRight
+                    className="w-5 h-5 transition-transform group-hover:translate-x-0.75"
+                    strokeWidth={2.25}
+                  />
+                </Link>
+              </div>
+            </div>
+          </AnimatedSection>
+        </div>
+      </section>
+
+      {/* ─── Testimonials Section ─── */}
+      <TestimonialsSection className="bg-bg" />
+
+      {/* Interactive FAQs Accordion */}
+      <Faq faqs={homeFaqs} className="bg-surface mt-0" />
+    </main>
+  );
+}

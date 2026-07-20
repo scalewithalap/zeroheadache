@@ -116,7 +116,7 @@ export default function Navbar() {
     },
     {
       name: "Industries",
-      href: "/#industries",
+      href: "/industries",
       dropdown: industries.map((ind) => ({
         name: ind.name,
         href: `/industries/${ind.id}`,

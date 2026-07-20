@@ -25,7 +25,7 @@ export const caseStudies = [
     results: {
       duration: "First 60 Days",
       appointments: "112 Booked",
-      responseTime: "Under 6s",
+      responseTime: "<6s in avg.",
       answerRate: "100%",
       recoveredRevenue: "$320,000",
     },
@@ -44,7 +44,7 @@ export const caseStudies = [
     results: {
       duration: "First 90 Days",
       appointments: "42 Booked",
-      responseTime: "Under 8s",
+      responseTime: "<8s in avg.",
       answerRate: "100%",
       recoveredRevenue: "$250,000",
     },
@@ -63,7 +63,7 @@ export const caseStudies = [
     results: {
       duration: "First 60 Days",
       appointments: "95 Booked",
-      responseTime: "Instant",
+      responseTime: "<4s in avg.",
       answerRate: "100%",
       recoveredRevenue: "$180,000",
     },
@@ -82,7 +82,7 @@ export const caseStudies = [
     results: {
       duration: "First 60 Days",
       appointments: "74 Booked",
-      responseTime: "Under 15s avg.",
+      responseTime: "<15s in avg.",
       answerRate: "99.5%",
       recoveredRevenue: "$120,000",
     },
@@ -95,13 +95,13 @@ export const caseStudies = [
     vertical: "Home care",
     icon: Home,
     size: "45 Caregivers",
-    leak: "Families calling for urgent post-hospital discharge care at 2 AM were reaching voicemail and calling the next agency on Google.",
+    leak: "Families needing urgent post-hospital care after hours hit voicemail and immediately called the next agency on Google.",
     action:
       "Set up an empathetic 24/7 inbound voice assistant that qualifies the required care level and schedules in-home assessments directly in the CRM.",
     results: {
       duration: "First 90 Days",
       appointments: "38 Booked",
-      responseTime: "Under 5s",
+      responseTime: "<5s in avg.",
       answerRate: "100%",
       recoveredRevenue: "$114,000",
     },
@@ -120,7 +120,7 @@ export const caseStudies = [
     results: {
       duration: "First 30 Days",
       appointments: "145 Booked",
-      responseTime: "Instant",
+      responseTime: "<6s in avg.",
       answerRate: "100%",
       recoveredRevenue: "$87,000",
     },
@@ -139,7 +139,7 @@ export const caseStudies = [
     results: {
       duration: "First 60 Days",
       appointments: "155 Booked",
-      responseTime: "Instant",
+      responseTime: "<8s in avg.",
       answerRate: "99.8%",
       recoveredRevenue: "$65,500",
     },
@@ -158,7 +158,7 @@ export const caseStudies = [
     results: {
       duration: "First 90 Days",
       appointments: "210 Booked",
-      responseTime: "Under 1m avg.",
+      responseTime: "<11s in avg.",
       answerRate: "98.9%",
       recoveredRevenue: "$58,000",
     },
@@ -177,7 +177,7 @@ export const caseStudies = [
     results: {
       duration: "First 60 Days",
       appointments: "85 Booked",
-      responseTime: "Under 30s avg.",
+      responseTime: "<12s in avg.",
       answerRate: "100%",
       recoveredRevenue: "$42,500",
     },
@@ -196,7 +196,7 @@ export const caseStudies = [
     results: {
       duration: "First 30 Days",
       appointments: "54 Booked",
-      responseTime: "Instant",
+      responseTime: "<6s in avg.",
       answerRate: "100%",
       recoveredRevenue: "$45,000",
     },
@@ -215,7 +215,7 @@ export const caseStudies = [
     results: {
       duration: "First 75 Days",
       appointments: "67 Booked",
-      responseTime: "Under 7s",
+      responseTime: "<7s in avg.",
       answerRate: "100%",
       recoveredRevenue: "$96,000",
     },
@@ -234,7 +234,7 @@ export const caseStudies = [
     results: {
       duration: "First 60 Days",
       appointments: "58 Booked",
-      responseTime: "Under 9s",
+      responseTime: "<9s in avg.",
       answerRate: "100%",
       recoveredRevenue: "$138,000",
     },
@@ -253,7 +253,7 @@ export const caseStudies = [
     results: {
       duration: "First 45 Days",
       appointments: "168 Booked",
-      responseTime: "Under 4s",
+      responseTime: "<4s in avg.",
       answerRate: "99.7%",
       recoveredRevenue: "$152,000",
     },
@@ -272,7 +272,7 @@ export const caseStudies = [
     results: {
       duration: "First 90 Days",
       appointments: "47 Booked",
-      responseTime: "Under 6s",
+      responseTime: "<6s in avg.",
       answerRate: "100%",
       recoveredRevenue: "$210,000",
     },

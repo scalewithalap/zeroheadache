@@ -3,13 +3,23 @@
 import React, { useState, useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { Check, ChevronLeft, ChevronRight, ExternalLink } from "lucide-react";
+import {
+  ChevronLeft,
+  ChevronRight,
+  CircleCheckBig,
+  ExternalLink,
+} from "lucide-react";
 import { motion, AnimatePresence } from "motion/react";
 
 import { industries } from "@/lib/industries";
+import { caseStudies } from "@/lib/case-studies";
 
 export default function IndustryCarousel() {
   const [activeIdx, setActiveIdx] = useState(0);
+  const currentIndustry = industries[activeIdx];
+  const caseStudy = caseStudies.find(
+    (c) => c.vertical.toLowerCase().replace(" ", "-") === currentIndustry.id,
+  );
 
   const scrollRef = useRef<HTMLDivElement>(null);
 
@@ -157,40 +167,42 @@ export default function IndustryCarousel() {
               </div>
 
               {/* Details side (md:col-span-6) */}
-              <div className="px-6 md:px-10 py-4 md:py-8 flex flex-col justify-between h-full md:col-span-6">
+              <div className="px-4 md:px-8 py-3 md:py-6 flex flex-col justify-between h-full md:col-span-6">
                 <div>
                   <span className="hidden md:inline-block text-xs font-sans font-bold uppercase tracking-wider text-brand bg-brand/5 px-2.5 py-1 rounded-md border border-brand/20 mb-4 animate-fade-in-up">
-                    AI Agent Built & Optimized for Your Industry
+                    AI Front Desk for Sevice Businesses
                   </span>
-                  <h3 className="hidden md:block text-4xl md:text-5xl font-bold text-accent mb-3 animate-fade-in-up">
+                  <h3 className="hidden md:block text-4xl md:text-5xl font-bold text-accent mb-2 animate-fade-in-up italic">
                     {industries[activeIdx].name}
                   </h3>
-                  <p className="text-lg text-main leading-tight font-semibold mb-4 animate-fade-in-up">
+                  <p className="text-base md:text-lg text-main leading-tight font-semibold animate-fade-in-up">
                     {industries[activeIdx].tagline}
                   </p>
 
                   {/* How We Solve Your Lead Capture Problem */}
-                  <div className="space-y-1 mb-4 animate-fade-in-up">
-                    <div className="text-md font-sans font-bold uppercase tracking-wider text-brand">
-                      How we fix your lead capture?
+                  {caseStudy && (
+                    <div className="mb-4 animate-fade-in-up text-md text-muted font-medium leading-snug border-t border-border pt-4 mt-5">
+                      <p className="font-semibold text-brand text-md leading-snug mb-2">
+                        Common problems in lead capture
+                      </p>
+                      <p className="text-sm md:text-base text-muted font-medium leading-snug">
+                        {caseStudy.leak}
+                      </p>
                     </div>
-                    <p className="text-sm text-muted font-medium">
-                      {industries[activeIdx].solutionStatement}
-                    </p>
-                  </div>
+                  )}
 
                   {/* Checklists */}
-                  <div className="space-y-2 animate-fade-in-up">
-                    <div className="text-md font-sans font-bold uppercase tracking-wider text-brand">
-                      Examples of questions it asks (you approve every one).
-                    </div>
-                    <div className="space-y-2">
+                  <div className="space-y-2 animate-fade-in-up text-md text-muted font-medium leading-snug border-t border-border pt-4 mt-5">
+                    <p className="font-semibold text-brand text-md leading-snug mb-3">
+                      Examples of questions AI asks (You approve every one.)
+                    </p>
+                    <div className="space-y-2.5">
                       {industries[activeIdx].questions.map((q, qidx) => (
                         <div
                           key={qidx}
-                          className="flex items-start gap-2 text-sm text-muted font-medium"
+                          className="flex items-start gap-2 text-sm md:text-base text-muted font-medium leading-snug"
                         >
-                          <Check className="w-4 h-4 text-success shrink-0 mt-0.5" />
+                          <CircleCheckBig className="w-4 h-4 text-success-dark shrink-0 mt-0.75" />
                           <span>{q}</span>
                         </div>
                       ))}
@@ -198,19 +210,17 @@ export default function IndustryCarousel() {
                   </div>
                 </div>
 
-                <div className="border-t border-border pt-4 mt-5 animate-fade-in-up">
-                  <p className="text-md text-muted font-medium leading-snug mb-4">
-                    <span className="font-semibold text-main">Outcome:</span>{" "}
-                    {industries[activeIdx].outcome}
-                  </p>
+                <p className="border-t border-border pt-4 mt-5 animate-fade-in-up text-md text-muted font-medium">
+                  <span className="font-semibold text-brand">Outcome:</span>{" "}
+                  {industries[activeIdx].outcome}{" "}
                   <Link
                     href={`/industries/${industries[activeIdx].id}`}
-                    className="inline-flex items-center gap-1.5 text-md hover:-translate-y-0.5 font-semibold text-brand hover:text-brand-light transition-colors"
+                    className="inline-flex items-center gap-1.25 text-md hover:underline font-semibold text-accent hover:text-brand"
                   >
                     Learn more
                     <ExternalLink className="w-3.5 h-3.5" strokeWidth={2.5} />
                   </Link>
-                </div>
+                </p>
               </div>
             </motion.div>
           </AnimatePresence>

@@ -17,14 +17,6 @@ interface TradeOption {
 
 const TRADES: TradeOption[] = [
   {
-    label: "plumber",
-    image:
-      "https://images.pexels.com/photos/32497161/pexels-photo-32497161.jpeg?auto=compress&cs=tinysrgb&w=1000",
-    activity: "Under the hood",
-    leadType: "Main Line Clog (Emergency).",
-    value: "$950",
-  },
-  {
     label: "dentist",
     image:
       "https://images.pexels.com/photos/5622241/pexels-photo-5622241.jpeg?auto=compress&cs=tinysrgb&w=1000",
@@ -41,12 +33,20 @@ const TRADES: TradeOption[] = [
     value: "$6,200",
   },
   {
-    label: "lawyer",
+    label: "attorney",
     image:
       "https://images.pexels.com/photos/8112231/pexels-photo-8112231.jpeg?auto=compress&cs=tinysrgb&w=1000",
     activity: "With a client",
     leadType: "Personal Injury Case.",
     value: "$4,500",
+  },
+  {
+    label: "plumber",
+    image:
+      "https://images.pexels.com/photos/6419128/pexels-photo-6419128.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    activity: "Under the hood",
+    leadType: "Main Line Clog (Emergency).",
+    value: "$950",
   },
 ];
 
@@ -118,7 +118,7 @@ function ProblemInteractive() {
 
           {/* Status pill inside image frame */}
           <div className="absolute top-4 left-4 bg-white/95 backdrop-blur-md text-main text-[11px] font-sans font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-md flex items-center gap-2 z-10 border border-black/5">
-            <span className="w-2 h-2 rounded-full bg-brand animate-pulse shadow-[0_0_8px_rgba(235,90,40,0.8)]" />
+            <span className="w-2 h-2 rounded-full bg-accent animate-pulse shadow-[0_0_8px_rgba(235,90,40,0.8)]" />
             <span className="mt-0.25">You're {TRADES[activeIdx].activity}</span>
           </div>
         </div>

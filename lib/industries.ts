@@ -13,9 +13,9 @@ export interface IndustryItem {
 export const industries: IndustryItem[] = [
   {
     id: "weight-loss",
-    name: "Weight loss",
+    name: "Weight Loss Clinics",
     image:
-      "https://images.pexels.com/photos/7772653/pexels-photo-7772653.jpeg?auto=compress&cs=tinysrgb&w=1000",
+      "https://images.pexels.com/photos/12599543/pexels-photo-12599543.jpeg?auto=compress&cs=tinysrgb&w=1000",
     tagline:
       "Semaglutide demand doesn't stop at 5 PM. Be the clinic that picks up first.",
     questions: [
@@ -28,13 +28,13 @@ export const industries: IndustryItem[] = [
     headlinePrefix:
       "Every GLP-1 inquiry you miss is a $3,000+ patient your competitor books.",
     headlineHighlight: "We answer them all.",
-    subtitle: "Semaglutide, GLP-1 & intake",
+    subtitle: "Semaglutide, GLP-1 & diet plan",
   },
   {
     id: "med-spas",
-    name: "Med spas",
+    name: "Med Spas & Aesthetics",
     image:
-      "https://images.pexels.com/photos/7446664/pexels-photo-7446664.jpeg?auto=compress&cs=tinysrgb&w=1000",
+      "https://images.pexels.com/photos/3985356/pexels-photo-3985356.jpeg?auto=compress&cs=tinysrgb&w=1000",
     tagline:
       "Turn a 10pm DM or web chat into tomorrow's highest-ticket booking.",
     questions: [
@@ -50,7 +50,7 @@ export const industries: IndustryItem[] = [
   },
   {
     id: "home-care",
-    name: "Home care",
+    name: "Home & Elder Care",
     image:
       "https://images.pexels.com/photos/7224926/pexels-photo-7224926.jpeg?auto=compress&cs=tinysrgb&w=1000",
     tagline: "Answer the hardest call families make, the moment they make it.",
@@ -64,14 +64,15 @@ export const industries: IndustryItem[] = [
     headlinePrefix:
       "Families choosing home care call every agency on the page.",
     headlineHighlight: "The first one to answer wins.",
-    subtitle: "Companionship, nursing & elder-care",
+    subtitle: "Healthcare, nursing & elder care",
   },
   {
     id: "hvac",
     name: "HVAC",
     image:
       "https://images.pexels.com/photos/7347538/pexels-photo-7347538.jpeg?auto=compress&cs=tinysrgb&w=1000",
-    tagline: "No heat. No cooling. No excuse. Booked in seconds, day or night.",
+    tagline:
+      "No heat, no cooling or no ventilation. Booked in seconds, day or night.",
     questions: [
       "Are you completely without heat or cooling right now?",
       "Do you own the property, or are you renting?",
@@ -81,13 +82,13 @@ export const industries: IndustryItem[] = [
       "Routes real emergencies to the next open technician slot, even at 2 AM.",
     headlinePrefix: "No heat in January. No AC in July.",
     headlineHighlight: "Your phone should never go to voicemail.",
-    subtitle: "Heating, cooling & repairs",
+    subtitle: "Heating, ventilation & AC",
   },
   {
     id: "electrical",
     name: "Electrical",
     image:
-      "https://images.pexels.com/photos/4981802/pexels-photo-4981802.jpeg?auto=compress&cs=tinysrgb&w=1000",
+      "https://images.pexels.com/photos/8486936/pexels-photo-8486936.jpeg?auto=compress&cs=tinysrgb&w=1000",
     tagline:
       "From a tripped panel at midnight to a full industrial rewiring, booked either way, before you hang up.",
     questions: [
@@ -103,9 +104,9 @@ export const industries: IndustryItem[] = [
   },
   {
     id: "pest-control",
-    name: "Pest control",
+    name: "Pest Control",
     image:
-      "https://images.pexels.com/photos/4176543/pexels-photo-4176543.jpeg?auto=compress&cs=tinysrgb&w=1000",
+      "https://images.pexels.com/photos/4176305/pexels-photo-4176305.jpeg?auto=compress&cs=tinysrgb&w=1000",
     tagline:
       "Same-day dispatch for emergencies. Recurring revenue on autopilot.",
     questions: [
@@ -121,9 +122,9 @@ export const industries: IndustryItem[] = [
   },
   {
     id: "solar",
-    name: "Solar",
+    name: "Solar & Energy",
     image:
-      "https://images.pexels.com/photos/8853504/pexels-photo-8853504.jpeg?auto=compress&cs=tinysrgb&w=1000",
+      "https://images.pexels.com/photos/4254162/pexels-photo-4254162.jpeg?auto=compress&cs=tinysrgb&w=1000",
     tagline: "Qualify the homeowner before your rep wastes the drive.",
     questions: [
       "What's your average monthly electric bill?",
@@ -158,7 +159,7 @@ export const industries: IndustryItem[] = [
     id: "plumbing",
     name: "Plumbing",
     image:
-      "https://images.pexels.com/photos/34927382/pexels-photo-34927382.jpeg?auto=compress&cs=tinysrgb&w=1000",
+      "https://images.pexels.com/photos/34938441/pexels-photo-34938441.jpeg?auto=compress&cs=tinysrgb&w=1000",
     tagline: "Stop the damage, book the dispatch, all in the same call.",
     questions: [
       "Is there an active leak or flooding happening right now?",
@@ -174,7 +175,7 @@ export const industries: IndustryItem[] = [
   },
   {
     id: "law-firms",
-    name: "Law firms",
+    name: "Attorneys & Law Firms",
     image:
       "https://images.pexels.com/photos/8112175/pexels-photo-8112175.jpeg?auto=compress&cs=tinysrgb&w=1000",
     tagline: "The firm that answers first is the firm that gets the case.",
@@ -187,6 +188,6 @@ export const industries: IndustryItem[] = [
       "Delivers a clean, conflict-checked intake to your desk before the caller dials the next firm on the list.",
     headlinePrefix: "The accident victim calling at 9 PM stops dialing",
     headlineHighlight: "the moment someone picks up.",
-    subtitle: "Injury, family & intake",
+    subtitle: "Injury, family & commercial",
   },
 ];
