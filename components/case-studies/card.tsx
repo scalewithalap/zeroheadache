@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion, AnimatePresence } from "motion/react";
 import {
   CalendarClock,
   ChevronLeft,
@@ -159,7 +159,7 @@ export default function CaseStudiesCard() {
 
               <blockquote className="relative">
                 <div className="flex items-start gap-1">
-                  <span className="text-[8rem] mt-0.25 font-serif text-accent select-none pointer-events-none leading-none">
+                  <span className="text-[8rem] mt-px font-serif text-accent select-none pointer-events-none leading-none">
                     “
                   </span>
                   <p className="relative text-xl sm:text-2xl md:text-3xl font-serif tracking-[0.5px] italic text-white leading-normal wrap-break-word">
@@ -270,7 +270,7 @@ export default function CaseStudiesCard() {
               <div className="bg-bg backdrop-blur-md border rounded-3xl p-6 shadow-lg relative overflow-hidden group/widget hover:shadow-[0_16px_50px_rgba(4,0,224,0.15)] hover:border-brand/80 transition-all duration-500 lg:-translate-x-12 z-30 transform hover:-translate-y-2">
                 <div className="flex items-center gap-1.25 mb-4">
                   <TrendingUp
-                    className="w-3.5 h-3.5 text-brand -mt-0.25 shrink-0"
+                    className="w-3.5 h-3.5 text-brand -mt-px shrink-0"
                     strokeWidth={2.5}
                   />
                   <span className="text-sm uppercase tracking-wider font-semibold text-muted">

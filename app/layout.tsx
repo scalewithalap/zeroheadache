@@ -55,7 +55,6 @@ export const metadata: Metadata = {
     images: ["/og.webp"],
   },
 };
-// TODO: Create OG image.
 
 const organizationSchema = {
   "@context": "https://schema.org",

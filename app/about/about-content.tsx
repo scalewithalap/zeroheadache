@@ -3,7 +3,7 @@
 import { useState, useEffect } from "react";
 import Image from "next/image";
 import { TrustLine } from "@/components/shared/trust-line";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion, AnimatePresence } from "motion/react";
 import FounderNote from "@/components/founder";
 import Faq from "@/components/faq";
 import { aboutFaqs } from "@/lib/faqs";

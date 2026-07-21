@@ -4,7 +4,7 @@ import React from "react";
 import Image from "next/image";
 import { TrendingUp, Zap, ExternalLink } from "lucide-react";
 import Link from "next/link";
-import { motion } from "framer-motion";
+import { motion } from "motion/react";
 
 export default function FounderNote() {
   return (
@@ -67,7 +67,7 @@ export default function FounderNote() {
                 transition={{ duration: 0.4, delay: 0.2 }}
                 className="relative mb-6 flex items-start gap-0.75"
               >
-                <span className="text-[8.5rem] mt-0.25 font-serif text-accent select-none pointer-events-none leading-none">
+                <span className="text-[8.5rem] mt-px font-serif text-accent select-none pointer-events-none leading-none">
                   “
                 </span>
                 <blockquote className="relative z-10 text-2xl md:text-3xl lg:text-4xl font-serif text-main leading-snug italic font-medium">
@@ -137,7 +137,7 @@ export default function FounderNote() {
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.6, delay: 0.15 }}
-              className="md:col-span-5 relative w-full h-[350px] md:h-full min-h-[400px]"
+              className="md:col-span-5 relative w-full h-87.5 md:h-full min-h-100"
             >
               <Image
                 src="/alap.webp"

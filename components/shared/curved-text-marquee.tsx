@@ -67,8 +67,8 @@ const CurvedLoop: FC<CurvedLoopProps> = ({
   const dirRef = useRef<"left" | "right">(direction);
   const velRef = useRef(0);
 
-  const textLength = spacing;
-  const totalText = textLength
+  const textLength = spacing || 1;
+  const totalText = spacing > 0
     ? Array(Math.ceil(1800 / textLength) + 2)
         .fill(text)
         .join("")

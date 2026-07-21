@@ -2,7 +2,7 @@
 
 import { TrustLine } from "@/components/shared/trust-line";
 import Link from "next/link";
-import { motion } from "framer-motion";
+import { motion } from "motion/react";
 import { CalendarClock } from "lucide-react";
 
 import TestimonialsSection from "@/components/testimonials";

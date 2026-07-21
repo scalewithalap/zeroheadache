@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Image from "next/image";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion, AnimatePresence } from "motion/react";
 import {
   PhoneIncoming,
   Ear,
@@ -118,7 +118,7 @@ export default function TryOurAiContent() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ duration: 0.4, delay: 0.2 }}
-                className="relative w-full flex-1 aspect-4/3 lg:aspect-auto rounded-3xl overflow-hidden border border-border/60 shadow-sm min-h-[300px]"
+                className="relative w-full flex-1 aspect-4/3 lg:aspect-auto rounded-3xl overflow-hidden border border-border/60 shadow-sm min-h-75"
               >
                 <AnimatePresence mode="popLayout">
                   <motion.div

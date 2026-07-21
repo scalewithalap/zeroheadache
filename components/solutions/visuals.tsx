@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import { motion } from "framer-motion";
+import { motion } from "motion/react";
 import Link from "next/link";
 import Image from "next/image";
 import {
@@ -119,7 +119,7 @@ export function SpeedToLeadSystem() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.5, delay: 0.1 }}
-              className="md:min-h-[485px] flex flex-col justify-center md:col-span-1 bg-bg border border-brand/30 hover:border-brand/50 rounded-3xl relative overflow-hidden group shadow-md transition-all duration-300 h-full"
+              className="md:min-h-121.25 flex flex-col justify-center md:col-span-1 bg-bg border border-brand/30 hover:border-brand/50 rounded-3xl relative overflow-hidden group shadow-md transition-all duration-300 h-full"
             >
               <div className="absolute inset-0 bg-linear-to-b from-brand/5 to-transparent pointer-events-none" />
               <SpeedToLeadMock />
@@ -131,7 +131,7 @@ export function SpeedToLeadSystem() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.5, delay: 0.2 }}
-              className="h-full md:col-span-1 bg-accent/5 border border-accent/20 p-8 rounded-3xl flex flex-col justify-between relative overflow-hidden group hover:border-accent/40 shadow-md transition-all duration-300 min-h-[300px]"
+              className="h-full md:col-span-1 bg-accent/5 border border-accent/20 p-8 rounded-3xl flex flex-col justify-between relative overflow-hidden group hover:border-accent/40 shadow-md transition-all duration-300 min-h-75"
             >
               <div className="absolute -right-10 -bottom-10 w-36 h-36 bg-accent/5 rounded-full blur-2xl pointer-events-none" />
 
@@ -173,7 +173,7 @@ export function SpeedToLeadSystem() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.5, delay: 0.3 }}
-              className="h-full md:col-span-2 bg-bg border p-8 md:p-12 rounded-3xl flex flex-col items-center justify-center text-center relative overflow-hidden group border-brand/30 hover:border-brand/50 shadow-md transition-all duration-300 min-h-[350px]"
+              className="h-full md:col-span-2 bg-bg border p-8 md:p-12 rounded-3xl flex flex-col items-center justify-center text-center relative overflow-hidden group border-brand/30 hover:border-brand/50 shadow-md transition-all duration-300 min-h-87.5"
             >
               <div className="absolute inset-0 bg-linear-to-b from-brand/5 to-transparent pointer-events-none" />
 
@@ -398,7 +398,7 @@ export function ReceptionistSystem() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.5, delay: 0.1 }}
-              className="md:min-h-[485px] flex flex-col justify-center md:col-span-1 bg-surface border border-accent/30 hover:border-accent/50 rounded-3xl relative overflow-hidden group shadow-md transition-all duration-300 h-full"
+              className="md:min-h-121.25 flex flex-col justify-center md:col-span-1 bg-surface border border-accent/30 hover:border-accent/50 rounded-3xl relative overflow-hidden group shadow-md transition-all duration-300 h-full"
             >
               <div className="absolute inset-0 bg-linear-to-b from-accent/5 to-transparent pointer-events-none" />
               <ReceptionistMock />
@@ -458,7 +458,7 @@ export function ReceptionistSystem() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.5, delay: 0.3 }}
-              className="h-full md:col-span-2 bg-surface border p-8 md:p-12 rounded-3xl flex flex-col items-center justify-center text-center relative overflow-hidden group border-accent/30 hover:border-accent/50 shadow-md transition-all duration-300 min-h-[350px]"
+              className="h-full md:col-span-2 bg-surface border p-8 md:p-12 rounded-3xl flex flex-col items-center justify-center text-center relative overflow-hidden group border-accent/30 hover:border-accent/50 shadow-md transition-all duration-300 min-h-87.5"
             >
               <div className="absolute inset-0 bg-linear-to-b from-accent/5 to-transparent pointer-events-none" />
 
@@ -638,7 +638,7 @@ export function ReceptionistSystem() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.5, delay: 0.2 }}
-              className="h-full md:col-span-1 bg-brand/5 border border-brand/20 p-8 rounded-3xl flex flex-col justify-between relative overflow-hidden group hover:border-brand/40 shadow-md transition-all duration-300 min-h-[300px]"
+              className="h-full md:col-span-1 bg-brand/5 border border-brand/20 p-8 rounded-3xl flex flex-col justify-between relative overflow-hidden group hover:border-brand/40 shadow-md transition-all duration-300 min-h-75"
             >
               <div className="absolute -right-10 -bottom-10 w-36 h-36 bg-brand/10 rounded-full blur-2xl pointer-events-none" />
 
@@ -778,7 +778,7 @@ export function OutboundSystem() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.5, delay: 0.1 }}
-              className="md:min-h-[485px] flex flex-col justify-center md:col-span-1 bg-bg border border-brand/30 hover:border-brand/50 rounded-3xl relative overflow-hidden group shadow-md transition-all duration-300 h-full"
+              className="md:min-h-121.25 flex flex-col justify-center md:col-span-1 bg-bg border border-brand/30 hover:border-brand/50 rounded-3xl relative overflow-hidden group shadow-md transition-all duration-300 h-full"
             >
               <div className="absolute inset-0 bg-linear-to-b from-brand/5 to-transparent pointer-events-none" />
               <OutboundMock />
@@ -790,7 +790,7 @@ export function OutboundSystem() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.5, delay: 0.2 }}
-              className="h-full md:col-span-1 bg-accent/5 border border-accent/20 p-8 rounded-3xl flex flex-col justify-between relative overflow-hidden group hover:border-accent/40 shadow-md transition-all duration-300 min-h-[300px]"
+              className="h-full md:col-span-1 bg-accent/5 border border-accent/20 p-8 rounded-3xl flex flex-col justify-between relative overflow-hidden group hover:border-accent/40 shadow-md transition-all duration-300 min-h-75"
             >
               <div className="absolute -right-10 -bottom-10 w-36 h-36 bg-accent/5 rounded-full blur-2xl pointer-events-none" />
 
@@ -832,7 +832,7 @@ export function OutboundSystem() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.5, delay: 0.3 }}
-              className="h-full md:col-span-2 bg-bg border p-8 md:p-12 rounded-3xl flex flex-col items-center justify-center text-center relative overflow-hidden group border-brand/30 hover:border-brand/50 shadow-md transition-all duration-300 min-h-[350px]"
+              className="h-full md:col-span-2 bg-bg border p-8 md:p-12 rounded-3xl flex flex-col items-center justify-center text-center relative overflow-hidden group border-brand/30 hover:border-brand/50 shadow-md transition-all duration-300 min-h-87.5"
             >
               <div className="absolute inset-0 bg-linear-to-b from-brand/5 to-transparent pointer-events-none" />
 

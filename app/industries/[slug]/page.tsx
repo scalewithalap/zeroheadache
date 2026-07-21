@@ -82,7 +82,7 @@ export default async function IndustryPage({
         "@type": "ListItem",
         position: 2,
         name: "Industries",
-        item: "https://zeroheadache.co",
+        item: "https://zeroheadache.co/industries",
       },
       {
         "@type": "ListItem",

@@ -31,6 +31,43 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     { url: "/book-a-call", priority: 0.9, changeFrequency: "monthly" as const },
     { url: "/llm-info", priority: 0.5, changeFrequency: "monthly" as const },
+    { url: "/industries", priority: 0.8, changeFrequency: "weekly" as const },
+    { url: "/try-our-ai", priority: 0.9, changeFrequency: "weekly" as const },
+    {
+      url: "/legal/security",
+      priority: 0.3,
+      changeFrequency: "yearly" as const,
+    },
+    {
+      url: "/legal/hipaa",
+      priority: 0.3,
+      changeFrequency: "yearly" as const,
+    },
+    {
+      url: "/legal/whatsapp",
+      priority: 0.3,
+      changeFrequency: "yearly" as const,
+    },
+    {
+      url: "/legal/dpdp",
+      priority: 0.3,
+      changeFrequency: "yearly" as const,
+    },
+    {
+      url: "/legal/ccpa",
+      priority: 0.3,
+      changeFrequency: "yearly" as const,
+    },
+    {
+      url: "/legal/gdpr",
+      priority: 0.3,
+      changeFrequency: "yearly" as const,
+    },
+    {
+      url: "/legal/accessibility",
+      priority: 0.3,
+      changeFrequency: "yearly" as const,
+    },
     {
       url: "/legal/privacy-policy",
       priority: 0.3,

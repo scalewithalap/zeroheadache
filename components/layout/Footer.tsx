@@ -22,8 +22,8 @@ export default function Footer() {
       <section className="cta-gradient pt-18 pb-10 text-main relative overflow-hidden text-center w-full">
         {/* Background animation blobs */}
         <div className="absolute inset-0 z-0 pointer-events-none opacity-80">
-          <div className="absolute opacity-70 top-[10%] left-[25%] w-[350px] h-[350px] rounded-full bg-accent/15 filter blur-3xl animate-glow-1" />
-          <div className="absolute bottom-[10%] right-[20%] w-[400px] h-[400px] rounded-full bg-accent-2/10 filter blur-3xl animate-glow-3" />
+          <div className="absolute opacity-70 top-[10%] left-[25%] w-87.5 h-87.5 rounded-full bg-accent/15 filter blur-3xl animate-glow-1" />
+          <div className="absolute bottom-[10%] right-[20%] w-100 h-100 rounded-full bg-accent-2/10 filter blur-3xl animate-glow-3" />
         </div>
 
         <motion.div
@@ -358,7 +358,7 @@ export default function Footer() {
                   </li>
                   <li>
                     <Link
-                      href="/#industries"
+                      href="/industries"
                       className="hover:text-accent transition-colors"
                     >
                       Industries
@@ -463,16 +463,16 @@ export default function Footer() {
                   </div>
                   <ul className="space-y-2 text-md font-medium text-white/70">
                     <li className="hover:text-accent transition-colors">
-                      <Link href="/legal/subprocessors">Sub-processors</Link>
+                      <Link href="/legal/sla-terms">SLA Guarantee</Link>
+                    </li>
+                    <li className="hover:text-accent transition-colors">
+                      <Link href="/legal/hipaa">HIPAA Compliance</Link>
                     </li>
                     <li className="hover:text-accent transition-colors">
                       <Link href="/legal/acceptable-use">Acceptable Use</Link>
                     </li>
                     <li className="hover:text-accent transition-colors">
                       <Link href="/legal/dpa">Data Processing</Link>
-                    </li>
-                    <li className="hover:text-accent transition-colors">
-                      <Link href="/legal/sla-terms">SLA Guarantee</Link>
                     </li>
                   </ul>
                 </div>

@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import { motion } from "framer-motion";
+import { motion } from "motion/react";
 import TestimonialsSection from "@/components/testimonials";
 import CircularText from "@/components/shared/circular-text";
 import Faq from "@/components/faq";

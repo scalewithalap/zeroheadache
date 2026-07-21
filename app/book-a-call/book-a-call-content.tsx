@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { motion } from "motion/react";
 import { CircleQuestionMark } from "lucide-react";
 import { TrustLine } from "@/components/shared/trust-line";
 import TestimonialsSection from "@/components/testimonials";
