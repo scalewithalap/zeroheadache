@@ -85,19 +85,19 @@ export default function Pricing() {
               key={plan.name}
               className={`rounded-3xl p-8 flex flex-col justify-between relative transition-all duration-300 ${
                 plan.popular
-                  ? "bg-bg/70 shadow-xl ring-1 ring-success-dark -mt-4 mb-4"
+                  ? "bg-bg/70 shadow-xl ring-1 ring-success-dark lg:-mt-4 lg:mb-4"
                   : "bg-surface border border-border shadow-lg"
               }`}
             >
               {/* Popular flag */}
               {plan.popular && (
                 <div className="group absolute -top-3.5 left-1/2 -translate-x-1/2 z-30 cursor-pointer">
-                  <span className="mt-0.25 bg-success-dark text-white text-xs font-sans font-bold tracking-wider uppercase px-4 py-1 rounded-full shadow-sm flex items-center gap-1 transition-all">
+                  <span className="mt-px bg-success-dark text-white text-xs font-sans font-bold tracking-wider uppercase px-4 py-1 rounded-full shadow-sm flex items-center gap-1 transition-all">
                     ★ Most popular
                   </span>
 
                   {/* Fancy Tooltip */}
-                  <div className="absolute bottom-full left-1/2 -translate-x-1/2 mb-3 w-lg md:w-xl p-4 rounded-2xl bg-muted backdrop-blur-md border border-muted/60 text-white shadow-2xl opacity-0 scale-95 pointer-events-none group-hover:opacity-100 group-hover:scale-100 group-hover:pointer-events-auto transition-all duration-200 ease-out z-50 text-left">
+                  <div className="absolute bottom-full left-1/2 -translate-x-1/2 mb-3 w-[90vw] max-w-md md:w-xl p-4 rounded-2xl bg-muted backdrop-blur-md border border-muted/60 text-white shadow-2xl opacity-0 scale-95 pointer-events-none group-hover:opacity-100 group-hover:scale-100 group-hover:pointer-events-auto transition-all duration-200 ease-out z-50 text-left">
                     <p className="text-sm md:text-base text-white font-normal leading-snug tracking-normal normal-case">
                       Scale is chosen by 3 to 6 location operators who want
                       headroom for growth without jumping to Growth-tier

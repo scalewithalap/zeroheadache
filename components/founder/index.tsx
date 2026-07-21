@@ -67,7 +67,7 @@ export default function FounderNote() {
                 transition={{ duration: 0.4, delay: 0.2 }}
                 className="relative mb-6 flex items-start gap-0.75"
               >
-                <span className="text-[8.5rem] mt-px font-serif text-accent select-none pointer-events-none leading-none">
+                <span className="text-6xl sm:text-7xl md:text-[8.5rem] mt-px font-serif text-accent select-none pointer-events-none leading-none">
                   “
                 </span>
                 <blockquote className="relative z-10 text-2xl md:text-3xl lg:text-4xl font-serif text-main leading-snug italic font-medium">

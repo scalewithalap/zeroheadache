@@ -225,13 +225,13 @@ export default function ComparisonTable() {
           </motion.p>
         </div>
 
-        {/* Desktop Comparison Table */}
-        <div className="hidden lg:block overflow-hidden">
+        {/* Desktop & Tablet Comparison Table */}
+        <div className="hidden md:block overflow-x-auto">
           <motion.table
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
-            className="w-full border-separate border-spacing-0 text-center"
+            className="w-full border-separate border-spacing-0 text-center min-w-175"
           >
             <thead>
               <tr>
@@ -371,7 +371,7 @@ export default function ComparisonTable() {
         </div>
 
         {/* Mobile Comparison Layout */}
-        <div className="block lg:hidden space-y-6">
+        <div className="block md:hidden space-y-6">
           {/* Competitor Picker Buttons */}
           <div className="flex p-1 bg-surface-2/30 border border-border/80 rounded-full max-w-md mx-auto overflow-x-auto no-scrollbar">
             {Object.keys(competitorNames).map((key) => {

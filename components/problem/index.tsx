@@ -90,10 +90,10 @@ function ProblemInteractive() {
         whileInView={{ opacity: 1, x: 0 }}
         viewport={{ once: true, margin: "-100px" }}
         transition={{ duration: 0.5, delay: 0.1 }}
-        className="w-full lg:w-[420px] lg:shrink-0 bg-surface border border-border rounded-3xl p-4 shadow-lg flex flex-col gap-4 relative justify-between ring-1 ring-black/5"
+        className="w-full lg:w-105 lg:shrink-0 bg-surface border border-border rounded-3xl p-4 shadow-lg flex flex-col gap-4 relative justify-between ring-1 ring-black/5"
       >
         {/* Framed Image Container */}
-        <div className="relative h-60 w-full rounded-2xl overflow-hidden bg-surface-2 flex-1 min-h-[220px] shadow-inner">
+        <div className="relative h-60 w-full rounded-2xl overflow-hidden bg-surface-2 flex-1 min-h-55 shadow-inner">
           {TRADES.map((trade, idx) => (
             <motion.div
               key={trade.image}
@@ -119,12 +119,12 @@ function ProblemInteractive() {
           {/* Status pill inside image frame */}
           <div className="absolute top-4 left-4 bg-white/95 backdrop-blur-md text-main text-[11px] font-sans font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-md flex items-center gap-2 z-10 border border-black/5">
             <span className="w-2 h-2 rounded-full bg-accent animate-pulse shadow-[0_0_8px_rgba(235,90,40,0.8)]" />
-            <span className="mt-0.25">You're {TRADES[activeIdx].activity}</span>
+            <span className="mt-px">You're {TRADES[activeIdx].activity}</span>
           </div>
         </div>
 
         {/* Notification area directly below the frame */}
-        <div className="relative min-h-[100px] w-full flex items-center">
+        <div className="relative min-h-25 w-full flex items-center">
           <AnimatePresence mode="wait">
             {animStep === "ringing" && (
               <motion.div
@@ -234,7 +234,7 @@ function ProblemInteractive() {
         whileInView={{ opacity: 1 }}
         viewport={{ once: true, margin: "-50px" }}
         transition={{ duration: 0.5, delay: 0.15 }}
-        className="absolute -top-21.5 -right-21.5 z-10 scale-75 hidden md:block"
+        className="absolute -top-21.5 -right-21.5 z-10 scale-75 hidden xl:block"
       >
         <CircularText
           text="STOP LOSING LEADS • START BOOKING JOBS • "

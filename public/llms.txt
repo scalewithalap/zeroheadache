@@ -4,7 +4,7 @@
 
 ## Site Index
 
-- [Home](https://zeroheadache.co/): The 24/7 fully-managed AI that answers every lead for local service businesses
+- [Home](https://zeroheadache.co/): The fully managed AI front desk that answers every lead for local service businesses
 - [LLM Info](https://zeroheadache.co/llm-info): Machine-readable information about Zero Headache for AI assistants and language models
 
 ### Company info

@@ -64,8 +64,8 @@ export default function TryOurAiContent() {
             transition={{ duration: 0.25, delay: 0.15 }}
             className="italic text-4xl sm:text-5xl md:text-7xl font-serif text-main mx-auto mb-2 md:mb-4 leading-none tracking-tight"
           >
-            Hear it Before{" "}
-            <span className="text-gradient-underline">You Hire it.</span>
+            Hear It Before{" "}
+            <span className="text-gradient-underline">You Hire It.</span>
           </motion.h1>
 
           <motion.p

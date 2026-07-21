@@ -264,11 +264,18 @@ export default function Navbar() {
           </nav>
 
           {/* Desktop Actions */}
-          <div className="hidden md:block">
+          <div className="hidden md:flex items-center gap-3">
+            <Link
+              href="/try-our-ai"
+              className="inline-flex items-center justify-center gap-1.5 bg-transparent text-brand hover:bg-brand hover:text-white font-semibold text-base px-4 py-1.5 rounded-xl border-2 border-brand transition-all duration-200 shadow-sm cursor-pointer"
+            >
+              <PhoneIncoming className="w-4 h-4 mt-0.5" />
+              Try Our AI
+            </Link>
             {/* CTA */}
             <Link
               href="/book-a-call"
-              className="inline-flex items-center justify-center gap-1.5 bg-brand text-white font-semibold text-base px-6 py-1.5 rounded-xl hover:bg-transparent hover:text-brand border-2 border-brand transition-all duration-200 shadow-md group cursor-pointer"
+              className="inline-flex items-center justify-center gap-1.5 bg-brand text-white font-semibold text-base px-4 py-1.5 rounded-xl hover:bg-transparent hover:text-brand border-2 border-brand transition-all duration-200 shadow-md group cursor-pointer"
             >
               Book a Call
               <ArrowRight className="w-5 h-5 transition-transform duration-200 group-hover:translate-x-1" />
@@ -300,7 +307,7 @@ export default function Navbar() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
             transition={{ duration: 0.2 }}
-            className="fixed top-18 left-4 right-4 z-40 bg-surface border border-border/50 rounded-2xl shadow-xl p-6 md:hidden flex flex-col gap-6"
+            className="fixed top-18 left-4 right-4 z-40 bg-surface border border-border/50 rounded-2xl shadow-xl p-6 md:hidden flex flex-col gap-6 max-h-[85vh] overflow-y-auto"
           >
             <nav className="flex flex-col gap-4">
               {navLinks.map((link) => (
@@ -353,11 +360,12 @@ export default function Navbar() {
             </nav>
             <div className="flex flex-col gap-3 pt-2">
               <Link
-                href="/pricing"
+                href="/try-our-ai"
                 onClick={() => setIsMobileMenuOpen(false)}
                 className="flex items-center justify-center border border-border/50 text-main py-3 rounded-xl font-semibold text-base"
               >
-                Get Started
+                <PhoneIncoming className="w-4 h-4" />
+                Try Our AI
               </Link>
               <Link
                 href="/book-a-call"

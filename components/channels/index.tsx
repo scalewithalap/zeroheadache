@@ -300,7 +300,7 @@ export default function ChannelsGrid() {
         </div>
 
         {/* 10 Channels Bento Grid */}
-        <div className="grid grid-flow-row-dense grid-cols-1 md:grid-cols-2 lg:grid-cols-4 auto-rows-[280px] gap-4 md:gap-6">
+        <div className="grid grid-flow-row-dense grid-cols-1 md:grid-cols-2 lg:grid-cols-4 auto-rows-[300px] sm:auto-rows-[280px] gap-4 md:gap-6">
           {channels.map((channel, idx) => (
             <motion.div
               key={channel.name}
@@ -334,7 +334,7 @@ export default function ChannelsGrid() {
               />
 
               {/* Card Content */}
-              <div className="absolute inset-0 p-6 flex flex-col justify-between z-10">
+              <div className="absolute inset-0 p-4 sm:p-6 flex flex-col justify-between z-10">
                 {/* Eyebrow Top & Icon */}
                 <div className="flex justify-between items-start">
                   <div className="text-sm font-sans font-bold tracking-widest text-accent-3 uppercase mt-1">

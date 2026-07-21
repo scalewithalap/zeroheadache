@@ -35,10 +35,10 @@
   --surface-2: #f1ebe1;
   --text: #0f0f10;
   --text-muted: #35353a;
-  --brand: #7437ba; /* #0400da */
+  --brand: #7437ba;
   --accent: #ff3300;
-  --accent-2: #d8b6ff; /* #b3a3ff */
-  --accent-3: #ffcdc0; /* #bfe3ff */
+  --accent-2: #d8b6ff;
+  --accent-3: #ffcdc0;
   --success: #13e800;
   --success-dark: #12b600;
   --border: rgba(20, 20, 30, 0.1);

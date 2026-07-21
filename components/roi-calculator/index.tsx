@@ -141,7 +141,7 @@ export default function RoiCalculator({ className }: { className?: string }) {
                     Average Job Value
                     <span className="group relative cursor-pointer text-muted hover:text-main">
                       <HelpCircle className="w-3.5 h-3.5" />
-                      <span className="absolute left-full top-1/2 -translate-y-1/2 ml-2 w-72 px-4 py-2 bg-main text-bg text-sm rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-left">
+                      <span className="absolute left-1/2 -translate-x-1/2 top-full mt-2 w-[85vw] max-w-xs md:left-full md:top-1/2 md:-translate-y-1/2 md:translate-x-0 md:ml-2 md:w-72 px-4 py-2 bg-main text-bg text-sm rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-left">
                         The average gross revenue generated from one completed
                         service booking.
                       </span>
@@ -174,7 +174,7 @@ export default function RoiCalculator({ className }: { className?: string }) {
                     Inbound Leads / Month
                     <span className="group relative cursor-pointer text-muted hover:text-main">
                       <HelpCircle className="w-3.5 h-3.5" />
-                      <span className="absolute left-full top-1/2 -translate-y-1/2 ml-2 w-72 px-4 py-2 bg-main text-bg text-sm rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-left">
+                      <span className="absolute left-1/2 -translate-x-1/2 top-full mt-2 w-[85vw] max-w-xs md:left-full md:top-1/2 md:-translate-y-1/2 md:translate-x-0 md:ml-2 md:w-72 px-4 py-2 bg-main text-bg text-sm rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-left">
                         Total inquiries across phone, SMS, web chat, forms, and
                         DMs. We assume an average of 2 conversations per lead
                         for plan recommendation calculations.
@@ -208,7 +208,7 @@ export default function RoiCalculator({ className }: { className?: string }) {
                     Leads Currently Missed (%)
                     <span className="group relative cursor-pointer text-muted hover:text-main">
                       <HelpCircle className="w-3.5 h-3.5" />
-                      <span className="absolute left-full top-1/2 -translate-y-1/2 ml-2 w-72 px-4 py-2 bg-main text-bg text-sm rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-left">
+                      <span className="absolute left-1/2 -translate-x-1/2 top-full mt-2 w-[85vw] max-w-xs md:left-full md:top-1/2 md:-translate-y-1/2 md:translate-x-0 md:ml-2 md:w-72 px-4 py-2 bg-main text-bg text-sm rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-left">
                         The percentage of leads missed due to busy line,
                         off-hours, slow replies, etc.
                       </span>
@@ -241,7 +241,7 @@ export default function RoiCalculator({ className }: { className?: string }) {
                     Qualified Lead Booking Rate (%)
                     <span className="group relative cursor-pointer text-muted hover:text-main">
                       <HelpCircle className="w-3.5 h-3.5" />
-                      <span className="absolute left-full top-1/2 -translate-y-1/2 ml-2 w-72 px-4 py-2 bg-main text-bg text-sm rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-left">
+                      <span className="absolute left-1/2 -translate-x-1/2 top-full mt-2 w-[85vw] max-w-xs md:left-full md:top-1/2 md:-translate-y-1/2 md:translate-x-0 md:ml-2 md:w-72 px-4 py-2 bg-main text-bg text-sm rounded-md opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity duration-200 leading-normal z-20 text-left">
                         The percentage of qualified inquiries that schedule an
                         appointment on your calendar.
                       </span>
@@ -281,7 +281,7 @@ export default function RoiCalculator({ className }: { className?: string }) {
                 </span>
               </label>
 
-              <div className="flex flex-wrap items-center justify-between gap-2 p-2.5 bg-surface-2/45 rounded-2xl border border-border/40 font-sans text-sm text-muted leading-relaxed">
+              <div className="flex flex-wrap items-center justify-center sm:justify-between gap-1.5 md:gap-2 p-2.5 bg-surface-2/45 rounded-2xl border border-border/40 font-sans text-xs sm:text-sm text-muted leading-relaxed">
                 <div className="flex items-center gap-1.5 px-2 py-1 bg-accent/5 border border-accent/15 rounded-lg text-main">
                   <span className="font-medium">Missed Leads</span>
                   <span className="font-semibold text-accent">

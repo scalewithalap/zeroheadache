@@ -127,23 +127,23 @@ export default function Footer() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.25 }}
-            className="flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-md text-main font-sans mt-8 border-t border-border pt-6"
+            className="flex flex-wrap items-center justify-center gap-x-3 sm:gap-x-6 gap-y-2 text-xs sm:text-md text-main font-sans mt-8 border-t border-border pt-6"
           >
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-brand" />
               Picks up every call in &lt;10s
             </span>
-            <span className="text-black/50">•</span>
+            <span className="hidden sm:inline text-black/50">•</span>
             <span className="flex items-center gap-1.5">
               <Zap className="w-3.5 h-3.5 text-brand" />
               Outbound follow-ups included
             </span>
-            <span className="text-black/50">•</span>
+            <span className="hidden sm:inline text-black/50">•</span>
             <span className="flex items-center gap-1.5">
               <CircleDollarSign className="w-3.5 h-3.5 text-brand" />
               Zero Surprise Fees
             </span>
-            <span className="text-black/50">•</span>
+            <span className="hidden sm:inline text-black/50">•</span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5 text-brand" />
               Live in &lt;7 Business Days
@@ -199,7 +199,7 @@ export default function Footer() {
                 />
               </Link>
               <p className="text-md text-white/80 leading-snug font-medium max-w-sm">
-                A fully-managed AI that answers every inbound lead in &lt;10
+                A fully managed AI that answers every inbound lead in &lt;10
                 seconds, qualifies it & books the appointment into your
                 calendar, 24/7.
               </p>
