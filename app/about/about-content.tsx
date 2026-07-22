@@ -4,13 +4,12 @@ import { useState, useEffect } from "react";
 import Image from "next/image";
 import { TrustLine } from "@/components/shared/trust-line";
 import { motion, AnimatePresence } from "motion/react";
-import FounderNote from "@/components/founder";
 import Faq from "@/components/faq";
 import { aboutFaqs } from "@/lib/faqs";
 import TestimonialsSection from "@/components/testimonials";
 import Link from "next/link";
 import CircularText from "@/components/shared/circular-text";
-import LogoMarquee from "@/components/shared/logo-marquee";
+import TeamSection from "@/components/team";
 
 const ABOUT_IMAGES = [
   "https://images.pexels.com/photos/7876144/pexels-photo-7876144.jpeg?auto=compress&cs=tinysrgb&w=800",
@@ -183,6 +182,7 @@ export default function AboutContent() {
                       src={ABOUT_IMAGES[currentImageIndex]}
                       alt="Local business trades"
                       fill
+                      sizes="(max-width: 1024px) 100vw, 40vw"
                       className="object-cover object-center"
                       priority={currentImageIndex === 0}
                     />
@@ -234,19 +234,11 @@ export default function AboutContent() {
         </div>
       </section>
 
-      <motion.div
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.25, delay: 0.35 }}
-      >
-        <LogoMarquee className="pt-7 md:pt-14 pb-1 bg-surface relative z-10" />
-      </motion.div>
+      {/* ─── Two-Person Team Section ─── */}
+      <TeamSection className="bg-bg py-9 md:py-18" />
 
       {/* ─── Testimonials Section ─── */}
       <TestimonialsSection className="bg-surface" />
-
-      {/* ─── Founder Note Section ─── */}
-      <FounderNote />
 
       {/* Interactive FAQs Accordion */}
       <Faq faqs={aboutFaqs} className="bg-surface mt-0" />

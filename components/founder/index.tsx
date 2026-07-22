@@ -143,7 +143,7 @@ export default function FounderNote() {
                 src="/alap.webp"
                 alt="Alap Putatunda"
                 fill
-                sizes="(max-w-768px) 100vw, 40vw"
+                sizes="(max-width: 768px) 100vw, 40vw"
                 className="object-cover object-[center_10%]"
                 priority
               />

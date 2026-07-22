@@ -98,7 +98,7 @@ export default function Hero() {
               type: "spring",
               bounce: 0.3,
             }}
-            className="text-4xl sm:text-6xl md:text-[92px] font-serif text-main leading-tight sm:leading-snug md:leading-23 tracking-tight md:tracking-[-3.5px] mb-3 md:mb-6 italic"
+            className="text-4xl sm:text-6xl md:text-8xl font-serif text-main leading-tight sm:leading-snug md:leading-23 tracking-tight md:tracking-[-3.5px] mb-3 md:mb-6 italic"
           >
             You Didn't Build Your Business to
             <br />
