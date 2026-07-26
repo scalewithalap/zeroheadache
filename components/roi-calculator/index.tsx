@@ -76,18 +76,18 @@ export default function RoiCalculator({ className }: { className?: string }) {
 
   return (
     <section
-      className={`relative z-10 w-full overflow-hidden ${className || "bg-bg py-9 md:py-18"}`}
+      className={`relative z-10 w-full overflow-hidden px-2 md:px-0 ${className || "bg-bg py-9 md:py-18"}`}
       id="roi-calculator"
     >
-      <div className="mx-auto max-w-7xl px-2 w-full relative">
+      <div className="mx-auto max-w-7xl w-full relative">
         {/* Header */}
-        <div className="text-center max-w-6xl mx-auto mb-8">
+        <div className="text-center mb-4 md:mb-8 relative">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-100px" }}
+            viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.1 }}
-            className="flex items-center justify-center gap-3 mb-4"
+            className="flex items-center justify-center gap-3 mb-2.5 md:mb-4"
           >
             <div className="h-px w-8 bg-brand/30" />
             <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
@@ -99,9 +99,9 @@ export default function RoiCalculator({ className }: { className?: string }) {
           <motion.h3
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-100px" }}
+            viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-2 tracking-[-0.5]"
+            className="italic text-4xl sm:text-5xl md:text-6xl text-main mb-2.5 md:mb-3.5 leading-9.5 md:leading-none ml-2 tracking-[-0.5]"
           >
             How Much Do{" "}
             <span className="text-gradient-underline">
@@ -112,9 +112,9 @@ export default function RoiCalculator({ className }: { className?: string }) {
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-100px" }}
+            viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-5xl"
+            className="text-sm sm:text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-5xl md:px-6"
           >
             Move the sliders to match your business. You will see the revenue
             slipping out the back door every month, and the plan that fits your

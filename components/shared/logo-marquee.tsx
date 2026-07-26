@@ -1,6 +1,6 @@
 "use client";
 
-import { memo } from "react";
+import { memo, useState, useEffect } from "react";
 import {
   OpenAI,
   Claude,
@@ -86,13 +86,38 @@ interface LogoMarqueeProps {
   className?: string;
   speed?: number;
   pauseOnHover?: boolean;
+  gap?: number;
 }
 
 export const LogoMarquee = memo(function LogoMarquee({
   className,
   speed = 80,
   pauseOnHover = true,
+  gap,
 }: LogoMarqueeProps) {
+  const [responsiveGap, setResponsiveGap] = useState<number>(gap ?? 64);
+
+  useEffect(() => {
+    if (gap !== undefined) {
+      setResponsiveGap(gap);
+      return;
+    }
+
+    const updateGap = () => {
+      if (window.innerWidth < 640) {
+        setResponsiveGap(28);
+      } else if (window.innerWidth < 1024) {
+        setResponsiveGap(36);
+      } else {
+        setResponsiveGap(64);
+      }
+    };
+
+    updateGap();
+    window.addEventListener("resize", updateGap);
+    return () => window.removeEventListener("resize", updateGap);
+  }, [gap]);
+
   return (
     <div
       className={`w-screen relative left-1/2 -translate-x-1/2 overflow-x-hidden flex flex-col items-center justify-center ${className || "md:py-4 py-2"}`}
@@ -110,7 +135,7 @@ export const LogoMarquee = memo(function LogoMarquee({
           logos={ALL_MARQUEE_LOGOS}
           speed={speed}
           direction="left"
-          gap={64}
+          gap={responsiveGap}
           width="100%"
           pauseOnHover={pauseOnHover}
           ariaLabel="Integrations and AI partner logos"

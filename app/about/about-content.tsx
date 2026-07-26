@@ -39,12 +39,12 @@ export default function AboutContent() {
         </div>
 
         <div className="mx-auto max-w-7xl relative z-10">
-          <div className="text-center mx-auto mb-6 md:mb-12">
+          <div className="text-center mb-4 md:mb-8 relative">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.25, delay: 0.1 }}
-              className="flex items-center justify-center gap-3 mb-4 md:mb-6"
+              className="flex items-center justify-center gap-3 mb-2.5 md:mb-4"
             >
               <div className="h-px w-8 bg-brand/30" />
               <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
@@ -52,20 +52,22 @@ export default function AboutContent() {
               </p>
               <div className="h-px w-8 bg-brand/30" />
             </motion.div>
+
             <motion.h1
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.25, delay: 0.15 }}
-              className="italic text-4xl sm:text-5xl md:text-7xl font-serif text-main mx-auto mb-2 md:mb-4 leading-none tracking-tight"
+              className="italic text-4xl sm:text-5xl md:text-6xl text-main mb-2.5 md:mb-3.5 leading-9.5 md:leading-none ml-2 tracking-[-0.5]"
             >
               We Hated Missed Calls.{" "}
               <span className="text-gradient-underline">So We Fixed Them.</span>
             </motion.h1>
+
             <motion.p
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.25, delay: 0.2 }}
-              className="text-lg md:text-xl text-main font-medium mx-auto max-w-6xl md:px-8"
+              className="text-sm sm:text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-5xl md:px-6"
             >
               We ran a pharmaceutical company for six years, then spent years
               building AI systems for clients. The whole time, we kept watching
@@ -156,7 +158,7 @@ export default function AboutContent() {
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 pt-8 md:pt-12 border-t border-border items-stretch">
             <div className="lg:col-span-5 flex flex-col h-full">
-              <h2 className="text-3xl md:text-5xl font-serif text-main font-semibold mb-2 md:mb-4 leading-13.5 tracking-tight italic">
+              <h2 className="text-3xl md:text-5xl font-serif text-main font-semibold mb-2.5 md:mb-4 leading-13.5 tracking-tight italic">
                 Three things we know to be true about local businesses.
               </h2>
               <motion.div

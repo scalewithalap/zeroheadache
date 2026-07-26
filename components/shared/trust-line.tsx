@@ -46,7 +46,7 @@ export function TrustLine({
         align === "left"
           ? "flex-row items-center justify-start text-left"
           : "flex-col sm:flex-row items-center justify-center text-center sm:text-left"
-      } gap-3 ${className}`}
+      } gap-1.5 md:gap-3 ${className}`}
     >
       {/* Operator avatars */}
       <div className="flex -space-x-3 overflow-hidden">
@@ -58,7 +58,7 @@ export function TrustLine({
             title={avatar.label}
             width={48}
             height={48}
-            className="inline-block h-12 w-12 rounded-full border-brand/30 border-2 object-cover"
+            className="inline-block h-11 w-11 md:h-12 md:w-12 rounded-full border-brand/30 border-2 object-cover"
           />
         ))}
       </div>
@@ -66,9 +66,9 @@ export function TrustLine({
       <div
         className={`flex flex-col ${
           align === "left" ? "items-start" : "items-center sm:items-start"
-        } gap-0.75`}
+        } gap-px md:gap-0.75`}
       >
-        <p className="text-base md:text-lg font-sans font-semibold text-main leading-tight">
+        <p className="text-sm md:text-lg font-sans font-semibold text-main leading-tight">
           Trusted by <span className="text-brand underline">250+ Founders</span>
         </p>
         <p className="text-sm md:text-base font-sans font-medium text-main/85 leading-tight">

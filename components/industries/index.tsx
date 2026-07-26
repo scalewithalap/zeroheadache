@@ -36,18 +36,18 @@ export default function IndustryCarousel() {
 
   return (
     <section
-      className="py-18 bg-surface relative overflow-hidden w-full"
+      className="py-18 bg-surface relative overflow-hidden w-full px-2 md:px-0"
       id="industries"
     >
-      <div className="mx-auto max-w-7xl px-2 w-full relative z-10">
+      <div className="mx-auto max-w-7xl w-full relative z-10">
         {/* Header */}
-        <div className="text-center mb-8 relative">
+        <div className="text-center mb-4 md:mb-8 relative">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.1 }}
-            className="flex items-center justify-center gap-3 mb-4"
+            className="flex items-center justify-center gap-3 mb-2.5 md:mb-4"
           >
             <div className="h-px w-8 bg-brand/30" />
             <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
@@ -55,24 +55,26 @@ export default function IndustryCarousel() {
             </p>
             <div className="h-px w-8 bg-brand/30" />
           </motion.div>
+
           <motion.h3
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-2 tracking-[-0.5]"
+            className="italic text-4xl sm:text-5xl md:text-6xl text-main mb-2.5 md:mb-3.5 leading-9.5 md:leading-none ml-2 tracking-[-0.5]"
           >
             Trained on{" "}
             <span className="text-gradient-underline">
               How Your Customers Actually Buy.
             </span>
           </motion.h3>
+
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-6xl md:px-10"
+            className="text-sm sm:text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-5xl md:px-6"
           >
             Your business is not generic, and your AI should not be either. We
             train it on your industry's exact questions, emergencies, and

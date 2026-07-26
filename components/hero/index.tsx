@@ -26,7 +26,7 @@ export default function Hero() {
         <div className="absolute bottom-[-20%] left-[0%] w-[60%] h-[60%] rounded-full bg-accent-3/20 filter blur-[150px] animate-glow-3" />
       </div>
 
-      <div className="relative mx-auto px-2 w-full z-10 flex flex-col items-center justify-center pt-16 pb-4 md:pt-32 md:pb-8 min-h-screen">
+      <div className="relative mx-auto px-2 w-full z-10 flex flex-col items-center justify-center pt-21.5 pb-8 md:pt-30 md:pb-12 min-h-fit md:min-h-screen">
         {/* Background Video (Constrained to this content block only) */}
         <div className="absolute inset-0 z-0 w-full h-full pointer-events-none opacity-25">
           <video
@@ -46,7 +46,7 @@ export default function Hero() {
         </div>
 
         {/* Typography & Conversion Copy */}
-        <div className="relative z-10 w-full flex flex-col items-center text-center max-w-6xl">
+        <div className="relative z-10 w-full flex flex-col items-center text-center max-w-6xl px-2 md:px-0">
           <motion.div
             initial={{ opacity: 0, y: 20, filter: "blur(10px)" }}
             animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
@@ -56,31 +56,36 @@ export default function Hero() {
               type: "spring",
               bounce: 0.4,
             }}
-            className="text-muted flex items-center mb-12 max-w-fit mx-auto"
+            className="text-muted flex items-center mb-8 md:mb-10 max-w-fit mx-auto"
           >
             <svg
               xmlns="http://www.w3.org/2000/svg"
               fill="none"
               viewBox="0 0 23 37"
-              className="-mr-1 size-8 sm:size-12 stroke-1 md:-mr-3 md:size-15 shrink-0"
+              className="size-12 stroke-1 -mr-2 md:size-15 shrink-0"
             >
               <path
                 fill="#35353a"
                 d="M17.047 36.286c4.22 1.634 5.936.086 5.936-.891-1.495-.126-5.067-.331-5.936.891M11.69 34.95a5.485 5.485 0 0 0 7.083-.497c-1.44-.4-5.372-.874-7.083.497m7.139-3.176c-.16 2.033 1.922 3.176 4.17 3.341-.41-2.045-2.509-2.958-4.17-3.341M14.798 29.9c-.238.869.089 3.228 3.323 4.164-.139-1.593-.986-3.667-3.323-4.164m-6.413 2.365a5.005 5.005 0 0 0 6.385.571c-1.296-.668-4.408-1.57-6.385-.571m3.417-4.706c-.443.856-.537 3.295 2.326 4.763.166-1.57-.465-4.255-2.326-4.763m-7.083.948a4.4 4.4 0 0 0 2.657 2.217 4.24 4.24 0 0 0 3.39-.44c-1.805-1.697-4.685-2.348-6.047-1.777m4.28-4.547c-1.284 2.24.073 4.798 1.485 5.849.628-2.082.052-4.351-1.484-5.849zm-6.662-.097c-.155 3.479 3.478 3.29 5.184 3.313-.537-.731-3.522-3.381-5.184-3.313m4.48-3.25c-.675.743-1.688 3.599.555 5.929.703-1.685.857-4.272-.555-5.929M.433 19.071c-.116 2.81 2.249 4.232 4.53 4.21-.686-1.354-2.52-3.964-4.53-4.21m4.785-1.936c-1.512.89-1.34 3.764-.448 5.26 1.002-1.393 1.75-3.124.448-5.26M.333 14.502c-.748 2.559 1.45 4.29 2.769 4.438-.338-1.222-.781-3.387-2.77-4.438zm4.607-.851c-1.667.835-2.457 2.832-1.833 4.632 1.163-.937 2.564-2.919 1.833-4.632M.255 10.555c-1.03 3.113 1.335 4.13 2.215 4.38-.105-1.324-.947-3.963-2.215-4.38m4.619-.817c-.676.195-2.603 1.777-2.254 4.61 1.268-.714 2.808-2.074 2.254-4.61m-3.921-3.9c-1.152 3.826.77 5.397 1.401 5.71-.1-1.21-.222-4.037-1.401-5.71m4.264.096c-1.207.337-2.73 2.553-2.658 4.684 1.196-.548 2.985-2.827 2.658-4.684M4.857 0C2.055 2.896 1.662 5.18 2.481 7.996 3.75 6.854 4.763 3.427 4.857 0"
               />
             </svg>
-            <h3 className="text-xs sm:text-sm leading-tight text-main font-semibold md:text-3xl font-serif italic">
+            <h3 className="text-3xl leading-tight text-main font-semibold  font-serif italic hidden sm:block">
               <span>Stop Losing Jobs & Turn Them into Revenue.</span>
               <br />
               <span className="font-bold">
                 We Answer, Qualify, and Book — 24/7.
               </span>
             </h3>
+            <h3 className="text-2xl leading-tight text-main font-semibold md:text-3xl font-serif italic sm:hidden">
+              <span>We Answer, Qualify & Book </span>
+              <br />
+              <span className="font-bold">Every Lead — 24/7.</span>
+            </h3>
             <svg
               xmlns="http://www.w3.org/2000/svg"
               fill="none"
               viewBox="0 0 23 37"
-              className="-ml-1 size-8 sm:size-12 stroke-1 md:-ml-3 md:size-15 shrink-0"
+              className="size-12 stroke-1 -ml-2 md:size-15 shrink-0"
             >
               <path
                 fill="#35353a"
@@ -98,10 +103,11 @@ export default function Hero() {
               type: "spring",
               bounce: 0.3,
             }}
-            className="text-4xl sm:text-6xl md:text-8xl font-serif text-main leading-tight sm:leading-snug md:leading-23 tracking-tight md:tracking-[-3.5px] mb-3 md:mb-6 italic"
+            className="text-5xl sm:text-6xl md:text-8xl font-serif text-main leading-12 sm:leading-tight md:leading-23 tracking-tight md:tracking-[-3.5px] mb-3 md:mb-6 italic"
           >
             You Didn't Build Your Business to
-            <br />
+            <br className="hidden sm:inline" />
+            <span className="inline sm:hidden"> </span>
             <span className="text-gradient">Babysit Your Phone.</span>
           </motion.h1>
 
@@ -114,13 +120,20 @@ export default function Hero() {
               type: "spring",
               bounce: 0.3,
             }}
-            className="text-base sm:text-lg md:text-xl text-main mb-3.5 md:mb-7 font-medium mx-auto max-w-4xl leading-snug"
+            className="text-base sm:text-lg md:text-xl text-main mb-7 font-medium mx-auto max-w-4xl leading-tight md:leading-snug"
           >
-            Fully managed AI Agent for local service businesses that responds to
-            every call, text, DM & form, 24/7. It qualifies leads and books
-            appointments straight into your calendar & CRM.
-            <br className="hidden md:inline" />
-            You & your team focus on the jobs, we keep your schedule full.
+            <span className="block sm:hidden">
+              Fully managed AI Agent for local service businesses that answers
+              every lead, qualifies it, and books an appointment straight into
+              your calendar & CRM, 24/7.
+            </span>
+            <span className="hidden sm:inline">
+              Fully managed AI Agent for local service businesses that responds
+              to every call, text, DM & form, 24/7. It qualifies leads and books
+              appointments straight into your calendar & CRM.{" "}
+              <br className="hidden md:inline" />
+              You & your team focus on the jobs, we keep your schedule full.
+            </span>
           </motion.p>
 
           <motion.div
@@ -137,20 +150,28 @@ export default function Hero() {
             <TrustLine />
 
             {/* Hero Pill CTA */}
-            <div className="flex flex-col sm:flex-row items-center justify-center gap-3.5 mt-3.5 md:mt-7 w-full max-w-xl px-4">
+            <div className="flex flex-col sm:flex-row items-center justify-center gap-2.5 md:gap-3.5 mt-7 md:max-w-xl px-4">
               <Link
                 href="/book-a-call"
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brand text-white font-semibold text-lg md:text-xl px-6 py-2.75 rounded-xl border-2 border-brand transition-all duration-300 shadow-md hover:shadow-lg hover:border-accent hover:bg-accent hover:-translate-y-0.5 group cursor-pointer text-center"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brand text-white font-semibold text-base sm:text-lg md:text-xl px-5 py-2.25 sm:px-6 sm:py-2.75 rounded-xl border-2 border-brand transition-all duration-300 shadow-md hover:shadow-lg hover:border-accent hover:bg-accent hover:-translate-y-0.5 group cursor-pointer text-center"
               >
-                <span className="mt-px">Book a Free Audit</span>
-                <CalendarClock size={19} strokeWidth={2.5} />
+                <span className="mt-px">Book an Intake Audit</span>
+                <CalendarClock
+                  size={18}
+                  className="sm:w-5 sm:h-5"
+                  strokeWidth={2.5}
+                />
               </Link>
 
               <Link
                 href="/try-our-ai"
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-surface border-2 border-brand hover:border-accent hover:text-accent text-brand font-semibold text-lg md:text-xl px-6 py-2.75 rounded-xl transition-all duration-300 shadow-md hover:shadow-lg hover:-translate-y-0.5 group cursor-pointer text-center"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-surface border-2 border-brand hover:border-accent hover:text-accent text-brand font-semibold text-base sm:text-lg md:text-xl px-5 py-2.25 sm:px-6 sm:py-2.75 rounded-xl transition-all duration-300 shadow-md hover:shadow-lg hover:-translate-y-0.5 group cursor-pointer text-center"
               >
-                <PhoneIncoming size={19} strokeWidth={2.5} />
+                <PhoneIncoming
+                  size={18}
+                  className="sm:w-5 sm:h-5"
+                  strokeWidth={2.5}
+                />
                 <span className="mt-px">Talk to Our AI</span>
               </Link>
             </div>
@@ -161,7 +182,7 @@ export default function Hero() {
         <LogoMarquee className="pt-4 relative z-10" />
       </div>
 
-      <TestimonialMarquee className="pt-2 pb-4 md:pb-4 bg-surface" />
+      <TestimonialMarquee className="pb-8 md:pb-2 bg-surface relative z-10" />
     </section>
   );
 }

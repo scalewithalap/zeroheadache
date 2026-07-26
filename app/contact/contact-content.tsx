@@ -40,7 +40,7 @@ export default function ContactContent() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.25, delay: 0.15 }}
-              className="italic text-4xl sm:text-5xl md:text-7xl font-serif text-main mx-auto mb-2 md:mb-4 leading-none tracking-tight"
+              className="italic text-4xl sm:text-5xl md:text-7xl font-serif text-main mx-auto mb-2.5 md:mb-4 leading-none tracking-tight"
             >
               Got Questions?{" "}
               <span className="text-gradient-underline">

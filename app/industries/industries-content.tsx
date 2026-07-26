@@ -82,35 +82,37 @@ export default function IndustriesContent() {
         </div>
 
         <div className="mx-auto max-w-7xl relative z-10 pb-5 md:pb-10 px-4">
-          <div className="text-center mx-auto">
+          <div className="text-center mb-4 md:mb-8 relative">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.25, delay: 0.1 }}
-              className="flex items-center justify-center gap-3 mb-4 md:mb-6"
+              className="flex items-center justify-center gap-3 mb-2.5 md:mb-4"
             >
               <div className="h-px w-8 bg-brand/30" />
-              <p className="text-sm font-sans font-semibold uppercase tracking-[0.2em] text-brand">
+              <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
                 Industries We Serve
               </p>
               <div className="h-px w-8 bg-brand/30" />
             </motion.div>
+
             <motion.h1
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.25, delay: 0.15 }}
-              className="italic text-4xl sm:text-5xl md:text-7xl font-serif text-main mx-auto mb-2 md:mb-4 leading-none tracking-tight"
+              className="italic text-4xl sm:text-5xl md:text-7xl text-main mb-2.5 md:mb-3.5 leading-9.5 md:leading-none ml-2 tracking-[-0.5]"
             >
               Custom-Trained AI.{" "}
               <span className="text-gradient-underline">
                 Built for Your Industry.
               </span>
             </motion.h1>
+
             <motion.p
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.25, delay: 0.2 }}
-              className="text-lg md:text-xl text-muted font-medium mx-auto max-w-6xl"
+              className="text-sm sm:text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-5xl md:px-6 mb-6"
             >
               From emergency home repairs to high-ticket medical intake, see how
               we help businesses book more appointments and answer every
@@ -199,7 +201,7 @@ export default function IndustriesContent() {
                           </p>
                         </div>
                         <div className="flex items-start gap-3">
-                          <CircleCheckBig className="w-4.5 h-4.5 text-success-dark shrink-0 mt-0.25" />
+                          <CircleCheckBig className="w-4.5 h-4.5 text-success-dark shrink-0 mt-px" />
 
                           <p className="text-sm md:text-base text-main font-medium leading-snug">
                             <span className="font-semibold text-success-dark">

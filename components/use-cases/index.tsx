@@ -110,22 +110,23 @@ export default function UseCases() {
 
   return (
     <section
-      className="py-18 bg-surface relative overflow-hidden w-full"
+      className="pt-4 pb-11 md:pt-18 md:pb-18 bg-surface relative overflow-hidden w-full px-2 md:px-0"
       id="use-cases"
     >
-      <div className="mx-auto max-w-7xl px-2 w-full relative z-10">
+      <div className="mx-auto max-w-7xl w-full relative z-10">
         {/* ─── Section Header ─── */}
-        <div className="text-center mb-8 relative">
+        <div className="text-center mb-4 md:mb-8 relative">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.1 }}
-            className="flex items-center justify-center gap-3 mb-4"
+            className="flex items-center justify-center gap-3 mb-2.5 md:mb-4"
           >
             <div className="h-px w-8 bg-brand/30" />
             <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
-              ONE AI AGENT, THREE SYSTEMS THAT PAY FOR THEMSELVES
+              ONE AI AGENT, THREE SYSTEMS
+              <span className="sm:inline hidden"> THAT PAY FOR THEMSELVES</span>
             </p>
             <div className="h-px w-8 bg-brand/30" />
           </motion.div>
@@ -135,7 +136,7 @@ export default function UseCases() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-2 tracking-[-0.5]"
+            className="italic text-4xl sm:text-5xl md:text-6xl text-main mb-2.5 md:mb-3.5 leading-9.5 md:leading-none ml-2 tracking-[-0.5]"
           >
             Never Lose Another Lead to{" "}
             <span className="text-gradient-underline">Slow Responses.</span>
@@ -146,7 +147,7 @@ export default function UseCases() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-5xl md:px-6"
+            className="text-sm sm:text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-5xl md:px-6"
           >
             Whether they call, text, DM, or fill out a form, your AI agent
             answers instantly, pre-qualifies, and books directly into your CRM.
@@ -155,112 +156,151 @@ export default function UseCases() {
         </div>
 
         {/* ─── Main Card Section with Side Navigation ─── */}
-        <div className="relative w-full max-w-7xl mx-auto px-4 md:px-8 flex items-center">
-          {/* Left Arrow Button */}
-          <button
-            onClick={goPrev}
-            className="absolute left-0 md:left-2 z-20 p-2.5 rounded-full border border-border bg-surface hover:bg-bg text-main shadow-md transition-all cursor-pointer flex items-center justify-center size-10 md:size-12 top-1/2 -translate-y-1/2"
-            aria-label="Go to Previous"
-          >
-            <ChevronLeft className="w-5 h-5 md:w-6 md:h-6" />
-          </button>
+        <div className="relative w-full max-w-7xl mx-auto">
+          <div className="relative w-full flex items-center">
+            {/* Left Arrow Button (Desktop only) */}
+            <button
+              onClick={goPrev}
+              className="absolute -left-6 z-20 p-2.5 rounded-full border border-border bg-surface hover:bg-bg text-main shadow-md transition-all cursor-pointer hidden lg:flex items-center justify-center size-10 md:size-12 top-1/2 -translate-y-1/2"
+              aria-label="Go to Previous"
+            >
+              <ChevronLeft className="w-5 h-5 md:w-6 md:h-6" />
+            </button>
 
-          {/* Card */}
-          <motion.div
-            initial={{ opacity: 0, y: 50 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-100px" }}
-            transition={{ duration: 0.5, delay: 0.2 }}
-            className="w-full"
-          >
-            <AnimatePresence mode="wait">
-              <motion.div
-                key={activeIdx}
-                initial={{ opacity: 0, x: 30 }}
-                animate={{ opacity: 1, x: 0 }}
-                exit={{ opacity: 0, x: -30 }}
-                transition={{ duration: 0.3 }}
-                className="relative bg-bg border border-border rounded-3xl overflow-hidden grid grid-cols-1 md:grid-cols-12 h-full w-full"
-              >
-                {activeIdx === 0 && (
-                  <div className="absolute -bottom-12 -left-12 w-40 h-40 bg-accent/8 rounded-full blur-[50px] pointer-events-none" />
-                )}
-                {activeIdx === 1 && (
-                  <div className="absolute -top-15 -left-15 w-48 h-48 bg-accent/8 rounded-full blur-[60px] pointer-events-none" />
-                )}
-                {activeIdx === 2 && (
-                  <div className="absolute -bottom-12 -left-12 w-40 h-40 bg-accent/8 rounded-full blur-[50px] pointer-events-none" />
-                )}
-                {/* ─── Left: Text Content ─── */}
-                <div className="px-6 md:px-12 py-8 md:py-10 flex flex-col justify-between h-full md:col-span-6">
-                  <div>
-                    <span className="inline-block text-xs font-sans font-bold uppercase tracking-wider text-brand bg-brand/5 px-2.5 py-1 rounded-md border border-brand/20 mb-4">
-                      {activeIdx === 0
-                        ? "Text & Chat Channels"
-                        : activeIdx === 1
-                          ? "Voice & Phone Calls"
-                          : "Outbound Follow-Up"}
-                    </span>
+            {/* Card */}
+            <motion.div
+              initial={{ opacity: 0, y: 50 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-100px" }}
+              transition={{ duration: 0.5, delay: 0.2 }}
+            >
+              <AnimatePresence mode="wait">
+                <motion.div
+                  key={activeIdx}
+                  initial={{ opacity: 0, x: 30 }}
+                  animate={{ opacity: 1, x: 0 }}
+                  exit={{ opacity: 0, x: -30 }}
+                  transition={{ duration: 0.3 }}
+                  className="relative bg-bg border border-border rounded-2xl md:rounded-3xl overflow-hidden grid grid-cols-1 md:grid-cols-12 h-full w-full"
+                >
+                  {activeIdx === 0 && (
+                    <div className="absolute -bottom-12 -left-12 w-40 h-40 bg-accent/8 rounded-full blur-[50px] pointer-events-none" />
+                  )}
+                  {activeIdx === 1 && (
+                    <div className="absolute -top-15 -left-15 w-48 h-48 bg-accent/8 rounded-full blur-[60px] pointer-events-none" />
+                  )}
+                  {activeIdx === 2 && (
+                    <div className="absolute -bottom-12 -left-12 w-40 h-40 bg-accent/8 rounded-full blur-[50px] pointer-events-none" />
+                  )}
+                  {/* ─── Left: Text Content ─── */}
+                  <div className="px-4 md:px-12 py-4.5 md:py-10 flex flex-col justify-between h-full md:col-span-8">
+                    <div>
+                      <span className="inline-block text-xs font-sans font-bold uppercase tracking-wider text-brand bg-brand/5 px-2.5 py-1 rounded-md border border-brand/20 mb-2.5 md:mb-4">
+                        {activeIdx === 0
+                          ? "Text & Chat Channels"
+                          : activeIdx === 1
+                            ? "Voice & Phone Calls"
+                            : "Outbound Follow-Up"}
+                      </span>
 
-                    <h3 className="text-3xl md:text-5xl font-bold text-accent mb-3">
-                      {USE_CASES[activeIdx].name}
-                    </h3>
+                      <h3 className="text-4xl md:text-6xl font-bold text-accent mb-1 md:mb-3 italic tracking-tight">
+                        {USE_CASES[activeIdx].name}
+                      </h3>
 
-                    <p className="text-lg text-muted font-medium mb-5">
-                      {USE_CASES[activeIdx].pitch}
-                    </p>
+                      <p className="text-base md:text-lg text-muted font-medium leading-tight md:leading-snug mb-3 md:mb-5 wrap-break-word">
+                        {USE_CASES[activeIdx].pitch}
+                      </p>
 
-                    {/* Feature bullets */}
-                    <div className="space-y-3 mb-5">
-                      {USE_CASES[activeIdx].bullets.map((bullet, idx) => (
-                        <div
-                          key={idx}
-                          className="flex items-center gap-3 text-lg text-main font-medium"
-                        >
-                          <div className="shrink-0 w-8 h-8 rounded-lg bg-brand/5 border border-brand/10 flex items-center justify-center text-brand">
-                            {bullet.icon}
+                      {/* Feature bullets */}
+                      <div className="space-y-3">
+                        {USE_CASES[activeIdx].bullets.map((bullet, idx) => (
+                          <div
+                            key={idx}
+                            className="flex items-center gap-3 text-base md:text-xl text-main font-medium leading-tight md:leading-snug"
+                          >
+                            <div className="shrink-0 w-8 h-8 rounded-lg bg-brand/5 border border-brand/10 flex items-center justify-center text-brand">
+                              {bullet.icon}
+                            </div>
+                            <span>{bullet.text}.</span>
                           </div>
-                          <span>{bullet.text}</span>
-                        </div>
-                      ))}
+                        ))}
+                      </div>
+                    </div>
+
+                    {/* CTA */}
+                    <div className="pt-6 md:pt-8 flex items-center gap-4 w-full mx-auto justify-center md:justify-start">
+                      <Link
+                        href="/book-a-call"
+                        className="inline-flex items-center justify-center gap-1.5 bg-brand text-white font-semibold text-base md:text-lg px-4 py-1.5 md:px-6 md:py-1.75 rounded-xl hover:bg-transparent hover:text-brand border-2 border-brand transition-color duration-200 shadow-md cursor-pointer"
+                      >
+                        Book a Call
+                        <CalendarPlus className="w-3.5 h-3.5 md:w-4 md:h-4" />
+                      </Link>
+                      <Link
+                        href="/solutions"
+                        className="inline-flex items-center justify-center gap-1.5 hover:bg-brand hover:text-white font-semibold text-base md:text-lg px-4 py-1.5 md:px-6 md:py-1.75 rounded-xl bg-transparent text-brand border-2 border-brand transition-color duration-200 shadow-md cursor-pointer"
+                      >
+                        Learn more
+                        <ExternalLink
+                          className="w-3.5 h-3.5 md:w-4 md:h-4"
+                          strokeWidth={2.25}
+                        />
+                      </Link>
                     </div>
                   </div>
 
-                  {/* CTA */}
-                  <div className="border-t border-border pt-5 flex flex-wrap items-center gap-3">
-                    <Link
-                      href="/book-a-call"
-                      className="inline-flex items-center justify-center gap-1.5 bg-brand text-white font-semibold text-lg px-6 py-1.75 rounded-xl hover:bg-transparent hover:text-brand border-2 border-brand transition-color duration-200 shadow-md cursor-pointer"
-                    >
-                      Book a Call
-                      <CalendarPlus className="w-4 h-4" />
-                    </Link>
-                    <Link
-                      href="/solutions"
-                      className="inline-flex items-center justify-center gap-1.5 hover:bg-brand hover:text-white font-semibold text-lg px-6 py-1.75 rounded-xl bg-transparent text-brand border-2 border-brand transition-color duration-200 shadow-md cursor-pointer"
-                    >
-                      Learn more
-                      <ExternalLink className="w-4 h-4" strokeWidth={2.25} />
-                    </Link>
+                  {/* ─── Right: Mock UI ─── */}
+                  <div className="md:col-span-4 bg-bg border-t md:border-t-0 border-border mt-2.5 md:mt-0">
+                    <ActiveMock />
                   </div>
-                </div>
+                </motion.div>
+              </AnimatePresence>
+            </motion.div>
 
-                {/* ─── Right: Mock UI ─── */}
-                <div className="md:col-span-6 bg-bg border-t md:border-t-0 md:border-l border-border">
-                  <ActiveMock />
-                </div>
-              </motion.div>
-            </AnimatePresence>
-          </motion.div>
+            {/* Right Arrow Button (Desktop only) */}
+            <button
+              onClick={goNext}
+              className="absolute -right-6 z-20 p-2.5 rounded-full border border-border bg-surface hover:bg-bg text-main shadow-md transition-all cursor-pointer hidden lg:flex items-center justify-center size-10 md:size-12 top-1/2 -translate-y-1/2"
+              aria-label="Go to Next"
+            >
+              <ChevronRight className="w-5 h-5 md:w-6 md:h-6" />
+            </button>
+          </div>
 
-          {/* Right Arrow Button */}
-          <button
-            onClick={goNext}
-            className="absolute right-0 md:right-2 z-20 p-2.5 rounded-full border border-border bg-surface hover:bg-bg text-main shadow-md transition-all cursor-pointer flex items-center justify-center size-10 md:size-12 top-1/2 -translate-y-1/2"
-            aria-label="Go to Next"
-          >
-            <ChevronRight className="w-5 h-5 md:w-6 md:h-6" />
-          </button>
+          {/* Mobile & Tablet Header Controls (Steps Counter & Arrows) */}
+          <div className="flex md:hidden items-center justify-center mt-3 px-1 w-full gap-5">
+            <button
+              onClick={goPrev}
+              className="p-1.5 rounded-full border border-border bg-surface hover:bg-bg text-main shadow-xs transition-all cursor-pointer flex items-center justify-center size-8"
+              aria-label="Go to Previous System"
+            >
+              <ChevronLeft className="w-4.5 h-4.5" />
+            </button>
+
+            {/* Mobile & Tablet Pagination Dots */}
+            <div className="flex justify-center items-center gap-2">
+              {USE_CASES.map((_, idx) => (
+                <button
+                  key={idx}
+                  onClick={() => setActiveIdx(idx)}
+                  className={`h-2 rounded-full transition-all duration-300 ${
+                    activeIdx === idx
+                      ? "w-6 bg-brand"
+                      : "w-2 bg-brand/30 hover:bg-brand/50"
+                  }`}
+                  aria-label={`Go to slide ${idx + 1}`}
+                />
+              ))}
+            </div>
+
+            <button
+              onClick={goNext}
+              className="p-1.5 rounded-full border border-border bg-surface hover:bg-bg text-main shadow-xs transition-all cursor-pointer flex items-center justify-center size-8"
+              aria-label="Go to Next System"
+            >
+              <ChevronRight className="w-4.5 h-4.5" />
+            </button>
+          </div>
         </div>
 
         {/* Guarantee Callout */}
@@ -269,13 +309,13 @@ export default function UseCases() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5, delay: 0.3 }}
-          className="mt-6 md:mt-8 mx-auto max-w-7xl px-4 md:px-8 w-full"
+          className="mt-6 md:mt-8 mx-auto max-w-7xl w-full"
         >
-          <div className="shadow-sm bg-surface border border-accent/20 rounded-3xl p-5 md:p-6 flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left">
-            <div className="shrink-0 w-12 h-12 rounded-full bg-accent/5 border border-accent/15 flex items-center justify-center text-accent">
-              <ShieldCheck className="w-6 h-6" />
+          <div className="shadow-sm bg-surface border border-accent/20 rounded-2xl md:rounded-3xl p-5 md:p-6 flex flex-col md:flex-row md:items-center gap-4 text-start">
+            <div className="shrink-0 w-11 h-11 md:w-12 md:h-12 rounded-full bg-accent/5 border border-accent/15 flex items-center justify-center text-accent">
+              <ShieldCheck className="w-5.5 h-5.5 md:w-6 md:h-6" />
             </div>
-            <p className="text-base md:text-lg text-main font-medium leading-snug">
+            <p className="text-base md:text-lg text-main font-medium leading-tight md:leading-snug">
               <span className="font-bold text-accent">
                 30-Day Performance Guarantee
               </span>{" "}
@@ -288,7 +328,7 @@ export default function UseCases() {
               >
                 Learn more
                 <ExternalLink
-                  className="w-3.5 h-3.5 mt-0.25"
+                  className="w-3.5 h-3.5 mt-px"
                   strokeWidth={2.25}
                 />
               </Link>

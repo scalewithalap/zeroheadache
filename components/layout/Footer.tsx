@@ -174,7 +174,7 @@ export default function Footer() {
               transition: { staggerChildren: 0.1, delayChildren: 0.2 },
             },
           }}
-          className="mx-auto max-w-7xl px-2"
+          className="mx-auto max-w-7xl"
         >
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 items-start mb-12">
             {/* Column 1: Brand Wordmark */}

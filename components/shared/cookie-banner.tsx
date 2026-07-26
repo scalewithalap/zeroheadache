@@ -40,16 +40,16 @@ export default function CookieBanner() {
           transition={{ duration: 0.3, ease: "easeOut" }}
           className="fixed bottom-4 left-4 right-4 md:left-6 md:right-auto md:max-w-120 z-50"
         >
-          <div className="bg-surface/95 border border-border/80 rounded-2xl p-3 md:p-5 shadow-2xl backdrop-blur-xl relative overflow-hidden flex flex-col gap-4 text-main ring-1 ring-black/5">
+          <div className="bg-surface/95 border border-border/80 rounded-2xl p-3 md:p-5 shadow-2xl backdrop-blur-xl relative overflow-hidden flex flex-col gap-1.5 md:gap-3 text-main ring-1 ring-black/5">
             {/* Ambient Background Gradient Accent */}
             <div className="absolute -top-12 -right-12 w-32 h-32 bg-brand/10 rounded-full blur-2xl pointer-events-none" />
 
             <div className="flex items-start justify-between gap-3">
               <div className="flex items-center gap-2.5">
-                <div className="w-9 h-9 rounded-xl bg-brand/5 border border-brand/20 flex items-center justify-center text-brand shrink-0">
-                  <Cookie className="w-4.5 h-4.5" />
+                <div className="w-7 h-7 md:w-9 md:h-9 rounded-lg md:rounded-xl bg-brand/5 border border-brand/20 flex items-center justify-center text-brand shrink-0">
+                  <Cookie className="w-3.5 h-3.5 md:w-4.5 md:h-4.5" />
                 </div>
-                <h3 className="text-base sm:text-xl md:text-2xl font-bold font-sans text-main tracking-tight">
+                <h3 className="text-2xl font-bold font-sans text-main tracking-tight">
                   Cookie Preferences
                 </h3>
               </div>

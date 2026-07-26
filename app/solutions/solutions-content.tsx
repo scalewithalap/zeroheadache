@@ -45,7 +45,7 @@ export default function SolutionsContent() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl sm:text-5xl md:text-7xl font-serif text-main mx-auto mb-2 md:mb-4 leading-20 tracking-tight ml-2.5"
+            className="italic text-4xl sm:text-5xl md:text-7xl font-serif text-main mx-auto mb-2.5 md:mb-4 leading-20 tracking-tight ml-2.5"
           >
             One Agent, Three Jobs.
             <br />

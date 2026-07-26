@@ -81,15 +81,16 @@ export default function CrmPartnersSection() {
     <section
       ref={containerRef}
       id="crms"
-      className="relative py-18 overflow-hidden bg-bg w-full"
+      className="relative py-18 overflow-hidden bg-bg w-full px-2 md:px-0"
     >
       {/* Header */}
-      <div className="text-center mb-8 relative z-10">
+      <div className="text-center mb-4 md:mb-8 relative">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
-          animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
           transition={{ duration: 0.25, delay: 0.1 }}
-          className="flex items-center justify-center gap-3 mb-4"
+          className="flex items-center justify-center gap-3 mb-2.5 md:mb-4"
         >
           <div className="h-px w-8 bg-brand/30" />
           <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
@@ -100,9 +101,10 @@ export default function CrmPartnersSection() {
 
         <motion.h3
           initial={{ opacity: 0, y: 20 }}
-          animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
           transition={{ duration: 0.25, delay: 0.15 }}
-          className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-2 tracking-[-0.5]"
+          className="italic text-4xl sm:text-5xl md:text-6xl text-main mb-2.5 md:mb-3.5 leading-9.5 md:leading-none ml-2 tracking-[-0.5]"
         >
           Your Existing CRM.{" "}
           <span className="text-gradient-underline">Synced in Seconds.</span>
@@ -110,7 +112,8 @@ export default function CrmPartnersSection() {
 
         <motion.p
           initial={{ opacity: 0, y: 20 }}
-          animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
           transition={{ duration: 0.25, delay: 0.2 }}
           className="text-base md:text-lg text-muted max-w-5xl mx-auto leading-snug font-medium md:px-12"
         >
@@ -196,7 +199,7 @@ export default function CrmPartnersSection() {
 
                 {/* Underline indicator */}
                 <div
-                  className="absolute bottom-0 left-0 right-0 h-[2px] transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300"
+                  className="absolute bottom-0 left-0 right-0 h-0.5 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300"
                   style={{ backgroundColor: partner.color }}
                 />
               </div>

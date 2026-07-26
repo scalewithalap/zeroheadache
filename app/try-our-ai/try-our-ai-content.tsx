@@ -44,15 +44,15 @@ export default function TryOurAiContent() {
 
       <div className="flex flex-col items-center text-center relative z-10 max-w-7xl mx-auto pt-22 md:pt-32 w-full">
         {/* Hero Section */}
-        <div className="w-full flex flex-col items-center text-center pb-1.5 md:pb-3 px-4">
+        <div className="text-center mb-4 md:mb-8 relative w-full px-4">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.25, delay: 0.1 }}
-            className="flex items-center justify-center gap-3 mb-4 md:mb-6"
+            className="flex items-center justify-center gap-3 mb-2.5 md:mb-4"
           >
             <div className="h-px w-8 bg-brand/30" />
-            <p className="text-sm font-sans font-semibold uppercase tracking-[0.2em] text-brand">
+            <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
               Let AI Answer Your Call
             </p>
             <div className="h-px w-8 bg-brand/30" />
@@ -62,7 +62,7 @@ export default function TryOurAiContent() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl sm:text-5xl md:text-7xl font-serif text-main mx-auto mb-2 md:mb-4 leading-none tracking-tight"
+            className="italic text-4xl sm:text-5xl md:text-6xl text-main mb-2.5 md:mb-3.5 leading-9.5 md:leading-none ml-2 tracking-[-0.5]"
           >
             Hear It Before{" "}
             <span className="text-gradient-underline">You Hire It.</span>
@@ -72,16 +72,15 @@ export default function TryOurAiContent() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-lg md:text-xl text-muted font-medium mx-auto max-w-3xl mb-3 md:mb-6"
+            className="text-sm sm:text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-5xl md:px-6 mb-3 md:mb-6"
           >
             Call our AI agent. It picks up in under 10 seconds, asks qualifying
             questions, and determines if you fit our ideal customer profile. It
             then books a meeting on our calendar. Judge the voice quality and
             latency yourself.
           </motion.p>
-
-          <TrustLine />
         </div>
+        <TrustLine />
       </div>
 
       {/* Direct Call Section */}
@@ -110,7 +109,7 @@ export default function TryOurAiContent() {
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 pt-8 md:pt-12 border-t border-border items-stretch">
             <div className="lg:col-span-5 flex flex-col h-full">
-              <h2 className="text-3xl md:text-5xl font-serif text-main font-semibold mb-2 md:mb-4 leading-13.5 tracking-tight italic">
+              <h2 className="text-3xl md:text-5xl font-serif text-main font-semibold mb-2.5 md:mb-4 leading-13.5 tracking-tight italic">
                 The full call, start to finish.
               </h2>
               <motion.div
@@ -220,7 +219,7 @@ export default function TryOurAiContent() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-2 tracking-[-0.5] text-center"
+            className="italic text-4xl md:text-6xl text-main mb-2.5 md:mb-4 leading-none ml-2 tracking-[-0.5] text-center"
           >
             Here's What the Call{" "}
             <span className="text-gradient-underline">Sounds Like.</span>

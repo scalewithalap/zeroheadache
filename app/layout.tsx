@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   title:
     "Zero Headache - The fully managed AI front desk that answers every lead for local service businesses.",
   description:
-    "You didn't build your business to babysit a phone. Zero Headache answers, qualifies, and books every lead across 12 channels, 24/7, and syncs each booking to your CRM.",
+    "Zero Headache answers, qualifies, and books every lead across 12 channels, 24/7, and syncs each booking to your CRM.",
   metadataBase: new URL("https://zeroheadache.co"),
   alternates: {
     canonical: "/",

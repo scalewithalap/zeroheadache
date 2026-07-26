@@ -69,7 +69,7 @@ export default function Pricing() {
       className="pt-12 md:pt-22 overflow-x-clip relative w-full"
       id="pricing"
     >
-      <div className="mx-auto max-w-7xl px-2 w-full z-10">
+      <div className="mx-auto max-w-7xl w-full z-10">
         {/* Pricing Cards Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch mb-12">
           {plans.map((plan, index) => (

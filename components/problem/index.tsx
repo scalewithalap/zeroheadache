@@ -117,7 +117,7 @@ function ProblemInteractive() {
           <div className="absolute inset-0 bg-linear-to-b from-black/20 via-transparent to-black/80 pointer-events-none" />
 
           {/* Status pill inside image frame */}
-          <div className="absolute top-4 left-4 bg-white/95 backdrop-blur-md text-main text-[11px] font-sans font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-md flex items-center gap-2 z-10 border border-black/5">
+          <div className="absolute top-4 left-4 bg-white/95 backdrop-blur-md text-main md:text-xs text-[10px] font-sans font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-md flex items-center gap-2 z-10 border border-black/5">
             <span className="w-2 h-2 rounded-full bg-accent animate-pulse shadow-[0_0_8px_rgba(235,90,40,0.8)]" />
             <span className="mt-px">You're {TRADES[activeIdx].activity}</span>
           </div>
@@ -133,31 +133,31 @@ function ProblemInteractive() {
                 animate={{ opacity: 1, scale: 1, y: 0 }}
                 exit={{ opacity: 0, scale: 0.95, y: -10 }}
                 transition={{ type: "spring", stiffness: 100, damping: 15 }}
-                className="bg-bg border border-border rounded-2xl p-4 shadow-[0_8px_30px_rgb(0,0,0,0.08)] w-full flex items-center gap-4 relative overflow-hidden ring-1 ring-black/5"
+                className="bg-bg border border-border rounded-2xl p-3 md:p-4 shadow-[0_8px_30px_rgb(0,0,0,0.08)] w-full flex items-center gap-2.5 md:gap-4 relative overflow-hidden ring-1 ring-black/5"
               >
                 <span className="absolute inset-0 bg-brand/5 animate-pulse pointer-events-none" />
 
                 <div className="relative shrink-0">
                   <span className="absolute inset-0 rounded-full bg-brand/20 animate-ping" />
-                  <div className="w-12 h-12 rounded-full bg-brand flex items-center justify-center text-white relative z-10 shadow-md">
-                    <Phone className="w-5 h-5" />
+                  <div className="w-9 h-9 md:w-12 md:h-12 rounded-full bg-brand flex items-center justify-center text-white relative z-10 shadow-md">
+                    <Phone className="w-4 h-4 md:w-5 md:h-5" />
                   </div>
                 </div>
 
                 <div className="flex-1 min-w-0">
-                  <div className="text-[11px] font-bold uppercase tracking-wider text-brand mb-0.5">
+                  <div className="text-[10px] md:text-[11px] font-bold uppercase tracking-wider text-brand mb-0.5">
                     Incoming High-Value Lead
                   </div>
-                  <div className="text-sm font-bold text-main truncate">
+                  <div className="text-xs md:text-sm font-bold text-main truncate">
                     {TRADES[activeIdx].leadType}
                   </div>
-                  <div className="text-xs text-main/90 font-medium mt-0.5">
+                  <div className="text-[11px] md:text-xs text-main/90 font-medium mt-0.5 truncate">
                     Estimated Value of the Job: {TRADES[activeIdx].value}
                   </div>
                 </div>
 
                 <div className="flex flex-col gap-1.5 shrink-0 text-right">
-                  <span className="text-[11px] text-accent font-black uppercase tracking-wider bg-accent/5 px-2.5 py-1 rounded-md border border-accent/10">
+                  <span className="text-[10px] md:text-[11px] text-accent font-black uppercase tracking-wider bg-accent/5 px-2 py-0.5 md:px-2.5 md:py-1 rounded-md border border-accent/10 whitespace-nowrap">
                     Missed
                   </span>
                 </div>
@@ -171,24 +171,24 @@ function ProblemInteractive() {
                 animate={{ opacity: 1, scale: 1, y: 0 }}
                 exit={{ opacity: 0, scale: 0.95, y: -10 }}
                 transition={{ duration: 0.3 }}
-                className="bg-bg border overflow-hidden border-accent/10 rounded-2xl p-4 shadow-[0_8px_30px_rgb(220,38,38,0.08)] w-full flex items-center gap-4 relative ring-1 ring-accent/10"
+                className="bg-bg border overflow-hidden border-accent/10 rounded-2xl p-3 md:p-4 shadow-[0_8px_30px_rgb(220,38,38,0.08)] w-full flex items-center gap-2.5 md:gap-4 relative ring-1 ring-accent/10"
               >
-                <div className="shrink-0 w-12 h-12 rounded-full bg-accent/5 flex items-center justify-center text-accent border border-accent/20">
-                  <PhoneOff className="w-5 h-5 animate-pulse" />
+                <div className="shrink-0 w-9 h-9 md:w-12 md:h-12 rounded-full bg-accent/5 flex items-center justify-center text-accent border border-accent/20">
+                  <PhoneOff className="w-4 h-4 md:w-5 md:h-5 animate-pulse" />
                 </div>
                 <div className="flex-1 min-w-0">
-                  <div className="text-[11px] font-bold uppercase tracking-wider text-accent mb-0.5">
+                  <div className="text-[10px] md:text-[11px] font-bold uppercase tracking-wider text-accent mb-0.5">
                     Customer Abandoned
                   </div>
-                  <div className="text-sm font-bold text-main truncate">
+                  <div className="text-xs md:text-sm font-bold text-main truncate">
                     Caller hung up after 3 rings.
                   </div>
-                  <div className="text-xs text-muted font-medium mt-0.5">
+                  <div className="text-[11px] md:text-xs text-muted font-medium mt-0.5 truncate">
                     80% of callers go to competitors
                   </div>
                 </div>
                 <div className="shrink-0 text-right">
-                  <span className="text-[11px] text-accent font-black uppercase tracking-wider bg-accent/5 px-2.5 py-1 rounded-md border border-accent/10">
+                  <span className="text-[10px] md:text-[11px] text-accent font-black uppercase tracking-wider bg-accent/5 px-2 py-0.5 md:px-2.5 md:py-1 rounded-md border border-accent/10 whitespace-nowrap">
                     Lost Lead
                   </span>
                 </div>
@@ -202,24 +202,24 @@ function ProblemInteractive() {
                 animate={{ opacity: 1, scale: 1, y: 0 }}
                 exit={{ opacity: 0, scale: 0.95, y: -10 }}
                 transition={{ duration: 0.3 }}
-                className="bg-bg border overflow-hidden border-brand/10 rounded-2xl p-4 shadow-[0_8px_30px_rgba(152,131,255,0.08)] w-full flex items-center gap-4 relative ring-1 ring-brand/5"
+                className="bg-bg border overflow-hidden border-brand/10 rounded-2xl p-3 md:p-4 shadow-[0_8px_30px_rgba(152,131,255,0.08)] w-full flex items-center gap-2.5 md:gap-4 relative ring-1 ring-brand/5"
               >
-                <div className="w-12 h-12 rounded-full bg-brand flex items-center justify-center text-white relative z-10 shadow-md">
-                  <LogOut className="w-5 h-5" />
+                <div className="w-9 h-9 md:w-12 md:h-12 rounded-full bg-brand flex items-center justify-center text-white relative z-10 shadow-md shrink-0">
+                  <LogOut className="w-4 h-4 md:w-5 md:h-5" />
                 </div>
                 <div className="flex-1 min-w-0">
-                  <div className="text-[11px] font-bold uppercase tracking-wider text-brand mb-0.5 flex items-center gap-1.5">
+                  <div className="text-[10px] md:text-[11px] font-bold uppercase tracking-wider text-brand mb-0.5 flex items-center gap-1.5">
                     Customer calls competitor
                   </div>
-                  <div className="text-sm font-bold text-main truncate">
+                  <div className="text-xs md:text-sm font-bold text-main truncate">
                     Competitor answered in 25s.
                   </div>
-                  <div className="text-xs text-muted font-medium mt-0.5">
+                  <div className="text-[11px] md:text-xs text-muted font-medium mt-0.5 truncate">
                     Appointment confirmed & booked
                   </div>
                 </div>
                 <div className="shrink-0 text-right">
-                  <span className="text-xs text-accent font-black uppercase tracking-wider bg-accent/5 px-2.5 py-1 rounded-md border border-accent/20">
+                  <span className="text-[10px] md:text-xs text-accent font-black uppercase tracking-wider bg-accent/5 px-2 py-0.5 md:px-2.5 md:py-1 rounded-md border border-accent/20 whitespace-nowrap">
                     -{TRADES[activeIdx].value}
                   </span>
                 </div>
@@ -250,7 +250,7 @@ function ProblemInteractive() {
         whileInView={{ opacity: 1, x: 0 }}
         viewport={{ once: true, margin: "-100px" }}
         transition={{ duration: 0.5, delay: 0.1 }}
-        className="z-10 flex-1 w-full relative p-6 md:p-7 rounded-3xl bg-zinc-900 border border-zinc-800 shadow-xl overflow-hidden flex flex-col justify-between h-full"
+        className="z-10 flex-1 w-full relative p-5 md:p-7 rounded-3xl bg-zinc-900 border border-zinc-800 shadow-xl overflow-hidden flex flex-col justify-between h-full"
       >
         {/* Mesh glowing accents */}
         <div className="absolute -bottom-20 -right-20 w-64 h-64 bg-brand/35 rounded-full blur-[90px] pointer-events-none" />
@@ -259,7 +259,7 @@ function ProblemInteractive() {
         <div className="relative z-10 flex flex-col h-full justify-between gap-6">
           <div>
             {" "}
-            <h4 className="font-semibold text-2xl md:text-[38px] relative z-10 mb-4.5 leading-snug text-white tracking-[-0.5]">
+            <h4 className="font-semibold text-[28px] md:text-[38px] relative z-10 mb-4.5 leading-tight md:leading-snug text-white tracking-[-0.5]">
               Every time a customer dials the{" "}
               <span className="inline-block relative text-accent-2">
                 next{" "}
@@ -296,10 +296,10 @@ function ProblemInteractive() {
                 {/* The Reality */}
                 <div className="p-5 rounded-2xl bg-accent-2/5 border border-accent-2/10 relative overflow-hidden">
                   <div className="absolute top-0 left-0 w-1 h-full bg-accent-2/40" />
-                  <div className="text-sm font-bold uppercase tracking-wide text-accent-2 mb-2">
+                  <div className="text-sm md:text-base font-bold uppercase tracking-wide text-accent-2 mb-2">
                     The Reality
                   </div>
-                  <p className="text-md font-medium leading-relaxed text-white/85">
+                  <p className="text-sm md:text-base font-medium leading-snug md:leading-relaxed text-white/85">
                     You already pay to generate leads. But if your team is on a
                     roof, under a sink, or off the clock, those leads leak to
                     your competitors.
@@ -308,18 +308,13 @@ function ProblemInteractive() {
                 {/* The Solution */}
                 <div className="p-5 rounded-2xl bg-success/5 border border-success/10 relative overflow-hidden">
                   <div className="absolute top-0 left-0 w-1 h-full bg-success/40" />
-                  <div className="flex items-center gap-2 mb-2">
-                    <div className="text-sm font-bold uppercase tracking-wide text-success">
-                      The Solution
-                    </div>
-                    <span className="inline-flex items-center gap-1 text-success font-semibold bg-success/10 border border-success/20 px-2 py-0.5 rounded-md text-xs uppercase tracking-wider">
-                      24/7
-                    </span>
+                  <div className="text-sm md:text-base font-bold uppercase tracking-wide text-success mb-2">
+                    The Solution
                   </div>
-                  <p className="text-md font-medium leading-relaxed text-white/85">
+                  <p className="text-sm md:text-base font-medium leading-snug md:leading-relaxed text-white/85">
                     We deploy a fully managed AI agent that answers every lead
                     in seconds, qualifies them against your rules, and books
-                    them directly into your calendar & CRM.
+                    them directly into your calendar & CRM - 24/7.
                   </p>
                 </div>
               </div>
@@ -334,22 +329,25 @@ function ProblemInteractive() {
 export default function ProblemTimeline() {
   return (
     <section
-      className="pt-18 pb-10 bg-bg text-main relative overflow-hidden w-full"
+      className="pt-9 md:pt-18 md:pb-10 bg-bg text-main relative overflow-hidden w-full px-2 md:px-0"
       id="problem"
     >
-      <div className="mx-auto max-w-7xl px-2 w-full relative z-10 flex flex-col">
+      <div className="mx-auto max-w-7xl w-full relative z-10 flex flex-col">
         {/* ─── CENTERED HEADER SECTION (matching standard site headers) ─── */}
-        <div className="text-center max-w-6xl mx-auto mb-8">
+        <div className="text-center mb-4 md:mb-8 relative">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-100px" }}
+            viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.1 }}
-            className="flex items-center justify-center gap-3 mb-4"
+            className="flex items-center justify-center gap-3 mb-2.5 md:mb-4"
           >
             <div className="h-px w-8 bg-brand/30" />
             <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
-              FOR OWNERS WHO ARE ALSO THE BUSINESS
+              <span className="md:hidden">FOR HANDS-ON BUSINESS OWNERS</span>
+              <span className="hidden md:inline">
+                FOR OWNERS WHO ARE ALSO THE BUSINESS
+              </span>
             </p>
             <div className="h-px w-8 bg-brand/30" />
           </motion.div>
@@ -357,9 +355,9 @@ export default function ProblemTimeline() {
           <motion.h3
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-100px" }}
+            viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-2 tracking-[-0.5]"
+            className="italic text-4xl sm:text-5xl md:text-6xl text-main mb-2.5 md:mb-3.5 leading-9.5 md:leading-none ml-2 tracking-[-0.5]"
           >
             Your Best Leads Call when{" "}
             <span className="text-gradient-underline">
@@ -370,9 +368,9 @@ export default function ProblemTimeline() {
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-100px" }}
+            viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-base md:text-lg text-muted max-w-6xl mx-auto leading-snug font-medium md:px-6"
+            className="text-sm sm:text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-6xl md:px-8"
           >
             Under the hood. Mid-treatment. On a roof. With a client. That is
             when the phone rings, and it goes to voicemail. When a caller hits
@@ -385,29 +383,29 @@ export default function ProblemTimeline() {
         <ProblemInteractive />
 
         {/* Horizontal Bullets */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6 md:pb-2 pb-9">
           {/* Bullet 1 */}
           <motion.div
             initial={{ opacity: 0, y: 50 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-80px" }}
             transition={{ duration: 0.35, delay: 0.15 }}
-            className="flex items-start gap-4 p-6 rounded-3xl bg-surface border border-border shadow-lg transition-all duration-300"
+            className="flex flex-col gap-2.5 md:gap-3 p-4 md:p-6 rounded-3xl bg-surface border border-border shadow-md transition-all duration-300"
           >
-            <div className="shrink-0 p-2.5 rounded-xl bg-brand/5 border border-brand/10 text-brand">
-              <CheckCircle className="w-5 h-5" />
-            </div>
-            <div>
-              <h4 className="text-3xl font-bold text-brand">
+            <div className="flex items-center gap-2.5 md:gap-3">
+              <div className="shrink-0 p-1.5 md:p-2.5 rounded-lg md:rounded-xl bg-brand/5 border border-brand/10 text-brand">
+                <CheckCircle className="w-4 h-4 md:w-5 md:h-5" />
+              </div>
+              <h4 className="text-xl md:text-3xl font-bold text-brand">
                 Stop Wasting Ad Spend.
               </h4>
-              <p className="text-md font-medium text-muted leading-snug mt-1.5 max-w-[96%]">
-                Keep your ads, website, and SEO exactly as they are. We plug
-                into Google LSA, Facebook and Instagram lead ads, your website
-                forms, and your web chat. The leads you are already paying for
-                get captured instead of bouncing to competitors.
-              </p>
             </div>
+            <p className="text-sm md:text-base font-medium text-muted leading-tight md:leading-snug max-w-[98%]">
+              Keep your ads, website, and SEO exactly as they are. We plug into
+              Google LSA, Facebook and Instagram lead ads, your website forms,
+              and your web chat. The leads you are already paying for get
+              captured instead of bouncing to competitors.
+            </p>
           </motion.div>
 
           {/* Bullet 2 */}
@@ -416,22 +414,22 @@ export default function ProblemTimeline() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-80px" }}
             transition={{ duration: 0.35, delay: 0.15 }}
-            className="flex items-start gap-4 p-6 rounded-3xl bg-surface border border-border shadow-lg transition-all duration-300"
+            className="flex flex-col gap-2.5 md:gap-3 p-4 md:p-6 rounded-3xl bg-surface border border-border shadow-md transition-all duration-300"
           >
-            <div className="shrink-0 p-2.5 rounded-xl bg-brand/5 border border-brand/10 text-brand">
-              <Zap className="w-5 h-5" />
-            </div>
-            <div>
-              <h4 className="text-3xl font-bold text-brand">
-                Pay for Booked Jobs, Not Minutes.
+            <div className="flex items-center gap-2.5 md:gap-3">
+              <div className="shrink-0 p-1.5 md:p-2.5 rounded-lg md:rounded-xl bg-brand/5 border border-brand/10 text-brand">
+                <Zap className="w-4 h-4 md:w-5 md:h-5" />
+              </div>
+              <h4 className="text-xl md:text-3xl font-bold text-brand">
+                Pay for Booked Jobs, not Minutes.
               </h4>
-              <p className="text-md font-medium text-muted leading-snug mt-1.5 max-w-[96%]">
-                One flat monthly price, based on how many appointments land on
-                your calendar. There are no per-minute charges and no per-text
-                fees. You pay for qualified bookings. You pay for qualified
-                booked appointments, not for the phone ringing.
-              </p>
             </div>
+            <p className="text-sm md:text-base font-medium text-muted leading-tight md:leading-snug max-w-[98%]">
+              One flat monthly price, based on how many appointments land on
+              your calendar. There are no per-minute charges and no per-text
+              fees. You pay for qualified bookings. You pay for qualified booked
+              appointments, not for the phone ringing.
+            </p>
           </motion.div>
         </div>
       </div>

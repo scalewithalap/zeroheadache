@@ -11,7 +11,6 @@ import {
   Headphones,
   Form,
   CalendarClock,
-  Send,
   RotateCcw,
   MessageSquare,
   UserRound,
@@ -30,7 +29,7 @@ export function SpeedToLeadMock() {
   }, []);
 
   return (
-    <div className="relative w-full h-full min-h-[320px] md:min-h-[380px] flex flex-col justify-center items-center p-4 md:p-6 overflow-hidden">
+    <div className="relative w-full h-full min-h-90 md:min-h-95 flex flex-col justify-center items-center px-4 md:px-6 overflow-hidden py-6 md:py-6">
       {/* Background decoration */}
       <div className="absolute -top-16 -right-16 w-48 h-48 bg-brand/5 rounded-full blur-[50px] pointer-events-none" />
 
@@ -47,7 +46,7 @@ export function SpeedToLeadMock() {
       </div>
 
       {/* Animated cards */}
-      <div className="relative w-full max-w-md z-10 items-start">
+      <div className="relative w-full max-w-md z-10 flex flex-col justify-center my-auto">
         <AnimatePresence mode="wait">
           {step === 0 && (
             <motion.div
@@ -56,7 +55,7 @@ export function SpeedToLeadMock() {
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: -12, scale: 0.96 }}
               transition={{ duration: 0.35 }}
-              className="space-y-2.5 min-h-fit"
+              className="space-y-2.5 min-h-106 flex flex-col justify-center"
             >
               {/* Notification stack */}
               {[
@@ -111,6 +110,21 @@ export function SpeedToLeadMock() {
                   time: "34s ago",
                   color: "bg-success-dark",
                 },
+                {
+                  icon: (
+                    <Image
+                      src="/logos/google.svg"
+                      alt="Google LSA"
+                      width={14}
+                      height={14}
+                      className="w-3.5 h-3.5 object-contain brightness-0 invert"
+                    />
+                  ),
+                  channel: "Google LSA",
+                  message: '"New lead: Emergency roof leak repair request"',
+                  time: "42s ago",
+                  color: "bg-[#4285F4]",
+                },
               ].map((notif, idx) => (
                 <motion.div
                   key={idx}
@@ -139,15 +153,6 @@ export function SpeedToLeadMock() {
                   </div>
                 </motion.div>
               ))}
-              <div className="text-center mt-4">
-                <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-brand bg-brand/5 px-3 py-1.5 rounded-full border border-brand/15">
-                  <span className="relative flex size-1.5">
-                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand opacity-75" />
-                    <span className="relative inline-flex rounded-full size-1.5 bg-brand" />
-                  </span>
-                  Incoming Leads from 5 Sources
-                </span>
-              </div>
             </motion.div>
           )}
 
@@ -158,24 +163,24 @@ export function SpeedToLeadMock() {
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: -12, scale: 0.96 }}
               transition={{ duration: 0.35 }}
-              className="bg-surface rounded-2xl p-5 shadow-[0_4px_20px_rgba(0,0,0,0.06)] border border-border min-h-[385px] flex flex-col justify-between"
+              className="bg-surface rounded-2xl p-5 shadow-[0_4px_20px_rgba(0,0,0,0.06)] border border-border min-h-106 flex flex-col justify-between"
             >
               <div>
-                <div className="flex items-center gap-2 mb-3">
-                  <div className="w-8 h-8 rounded-lg bg-brand flex items-center justify-center text-white">
-                    <BotMessageSquare className="w-4 h-4" />
+                <div className="flex items-center gap-1.5 sm:gap-2 mb-2.5 sm:mb-3">
+                  <div className="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-brand flex items-center justify-center text-white shrink-0">
+                    <BotMessageSquare className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
                   </div>
-                  <div>
-                    <div className="text-xs font-bold uppercase tracking-wider text-brand">
+                  <div className="min-w-0 flex-1">
+                    <div className="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-brand truncate">
                       Qualifying a Lead (SMS)
                     </div>
-                    <div className="text-xs text-muted font-medium">
+                    <div className="text-[10px] sm:text-xs text-muted font-medium truncate">
                       Emergency Plumber Request
                     </div>
                   </div>
-                  <div className="ml-auto">
-                    <span className="inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider text-accent bg-accent/5 px-2 py-0.5 rounded-md border border-accent/20">
-                      <UserRound className="w-3 h-3" />
+                  <div className="ml-auto shrink-0">
+                    <span className="inline-flex items-center gap-0.5 sm:gap-1 text-[9px] sm:text-[10px] font-bold uppercase tracking-wider text-accent bg-accent/5 px-1.5 py-0.5 sm:px-2 rounded-md border border-accent/20 whitespace-nowrap">
+                      <UserRound className="w-2.5 h-2.5 sm:w-3 sm:h-3" />
                       New Lead
                     </span>
                   </div>
@@ -247,7 +252,7 @@ export function SpeedToLeadMock() {
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: -12, scale: 0.96 }}
               transition={{ duration: 0.35 }}
-              className="bg-surface rounded-2xl p-5 shadow-[0_4px_20px_rgba(0,0,0,0.06)] border border-success-dark/20 min-h-[385px] flex flex-col justify-between"
+              className="bg-surface rounded-2xl p-5 shadow-[0_4px_20px_rgba(0,0,0,0.06)] border border-success-dark/20 min-h-106 flex flex-col justify-between"
             >
               <div>
                 <div className="flex items-center gap-3 mb-3.5">
@@ -346,7 +351,7 @@ export function ReceptionistMock() {
   }, []);
 
   return (
-    <div className="relative w-full h-full min-h-[320px] md:min-h-[380px] flex flex-col justify-center items-center p-4 md:p-6 overflow-hidden">
+    <div className="relative w-full h-full min-h-90 md:min-h-95 flex flex-col justify-center items-center p-4 md:p-6 overflow-hidden">
       {/* Background decoration */}
       <div className="absolute -bottom-12 -right-12 w-40 h-40 bg-accent/8 rounded-full blur-[50px] pointer-events-none" />
 
@@ -363,7 +368,7 @@ export function ReceptionistMock() {
       </div>
 
       {/* Animated cards */}
-      <div className="relative w-full max-w-md z-10">
+      <div className="relative w-full max-w-md z-10 flex flex-col justify-center my-auto">
         <AnimatePresence mode="wait">
           {step === 0 && (
             <motion.div
@@ -372,7 +377,7 @@ export function ReceptionistMock() {
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: -12, scale: 0.96 }}
               transition={{ duration: 0.35 }}
-              className="bg-surface rounded-2xl p-5 shadow-[0_4px_20px_rgba(0,0,0,0.06)] border border-border text-center min-h-[385px] flex flex-col items-center"
+              className="bg-surface rounded-2xl p-5 shadow-[0_4px_20px_rgba(0,0,0,0.06)] border border-border text-center min-h-106 flex flex-col items-center"
             >
               {/* Ringing animation */}
               <div className="relative w-16 h-16 mx-auto mb-4 mt-2">
@@ -393,21 +398,37 @@ export function ReceptionistMock() {
                 (480) 555-0173
               </div>
 
-              <div className="bg-surface-2/30 rounded-xl p-3 border border-border space-y-3 w-full text-left mt-auto mb-6">
+              <div className="bg-surface-2/30 rounded-xl p-3 border border-border space-y-2.5 w-full text-left mt-auto mb-5">
                 <div className="flex justify-between items-center">
                   <span className="text-xs font-bold uppercase text-muted">
-                    Status
+                    Caller Type
                   </span>
                   <span className="text-xs font-bold text-main">
-                    New Caller
+                    New Inbound Lead
                   </span>
                 </div>
                 <div className="flex justify-between items-center">
                   <span className="text-xs font-bold uppercase text-muted">
-                    Routing
+                    Channel
                   </span>
                   <span className="text-xs font-bold text-main">
-                    AI Voice Agent
+                    Direct Phone Line
+                  </span>
+                </div>
+                <div className="flex justify-between items-center">
+                  <span className="text-xs font-bold uppercase text-muted">
+                    Detected Intent
+                  </span>
+                  <span className="text-xs font-bold text-brand">
+                    Consultation Request
+                  </span>
+                </div>
+                <div className="flex justify-between items-center">
+                  <span className="text-xs font-bold uppercase text-muted">
+                    Routing Speed
+                  </span>
+                  <span className="text-xs font-bold text-success-dark">
+                    0.8 Seconds
                   </span>
                 </div>
               </div>
@@ -420,7 +441,7 @@ export function ReceptionistMock() {
               </div>
 
               <div className="mt-3 text-xs text-muted font-medium">
-                Picked up in <span className="text-accent font-bold">0.8s</span>
+                Picked up in <span className="text-accent font-bold">1.2s</span>
               </div>
             </motion.div>
           )}
@@ -432,9 +453,9 @@ export function ReceptionistMock() {
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: -12, scale: 0.96 }}
               transition={{ duration: 0.35 }}
-              className="bg-surface rounded-2xl p-5 shadow-[0_4px_20px_rgba(0,0,0,0.06)] border border-border min-h-[385px] flex flex-col"
+              className="bg-surface rounded-2xl p-5 shadow-[0_4px_20px_rgba(0,0,0,0.06)] border border-border min-h-106 flex flex-col"
             >
-              <div className="flex items-center gap-3 mb-8">
+              <div className="flex items-center gap-3 mb-4 md:mb-8">
                 <div className="w-10 h-10 rounded-full bg-accent flex items-center justify-center text-white shadow-md">
                   <Headphones className="w-5 h-5" />
                 </div>
@@ -454,11 +475,11 @@ export function ReceptionistMock() {
               </div>
 
               {/* Voice waveform placeholder */}
-              <div className="flex items-center justify-center gap-[3px] h-10 mb-8 mt-2">
+              <div className="flex items-center justify-center gap-0.75 h-10 mb-6 md:mb-8">
                 {Array.from({ length: 28 }).map((_, i) => (
                   <motion.div
                     key={i}
-                    className="w-[3px] rounded-full bg-accent/60"
+                    className="w-0.75 rounded-full bg-accent/60"
                     animate={{
                       height: [6, 12 + ((i * 7) % 17), 6],
                     }}
@@ -473,12 +494,29 @@ export function ReceptionistMock() {
               </div>
 
               <div className="bg-surface-2/30 rounded-xl p-3 border border-border w-full text-left space-y-2 mb-4 mt-auto">
-                <div className="text-[10px] text-muted font-bold uppercase tracking-wider">
-                  Live Transcript Snapshot
+                <div className="flex items-center justify-between">
+                  <span className="text-[10px] text-muted font-bold uppercase tracking-wider">
+                    Live Transcript Snapshot
+                  </span>
+                  <span className="text-[10px] text-brand font-bold uppercase tracking-wider bg-brand/5 px-2 py-0.5 rounded border border-brand/20">
+                    Latency: 420ms
+                  </span>
                 </div>
-                <div className="text-xs text-main font-medium leading-relaxed italic">
-                  "I'd like to schedule a teeth whitening consultation for
-                  sometime next week if possible."
+                <div className="space-y-1.5 pt-1">
+                  <div className="text-xs text-main font-medium leading-snug">
+                    <span className="font-bold text-accent">Caller:</span>{" "}
+                    <span className="italic">
+                      "I'd like to schedule a teeth whitening consultation for
+                      next Tuesday."
+                    </span>
+                  </div>
+                  <div className="text-xs text-main font-medium leading-snug">
+                    <span className="font-bold text-brand">AI Agent:</span>{" "}
+                    <span className="italic">
+                      "I have an opening with Dr. Patel at 10:00 AM on Tuesday.
+                      Should I book that?"
+                    </span>
+                  </div>
                 </div>
               </div>
 
@@ -515,53 +553,46 @@ export function ReceptionistMock() {
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: -12, scale: 0.96 }}
               transition={{ duration: 0.35 }}
-              className="bg-surface rounded-2xl p-5 shadow-[0_4px_20px_rgba(0,0,0,0.06)] border border-success-dark/20 min-h-[385px] flex flex-col"
+              className="bg-surface rounded-2xl p-5 shadow-[0_4px_20px_rgba(0,0,0,0.06)] border border-success-dark/20 min-h-106 flex flex-col items-center text-center"
             >
-              <div className="flex items-center gap-3 mb-6 justify-center">
-                <motion.div
-                  initial={{ scale: 0 }}
-                  animate={{ scale: 1 }}
-                  transition={{
-                    type: "spring",
-                    stiffness: 200,
-                    damping: 12,
-                    delay: 0.2,
-                  }}
-                  className="w-10 h-10 rounded-full bg-success-dark/10 flex items-center justify-center text-success-dark border border-success-dark/20"
-                >
-                  <CheckCircle className="w-5 h-5" />
-                </motion.div>
-                <div className="text-left">
-                  <div className="text-sm font-bold text-main">
-                    Appointment Confirmed
-                  </div>
-                  <div className="text-xs text-muted font-medium">
-                    Call duration: 1 min 52 sec
-                  </div>
+              {/* Confirmed animation / badge */}
+              <div className="relative w-14 h-14 mx-auto mb-4 mt-2">
+                <span className="absolute inset-0 rounded-full bg-success-dark/15 animate-pulse" />
+                <div className="relative w-full h-full rounded-full bg-success-dark flex items-center justify-center text-white shadow-lg">
+                  <CheckCircle className="w-6 h-6" />
                 </div>
               </div>
 
+              <div className="text-xs font-bold uppercase tracking-wider text-success-dark mb-1">
+                Appointment Confirmed
+              </div>
+              <div className="text-lg font-bold text-main mb-0.5">
+                Sarah Mitchell
+              </div>
+              <div className="text-sm text-muted font-medium mb-4">
+                Call duration: 1 min 52 sec
+              </div>
+
               {/* Booking card */}
-              <div className="bg-surface-2/30 rounded-xl p-3 border border-border space-y-2 mt-auto mb-4">
+              <div className="bg-surface-2/30 rounded-xl p-3 border border-border space-y-2 mt-auto mb-4 w-full text-left">
                 {[
                   { label: "Patient", value: "Sarah Mitchell" },
                   { label: "Service", value: "Teeth Whitening Consult" },
                   { label: "Date & Time", value: "Tue, Jul 8 — 10:00 AM" },
-                  { label: "Provider", value: "Dr. Patel" },
                   { label: "Location", value: "Downtown Clinic" },
-                  { label: "Calendar", value: "Synced Automatically" },
+                  { label: "Confirmation", value: "SMS & Calendar Sent" },
                 ].map((item, idx) => (
                   <motion.div
                     key={idx}
                     initial={{ opacity: 0, x: -10 }}
                     animate={{ opacity: 1, x: 0 }}
                     transition={{ delay: 0.15 + idx * 0.08, duration: 0.2 }}
-                    className="flex items-center justify-between py-0.5"
+                    className="flex items-center justify-between gap-2 py-0.5"
                   >
-                    <span className="text-xs font-bold uppercase tracking-wider text-muted">
+                    <span className="text-xs font-bold uppercase tracking-wider text-muted shrink-0">
                       {item.label}
                     </span>
-                    <span className="text-xs font-semibold text-main">
+                    <span className="text-xs font-semibold text-main text-right">
                       {item.value}
                     </span>
                   </motion.div>
@@ -612,7 +643,7 @@ export function OutboundMock() {
       </div>
 
       {/* Animated cards */}
-      <div className="relative w-full max-w-md z-10">
+      <div className="relative w-full max-w-md z-10 flex flex-col justify-center my-auto">
         <AnimatePresence mode="wait">
           {step === 0 && (
             <motion.div
@@ -621,7 +652,7 @@ export function OutboundMock() {
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: -12, scale: 0.96 }}
               transition={{ duration: 0.35 }}
-              className="bg-surface rounded-2xl p-5 shadow-[0_4px_20px_rgba(0,0,0,0.06)] border border-border text-center min-h-[385px] flex flex-col"
+              className="bg-surface rounded-2xl p-5 shadow-[0_4px_20px_rgba(0,0,0,0.06)] border border-border text-center min-h-106 flex flex-col"
             >
               <div className="w-16 h-16 mx-auto mb-4 bg-accent/5 rounded-full flex items-center justify-center text-accent border border-accent/20">
                 <CalendarClock className="w-7 h-7" />
@@ -632,31 +663,57 @@ export function OutboundMock() {
               <div className="text-lg font-bold text-main mb-1">
                 Missed Appointment
               </div>
-              <div className="text-sm text-muted font-medium mb-6">
+              <div className="text-sm text-muted font-medium mb-2">
                 Customer: Michael Ross • 15 mins ago
               </div>
 
-              <div className="bg-surface-2/30 rounded-xl p-3 border border-border mb-6 space-y-3 text-left w-full mt-auto">
-                <div className="flex justify-between items-center">
-                  <span className="text-xs font-bold uppercase text-muted">
-                    Service Value
+              <div className="bg-surface-2/30 rounded-xl p-3 border border-border mb-2 space-y-2.75 text-left w-full mt-auto">
+                <div className="flex justify-between items-center gap-2">
+                  <span className="text-[11px] md:text-xs font-bold uppercase text-muted shrink-0">
+                    Trigger Event
                   </span>
-                  <span className="text-xs font-bold text-main">$245.00</span>
-                </div>
-                <div className="flex justify-between items-center">
-                  <span className="text-xs font-bold uppercase text-muted">
-                    Service Type
-                  </span>
-                  <span className="text-xs font-bold text-main">
-                    HVAC Maintenance
+                  <span className="text-[11px] md:text-xs font-semibold text-main text-right">
+                    No-Show / Missed Slot
                   </span>
                 </div>
-                <div className="flex justify-between items-center">
-                  <span className="text-xs font-bold uppercase text-muted">
+                <div className="flex justify-between items-center gap-2">
+                  <span className="text-[11px] md:text-xs font-bold uppercase text-muted shrink-0">
+                    Service & Value
+                  </span>
+                  <span className="text-[11px] md:text-xs font-semibold text-main text-right">
+                    HVAC Maintenance ($245)
+                  </span>
+                </div>
+                <div className="flex justify-between items-center gap-2">
+                  <span className="text-[11px] md:text-xs font-bold uppercase text-muted shrink-0">
                     Assigned Tech
                   </span>
-                  <span className="text-xs font-bold text-main">
+                  <span className="text-[11px] md:text-xs font-semibold text-main text-right">
                     Sarah Jenkins
+                  </span>
+                </div>
+                <div className="flex justify-between items-center gap-2">
+                  <span className="text-[11px] md:text-xs font-bold uppercase text-muted shrink-0">
+                    Target Channel
+                  </span>
+                  <span className="text-[11px] md:text-xs font-semibold text-main text-right">
+                    AI Voice & SMS
+                  </span>
+                </div>
+                <div className="flex justify-between items-center gap-2">
+                  <span className="text-[11px] md:text-xs font-bold uppercase text-muted shrink-0">
+                    CRM Status
+                  </span>
+                  <span className="text-[11px] md:text-xs font-semibold text-main text-right">
+                    Flagged for Follow-up
+                  </span>
+                </div>
+                <div className="flex justify-between items-center gap-2">
+                  <span className="text-[11px] md:text-xs font-bold uppercase text-muted shrink-0">
+                    Auto-Action
+                  </span>
+                  <span className="text-[11px] md:text-xs font-bold text-accent text-right">
+                    Instant Recovery Sequence
                   </span>
                 </div>
               </div>
@@ -676,11 +733,11 @@ export function OutboundMock() {
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: -12, scale: 0.96 }}
               transition={{ duration: 0.35 }}
-              className="bg-surface rounded-2xl p-4 shadow-[0_4px_20px_rgba(0,0,0,0.06)] border border-border min-h-[385px] flex flex-col"
+              className="bg-surface rounded-2xl p-4 shadow-[0_4px_20px_rgba(0,0,0,0.06)] border border-border min-h-106 flex flex-col"
             >
               <div className="flex items-center gap-2 mb-4">
                 <div className="w-8 h-8 rounded-lg bg-success-dark flex items-center justify-center text-white">
-                  <Send className="w-3.5 h-3.5" />
+                  <BotMessageSquare className="w-3.5 h-3.5" />
                 </div>
                 <div>
                   <div className="text-xs font-bold uppercase tracking-wider text-success-dark">
@@ -692,10 +749,10 @@ export function OutboundMock() {
                 </div>
               </div>
 
-              <div className="space-y-3 mt-auto mb-2">
+              <div className="space-y-2.25 mb-auto">
                 <div className="flex justify-end">
                   <div className="bg-success-dark/5 border border-success-dark/10 rounded-xl rounded-br-sm px-3 py-2 max-w-[85%]">
-                    <p className="text-xs text-main font-medium leading-relaxed">
+                    <p className="text-[13px] text-main font-medium leading-tight md:leading-snug">
                       Hi Michael, it looks like we missed you for your 2:00 PM
                       appointment.
                     </p>
@@ -703,7 +760,7 @@ export function OutboundMock() {
                 </div>
                 <div className="flex justify-end">
                   <div className="bg-success-dark/5 border border-success-dark/10 rounded-xl rounded-br-sm px-3 py-2 max-w-[85%]">
-                    <p className="text-xs text-main font-medium leading-relaxed">
+                    <p className="text-[13px] text-main font-medium leading-tight md:leading-snug">
                       Would you like to reschedule for tomorrow at 10:00 AM or
                       1:30 PM?
                     </p>
@@ -711,14 +768,14 @@ export function OutboundMock() {
                 </div>
                 <div className="flex justify-start">
                   <div className="bg-bg rounded-xl rounded-bl-sm px-3 py-2 max-w-[85%]">
-                    <p className="text-xs text-main font-medium leading-relaxed">
+                    <p className="text-[13px] text-main font-medium leading-tight md:leading-snug">
                       Sorry about that! 10:00 AM tomorrow works for me.
                     </p>
                   </div>
                 </div>
                 <div className="flex justify-end">
                   <div className="bg-success-dark/5 border border-success-dark/10 rounded-xl rounded-br-sm px-3 py-2 max-w-[85%]">
-                    <p className="text-xs text-main font-medium leading-relaxed">
+                    <p className="text-[13px] text-main font-medium leading-tight md:leading-snug">
                       Perfect, you're all set for 10:00 AM tomorrow. We've
                       updated your calendar.
                     </p>
@@ -726,8 +783,15 @@ export function OutboundMock() {
                 </div>
                 <div className="flex justify-start">
                   <div className="bg-bg rounded-xl rounded-bl-sm px-3 py-2 max-w-[85%]">
-                    <p className="text-xs text-main font-medium leading-relaxed">
+                    <p className="text-[13px] text-main font-medium leading-tight md:leading-snug">
                       Thanks, appreciate it!
+                    </p>
+                  </div>
+                </div>
+                <div className="flex justify-end">
+                  <div className="bg-success-dark/5 border border-success-dark/10 rounded-xl rounded-br-sm px-3 py-2 max-w-[85%]">
+                    <p className="text-[13px] text-main font-medium leading-tight md:leading-snug">
+                      You're all set! Have a great day.
                     </p>
                   </div>
                 </div>
@@ -742,52 +806,45 @@ export function OutboundMock() {
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: -12, scale: 0.96 }}
               transition={{ duration: 0.35 }}
-              className="bg-surface rounded-2xl p-5 shadow-[0_4px_20px_rgba(0,0,0,0.06)] border border-success-dark/20 min-h-[385px] flex flex-col"
+              className="bg-surface rounded-2xl p-5 shadow-[0_4px_20px_rgba(0,0,0,0.06)] border border-success-dark/20 min-h-106 flex flex-col items-center text-center"
             >
-              <div className="flex items-center gap-3 mb-6 justify-center">
-                <motion.div
-                  initial={{ scale: 0 }}
-                  animate={{ scale: 1 }}
-                  transition={{
-                    type: "spring",
-                    stiffness: 200,
-                    damping: 12,
-                  }}
-                  className="w-10 h-10 rounded-full bg-success-dark/10 flex items-center justify-center text-success-dark border border-success-dark/20"
-                >
-                  <RotateCcw className="w-5 h-5" />
-                </motion.div>
-                <div>
-                  <div className="text-sm font-bold text-main">
-                    Appointment Recovered
-                  </div>
-                  <div className="text-xs text-muted font-medium">
-                    Rebooked in 3 minutes
-                  </div>
+              {/* Recovered animation / badge */}
+              <div className="relative w-14 h-14 mx-auto mb-4 mt-2">
+                <span className="absolute inset-0 rounded-full bg-success-dark/15 animate-pulse" />
+                <div className="relative w-full h-full rounded-full bg-success-dark flex items-center justify-center text-white shadow-lg">
+                  <RotateCcw className="w-6 h-6" />
                 </div>
               </div>
 
-              <div className="bg-surface-2/30 rounded-xl p-3 border border-border space-y-2.5 mt-auto mb-4">
+              <div className="text-xs font-bold uppercase tracking-wider text-success-dark mb-1">
+                Appointment Recovered
+              </div>
+              <div className="text-lg font-bold text-main mb-0.5">
+                Michael Ross
+              </div>
+              <div className="text-sm text-muted font-medium mb-4">
+                Rebooked in 3 minutes
+              </div>
+
+              <div className="bg-surface-2/30 rounded-xl p-3 border border-border space-y-2 mt-auto mb-4 w-full text-left">
                 {[
                   { label: "Customer", value: "Michael Ross" },
                   { label: "Service", value: "HVAC Maintenance" },
                   { label: "New Date", value: "Tomorrow, 10:00 AM" },
                   { label: "Assigned Tech", value: "Sarah Jenkins" },
                   { label: "Value", value: "$245.00" },
-                  { label: "Channel", value: "SMS" },
-                  { label: "CRM Status", value: "Updated automatically" },
                 ].map((item, idx) => (
                   <motion.div
                     key={idx}
                     initial={{ opacity: 0, x: -10 }}
                     animate={{ opacity: 1, x: 0 }}
                     transition={{ delay: 0.15 + idx * 0.08, duration: 0.2 }}
-                    className="flex items-center justify-between py-1"
+                    className="flex items-center justify-between gap-2 py-0.5"
                   >
-                    <span className="text-xs font-bold uppercase tracking-wider text-muted">
+                    <span className="text-xs font-bold uppercase tracking-wider text-muted shrink-0">
                       {item.label}
                     </span>
-                    <span className="text-xs font-semibold text-main">
+                    <span className="text-xs font-semibold text-main text-right">
                       {item.value}
                     </span>
                   </motion.div>

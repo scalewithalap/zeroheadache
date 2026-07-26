@@ -68,11 +68,12 @@ const CurvedLoop: FC<CurvedLoopProps> = ({
   const velRef = useRef(0);
 
   const textLength = spacing || 1;
-  const totalText = spacing > 0
-    ? Array(Math.ceil(1800 / textLength) + 2)
-        .fill(text)
-        .join("")
-    : text;
+  const totalText =
+    spacing > 0
+      ? Array(Math.ceil(1800 / textLength) + 2)
+          .fill(text)
+          .join("")
+      : text;
   const ready = spacing > 0;
 
   useEffect(() => {
@@ -134,7 +135,11 @@ const CurvedLoop: FC<CurvedLoopProps> = ({
     let frame = 0;
     const step = () => {
       if (!dragRef.current && textPathRef.current) {
-        const delta = dirRef.current === "right" ? speed : -speed;
+        const isMobile =
+          typeof window !== "undefined" && window.innerWidth < 1023;
+        const effectiveSpeed = isMobile ? speed * 3 : speed;
+        const delta =
+          dirRef.current === "right" ? effectiveSpeed : -effectiveSpeed;
         const currentOffset = parseFloat(
           textPathRef.current.getAttribute("startOffset") || "0",
         );
@@ -195,7 +200,7 @@ const CurvedLoop: FC<CurvedLoopProps> = ({
       onPointerLeave={endDrag}
     >
       <svg
-        className="select-none w-full overflow-visible block text-[3.5rem] md:text-[4.5rem] font-bold uppercase leading-none"
+        className="w-full overflow-visible block text-[6.5rem] md:text-[4.5rem] font-bold uppercase leading-none"
         style={{ aspectRatio: `1440 / ${viewBoxHeight}` }}
         viewBox={`0 0 1440 ${viewBoxHeight}`}
       >

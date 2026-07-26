@@ -45,7 +45,7 @@ export function SpeedToLeadSystem() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-2 tracking-[-0.5]"
+            className="italic text-4xl md:text-6xl text-main mb-2.5 md:mb-4 leading-none ml-2 tracking-[-0.5]"
           >
             Stop Losing Customers when{" "}
             <span className="text-gradient-underline">
@@ -373,7 +373,7 @@ export function ReceptionistSystem() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-2 tracking-[-0.5]"
+            className="italic text-4xl md:text-6xl text-main mb-2.5 md:mb-4 leading-none ml-2 tracking-[-0.5]"
           >
             Answers Every Call{" "}
             <span className="text-gradient-underline">Under 10 Seconds.</span>
@@ -706,7 +706,7 @@ export function OutboundSystem() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-2 tracking-[-0.5]"
+            className="italic text-4xl md:text-6xl text-main mb-2.5 md:mb-4 leading-none ml-2 tracking-[-0.5]"
           >
             Recover Dead Leads 24/7{" "}
             <span className="text-gradient-underline">on Autopilot.</span>

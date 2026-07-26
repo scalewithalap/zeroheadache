@@ -197,13 +197,25 @@ h6 {
      --edge-buffer-start to the left of the text baseline. */
   background-position:
     0 0,
-    calc(100% - 12px) calc(100% - 12.5px);
+    calc(100% - 12px) calc(100% - 11.5px);
 
   background-repeat: no-repeat;
   -webkit-background-clip: text, border-box;
   background-clip: text, border-box;
   color: transparent;
   -webkit-text-fill-color: transparent;
+}
+
+/* Mobile & Tablet fix for text-gradient-underline vertical offset */
+@media (max-width: 1023px) {
+  .text-gradient-underline {
+    background-position:
+      0 0,
+      calc(100% - 12px) calc(100% - 6.5px);
+    background-size:
+      100% 100%,
+      calc(100% - var(--edge-buffer-end) + 4px) 2px;
+  }
 }
 
 /* CTA section gradient — theme-aware */
@@ -245,6 +257,12 @@ h6 {
 
 .testimonial-track-left {
   animation: marquee-scroll-left 100s linear infinite;
+}
+
+@media (max-width: 1023px) {
+  .testimonial-track-left {
+    animation: none;
+  }
 }
 
 .testimonial-track-left:hover {

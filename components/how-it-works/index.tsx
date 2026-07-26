@@ -101,8 +101,8 @@ export default function HowItWorks({
 
   return (
     <section
-      className={`relative z-10 w-full overflow-hidden ${
-        showMarquee ? "pb-9 md:pb-18" : "py-9 md:py-18"
+      className={`relative z-10 w-full overflow-hidden px-2 md:px-0 ${
+        showMarquee ? "pb-12 md:pb-18" : "py-12 md:py-18"
       } ${className || "bg-bg"}`}
       id="how-it-works"
     >
@@ -117,25 +117,25 @@ export default function HowItWorks({
             marqueeText="STOP LOSING REVENUE TO COMPETITORS ✦ NEVER MISS ANOTHER LEAD ✦ BOOK APPOINTMENTS 24/7 WITH AI ✦ TURN MISSED CALLS INTO REVENUE ✦ "
             speed={1}
             curveAmount={500}
-            interactive={false}
+            interactive={true}
             className="text-brand font-sans tracking-tight"
           />
         </motion.div>
       )}
 
       <div
-        className={`mx-auto max-w-7xl px-2 w-full relative ${
-          showMarquee ? "-mt-40" : ""
+        className={`mx-auto max-w-7xl w-full relative ${
+          showMarquee ? "-mt-4 md:-mt-38" : ""
         }`}
       >
         {/* Section Header */}
-        <div className="text-center mx-auto mb-8">
+        <div className="text-center mb-4 md:mb-8 relative">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-100px" }}
+            viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.1 }}
-            className="flex items-center justify-center gap-3 mb-4"
+            className="flex items-center justify-center gap-3 mb-2.5 md:mb-4"
           >
             <div className="h-px w-8 bg-brand/30" />
             <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
@@ -143,22 +143,24 @@ export default function HowItWorks({
             </p>
             <div className="h-px w-8 bg-brand/30" />
           </motion.div>
+
           <motion.h3
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-100px" }}
+            viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-2 tracking-[-0.5]"
+            className="italic text-4xl sm:text-5xl md:text-6xl text-main mb-2.5 md:mb-3.5 leading-9.5 md:leading-none ml-2 tracking-[-0.5]"
           >
             From First Ring to Booked Job,{" "}
             <span className="text-gradient-underline">Done for You.</span>
           </motion.h3>
+
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-100px" }}
+            viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-base md:text-lg text-muted max-w-5xl leading-snug font-medium mx-auto"
+            className="text-sm sm:text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-5xl"
           >
             We do the whole build. Your AI agent gets wired into your existing
             phone numbers, lead channels, calendar, and CRM. Nothing to rip out,
@@ -185,7 +187,7 @@ export default function HowItWorks({
                     {step.icon}
                   </div>
 
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-28 items-center">
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-2 md:gap-28 items-center">
                     {/* Image side */}
                     <motion.div
                       initial={{
@@ -199,7 +201,7 @@ export default function HowItWorks({
                         imageFirst ? "md:order-1" : "md:order-2"
                       }`}
                     >
-                      <div className="relative w-full aspect-3/2 overflow-hidden">
+                      <div className="relative w-full h-auto md:aspect-3/2 overflow-hidden">
                         {step.visual}
                       </div>
                     </motion.div>
@@ -221,26 +223,26 @@ export default function HowItWorks({
                         imageFirst ? "md:order-2" : "md:order-1"
                       }`}
                     >
-                      <span className="text-xs font-sans font-bold uppercase tracking-wider text-muted">
+                      <span className="text-[11px] md:text-xs font-sans font-bold uppercase tracking-wider text-muted">
                         Step {step.num}
                       </span>
                       <h3
-                        className="text-2xl md:text-4xl text-main mt-2.5 mb-2.5"
+                        className="text-2xl md:text-4xl text-main mt-1 md:my-2.5"
                         style={{ color: step.accent }}
                       >
                         {step.title}
                       </h3>
-                      <p className="text-sm md:text-base text-muted leading-snug font-medium mb-4">
+                      <p className="text-sm md:text-base text-muted leading-tight md:leading-snug font-medium mb-4">
                         {step.desc}
                       </p>
                       <ul className="space-y-2.5 pl-1">
                         {step.bullets.map((bullet, bidx) => (
                           <li
                             key={bidx}
-                            className="flex items-center gap-2.5 text-lg text-main font-medium"
+                            className="flex items-center gap-2.5 text-sm md:text-lg text-main leading-tight md:leading-snug font-medium"
                           >
                             <CircleCheckBig
-                              className="size-4.5 shrink-0"
+                              className="size-4 md:size-4.5 shrink-0"
                               style={{ color: step.accent }}
                               strokeWidth={2}
                             />

@@ -182,46 +182,48 @@ export default function ComparisonTable() {
 
   return (
     <section
-      className="pt-18 bg-surface text-main relative overflow-hidden w-full"
+      className="pt-18 bg-surface text-main relative overflow-hidden w-full px-2 md:px-0"
       id="comparison"
     >
       <div className="mx-auto max-w-7xl w-full pb-6">
         {/* Section Header */}
-        <div className="text-center mb-10 relative z-10">
+        <div className="text-center mb-4 md:mb-8 relative z-10">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.1 }}
-            className="flex items-center justify-center gap-3 mb-4"
+            className="flex items-center justify-center gap-3 mb-2.5 md:mb-4"
           >
-            <div className="h-px w-8 bg-brand/20" />
+            <div className="h-px w-8 bg-brand/30" />
             <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
               How we compare?
             </p>
-            <div className="h-px w-8 bg-brand/20" />
+            <div className="h-px w-8 bg-brand/30" />
           </motion.div>
+
           <motion.h3
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl text-main mb-2 md:mb-4 leading-none ml-2 tracking-[-0.5]"
+            className="italic text-4xl sm:text-5xl md:text-6xl text-main mb-2.5 md:mb-3.5 leading-9.5 md:leading-none ml-2 tracking-[-0.5]"
           >
             The Old Way Keeps Charging You{" "}
             <span className="text-gradient-underline">for Nothing.</span>
           </motion.h3>
+
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-base md:text-lg text-muted max-w-5xl mx-auto leading-snug font-medium"
+            className="text-sm sm:text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-5xl md:px-6"
           >
-            Most answering services and AI tools bill by the minute, by the
-            seat, or by the message, whether you book a single job or not. We
-            bill one way: by the booked appointment. You pay when a qualified
-            lead lands on your calendar.
+            Voicemail loses 80% of callers. Human receptionists cost $3,000+ a
+            month and miss calls when lines are busy. DIY bots take weeks to
+            build and break on real edge cases. Zero Headache is the only one
+            that picks up in seconds, qualifies, and books, guaranteed.
           </motion.p>
         </div>
 
