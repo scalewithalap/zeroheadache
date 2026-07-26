@@ -182,10 +182,10 @@ export default function ComparisonTable() {
 
   return (
     <section
-      className="pt-18 bg-surface text-main relative overflow-hidden w-full px-2 md:px-0"
+      className="pt-12 md:pt-18 bg-surface text-main relative overflow-hidden w-full px-2 md:px-0"
       id="comparison"
     >
-      <div className="mx-auto max-w-7xl w-full pb-6">
+      <div className="mx-auto max-w-7xl w-full pb-30 md:pb-6">
         {/* Section Header */}
         <div className="text-center mb-4 md:mb-8 relative z-10">
           <motion.div
@@ -218,7 +218,7 @@ export default function ComparisonTable() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-sm sm:text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-5xl md:px-6"
+            className="text-sm sm:text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-5xl"
           >
             Voicemail loses 80% of callers. Human receptionists cost $3,000+ a
             month and miss calls when lines are busy. DIY bots take weeks to
@@ -237,7 +237,7 @@ export default function ComparisonTable() {
           >
             <thead>
               <tr>
-                <th className="p-4 text-left text-xs font-bold uppercase tracking-wider text-muted/65 w-1/4 align-bottom pb-8 border-b border-border/80">
+                <th className="p-4 text-left text-xs font-bold uppercase tracking-wider text-muted/65 w-1/4 align-bottom pb-8 border-b border-border">
                   Comparison Criteria
                 </th>
                 <motion.th
@@ -256,7 +256,7 @@ export default function ComparisonTable() {
                 </motion.th>
                 <motion.th
                   variants={colVariants.col2}
-                  className="p-4 text-sm font-sans uppercase tracking-wider text-muted w-1/5 border-b border-border/80 align-bottom pb-5"
+                  className="p-4 text-sm font-sans uppercase tracking-wider text-muted w-1/5 border-b border-border align-bottom pb-5"
                 >
                   <div className="flex flex-col items-center gap-3">
                     <div className="w-12 h-12 rounded-2xl bg-muted/5 border border-border/70 flex items-center justify-center text-muted/50">
@@ -269,7 +269,7 @@ export default function ComparisonTable() {
                 </motion.th>
                 <motion.th
                   variants={colVariants.col3}
-                  className="p-4 text-sm font-sans uppercase tracking-wider text-muted w-1/5 border-b border-border/80 align-bottom pb-5"
+                  className="p-4 text-sm font-sans uppercase tracking-wider text-muted w-1/5 border-b border-border align-bottom pb-5"
                 >
                   <div className="flex flex-col items-center gap-3">
                     <div className="w-12 h-12 rounded-2xl bg-muted/5 border border-border/70 flex items-center justify-center text-muted/50">
@@ -282,7 +282,7 @@ export default function ComparisonTable() {
                 </motion.th>
                 <motion.th
                   variants={colVariants.col4}
-                  className="p-4 text-sm font-sans uppercase tracking-wider text-muted w-1/5 border-b border-border/80 align-bottom pb-5"
+                  className="p-4 text-sm font-sans uppercase tracking-wider text-muted w-1/5 border-b border-border align-bottom pb-5"
                 >
                   <div className="flex flex-col items-center gap-3">
                     <div className="w-12 h-12 rounded-2xl bg-muted/5 border border-border/70 flex items-center justify-center text-muted/50">
@@ -295,7 +295,7 @@ export default function ComparisonTable() {
                 </motion.th>
                 <motion.th
                   variants={colVariants.col5}
-                  className="p-4 text-sm font-sans uppercase tracking-wider text-muted w-1/5 border-b border-border/80 align-bottom pb-5"
+                  className="p-4 text-sm font-sans uppercase tracking-wider text-muted w-1/5 border-b border-border align-bottom pb-5"
                 >
                   <div className="flex flex-col items-center gap-3">
                     <div className="w-12 h-12 rounded-2xl bg-muted/5 border border-border/70 flex items-center justify-center text-muted/50">
@@ -375,7 +375,7 @@ export default function ComparisonTable() {
         {/* Mobile Comparison Layout */}
         <div className="block md:hidden space-y-6">
           {/* Competitor Picker Buttons */}
-          <div className="flex p-1 bg-surface-2/30 border border-border/80 rounded-full max-w-md mx-auto overflow-x-auto no-scrollbar">
+          <div className="flex p-1 bg-surface-2/30 border border-border rounded-full max-w-md mx-auto overflow-x-auto scrollbar-none">
             {Object.keys(competitorNames).map((key) => {
               const isActive = selectedCompetitor === key;
               return (
@@ -418,9 +418,9 @@ export default function ComparisonTable() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.3, delay: idx * 0.05 }}
-                  className="bg-surface border border-border/60 rounded-2xl p-4 shadow-sm flex flex-col gap-3"
+                  className="bg-surface border border-border/60 rounded-2xl p-2 shadow-sm flex flex-col gap-2"
                 >
-                  <div className="text-sm font-bold text-main tracking-tight text-center border-b border-border/80 pb-2">
+                  <div className="text-sm font-bold text-main tracking-tight text-center border-b border-border pb-2">
                     {row.feature}
                   </div>
 
@@ -435,17 +435,17 @@ export default function ComparisonTable() {
                       <span className="text-[10px] font-sans font-bold uppercase tracking-wider text-brand">
                         Zero Headache
                       </span>
-                      <div className="w-full flex justify-center">
+                      <div className="w-full flex justify-center text-[11px]">
                         {renderCell(row.zeroHeadache, true)}
                       </div>
                     </div>
 
                     {/* Competitor */}
-                    <div className="p-3 bg-muted/2 border border-border/80 rounded-xl flex flex-col justify-center items-center text-center gap-1.5">
+                    <div className="p-3 bg-muted/2 border border-border rounded-xl flex flex-col justify-center items-center text-center gap-1.5">
                       <span className="text-[10px] font-sans font-bold uppercase tracking-wider text-muted/65">
                         {competitorShortNames[selectedCompetitor]}
                       </span>
-                      <div className="w-full flex justify-center">
+                      <div className="w-full flex justify-center text-[11px]">
                         {renderCell(compVal)}
                       </div>
                     </div>
@@ -462,12 +462,13 @@ export default function ComparisonTable() {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
         transition={{ duration: 0.35, ease: "easeOut" }}
+        className="-mt-18 md:mt-0"
       >
         <CurvedLoop
           marqueeText="ZERO MISSED CALLS ✦ FASTER THAN CALL CENTERS ✦ SMARTER THAN AUTORESPONDERS ✦ FULLY MANAGED LEAD CAPTURE WITH AI ✦ "
           speed={1}
           curveAmount={500}
-          interactive={false}
+          interactive={true}
           className="text-brand font-sans tracking-tight"
           containerClassName="bg-surface"
         />

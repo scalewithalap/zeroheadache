@@ -172,11 +172,12 @@ export default function HowItWorks({
         {/* Zig-Zag Timeline */}
         <div className="relative">
           {/* Central spine — desktop only */}
-          <div className="hidden md:block absolute left-1/2 top-2 bottom-2 w-px bg-border -translate-x-1/2" />
+          <div className="hidden md:block absolute left-1/2 top-2 bottom-2 w-px bg-muted/15 -translate-x-1/2" />
 
-          <div className="flex flex-col gap-12">
+          <div className="flex flex-col gap-7.5 md:gap-10">
             {steps.map((step, idx) => {
               const imageFirst = idx % 2 === 0;
+              const isLast = idx === steps.length - 1;
               return (
                 <div key={step.num} className="relative">
                   {/* Node on the spine — desktop only */}
@@ -187,7 +188,13 @@ export default function HowItWorks({
                     {step.icon}
                   </div>
 
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-2 md:gap-28 items-center">
+                  <div
+                    className={`grid grid-cols-1 md:grid-cols-2 gap-2 md:gap-28 items-center ${
+                      isLast
+                        ? ""
+                        : "pb-7.5 md:pb-0 border-b border-border md:border-0"
+                    }`}
+                  >
                     {/* Image side */}
                     <motion.div
                       initial={{

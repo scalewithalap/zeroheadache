@@ -106,7 +106,7 @@ export default function Home() {
       <ComparisonTable />
 
       {/* Interactive FAQs Accordion */}
-      <Faq className="bg-surface -mt-54" />
+      <Faq className="bg-surface -mt-12 md:-mt-56" />
     </main>
   );
 }

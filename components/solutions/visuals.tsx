@@ -23,7 +23,7 @@ export function SpeedToLeadSystem() {
   return (
     <div
       id="speed-to-lead"
-      className="mx-auto py-9 md:py-18 relative bg-bg border-t border-border"
+      className="mx-auto py-12 md:py-18 relative bg-bg border-t border-border"
     >
       <div className="relative mx-auto max-w-7xl bg-bg">
         <div className="mx-auto text-center mb-3 md:mb-6">
@@ -351,7 +351,7 @@ export function ReceptionistSystem() {
   return (
     <div
       id="receptionist"
-      className="mx-auto py-9 md:py-18 relative bg-surface border-t border-border"
+      className="mx-auto py-12 md:py-18 relative bg-surface border-t border-border"
     >
       <div className="relative mx-auto max-w-7xl bg-surface">
         <div className="mx-auto text-center mb-3 md:mb-6">
@@ -684,7 +684,7 @@ export function OutboundSystem() {
   return (
     <div
       id="outbound"
-      className="mx-auto py-9 md:py-18 relative bg-bg border-t border-border"
+      className="mx-auto py-12 md:py-18 relative bg-bg border-t border-border"
     >
       <div className="relative mx-auto max-w-7xl bg-bg">
         <div className="mx-auto text-center mb-3 md:mb-6">

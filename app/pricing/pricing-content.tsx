@@ -93,7 +93,7 @@ export default function PricingContent() {
       </section>
 
       {/* Interactive ROI Calculator */}
-      <RoiCalculator className="py-9 md:py-18 bg-surface" />
+      <RoiCalculator className="py-12 md:py-18 bg-surface" />
 
       <CurvedLoop
         marqueeText="STOP LOSING REVENUE TO COMPETITORS ✦ NEVER MISS ANOTHER LEAD ✦ BOOK APPOINTMENTS 24/7 WITH AI ✦ TURN MISSED CALLS INTO REVENUE ✦ "

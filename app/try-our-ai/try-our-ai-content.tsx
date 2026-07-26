@@ -199,7 +199,7 @@ export default function TryOurAiContent() {
       </section>
 
       {/* ─── What to Expect ─── */}
-      <section className="w-full bg-surface py-9 md:py-18 relative z-10">
+      <section className="w-full bg-surface py-12 md:py-18 relative z-10">
         <div className="max-w-7xl mx-auto">
           <motion.div
             initial={{ opacity: 0, y: 20 }}

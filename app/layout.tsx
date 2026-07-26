@@ -103,7 +103,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${instrumentSerif.variable} ${bricolageGrotesque.variable} h-full antialiased`}
+      className={`${instrumentSerif.variable} ${bricolageGrotesque.variable} h-full antialiased sleek-scrollbar`}
       suppressHydrationWarning
     >
       <head>
@@ -115,7 +115,7 @@ export default function RootLayout({
         />
       </head>
       <body
-        className="min-h-full flex flex-col font-sans text-main relative overflow-x-hidden select-none"
+        className="min-h-full flex flex-col font-sans text-main relative overflow-x-hidden select-none sleek-scrollbar"
         suppressHydrationWarning
       >
         <SmoothScroll>

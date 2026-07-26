@@ -237,7 +237,7 @@ export default function AboutContent() {
       </section>
 
       {/* ─── Two-Person Team Section ─── */}
-      <TeamSection className="bg-bg py-9 md:py-18" />
+      <TeamSection className="bg-bg py-12 md:py-18" />
 
       {/* ─── Testimonials Section ─── */}
       <TestimonialsSection className="bg-surface" />

@@ -36,7 +36,7 @@ export default function IndustryCarousel() {
 
   return (
     <section
-      className="py-18 bg-surface relative overflow-hidden w-full px-2 md:px-0"
+      className="py-12 md:py-18 bg-surface relative overflow-hidden w-full px-2 md:px-0"
       id="industries"
     >
       <div className="mx-auto max-w-7xl w-full relative z-10">
@@ -51,7 +51,7 @@ export default function IndustryCarousel() {
           >
             <div className="h-px w-8 bg-brand/30" />
             <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
-              Built for your trade, not a template
+              Built for your industry
             </p>
             <div className="h-px w-8 bg-brand/30" />
           </motion.div>
@@ -74,7 +74,7 @@ export default function IndustryCarousel() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-sm sm:text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-5xl md:px-6"
+            className="text-sm sm:text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-6xl md:px-10"
           >
             Your business is not generic, and your AI should not be either. We
             train it on your industry's exact questions, emergencies, and
@@ -90,21 +90,21 @@ export default function IndustryCarousel() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5, delay: 0.1 }}
-          className="relative max-w-7xl mx-auto mb-4 px-10"
+          className="relative max-w-7xl mx-auto mb-4 px-7.75 md:px-10"
         >
           {/* Left Arrow Button */}
           <button
             onClick={() => scroll("left")}
-            className="absolute left-0 top-[5.5px] z-10 p-1.5 rounded-full border border-border bg-surface hover:bg-surface-2/50 text-main shadow-xs transition-all cursor-pointer flex items-center justify-center size-8"
+            className="absolute left-0 top-[3.25px] md:top-[5.5px] z-10 p-1 md:p-1.5 rounded-full border border-border bg-surface hover:bg-surface-2/50 text-main shadow-xs transition-all cursor-pointer flex items-center justify-center size-7 md:size-8"
             aria-label="Scroll left"
           >
-            <ChevronLeft className="w-4.5 h-4.5" />
+            <ChevronLeft className="w-4 h-4 md:w-4.5 md:h-4.5" />
           </button>
 
           {/* Tab Container */}
           <div
             ref={scrollRef}
-            className="flex items-center gap-2 overflow-x-auto cursor-pointer py-1 scrollbar-none snap-x snap-mandatory scroll-smooth w-full"
+            className="flex items-center gap-1.25 md:gap-2 overflow-x-auto cursor-pointer py-1 scrollbar-none snap-x snap-mandatory scroll-smooth w-full"
           >
             {industries.map((ind, idx) => (
               <button
@@ -117,7 +117,7 @@ export default function IndustryCarousel() {
                     inline: "center",
                   });
                 }}
-                className={`shrink-0 px-4 py-1.75 rounded-full text-sm font-semibold transition-all duration-200 border cursor-pointer snap-start ${
+                className={`shrink-0 px-2.5 py-1 md:px-4 md:py-1.75 rounded-full text-xs md:text-sm font-semibold transition-all duration-200 border cursor-pointer snap-start ${
                   activeIdx === idx
                     ? "bg-brand text-white border-brand shadow-sm"
                     : "bg-surface border-border text-muted hover:text-main hover:bg-surface-2/50"
@@ -131,10 +131,10 @@ export default function IndustryCarousel() {
           {/* Right Arrow Button */}
           <button
             onClick={() => scroll("right")}
-            className="absolute right-0 top-1.25 z-10 p-1.5 rounded-full border border-border bg-surface hover:bg-surface-2/50 text-main shadow-xs transition-all cursor-pointer flex items-center justify-center size-8"
+            className="absolute right-0 top-[3.25px] md:top-[5.5px] z-10 p-1 md:p-1.5 rounded-full border border-border bg-surface hover:bg-surface-2/50 text-main shadow-xs transition-all cursor-pointer flex items-center justify-center size-7 md:size-8"
             aria-label="Scroll right"
           >
-            <ChevronRight className="w-4.5 h-4.5" />
+            <ChevronRight className="w-4 h-4 md:w-4.5 md:h-4.5" />
           </button>
         </motion.div>
 
@@ -153,10 +153,10 @@ export default function IndustryCarousel() {
               animate={{ opacity: 1, x: 0 }}
               exit={{ opacity: 0, x: -20 }}
               transition={{ duration: 0.3 }}
-              className="bg-surface-2/50 border border-border rounded-3xl overflow-hidden grid grid-cols-1 md:grid-cols-12 h-full animate-fade-in-up"
+              className="bg-surface-2/50 border border-border rounded-3xl overflow-hidden  grid grid-cols-1 md:grid-cols-12 h-full animate-fade-in-up"
             >
               {/* Image side (md:col-span-6) */}
-              <div className="relative min-h-87.5 md:min-h-full w-full bg-surface-3 md:col-span-6">
+              <div className="relative h-48 sm:h-64 md:h-full md:min-h-full w-full bg-surface-3 md:col-span-6">
                 <Image
                   src={industries[activeIdx].image}
                   alt={industries[activeIdx].name}
@@ -165,46 +165,46 @@ export default function IndustryCarousel() {
                   className="object-cover"
                   priority
                 />
-                <div className="absolute inset-0 bg-linear-to-t from-brand/80 via-brand/20 to-transparent md:bg-linear-to-r md:to-accent/5 md:from-brand/5 md:via-brand/2" />
+                <div className="absolute inset-0 bg-linear-to-r to-accent/10 from-brand/10 via-brand/10" />
               </div>
 
               {/* Details side (md:col-span-6) */}
-              <div className="px-4 md:px-8 py-3 md:py-6 flex flex-col justify-between h-full md:col-span-6">
+              <div className="p-4 sm:p-6  flex flex-col justify-between h-full md:col-span-6">
                 <div>
-                  <span className="hidden md:inline-block text-xs font-sans font-bold uppercase tracking-wider text-brand bg-brand/5 px-2.5 py-1 rounded-md border border-brand/20 mb-4 animate-fade-in-up">
+                  <span className="inline-block text-[10px] sm:text-xs font-sans font-bold uppercase tracking-wider text-brand bg-brand/5 px-2 sm:px-2.5 py-0.5 sm:py-1 rounded-md border border-brand/20 mb-2 sm:mb-3 md:mb-4 animate-fade-in-up">
                     AI Front Desk for Service Businesses
                   </span>
-                  <h3 className="hidden md:block text-4xl md:text-5xl font-bold text-accent mb-2 animate-fade-in-up italic">
+                  <h3 className="text-3xl md:text-6xl font-bold text-accent mb-1.5 sm:mb-2 animate-fade-in-up italic">
                     {industries[activeIdx].name}
                   </h3>
-                  <p className="text-base md:text-lg text-main leading-tight font-semibold animate-fade-in-up">
+                  <p className="text-sm md:text-lg text-main leading-tight md:leading-snug font-semibold animate-fade-in-up">
                     {industries[activeIdx].tagline}
                   </p>
 
                   {/* How We Solve Your Lead Capture Problem */}
                   {caseStudy && (
-                    <div className="mb-4 animate-fade-in-up text-md text-muted font-medium leading-snug border-t border-border pt-4 mt-5">
-                      <p className="font-semibold text-brand text-md leading-snug mb-2">
+                    <div className="animate-fade-in-up border-t border-border pt-2.5 sm:pt-3.5 md:pt-4 mt-3 sm:mt-4 md:mt-5">
+                      <p className="font-bold text-brand text-sm md:text-md leading-tight md:leading-snug mb-1 sm:mb-1.5">
                         Common problems in lead capture
                       </p>
-                      <p className="text-sm md:text-base text-muted font-medium leading-snug">
+                      <p className="text-sm md:text-base text-muted font-medium leading-tight md:leading-snug">
                         {caseStudy.leak}
                       </p>
                     </div>
                   )}
 
                   {/* Checklists */}
-                  <div className="space-y-2 animate-fade-in-up text-md text-muted font-medium leading-snug border-t border-border pt-4 mt-5">
-                    <p className="font-semibold text-brand text-md leading-snug mb-3">
+                  <div className="animate-fade-in-up border-t border-border pt-2.5 sm:pt-3.5 md:pt-4 mt-3 sm:mt-4 md:mt-5">
+                    <p className="font-bold text-brand text-sm md:text-md leading-tight md:leading-snug mb-2 sm:mb-3">
                       Examples of questions AI asks (You approve every one.)
                     </p>
-                    <div className="space-y-2.5">
+                    <div className="space-y-2 md:space-y-3">
                       {industries[activeIdx].questions.map((q, qidx) => (
                         <div
                           key={qidx}
-                          className="flex items-start gap-2 text-sm md:text-base text-muted font-medium leading-snug"
+                          className="flex items-center gap-3 md:gap-4 text-sm md:text-base text-muted font-medium leading-tight md:leading-snug"
                         >
-                          <CircleCheckBig className="w-4 h-4 text-success-dark shrink-0 mt-0.75" />
+                          <CircleCheckBig className="w-3.25 h-3.25 sm:w-4 sm:h-4 text-success-dark shrink-0" />
                           <span>{q}</span>
                         </div>
                       ))}
@@ -212,15 +212,18 @@ export default function IndustryCarousel() {
                   </div>
                 </div>
 
-                <p className="border-t border-border pt-4 mt-5 animate-fade-in-up text-md text-muted font-medium">
-                  <span className="font-semibold text-brand">Outcome:</span>{" "}
-                  {industries[activeIdx].outcome}{" "}
+                <p className="border-t border-border pt-2.5 sm:pt-3.5 md:pt-4 mt-3 sm:mt-4 md:mt-5 animate-fade-in-up text-sm md:text-base text-muted font-medium leading-tight md:leading-snug">
+                  <span className="font-bold text-brand pr-1">Outcome:</span>
+                  <span className="pr-1">{industries[activeIdx].outcome}</span>
                   <Link
                     href={`/industries/${industries[activeIdx].id}`}
-                    className="inline-flex items-center gap-1.25 text-md hover:underline font-semibold text-accent hover:text-brand"
+                    className="inline-flex items-center gap-1 text-sm md:text-base hover:underline font-bold text-accent hover:text-brand"
                   >
                     Learn more
-                    <ExternalLink className="w-3.5 h-3.5" strokeWidth={2.5} />
+                    <ExternalLink
+                      className="w-3 sm:w-3.5 h-3 sm:h-3.5"
+                      strokeWidth={2.5}
+                    />
                   </Link>
                 </p>
               </div>

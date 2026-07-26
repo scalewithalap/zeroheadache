@@ -24,6 +24,10 @@ import {
   Send,
   Stethoscope,
   Building2,
+  Factory,
+  FolderKanban,
+  DollarSign,
+  BookOpen,
 } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
 import Link from "next/link";
@@ -41,6 +45,7 @@ type DropdownItem = {
 type NavLink = {
   name: string;
   href: string;
+  icon?: React.ReactNode;
   dropdown?: DropdownItem[];
 };
 
@@ -55,7 +60,7 @@ export default function Navbar() {
       setIsScrolled(window.scrollY > 20);
 
       const darkElements = document.querySelectorAll(
-        ".bg-zinc-950, .bg-zinc-900, .bg-main, .bg-muted",
+        ".bg-zinc-950, .bg-zinc-900, footer, [class*='bg-[#0b0b12]']",
       );
       let overDark = false;
       const headerHeight = 80;
@@ -73,6 +78,17 @@ export default function Navbar() {
     window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
+
+  useEffect(() => {
+    if (isMobileMenuOpen) {
+      document.body.style.overflow = "hidden";
+    } else {
+      document.body.style.overflow = "";
+    }
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [isMobileMenuOpen]);
 
   useEffect(() => {
     setIsMobileMenuOpen(false);
@@ -95,8 +111,14 @@ export default function Navbar() {
 
   const navLinks: NavLink[] = [
     {
+      name: "Pricing",
+      href: "/pricing",
+      icon: <DollarSign className="w-4 h-4 shrink-0" strokeWidth={2.5} />,
+    },
+    {
       name: "Solutions",
       href: "/solutions",
+      icon: <Zap className="w-4 h-4 shrink-0" strokeWidth={2.5} />,
       dropdown: [
         {
           name: "Speed-to-Lead",
@@ -121,6 +143,7 @@ export default function Navbar() {
     {
       name: "Industries",
       href: "/industries",
+      icon: <Factory className="w-4 h-4 shrink-0" strokeWidth={2.5} />,
       dropdown: industries.map((ind) => ({
         name: ind.name,
         href: `/industries/${ind.id}`,
@@ -128,15 +151,17 @@ export default function Navbar() {
         subtitle: ind.subtitle,
       })),
     },
-    { name: "Pricing", href: "/pricing" },
-    {
-      name: "Case Studies",
-      href: "/case-studies",
-    },
     {
       name: "Resources",
       href: "#",
+      icon: <BookOpen className="w-4 h-4 shrink-0" strokeWidth={2.5} />,
       dropdown: [
+        {
+          name: "Case Studies",
+          href: "/case-studies",
+          icon: <FolderKanban className="w-5 h-5 shrink-0" />,
+          subtitle: "Real business results",
+        },
         {
           name: "Integrations",
           href: "/integrations",
@@ -155,13 +180,12 @@ export default function Navbar() {
           icon: <UsersRound className="w-5 h-5 shrink-0" />,
           subtitle: "Our story & mission",
         },
-        {
-          name: "FAQs",
-          href: "/faq",
-          icon: <HelpCircle className="w-5 h-5 shrink-0" />,
-          subtitle: "Common questions",
-        },
       ],
+    },
+    {
+      name: "FAQs",
+      href: "/faq",
+      icon: <HelpCircle className="w-4 h-4 shrink-0" strokeWidth={2.5} />,
     },
   ];
 
@@ -169,14 +193,14 @@ export default function Navbar() {
     <>
       <header
         className={`fixed top-0 left-0 border-b right-0 z-50 transition-all duration-300 ${
-          isOverDarkSection
-            ? "bg-surface shadow-sm border-transparent py-2 md:py-2.5"
+          isMobileMenuOpen || isOverDarkSection
+            ? "bg-surface shadow-sm border-transparent py-2.5 md:py-3"
             : isScrolled
-              ? "bg-surface/30 shadow-sm backdrop-blur-lg border-transparent py-2 md:py-2.5"
+              ? "bg-surface/30 shadow-sm backdrop-blur-lg border-transparent py-2.5 md:py-3"
               : "bg-transparent border-border/80 backdrop-blur-md py-3 md:py-3.5"
         }`}
       >
-        <div className="mx-auto max-w-7xl flex items-center justify-between px-2 md:px-0">
+        <div className="mx-auto max-w-7xl flex items-center justify-between px-2 md:px-0 relative">
           {/* Logo */}
           <Link href="/" className="flex items-center">
             <Image
@@ -200,8 +224,9 @@ export default function Navbar() {
                   >
                     <Link
                       href={link.href}
-                      className="relative flex items-center gap-1 text-lg font-medium text-main hover:text-brand transition-colors duration-200 cursor-pointer group/nav py-0.5"
+                      className="relative flex items-center gap-1.25 text-lg font-medium text-main hover:text-brand transition-colors duration-200 cursor-pointer group/nav py-0.5"
                     >
+                      {link.icon && <span>{link.icon}</span>}
                       <span>{link.name}</span>
                       <span className="absolute bottom-0 left-0 w-full h-0.5 bg-brand translate-y-1 opacity-0 group-hover/dropdown:translate-y-0 group-hover/dropdown:opacity-100 transition-all duration-300 pointer-events-none" />
                     </Link>
@@ -254,8 +279,9 @@ export default function Navbar() {
                 <Link
                   key={link.name}
                   href={link.href}
-                  className="relative text-lg font-medium text-main hover:text-brand transition-colors duration-200 group/nav py-0.5"
+                  className="relative flex items-center gap-0.75 text-lg font-medium text-main hover:text-brand transition-colors duration-200 group/nav py-0.5"
                 >
+                  {link.icon && <span>{link.icon}</span>}
                   <span>{link.name}</span>
                   <span className="absolute bottom-0 left-0 w-full h-0.5 bg-brand translate-y-1 opacity-0 group-hover/nav:translate-y-0 group-hover/nav:opacity-100 transition-all duration-300 pointer-events-none" />
                 </Link>
@@ -283,19 +309,17 @@ export default function Navbar() {
           </div>
 
           {/* Mobile Menu Actions */}
-          <div className="flex md:hidden items-center gap-3">
-            <button
-              onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-              className="p-2 rounded-full border border-border/50 bg-surface cursor-pointer text-main"
-              aria-label="Toggle mobile menu"
-            >
-              {isMobileMenuOpen ? (
-                <X className="w-4 h-4" />
-              ) : (
-                <Menu className="w-4 h-4" />
-              )}
-            </button>
-          </div>
+          <button
+            onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+            className="cursor-pointer text-main block md:hidden"
+            aria-label="Toggle mobile menu"
+          >
+            {isMobileMenuOpen ? (
+              <X className="w-6 h-6" />
+            ) : (
+              <Menu className="w-6 h-6" />
+            )}
+          </button>
         </div>
       </header>
 
@@ -303,79 +327,81 @@ export default function Navbar() {
       <AnimatePresence>
         {isMobileMenuOpen && (
           <motion.div
-            initial={{ opacity: 0, y: -20 }}
+            initial={{ opacity: 0, y: -10 }}
             animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -20 }}
+            exit={{ opacity: 0, y: -10 }}
             transition={{ duration: 0.2 }}
-            className="fixed top-18 left-4 right-4 z-40 bg-surface border border-border/50 rounded-2xl shadow-xl p-6 md:hidden flex flex-col gap-6 max-h-[85vh] overflow-y-auto"
+            className="fixed inset-0 top-12 z-40 bg-surface border-t border-border/60 p-5 sm:p-8 md:hidden flex flex-col justify-between overflow-y-auto sleek-scrollbar pb-8"
           >
-            <nav className="flex flex-col gap-4">
-              {navLinks.map((link) => (
-                <React.Fragment key={link.name}>
-                  {link.dropdown ? (
-                    <div className="flex flex-col gap-2.5 border-b border-border/50 pb-2.5">
-                      <span className="text-lg font-bold text-main">
-                        {link.name}
-                      </span>
-                      <div className="flex flex-col gap-3 pl-4">
-                        {link.dropdown.map((subLink) => (
-                          <Link
-                            key={subLink.name}
-                            href={subLink.href}
-                            onClick={() => setIsMobileMenuOpen(false)}
-                            className={`flex ${
-                              subLink.subtitle
-                                ? "items-start gap-3"
-                                : "items-center gap-2.5"
-                            } text-base font-semibold text-muted hover:text-brand transition-colors duration-150`}
-                          >
-                            <div
-                              className={`${subLink.subtitle ? "mt-1" : ""}`}
-                            >
-                              {subLink.icon}
-                            </div>
-                            <div className="flex flex-col">
-                              <span>{subLink.name}</span>
-                              {subLink.subtitle && (
-                                <span className="text-xs font-normal text-muted/70 line-clamp-1">
-                                  {subLink.subtitle}
-                                </span>
-                              )}
-                            </div>
-                          </Link>
-                        ))}
-                      </div>
-                    </div>
-                  ) : (
-                    <Link
-                      href={link.href}
-                      onClick={() => setIsMobileMenuOpen(false)}
-                      className="text-lg font-medium text-main border-b border-border/50 pb-2"
-                    >
-                      {link.name}
-                    </Link>
-                  )}
-                </React.Fragment>
-              ))}
-            </nav>
-            <div className="flex flex-col gap-3 pt-2">
+            <div className="flex flex-row items-center gap-2.5 sm:gap-3.5 w-full pb-2">
               <Link
                 href="/try-our-ai"
                 onClick={() => setIsMobileMenuOpen(false)}
-                className="flex items-center justify-center border border-border/50 text-main py-3 rounded-xl font-semibold text-base"
+                className="flex-1 flex items-center justify-center gap-1.5 border-2 border-brand text-brand py-2.25 px-2.75 rounded-xl font-semibold text-md sm:text-lg whitespace-nowrap"
               >
-                <PhoneIncoming className="w-4 h-4" />
-                Try Our AI
+                <PhoneIncoming className="w-4 h-4" strokeWidth={2.5} />
+                Try our AI
               </Link>
               <Link
                 href="/book-a-call"
                 onClick={() => setIsMobileMenuOpen(false)}
-                className="flex items-center justify-center gap-2 bg-brand text-white py-3 rounded-xl font-semibold text-base"
+                className="flex-1 flex items-center justify-center gap-1.5 bg-brand text-white border-2 border-brand py-2.25 px-2.75 rounded-xl font-semibold text-md sm:text-lg whitespace-nowrap"
               >
                 Book a Call
-                <ArrowRight className="w-4.5 h-4.5" />
+                <ArrowRight className="w-4.5 h-4.5" strokeWidth={2.5} />
               </Link>
             </div>
+            <nav className="flex flex-col -mt-1">
+              {navLinks.map((link, idx) => {
+                const isLast = idx === navLinks.length - 1;
+                return (
+                  <React.Fragment key={link.name}>
+                    {link.dropdown ? (
+                      <div
+                        className={`flex flex-col gap-3 ${isLast ? "" : "border-b border-border"} pb-1`}
+                      >
+                        <span className="text-lg font-bold text-main pt-4">
+                          {link.name}
+                        </span>
+                        <div className="flex flex-col gap-3.5 pl-4 pb-4">
+                          {link.dropdown.map((subLink) => (
+                            <Link
+                              key={subLink.name}
+                              href={subLink.href}
+                              onClick={() => setIsMobileMenuOpen(false)}
+                              className="flex items-center gap-3 text-sm font-semibold text-muted hover:text-brand transition-colors duration-150"
+                            >
+                              {subLink.icon}
+                              <div className="flex flex-col">
+                                <span className="leading-tight">
+                                  {subLink.name}
+                                </span>
+                                {subLink.subtitle && (
+                                  <span className="text-xs font-medium text-muted/80 line-clamp-1 leading-tight">
+                                    {subLink.subtitle}
+                                  </span>
+                                )}
+                              </div>
+                            </Link>
+                          ))}
+                        </div>
+                      </div>
+                    ) : (
+                      <Link
+                        href={link.href}
+                        onClick={() => setIsMobileMenuOpen(false)}
+                        className={`text-lg font-semibold text-main flex items-center gap-1 ${isLast ? "py-3" : "border-b border-border py-3"}`}
+                      >
+                        {link.icon && (
+                          <span className="text-main">{link.icon}</span>
+                        )}
+                        <span>{link.name}</span>
+                      </Link>
+                    )}
+                  </React.Fragment>
+                );
+              })}
+            </nav>
           </motion.div>
         )}
       </AnimatePresence>

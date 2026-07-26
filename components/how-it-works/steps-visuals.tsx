@@ -22,19 +22,13 @@ import {
 // ---------------------------------------------------------------------------
 export function ConnectAndGoLiveVisual() {
   const nodes = [
+    // --- Tier 1 (Inner Ring: 125px) ---
     {
       src: "/logos/hubspot.svg",
       name: "HubSpot",
       angle: 0,
       type: "crm",
       radius: 130,
-    },
-    {
-      src: "/logos/messenger.svg",
-      name: "Messenger",
-      angle: 45,
-      type: "channel",
-      radius: 185,
     },
     {
       src: "/logos/salesforce.svg",
@@ -44,25 +38,11 @@ export function ConnectAndGoLiveVisual() {
       radius: 130,
     },
     {
-      src: "/logos/whatsapp.svg",
-      name: "WhatsApp",
-      angle: 135,
-      type: "channel",
-      radius: 185,
-    },
-    {
       src: "/logos/jobnimbus.svg",
       name: "JobNimbus",
       angle: 180,
       type: "crm",
       radius: 130,
-    },
-    {
-      src: "/logos/instagram.svg",
-      name: "Instagram",
-      angle: 225,
-      type: "channel",
-      radius: 185,
     },
     {
       src: "/logos/zoho.svg",
@@ -71,20 +51,72 @@ export function ConnectAndGoLiveVisual() {
       type: "crm",
       radius: 130,
     },
+
+    // --- Tier 2 (Mid Ring: 185px) ---
     {
-      src: "",
-      icon: PhoneIncoming,
-      name: "Call",
+      src: "/logos/messenger.svg",
+      name: "Messenger",
+      angle: 45,
+      type: "channel",
+      radius: 180,
+    },
+    {
+      src: "/logos/whatsapp.svg",
+      name: "WhatsApp",
+      angle: 135,
+      type: "channel",
+      radius: 180,
+    },
+    {
+      src: "/logos/instagram.svg",
+      name: "Instagram",
+      angle: 225,
+      type: "channel",
+      radius: 180,
+    },
+    {
+      src: "/logos/telegram.svg",
+      name: "Telegram",
       angle: 315,
       type: "channel",
-      radius: 185,
+      radius: 180,
+    },
+
+    // --- Tier 3 (Outer Ring: 245px) ---
+    {
+      src: "/logos/pipedrive.svg",
+      name: "Pipedrive",
+      angle: 20,
+      type: "crm",
+      radius: 245,
+    },
+    {
+      src: "/logos/servicetitan.webp",
+      name: "ServiceTitan",
+      angle: 162,
+      type: "crm",
+      radius: 250,
+    },
+    {
+      src: "/logos/jobber.webp",
+      name: "Jobber",
+      angle: 200,
+      type: "crm",
+      radius: 252,
+    },
+    {
+      src: "/logos/google.svg",
+      name: "Google",
+      angle: 338,
+      type: "channel",
+      radius: 245,
     },
   ];
 
   return (
-    <div className="relative w-full min-h-78 md:absolute md:inset-0 flex items-center justify-center overflow-hidden">
+    <div className="relative w-full min-h-60 sm:min-h-70 md:absolute md:inset-0 flex items-center justify-center overflow-hidden">
       {/* Base container */}
-      <motion.div className="relative flex items-center justify-center w-full h-full scale-[0.85] md:scale-100 origin-center">
+      <motion.div className="relative flex items-center justify-center w-full h-full scale-[0.6] sm:scale-[0.82] md:scale-100 origin-center">
         {/* SVG Network Paths with Bezier Curves */}
         <svg className="absolute inset-0 w-full h-full pointer-events-none">
           <defs>
@@ -187,20 +219,13 @@ export function ConnectAndGoLiveVisual() {
               >
                 <div className="flex flex-col items-center">
                   <div className="size-14 rounded-2xl bg-white/80 backdrop-blur-md border border-white/40 shadow-xl flex items-center justify-center relative group hover:border-brand/50 transition-colors">
-                    {node.icon ? (
-                      <node.icon
-                        className="size-7 text-brand drop-shadow-sm"
-                        strokeWidth={1.5}
-                      />
-                    ) : (
-                      <Image
-                        src={node.src}
-                        alt={node.name}
-                        width={26}
-                        height={26}
-                        className="object-contain drop-shadow-sm"
-                      />
-                    )}
+                    <Image
+                      src={node.src}
+                      alt={node.name}
+                      width={26}
+                      height={26}
+                      className="object-contain drop-shadow-sm"
+                    />
                   </div>
                   <span className="text-[10px] font-sans font-bold uppercase tracking-widest text-slate-700 mt-2 bg-white/50 px-2 py-0.5 rounded-md backdrop-blur-sm shadow-sm">
                     {node.name}
@@ -277,11 +302,11 @@ export function AnswerAndQualifyVisual() {
           if (index <= fullText.length) {
             setTypedText(fullText.slice(0, index));
             const char = fullText.charAt(index - 1);
-            let delay = Math.random() * 30 + 15; // standard typing speed (15ms to 45ms)
+            let delay = Math.random() * 20 + 10; // standard typing speed (15ms to 45ms)
             if (char === "," || char === ";") {
-              delay = 220; // Pause at comma
+              delay = 200; // Pause at comma
             } else if (char === "." || char === "?" || char === "!") {
-              delay = 500; // Longer pause at punctuation boundaries
+              delay = 400; // Longer pause at punctuation boundaries
             }
             typeTimeout = setTimeout(() => {
               typeTextHelper(index + 1);
@@ -317,7 +342,7 @@ export function AnswerAndQualifyVisual() {
   return (
     <div className="relative w-full h-auto md:absolute md:inset-0 flex items-center justify-center p-1.75 md:p-2 overflow-hidden">
       {/* Outer Glassmorphic Browser Mockup */}
-      <div className="w-full h-full bg-white/70 rounded-2xl border border-border shadow-md overflow-hidden flex flex-col md:aspect-video relative z-10">
+      <div className="w-full h-60 sm:h-75 md:h-auto md:min-h-88 bg-white/70 rounded-2xl border border-border shadow-md overflow-hidden flex flex-col md:aspect-video relative z-10">
         {/* Header bar */}
         <div className="bg-slate-50/80 px-3 sm:px-4 py-2 sm:py-2.5 border-b border-border flex items-center justify-between">
           <div className="flex items-center gap-2 sm:gap-2.5">
@@ -339,7 +364,7 @@ export function AnswerAndQualifyVisual() {
         {/* Workspace splitting Voice Wave (Left) & Chat Bubbles (Right) */}
         <div className="flex-1 grid grid-cols-5 p-2 sm:p-3 gap-2 sm:gap-3 overflow-hidden">
           {/* Left panel: Voice Call status & animated waveform */}
-          <div className="col-span-2 bg-white rounded-xl border border-border shadow-sm p-2.5 sm:p-4 flex flex-col justify-between items-center relative overflow-hidden">
+          <div className="col-span-2 bg-white h-full min-h-45 md:min-h-70 rounded-xl border border-border shadow-sm p-2.5 sm:p-4 flex flex-col justify-between items-center relative overflow-hidden">
             <div className="text-center z-10 w-full">
               <span className="text-[8px] sm:text-[9px] font-sans font-bold uppercase tracking-widest text-muted/80 block mb-0.5 sm:mb-1">
                 Texas • Active Line
@@ -436,19 +461,28 @@ export function AnswerAndQualifyVisual() {
               {stage === 0 && '"electrician free tonight? panel dead..."'}
               {stage === 1 && '"checking available slots & dispatch list..."'}
               {stage === 2 && '"we have emergency slots open are you ..."'}
-              {stage === 3 && '"yes, home panel when will they arrive..."'}
+              {stage === 3 && (
+                <>
+                  <span className="hidden md:inline">
+                    "yes, home panel when will they arrive..."
+                  </span>
+                  <span className="inline md:hidden">
+                    "we have emergency slots open are you ..."
+                  </span>
+                </>
+              )}
             </div>
           </div>
 
           {/* Right panel: Chat messages rendering sequentially */}
-          <div className="col-span-3 bg-slate-50/50 rounded-xl border border-border items-center p-2 sm:p-3 flex flex-col gap-2 sm:gap-2.5 justify-end overflow-hidden shadow-inner">
+          <div className="col-span-3 bg-slate-50/50 rounded-xl h-full min-h-45 md:min-h-70 border border-border items-center p-2 sm:p-3 flex flex-col gap-2 sm:gap-2.5 justify-start overflow-hidden shadow-inner">
             <AnimatePresence initial={false}>
               {/* User message */}
               {stage >= 0 && (
                 <motion.div
                   key="msg-1"
                   layout
-                  className="bg-white border border-border/70 rounded-2xl rounded-tl-sm p-2 sm:p-3 max-w-[85%] sm:max-w-[80%] self-start shadow-sm"
+                  className="bg-white border border-border/70 rounded-2xl rounded-tl-sm p-2 sm:p-3 max-w-[88%] sm:max-w-[80%] self-start shadow-sm"
                   initial={{ opacity: 0, y: 15, scale: 0.9 }}
                   animate={{ opacity: 1, y: 0, scale: 1 }}
                 >
@@ -459,7 +493,8 @@ export function AnswerAndQualifyVisual() {
                     </span>
                   </div>
                   <p className="text-[11px] sm:text-xs text-muted font-medium leading-snug">
-                    Do you have an electrician free tonight? Panel is dead.
+                    Do you have a skilled electrician free tonight? Panel is
+                    dead.
                   </p>
                 </motion.div>
               )}
@@ -468,15 +503,10 @@ export function AnswerAndQualifyVisual() {
               {stage === 1 && (
                 <motion.div
                   key="msg-typing"
-                  layout
                   className="bg-brand/5 border border-brand/10 rounded-2xl rounded-tr-sm px-3 sm:px-4 py-2 sm:py-3 self-end flex items-center gap-1.5"
-                  initial={{ opacity: 0, y: 15 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  exit={{
-                    opacity: 0,
-                    scale: 0.9,
-                    transition: { duration: 0.2 },
-                  }}
+                  initial={{ opacity: 0, x: 30 }}
+                  animate={{ opacity: 1, x: 0 }}
+                  exit={{ opacity: 0, transition: { duration: 0 } }}
                 >
                   <motion.div
                     className="size-1.5 bg-brand rounded-full"
@@ -504,9 +534,9 @@ export function AnswerAndQualifyVisual() {
               {stage >= 2 && (
                 <motion.div
                   key="msg-2"
-                  className="bg-brand text-white rounded-2xl rounded-tr-sm p-2 sm:p-3 max-w-[85%] sm:max-w-[80%] self-end shadow-lg shadow-brand/20"
-                  initial={{ opacity: 0, y: 15, scale: 0.9 }}
-                  animate={{ opacity: 1, y: 0, scale: 1 }}
+                  className="bg-brand text-white rounded-2xl rounded-tr-sm p-2 sm:p-3 max-w-[88%] sm:max-w-[80%] self-end shadow-lg shadow-brand/20"
+                  initial={{ opacity: 0, x: 30 }}
+                  animate={{ opacity: 1, x: 0 }}
                 >
                   <div className="flex items-center gap-1 mb-0.5 sm:mb-1 text-white/90">
                     <BotMessageSquare className="h-3 w-3 sm:h-3.5 sm:w-3.5" />
@@ -530,7 +560,7 @@ export function AnswerAndQualifyVisual() {
                 <motion.div
                   key="msg-3"
                   layout
-                  className="bg-white hidden md:block border border-border/70 rounded-2xl rounded-tl-sm p-2 sm:p-3 max-w-[85%] sm:max-w-[80%] self-start shadow-sm"
+                  className="hidden md:block bg-white border border-border/70 rounded-2xl rounded-tl-sm p-2 sm:p-3 max-w-[88%] sm:max-w-[80%] self-start shadow-sm"
                   initial={{ opacity: 0, y: 15, scale: 0.9 }}
                   animate={{ opacity: 1, y: 0, scale: 1 }}
                 >
@@ -825,20 +855,20 @@ export function ProveAndProtectVisual() {
       {/* Outer Glassmorphic Browser Mockup */}
       <div className="w-full h-auto md:h-full bg-white/70 rounded-2xl border border-border shadow-md overflow-hidden flex flex-col md:aspect-video relative z-10">
         {/* Header bar */}
-        <div className="bg-slate-50/80 px-3 sm:px-4 py-2 sm:py-2.5 border-b border-border flex items-center justify-between">
-          <div className="flex items-center gap-2 sm:gap-2.5">
+        <div className="bg-slate-50/80 px-2.5 sm:px-4 py-2 sm:py-2.5 border-b border-border flex items-center justify-between">
+          <div className="flex items-center gap-1.5 sm:gap-2.5">
             <div className="flex gap-1.5">
               <div className="size-2 sm:size-2.5 rounded-full bg-red-500" />
               <div className="size-2 sm:size-2.5 rounded-full bg-amber-500" />
               <div className="size-2 sm:size-2.5 rounded-full bg-green-500" />
             </div>
             <span className="text-xs sm:text-sm font-bold uppercase tracking-wider text-muted/80">
-              Real-Time Dashboard
+              Dashboard
             </span>
           </div>
-          <div className="flex items-center gap-1 bg-brand/5 border border-brand/20 px-1.5 sm:px-2 py-0.5 sm:py-1 rounded-md text-[10px] sm:text-xs font-bold text-brand shadow-sm">
+          <div className="flex items-center gap-1 bg-brand/5 border border-brand/20 px-1.5 sm:px-2 py-0.5 sm:py-1 rounded-md text-[9px] sm:text-[11px] md:text-xs font-bold text-brand shadow-sm">
             <ShieldCheck className="size-3 sm:size-3.25" />
-            <span>30-Day Performance Guarantee</span>
+            <span className="truncate">30-Day Performance Guarantee</span>
           </div>
         </div>
 
@@ -847,12 +877,12 @@ export function ProveAndProtectVisual() {
           {/* Left Col: Charts & Gauge */}
           <div className="flex flex-col gap-2 sm:gap-3 justify-between h-full">
             {/* Animated SVG Area Chart */}
-            <div className="bg-white p-2.5 sm:p-3 rounded-xl border border-border shadow-sm flex flex-col justify-between flex-1 relative overflow-hidden">
+            <div className="bg-white p-2 sm:p-3 rounded-xl border border-border shadow-sm flex flex-col justify-between flex-1 relative overflow-hidden">
               <div className="flex justify-between items-center">
-                <span className="text-[10px] sm:text-xs font-bold uppercase tracking-wide text-muted/80">
-                  Lead Conversion Rate
+                <span className="text-[9px] sm:text-[11px] md:text-xs font-bold uppercase tracking-wide text-muted/80">
+                  Lead Conversion
                 </span>
-                <span className="text-[9px] sm:text-xs bg-success-dark/5 text-success-dark px-1 sm:px-1.5 py-0.5 rounded-sm font-bold border border-success-dark/15">
+                <span className="text-[8px] sm:text-[10px] md:text-xs bg-success-dark/5 text-success-dark px-1 sm:px-1.5 py-0.5 rounded-sm font-bold border border-success-dark/15">
                   Live
                 </span>
               </div>
@@ -1048,28 +1078,28 @@ export function ProveAndProtectVisual() {
                 </svg>
               </div>
               <div className="flex justify-between items-center mt-1 sm:mt-1.5 z-10">
-                <div className="text-[10px] sm:text-xs text-muted/80 font-semibold flex items-center gap-0.5 sm:gap-1">
+                <div className="text-[9px] sm:text-[11px] md:text-xs text-muted/80 font-semibold flex items-center gap-0.5 sm:gap-1">
                   <CircleCheckBig className="size-3 sm:size-3.25" />
                   <span>Avg. Response</span>
                 </div>
-                <div className="text-xs sm:text-sm font-black text-accent gap-0.5">
+                <div className="text-[11px] sm:text-xs md:text-sm font-black text-accent gap-0.5">
                   <span>&lt; 7.5s</span>
                 </div>
               </div>
             </div>
 
             {/* Animated Circular Gauge */}
-            <div className="bg-white p-2.5 sm:p-3 rounded-xl border border-border shadow-sm flex items-center justify-between h-14 sm:h-16.25">
+            <div className="bg-white p-2 sm:p-3 rounded-xl border border-border shadow-sm flex items-center justify-between h-13 sm:h-15 md:h-16.25">
               <div>
-                <span className="text-[10px] sm:text-xs font-bold uppercase tracking-wide text-muted/80 block">
+                <span className="text-[9px] sm:text-[11px] md:text-xs font-bold uppercase tracking-wide text-muted/80 block">
                   Target SLA Hit
                 </span>
-                <div className="text-xs sm:text-md font-black text-success-dark leading-tight">
+                <div className="text-xs sm:text-sm md:text-base font-black text-success-dark leading-tight">
                   100%
                 </div>
               </div>
 
-              <div className="relative size-8 sm:size-10.5">
+              <div className="relative size-8.5 md:size-10.5">
                 <svg viewBox="0 0 36 36" className="w-full h-full -rotate-90">
                   <defs>
                     <linearGradient
@@ -1102,26 +1132,29 @@ export function ProveAndProtectVisual() {
                   />
                 </svg>
                 <div className="absolute inset-0 flex items-center justify-center text-brand drop-shadow-[0_2px_4px_rgba(4,0,225,0.2)]">
-                  <ShieldCheck className="size-3.5 sm:size-4.5" />
+                  <CircleCheckBig
+                    className="size-3.75 md:size-4.75"
+                    strokeWidth={2.5}
+                  />
                 </div>
               </div>
             </div>
           </div>
 
           {/* Right Col: Revenue Bar Chart */}
-          <div className="bg-white p-2.5 sm:p-4 rounded-xl border border-border shadow-sm flex flex-col h-full relative overflow-hidden">
-            <span className="text-[10px] sm:text-xs font-bold uppercase tracking-wide text-muted/80 mb-1 sm:mb-2">
+          <div className="bg-white p-2 sm:p-4 rounded-xl border border-border shadow-sm flex flex-col h-full relative overflow-hidden">
+            <span className="text-[9px] sm:text-[11px] md:text-xs font-bold uppercase tracking-wide text-muted/80 mb-0.5 sm:mb-2">
               Revenue Secured
             </span>
 
-            <div className="text-lg sm:text-2xl font-black text-brand mb-0.5 sm:mb-1 flex items-center justify-between">
+            <div className="text-base sm:text-xl md:text-2xl font-black text-brand mb-0.5 sm:mb-1 flex items-center gap-1 md:gap-2">
               $42,500
-              <div className="text-[9px] sm:text-xs font-bold text-success-dark bg-success-dark/5 px-1.5 sm:px-2 py-0.5 sm:py-1 rounded-md flex items-center gap-0.5 sm:gap-1 border border-success-dark/15">
-                <TrendingUp className="size-3 sm:size-4" />
+              <div className="text-[8px] sm:text-[10px] md:text-xs font-bold text-success-dark bg-success-dark/5 px-1 sm:px-2 py-0.5 rounded-md flex items-center gap-0.5 sm:gap-1 border border-success-dark/15">
+                <TrendingUp className="size-2.5 sm:size-3.5 md:size-4" />
                 <span>+34%</span>
               </div>
             </div>
-            <div className="text-[9px] sm:text-xs font-medium text-muted/80 mb-2 sm:mb-2.5 leading-tight">
+            <div className="text-[8px] sm:text-[10px] md:text-xs font-medium text-muted/80 mb-1.5 sm:mb-2.5 leading-tight">
               Recovered this quarter.
             </div>
 
@@ -1138,7 +1171,7 @@ export function ProveAndProtectVisual() {
                   key={i}
                   className="flex-1 flex flex-col justify-end items-center gap-1 sm:gap-1.5 h-full group"
                 >
-                  <div className="w-full bg-brand/5 rounded-sm relative overflow-hidden flex items-end h-full min-h-16 sm:min-h-20">
+                  <div className="w-full bg-brand/5 rounded-sm relative overflow-hidden flex items-end h-full min-h-14 sm:min-h-18 md:min-h-20">
                     <motion.div
                       className="w-full bg-brand/80 rounded-sm group-hover:bg-brand transition-colors relative"
                       initial={{ height: 0 }}
@@ -1153,7 +1186,7 @@ export function ProveAndProtectVisual() {
                       <div className="absolute inset-0 bg-linear-to-t from-black/10 to-transparent" />
                     </motion.div>
                   </div>
-                  <span className="text-[7px] sm:text-[8px] text-muted/80 font-bold uppercase tracking-wider">
+                  <span className="text-[7px] sm:text-[9px] md:text-[8px] text-muted/80 font-bold uppercase tracking-wider">
                     {item.label}
                   </span>
                 </div>

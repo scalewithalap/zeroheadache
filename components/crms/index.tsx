@@ -81,7 +81,7 @@ export default function CrmPartnersSection() {
     <section
       ref={containerRef}
       id="crms"
-      className="relative py-18 overflow-hidden bg-bg w-full px-2 md:px-0"
+      className="relative py-12 md:py-18 overflow-hidden bg-bg w-full px-2 md:px-0"
     >
       {/* Header */}
       <div className="text-center mb-4 md:mb-8 relative">
@@ -94,7 +94,10 @@ export default function CrmPartnersSection() {
         >
           <div className="h-px w-8 bg-brand/30" />
           <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
-            Zero-Friction Integration with 35+ CRMs
+            <span className="hidden md:block">
+              Zero-Friction Integration with 35+ CRMs
+            </span>
+            <span className="inline md:hidden">Integrates with 35+ CRMs</span>
           </p>
           <div className="h-px w-8 bg-brand/30" />
         </motion.div>
@@ -137,7 +140,7 @@ export default function CrmPartnersSection() {
               },
             },
           }}
-          className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-8 gap-4"
+          className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-8 gap-2.5 md:gap-4"
         >
           {partners.map((partner) => (
             <motion.div
@@ -151,7 +154,7 @@ export default function CrmPartnersSection() {
               className="group relative"
             >
               <div
-                className="relative p-4 rounded-2xl border bg-surface/80 backdrop-blur-xs transition-all duration-300 flex flex-col items-center justify-center h-28 cursor-pointer select-none overflow-hidden"
+                className="relative md:p-4 rounded-2xl border bg-surface/80 backdrop-blur-xs transition-all duration-300 flex flex-col items-center justify-center h-28 cursor-pointer select-none overflow-hidden"
                 style={{
                   borderColor:
                     hoveredCrm === partner.name
@@ -172,7 +175,7 @@ export default function CrmPartnersSection() {
                 />
 
                 {/* Logo Image */}
-                <div className="relative h-12 w-24 flex items-center justify-center mb-2.5 mt-0.5">
+                <div className="relative h-8 w-8 md:h-12 md:w-24 flex items-center justify-center mb-2.5 mt-0.5">
                   <img
                     src={partner.logo}
                     alt={partner.name}
@@ -186,7 +189,7 @@ export default function CrmPartnersSection() {
 
                 {/* Partner Name */}
                 <span
-                  className="text-sm text-center font-semibold leading-tight tracking-wide transition-colors duration-300"
+                  className="wrap-break-word text-xs md:text-sm text-center font-semibold leading-tight tracking-wide transition-colors duration-300 overflow-hidden"
                   style={{
                     color:
                       hoveredCrm === partner.name
@@ -233,29 +236,29 @@ export default function CrmPartnersSection() {
           initial={{ opacity: 0, y: 25 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 25 }}
           transition={{ duration: 0.6, delay: 0.5 }}
-          className="relative p-6 rounded-3xl border border-success-dark/20 bg-success-dark/3 hover:bg-success-dark/5 transition-colors duration-300 flex flex-col sm:flex-row items-center gap-4 sm:gap-6 text-center sm:text-left overflow-hidden group"
+          className="relative p-4 md:p-6 rounded-3xl border border-success-dark/20 bg-success-dark/3 hover:bg-success-dark/5 transition-colors duration-300 flex flex-col sm:flex-row items-center gap-2.5 md:gap-5 text-center sm:text-left overflow-hidden group"
         >
           {/* Animated decorative pulse */}
           <div className="absolute -right-16 -top-16 w-32 h-32 bg-success-dark/10 rounded-full blur-2xl group-hover:scale-150 transition-transform duration-500 pointer-events-none" />
 
           {/* Google Sheets Icon Container */}
-          <div className="relative shrink-0 w-16 h-16 flex items-center justify-center bg-white rounded-xl shadow-md border border-success-dark/10 transition-transform duration-300">
+          <div className="relative shrink-0 w-14 h-14 md:w-16 md:h-16 flex items-center justify-center bg-white rounded-xl shadow-md border border-success-dark/10 transition-transform duration-300">
             <img
               src="/logos/googlesheets.svg"
               alt="Google Sheets"
-              className="object-contain group-hover:scale-105 w-10 h-10"
+              className="object-contain group-hover:scale-105 w-8 h-8 md:w-10 md:h-10"
             />
           </div>
 
-          <div className="flex-1">
-            <h4 className="text-2xl md:text-3xl font-bold text-brand mb-1">
-              No real CRM yet? No problem.{" "}
+          <div className="flex-1 w-full">
+            <h4 className="text-2xl md:text-3xl font-bold text-brand mb-2.5 md:mb-1 leading-7.5 md:leading-snug">
+              No real CRM yet? No problem. <br className="inline md:hidden" />
               <span className="underline underline-offset-2 decoration-accent decoration-[1.75px]">
                 We've got you covered.
               </span>
               🤝
             </h4>
-            <p className="text-md text-muted font-medium leading-snug">
+            <p className="text-sm md:text-base text-muted font-medium leading-tight md:leading-snug">
               Every plan includes Google Sheets as a free fallback. Your
               bookings land in a Sheets file from day one, and we wire up a real
               CRM whenever you are ready.

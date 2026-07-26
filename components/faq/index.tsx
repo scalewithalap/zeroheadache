@@ -22,7 +22,7 @@ export function FaqAccordion({ faqs }: { faqs: FaqItem[] }) {
   const [openIdx, setOpenIdx] = useState<number | null>(0);
 
   return (
-    <div className="space-y-4 max-w-5xl mx-auto">
+    <div className="space-y-3 sm:space-y-4 max-w-5xl mx-auto">
       {faqs.map((faq, idx) => {
         const isOpen = openIdx === idx;
         return (
@@ -36,24 +36,26 @@ export function FaqAccordion({ faqs }: { faqs: FaqItem[] }) {
               delay: idx * 0.02,
               ease: "easeOut",
             }}
-            className="border border-border rounded-2xl bg-surface overflow-hidden transition-all duration-200"
+            className="border border-border rounded-xl sm:rounded-2xl bg-surface overflow-hidden transition-all duration-200 shadow-xs"
           >
             <button
               onClick={() => setOpenIdx(isOpen ? null : idx)}
-              className="w-full flex justify-between items-center p-6 text-left cursor-pointer group"
+              className="w-full flex justify-between items-center p-3.5 sm:p-5 md:p-6 text-left cursor-pointer group gap-2.5 sm:gap-4"
               aria-expanded={isOpen}
             >
               <span
-                className={`text-lg font-semibold group-hover:text-brand ${isOpen ? "text-accent" : "text-main"} transition-colors duration-200 flex items-center gap-1.5`}
+                className={`text-sm sm:text-base md:text-lg font-semibold group-hover:text-brand ${isOpen ? "text-accent" : "text-main"} transition-colors duration-200 flex items-center gap-2 sm:gap-2.5 leading-tight md:leading-snug`}
               >
-                <HelpCircleIcon className="w-4.25 h-4.25" />
-                {faq.question}
+                <HelpCircleIcon
+                  className={`w-4 h-4 sm:w-4.5 sm:h-4.5 shrink-0 group-hover:text-brand ${isOpen ? "text-accent" : "text-main"}`}
+                />
+                <span>{faq.question}</span>
               </span>
-              <div className="p-1 rounded-full bg-bg border border-border ml-4 shrink-0 text-main">
+              <div className="p-0.75 md:p-1 rounded-full bg-bg border border-border shrink-0 text-main">
                 {isOpen ? (
-                  <Minus className="w-4 h-4" />
+                  <Minus className="w-3.25 h-3.25 sm:w-4 sm:h-4" />
                 ) : (
-                  <Plus className="w-4 h-4" />
+                  <Plus className="w-3.25 h-3.25 sm:w-4 sm:h-4" />
                 )}
               </div>
             </button>
@@ -67,7 +69,7 @@ export function FaqAccordion({ faqs }: { faqs: FaqItem[] }) {
                   transition={{ duration: 0.2, ease: "easeInOut" }}
                   className="overflow-hidden"
                 >
-                  <div className="px-6 pb-6 text-md text-muted leading-relaxed font-medium border-t border-border pt-4">
+                  <div className="px-3.5 sm:px-5 md:px-6 pb-3.5 sm:pb-5 md:pb-6 text-sm md:text-lg text-muted leading-snug md:leading-normal font-medium border-t border-border pt-3 sm:pt-4">
                     {faq.answer}
                   </div>
                 </motion.div>
@@ -105,7 +107,7 @@ export default function Faq({ className, faqs = homeFaqs }: FaqProps) {
 
   return (
     <section
-      className={`py-18 z-10 w-full px-2 md:px-0 ${className || "bg-bg -mt-54"}`}
+      className={`py-12 md:py-18 z-10 w-full px-2 md:px-0 ${className || "bg-bg -mt-56"}`}
       id="faq"
     >
       {/* Inject JSON-LD Schema */}
@@ -146,7 +148,7 @@ export default function Faq({ className, faqs = homeFaqs }: FaqProps) {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-sm sm:text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-5xl md:px-6"
+            className="text-sm sm:text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-4xl md:px-10"
           >
             Setup, pricing, what the AI can and cannot say, who owns your data,
             and how the guarantee actually works. If something here does not
@@ -177,9 +179,9 @@ export default function Faq({ className, faqs = homeFaqs }: FaqProps) {
 
         {/* FAQ Accordion List */}
         {filteredFaqs.length > 0 ? (
-          <div className="space-y-8">
+          <div>
             <FaqAccordion faqs={filteredFaqs} />
-            <div className="text-center mt-8">
+            <div className="text-center mt-3 md:mt-6">
               <Link
                 href="/faq"
                 className="inline-flex items-center gap-2 text-brand font-semibold hover:underline"

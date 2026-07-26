@@ -189,12 +189,12 @@ export default function ChannelsGrid() {
       name: "Telegram DMs",
       eyebrow: "CHAT",
       icon: (
-        <div className="relative w-10 h-10 flex items-center justify-center">
+        <div className="relative w-5 h-5 flex items-center justify-center">
           <Image
             src="/logos/telegram.svg"
             alt="Telegram"
             fill
-            sizes="30px"
+            sizes="20px"
             className="object-contain brightness-0 invert"
           />
         </div>
@@ -257,7 +257,7 @@ export default function ChannelsGrid() {
   return (
     <section
       id="channels"
-      className="bg-surface py-18 relative overflow-hidden w-full px-2 md:px-0"
+      className="bg-surface py-12 md:py-18 relative overflow-hidden w-full px-2 md:px-0"
       ref={sectionRef}
     >
       <div className="mx-auto max-w-7xl w-full relative z-10">
@@ -302,7 +302,7 @@ export default function ChannelsGrid() {
         </div>
 
         {/* 10 Channels Bento Grid */}
-        <div className="grid grid-flow-row-dense grid-cols-1 md:grid-cols-2 lg:grid-cols-4 auto-rows-[300px] sm:auto-rows-[280px] gap-4 md:gap-6">
+        <div className="grid grid-flow-row-dense grid-cols-1 md:grid-cols-2 lg:grid-cols-4 auto-rows-75 sm:auto-rows-70 gap-4 md:gap-6">
           {channels.map((channel, idx) => (
             <motion.div
               key={channel.name}
@@ -349,10 +349,10 @@ export default function ChannelsGrid() {
 
                 {/* Bottom Content */}
                 <div className="mt-auto">
-                  <h3 className="text-2xl md:text-3xl font-bold text-white mb-2 leading-tight drop-shadow-md">
+                  <h3 className="text-3xl md:text-4xl font-bold text-white mb-1 md:mb-2 leading-tight drop-shadow-md">
                     {channel.name}
                   </h3>
-                  <p className="text-sm md:text-base text-white/90 leading-tight font-medium mb-6 drop-shadow-sm max-w-sm">
+                  <p className="text-base md:text-lg text-white/85 leading-tight md:leading-tight font-medium mb-3 md:mb-6 drop-shadow-sm md:max-w-md w-full">
                     {channel.description}
                   </p>
                   <Link

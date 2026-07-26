@@ -13,7 +13,7 @@ export default function TestimonialsSection({
 }: TestimonialsSectionProps) {
   return (
     <section
-      className={`relative z-10 w-full py-9 md:py-18 ${className || "bg-bg"}`}
+      className={`relative z-10 w-full py-12 md:py-18 ${className || "bg-bg"}`}
     >
       <div className="text-center mb-4 md:mb-8 relative">
         <motion.div

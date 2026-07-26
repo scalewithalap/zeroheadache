@@ -269,21 +269,22 @@ h6 {
   animation-play-state: paused;
 }
 
-/* Sleek & Cool Horizontal Scrollbar */
+/* Sleek & Cool Scrollbar (Horizontal & Vertical) */
 .sleek-scrollbar::-webkit-scrollbar {
+  width: 5px;
   height: 5px;
 }
 .sleek-scrollbar::-webkit-scrollbar-track {
-  background: rgba(20, 20, 30, 0.05);
+  background: rgba(20, 20, 30, 0.04);
   border-radius: 10px;
 }
 .sleek-scrollbar::-webkit-scrollbar-thumb {
-  background: var(--border);
-  border-radius: 10px;
+  background: var(--accent-2);
+  border-radius: 100px;
   transition: all 0.2s ease;
 }
 .sleek-scrollbar::-webkit-scrollbar-thumb:hover {
-  background: var(--brand);
+  background: var(--accent-2);
 }
 
 /* Hide scrollbar utility */

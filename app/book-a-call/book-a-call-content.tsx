@@ -65,7 +65,7 @@ export default function BookACallContent() {
       </div>
 
       {/* Strategy Call Details Section */}
-      <section className="w-full bg-surface border-t border-border/40 py-9 md:py-18 relative z-10">
+      <section className="w-full bg-surface border-t border-border/40 py-12 md:py-18 relative z-10">
         <div className="w-full select-none max-w-7xl flex flex-col items-center mx-auto px-4">
           <div className="mx-auto max-w-7xl px-4 text-center mb-4 md:mb-8">
             <motion.div

@@ -10,7 +10,7 @@ export default function TeamSection({ className }: { className?: string }) {
   return (
     <section
       className={`relative z-10 w-full ${
-        className || "bg-surface py-9 md:py-18"
+        className || "bg-surface py-12 md:py-18"
       }`}
     >
       <div className="mx-auto max-w-7xl px-4">
