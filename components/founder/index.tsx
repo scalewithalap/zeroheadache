@@ -9,7 +9,7 @@ import { motion } from "motion/react";
 export default function FounderNote() {
   return (
     <section
-      className="py-18 bg-bg relative overflow-hidden w-full"
+      className="py-12 md:py-18 bg-bg relative overflow-hidden w-full px-2 md:px-0"
       id="founder-note"
     >
       <section className="mx-auto max-w-7xl">
@@ -57,22 +57,22 @@ export default function FounderNote() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.6, ease: "easeOut" }}
-            className="bg-surface border border-border rounded-4xl shadow-xl overflow-hidden grid grid-cols-1 md:grid-cols-12 items-stretch"
+            className="bg-surface border border-border rounded-3xl sm:rounded-4xl shadow-xl overflow-hidden grid grid-cols-1 md:grid-cols-12 items-stretch"
           >
             {/* Text Half */}
-            <div className="p-8 sm:p-9 md:p-10 md:col-span-7 flex flex-col justify-center text-left relative">
+            <div className="p-5 sm:p-8 md:p-10 md:col-span-7 flex flex-col justify-center text-left relative">
               {/* Relative quote block with overlapping background quotation mark */}
               <motion.div
                 initial={{ opacity: 0, y: 15 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ duration: 0.4, delay: 0.2 }}
-                className="relative mb-6 flex items-start gap-0.75"
+                className="relative mb-4 sm:mb-6 flex items-start gap-0.75"
               >
-                <span className="text-6xl sm:text-7xl md:text-[8.5rem] mt-px font-serif text-accent select-none pointer-events-none leading-none">
+                <span className="text-7xl md:text-[8.5rem] mt-px font-serif text-accent select-none pointer-events-none leading-none">
                   “
                 </span>
-                <blockquote className="relative z-10 text-2xl md:text-3xl lg:text-4xl font-serif text-main leading-snug italic font-medium">
+                <blockquote className="relative z-10 text-xl md:text-4xl font-serif text-main leading-tight md:leading-snug italic font-medium">
                   I kept watching local businesses lose booked jobs for one
                   reason. The phone rang while they were on a roof, under a
                   sink, or with a patient. When a customer calls, they need an
@@ -86,7 +86,7 @@ export default function FounderNote() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ duration: 0.4, delay: 0.3 }}
-                className="text-base md:text-lg text-muted font-medium leading-snug mb-8 space-y-3 list-disc pl-5.5 marker:text-brand/80 marker:text-xl"
+                className="text-sm sm:text-base md:text-lg text-muted font-medium leading-tight md:leading-snug mb-5 sm:mb-8 space-y-2 sm:space-y-3 list-disc pl-5 sm:pl-5.5 marker:text-brand/80 marker:text-lg sm:marker:text-xl"
               >
                 <li>
                   We build, deploy, and actively manage a custom AI agent for
@@ -107,27 +107,30 @@ export default function FounderNote() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ duration: 0.4, delay: 0.4 }}
-                className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-6 border-t border-border w-full"
+                className="flex flex-row items-center justify-between gap-3 sm:gap-4 pt-4 sm:pt-6 border-t border-border w-full"
               >
-                <div className="flex flex-col items-start justify-center gap-1">
-                  <div className="font-serif italic text-3xl text-main font-semibold leading-normal">
+                <div className="flex flex-col items-start justify-center gap-0">
+                  <div className="font-serif italic text-lg sm:text-2xl md:text-3xl text-main font-semibold leading-normal">
                     Alap Putatunda
                   </div>
-                  <div className="text-sm uppercase tracking-wider text-muted font-sans font-medium -ml-0.75 leading-none">
-                    Co-Founder, Zero Headache
+                  <div className="text-[11px] md:text-base uppercase tracking-wider text-muted font-sans font-medium -ml-0.5 leading-none">
+                    Co-Founder & CEO
                   </div>
                 </div>
-                <div className="flex flex-col items-start sm:items-end justify-center gap-1 md:pt-1.25">
-                  <div className="text-xs uppercase tracking-wider text-muted font-sans font-medium leading-none">
+                <div className="flex flex-col items-end justify-center gap-0.75 md:gap-1.75 pt-2 md:pt-1.25">
+                  <div className="text-[11px] md:text-xs uppercase tracking-wider text-muted font-sans font-medium leading-none">
                     Know More About Me 👇
                   </div>
                   <Link
                     href="https://scalewithalap.com/"
                     target="_blank"
-                    className="inline-flex items-center gap-1 text-lg text-brand font-sans font-bold hover:text-accent leading-none"
+                    className="inline-flex items-center gap-1 text-base sm:text-lg text-brand font-sans font-bold hover:text-accent leading-none"
                   >
                     scalewithalap.com
-                    <ExternalLink strokeWidth={2.75} className="w-4 h-4" />
+                    <ExternalLink
+                      strokeWidth={2.75}
+                      className="w-3.5 h-3.5 sm:w-4 sm:h-4"
+                    />
                   </Link>
                 </div>
               </motion.div>
@@ -139,7 +142,7 @@ export default function FounderNote() {
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.6, delay: 0.15 }}
-              className="md:col-span-5 relative w-full h-87.5 md:h-full min-h-100"
+              className="md:col-span-5 relative w-full h-80 md:h-full min-h-80 md:min-h-100"
             >
               <Image
                 src="/alap.webp"
@@ -160,10 +163,10 @@ export default function FounderNote() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.4, delay: 0.3 }}
-            className="flex items-center gap-1.5 bg-brand/5 border border-brand/15 text-brand px-4 py-2.5 rounded-xl w-full sm:w-auto"
+            className="flex items-start md:items-center gap-1.5 bg-brand/5 border border-brand/15 text-brand px-4 py-2.5 rounded-xl w-full sm:w-auto"
           >
-            <TrendingUp className="w-4 h-4 shrink-0" />
-            <span className="text-base font-semibold font-sans">
+            <TrendingUp className="w-3.5 h-3.5 md:w-4 md:h-4 shrink-0 mt-0.75 md:mt-0" />
+            <span className="text-sm md:text-base font-semibold font-sans">
               AI front-desk agents have recovered approximately{" "}
               <span className="underline underline-offset-4 decoration-1">
                 $42K+ annually
@@ -178,8 +181,8 @@ export default function FounderNote() {
             transition={{ duration: 0.4, delay: 0.4 }}
             className="flex items-center gap-1.5 bg-accent/5 border border-accent/15 text-accent px-4 py-2.5 rounded-xl w-full sm:w-auto"
           >
-            <Zap className="w-4 h-4 shrink-0" />
-            <span className="text-base font-semibold font-sans">
+            <Zap className="w-3.5 h-3.5 md:w-4 md:h-4 shrink-0" />
+            <span className="text-sm md:text-base font-semibold font-sans">
               Answers every call in{" "}
               <span className="underline underline-offset-2 decoration-1">
                 under 10 seconds

@@ -42,10 +42,15 @@ export default function SolutionsContent() {
             <div className="h-px w-8 bg-brand/30" />
           </motion.div>
           <motion.h1
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl sm:text-5xl md:text-7xl font-serif text-main mx-auto mb-2.5 md:mb-4 leading-20 tracking-tight ml-2.5"
+            initial={{ opacity: 0, y: 30, filter: "blur(10px)", scale: 0.95 }}
+            animate={{ opacity: 1, y: 0, filter: "blur(0px)", scale: 1 }}
+            transition={{
+              duration: 1,
+              delay: 0.2,
+              type: "spring",
+              bounce: 0.3,
+            }}
+            className="text-5xl sm:text-6xl md:text-8xl font-serif text-main leading-12.5 sm:leading-tight md:leading-25 tracking-tight md:tracking-[-3.5px] mb-3 md:mb-6 italic mx-auto"
           >
             One Agent, Three Jobs.
             <br />
@@ -54,15 +59,26 @@ export default function SolutionsContent() {
             </span>
           </motion.h1>
           <motion.p
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-lg md:text-xl text-main font-medium mx-auto max-w-4xl md:px-12"
+            initial={{ opacity: 0, y: 20, filter: "blur(10px)" }}
+            animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+            transition={{
+              duration: 1,
+              delay: 0.2,
+              type: "spring",
+              bounce: 0.3,
+            }}
+            className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-4xl leading-tight md:leading-snug mb-7"
           >
-            Zero Headache is one AI agent that captures leads across every
-            channel, answers every call, and follows up with the ones who went
-            quiet. It runs 24/7, books straight into your CRM, and never sends a
-            customer to voicemail.
+            <span className="block sm:hidden">
+              One AI agent that captures leads across every channel, answers every call, and books straight into your calendar & CRM 24/7.
+            </span>
+            <span className="hidden sm:inline">
+              Zero Headache is one AI agent that captures leads across every
+              channel, answers every call, and follows up with the ones who went
+              quiet. <br className="hidden md:inline" />
+              It runs 24/7, books straight into your CRM, and never sends a
+              customer to voicemail.
+            </span>
           </motion.p>
 
           <TrustLine className="py-6 md:py-8" />

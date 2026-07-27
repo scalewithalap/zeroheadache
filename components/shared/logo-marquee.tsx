@@ -87,36 +87,33 @@ interface LogoMarqueeProps {
   speed?: number;
   pauseOnHover?: boolean;
   gap?: number;
+  mobileGap?: number;
 }
 
 export const LogoMarquee = memo(function LogoMarquee({
   className,
   speed = 80,
   pauseOnHover = true,
-  gap,
+  gap = 64,
+  mobileGap = 42,
 }: LogoMarqueeProps) {
-  const [responsiveGap, setResponsiveGap] = useState<number>(gap ?? 64);
+  const [responsiveGap, setResponsiveGap] = useState<number>(mobileGap);
 
   useEffect(() => {
-    if (gap !== undefined) {
-      setResponsiveGap(gap);
-      return;
-    }
-
     const updateGap = () => {
       if (window.innerWidth < 640) {
-        setResponsiveGap(28);
+        setResponsiveGap(mobileGap);
       } else if (window.innerWidth < 1024) {
-        setResponsiveGap(36);
+        setResponsiveGap(Math.round((mobileGap + gap) / 2));
       } else {
-        setResponsiveGap(64);
+        setResponsiveGap(gap);
       }
     };
 
     updateGap();
     window.addEventListener("resize", updateGap);
     return () => window.removeEventListener("resize", updateGap);
-  }, [gap]);
+  }, [gap, mobileGap]);
 
   return (
     <div

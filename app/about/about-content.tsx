@@ -54,27 +54,41 @@ export default function AboutContent() {
             </motion.div>
 
             <motion.h1
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.25, delay: 0.15 }}
-              className="italic text-4xl sm:text-5xl md:text-6xl text-main mb-2.5 md:mb-3.5 leading-9.5 md:leading-none ml-2 tracking-[-0.5]"
+              initial={{ opacity: 0, y: 30, filter: "blur(10px)", scale: 0.95 }}
+              animate={{ opacity: 1, y: 0, filter: "blur(0px)", scale: 1 }}
+              transition={{
+                duration: 1,
+                delay: 0.2,
+                type: "spring",
+                bounce: 0.3,
+              }}
+              className="text-5xl sm:text-6xl md:text-8xl font-serif text-main leading-12.5 sm:leading-tight md:leading-25 tracking-tight md:tracking-[-3.5px] mb-3 md:mb-6 italic mx-auto"
             >
               We Hated Missed Calls.{" "}
               <span className="text-gradient-underline">So We Fixed Them.</span>
             </motion.h1>
 
             <motion.p
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.25, delay: 0.2 }}
-              className="text-sm sm:text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-5xl md:px-6"
+              initial={{ opacity: 0, y: 20, filter: "blur(10px)" }}
+              animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+              transition={{
+                duration: 1,
+                delay: 0.2,
+                type: "spring",
+                bounce: 0.3,
+              }}
+              className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-4xl leading-tight md:leading-snug mb-7"
             >
-              We ran a pharmaceutical company for six years, then spent years
-              building AI systems for clients. The whole time, we kept watching
-              local service businesses lose booked jobs for one reason: they
-              could not get to the phone. Zero Headache answers the second it
-              rings, qualifies the lead and puts the job straight on your
-              calendar.
+              <span className="block sm:hidden">
+                Built by experts who watched local service businesses lose booked jobs from missed calls. Zero Headache answers instantly and books the job.
+              </span>
+              <span className="hidden sm:inline">
+                We ran a pharmaceutical company for six years, then spent years
+                building AI systems for clients. The whole time, we kept watching
+                local service businesses lose booked jobs for one reason: they
+                could not get to the phone. <br className="hidden md:inline" />
+                Zero Headache answers the second it rings, qualifies the lead and puts the job straight on your calendar.
+              </span>
             </motion.p>
 
             <TrustLine className="pt-4 md:pt-8" />

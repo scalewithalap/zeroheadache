@@ -37,10 +37,15 @@ export default function CaseStudiesContent() {
               <div className="h-px w-8 bg-brand/30" />
             </motion.div>
             <motion.h1
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.25, delay: 0.15 }}
-              className="italic text-4xl sm:text-5xl md:text-7xl font-serif text-main mx-auto mb-2.5 md:mb-4 leading-none tracking-tight"
+              initial={{ opacity: 0, y: 30, filter: "blur(10px)", scale: 0.95 }}
+              animate={{ opacity: 1, y: 0, filter: "blur(0px)", scale: 1 }}
+              transition={{
+                duration: 1,
+                delay: 0.2,
+                type: "spring",
+                bounce: 0.3,
+              }}
+              className="text-5xl sm:text-6xl md:text-8xl font-serif text-main leading-12.5 sm:leading-tight md:leading-25 tracking-tight md:tracking-[-3.5px] mb-3 md:mb-6 italic mx-auto"
             >
               Real Businesses.{" "}
               <span className="text-gradient-underline">
@@ -48,16 +53,27 @@ export default function CaseStudiesContent() {
               </span>
             </motion.h1>
             <motion.p
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.25, delay: 0.2 }}
-              className="text-lg md:text-xl text-muted font-medium mx-auto max-w-5xl"
+              initial={{ opacity: 0, y: 20, filter: "blur(10px)" }}
+              animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+              transition={{
+                duration: 1,
+                delay: 0.2,
+                type: "spring",
+                bounce: 0.3,
+              }}
+              className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-4xl leading-tight md:leading-snug mb-7"
             >
-              See how our AI answers after-hours inquiries and books qualified
-              appointments directly into our clients' calendars and CRMs. Every
-              figure below is the approximate revenue recovered by responding
-              before the competitor did, tracked from the day each agent went
-              live.
+              <span className="block sm:hidden">
+                See how our AI answers after-hours inquiries and books qualified appointments directly into our clients' calendars & CRMs.
+              </span>
+              <span className="hidden sm:inline">
+                See how our AI answers after-hours inquiries and books qualified
+                appointments directly into our clients' calendars and CRMs.{" "}
+                <br className="hidden md:inline" />
+                Every figure below is the revenue recovered by responding
+                before the competitor did, tracked from the day each agent went
+                live.
+              </span>
             </motion.p>
 
             <TrustLine className="py-6 md:py-8" />

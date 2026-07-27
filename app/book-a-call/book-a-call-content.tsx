@@ -35,24 +35,39 @@ export default function BookACallContent() {
             <div className="h-px w-8 bg-brand/30" />
           </motion.div>
           <motion.h1
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl sm:text-5xl md:text-7xl font-serif text-main mx-auto mb-2.5 md:mb-4 leading-none tracking-tight"
+            initial={{ opacity: 0, y: 30, filter: "blur(10px)", scale: 0.95 }}
+            animate={{ opacity: 1, y: 0, filter: "blur(0px)", scale: 1 }}
+            transition={{
+              duration: 1,
+              delay: 0.2,
+              type: "spring",
+              bounce: 0.3,
+            }}
+            className="text-5xl sm:text-6xl md:text-8xl font-serif text-main leading-12.5 sm:leading-tight md:leading-25 tracking-tight md:tracking-[-3.5px] mb-3 md:mb-6 italic mx-auto"
           >
             Find Where You're{" "}
             <span className="text-gradient-underline">Losing Leads.</span>
           </motion.h1>
           <motion.p
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-lg md:text-xl text-muted font-medium mx-auto max-w-4xl"
+            initial={{ opacity: 0, y: 20, filter: "blur(10px)" }}
+            animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+            transition={{
+              duration: 1,
+              delay: 0.2,
+              type: "spring",
+              bounce: 0.3,
+            }}
+            className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-4xl leading-tight md:leading-snug mb-7"
           >
-            We map your current lead flow end to end, from your ads and website
-            to your phone, your inbox, and your CRM, and show you exactly where
-            leads are slipping through. Then we show you what a custom AI agent
-            would capture instead. No pressure & no obligations.
+            <span className="block sm:hidden">
+              We map your lead flow end to end and show you exactly where leads are slipping through. No pressure & no obligations.
+            </span>
+            <span className="hidden sm:inline">
+              We map your current lead flow end to end, from your ads and website
+              to your phone, your inbox, and your CRM, and show you exactly where
+              leads are slipping through. <br className="hidden md:inline" />
+              Then we show you what a custom AI agent would capture instead. No pressure & no obligations.
+            </span>
           </motion.p>
 
           <TrustLine className="pt-4 md:pt-8" />

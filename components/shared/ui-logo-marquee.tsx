@@ -1,4 +1,3 @@
-
 import React, {
   useCallback,
   useEffect,
@@ -305,11 +304,7 @@ export const LogoLoop = React.memo<LogoLoopProps>(
       [logos, gap, isVertical],
     );
 
-    useImageLoader(seqRef, updateDimensions, [
-      logos,
-      gap,
-      isVertical,
-    ]);
+    useImageLoader(seqRef, updateDimensions, [logos, gap, isVertical]);
 
     useAnimationLoop(
       trackRef,
@@ -325,7 +320,6 @@ export const LogoLoop = React.memo<LogoLoopProps>(
       () =>
         ({
           "--logoloop-gap": `${gap}px`,
-          "--logoloop-logoHeight": `${LOGO_HEIGHT}px`,
         }) as React.CSSProperties,
       [gap],
     );
@@ -337,8 +331,8 @@ export const LogoLoop = React.memo<LogoLoopProps>(
           isVertical
             ? "overflow-hidden h-full inline-block"
             : "overflow-x-hidden",
-          "[--logoloop-gap:32px]",
-          "[--logoloop-logoHeight:36px]",
+          "[--logoloop-gap:22px] sm:[--logoloop-gap:64px]",
+          "[--logoloop-logoHeight:32px] sm:[--logoloop-logoHeight:36px]",
           "[--logoloop-fadeColorAuto:#ffffff]",
           "dark:[--logoloop-fadeColorAuto:#0b0b0b]",
           scaleOnHover && "py-[calc(var(--logoloop-logoHeight)*0.1)]",
@@ -377,7 +371,7 @@ export const LogoLoop = React.memo<LogoLoopProps>(
         const content = isNodeItem ? (
           <span
             className={cx(
-              "inline-flex items-center justify-center h-(--logoloop-logoHeight)",
+              "inline-flex items-center justify-center h-(--logoloop-logoHeight) sm:h-9 [&>svg]:h-full [&>svg]:w-auto",
               "motion-reduce:transition-none",
               scaleOnHover &&
                 "transition-transform duration-300 ease-in-out group-hover/item:scale-120",
@@ -390,7 +384,7 @@ export const LogoLoop = React.memo<LogoLoopProps>(
           // eslint-disable-next-line @next/next/no-img-element
           <img
             className={cx(
-              "h-(--logoloop-logoHeight) w-auto block object-contain",
+              "h-(--logoloop-logoHeight) sm:h-9 w-auto block object-contain",
               "[-webkit-user-drag:none] pointer-events-none",
               "[image-rendering:-webkit-optimize-contrast]",
               "motion-reduce:transition-none",

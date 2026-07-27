@@ -26,7 +26,7 @@ export default function Hero() {
         <div className="absolute bottom-[-20%] left-[0%] w-[60%] h-[60%] rounded-full bg-accent-3/20 filter blur-[150px] animate-glow-3" />
       </div>
 
-      <div className="relative mx-auto px-2 w-full z-10 flex flex-col items-center justify-center pt-21.5 pb-8 md:pt-30 md:pb-12 min-h-fit md:min-h-screen">
+      <div className="relative mx-auto px-2 md:px-0 w-full z-10 flex flex-col items-center justify-center pt-21.5 pb-8 md:pt-30 md:pb-12 min-h-fit md:min-h-screen">
         {/* Background Video (Constrained to this content block only) */}
         <div className="absolute inset-0 z-0 w-full h-full pointer-events-none opacity-25">
           <video
