@@ -214,14 +214,14 @@ export default function FaqContent() {
         <div className="absolute bottom-[-10%] left-[10%] w-[50%] h-[50%] rounded-full bg-accent-3/15 filter blur-[150px] animate-glow-3" />
       </div>
 
-      <div className="mx-auto max-w-7xl w-full z-10 py-12 flex-1 relative">
+      <div className="mx-auto max-w-7xl w-full z-10 py-8 md:py-12 flex-1 relative px-2 md:px-0">
         {/* Header / Hero */}
         <div className="text-center mx-auto mb-8 md:mb-12">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.25, delay: 0.1 }}
-            className="flex items-center justify-center gap-3 mb-4"
+            className="flex items-center justify-center gap-3 mb-2.5 md:mb-4"
           >
             <div className="h-px w-8 bg-brand/30" />
             <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
@@ -239,9 +239,10 @@ export default function FaqContent() {
               type: "spring",
               bounce: 0.3,
             }}
-            className="text-5xl sm:text-6xl md:text-8xl font-serif text-main leading-12.5 sm:leading-tight md:leading-25 tracking-tight md:tracking-[-3.5px] mb-3 md:mb-6 italic mx-auto"
+            className="text-[44px] ml-2 sm:text-6xl md:text-8xl font-serif text-main leading-12.5 sm:leading-tight md:leading-25 tracking-tight md:tracking-[-3.5px] mb-3 md:mb-6 italic mx-auto"
           >
-            We Answer Instantly.{" "}
+            We Answer Instantly.
+            <br />
             <span className="text-gradient-underline">
               You Book the Revenue.
             </span>
@@ -259,35 +260,34 @@ export default function FaqContent() {
             className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-4xl leading-tight md:leading-snug"
           >
             <span className="block sm:hidden">
-              Find answers to common questions about Zero Headache setup,
+              Find answers to common questions regarding onboarding, setup,
               lead-booking automation, CRM integrations, and billing.
             </span>
             <span className="hidden sm:inline">
               Got questions? Find answers to the most common ones regarding how
-              Zero Headache operates. <br className="hidden md:inline" />
-              This section covers system setup, automated lead-booking, CRM
-              integrations, and account billing.
+              Zero Headache operates. This section covers system setup,
+              automated lead-booking, CRM integrations, and account billing.
             </span>
           </motion.p>
 
-          <TrustLine className="py-6 md:py-8" />
+          <TrustLine className="pt-6.5 md:pt-7 mb-2" />
 
           {/* Search bar */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.3 }}
-            className="relative max-w-xl mx-auto"
+            className="relative max-w-xl mx-auto mt-5 md:mt-8"
           >
             <div className="absolute inset-y-0 left-5 flex items-center pointer-events-none text-muted">
-              <Search className="w-5 h-5" />
+              <Search className="w-4 h-4 md:w-4.5 md:h-4.5" />
             </div>
             <input
               type="text"
               placeholder="Search by topic, CRM, pricing or setup..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              className="w-full pl-12 pr-6 py-4 bg-surface/80 border border-border rounded-full text-base text-main placeholder-muted focus:outline-hidden focus:border-brand shadow-xs hover:border-border/80 focus:shadow-md transition-all duration-200"
+              className="w-full pl-11 md:pl-12 pr-6 py-3 md:py-4 bg-surface/80 border border-border rounded-full text-sm md:text-base text-main placeholder-muted focus:outline-hidden focus:border-brand shadow-xs hover:border-border/80 focus:shadow-md transition-all duration-200"
             />
           </motion.div>
 
@@ -296,27 +296,27 @@ export default function FaqContent() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.25, delay: 0.35 }}
           >
-            <LogoMarquee className="pt-7 md:pt-14 pb-0 bg-transparent relative z-10" />
+            <LogoMarquee className="pt-8 md:pt-14 pb-0 bg-transparent relative z-10" />
           </motion.div>
         </div>
 
         {/* Section Navigation Sticky Bar */}
         {searchQuery === "" && (
-          <div className="sticky top-20 z-30 py-2 mb-8 backdrop-blur-lg border-y border-border/70">
-            <div className="relative mx-auto px-12">
+          <div className="sticky top-14 md:top-19 z-30 py-2 mb-4 md:mb-8 backdrop-blur-xl border-y border-border">
+            <div className="relative mx-auto px-8.25 md:px-12">
               {/* Left Arrow Button */}
               <button
                 onClick={() => scroll("left")}
-                className="absolute left-0 top-1/2 -translate-y-1/2 z-10 p-1.5 rounded-full border border-border bg-surface hover:bg-bg text-main shadow-xs transition-all cursor-pointer flex items-center justify-center size-8"
+                className="absolute left-0 top-1/2 -translate-y-1/2 z-10 p-1.5 rounded-full border border-border bg-surface hover:bg-bg text-main shadow-xs transition-all cursor-pointer flex items-center justify-center size-7 md:size-8"
                 aria-label="Scroll left"
               >
-                <ChevronLeft className="w-4.5 h-4.5" />
+                <ChevronLeft className="w-4 h-4 md:w-4.5 md:h-4.5" />
               </button>
 
               {/* Tab Container */}
               <div
                 ref={scrollRef}
-                className="flex items-center gap-2 overflow-x-auto cursor-pointer py-1 scrollbar-none snap-x snap-mandatory scroll-smooth w-full"
+                className="flex items-center gap-1 md:gap-2 overflow-x-auto cursor-pointer py-1 scrollbar-none snap-x snap-mandatory scroll-smooth w-full"
               >
                 {faqSections.map((section, idx) => (
                   <Link
@@ -331,7 +331,7 @@ export default function FaqContent() {
                         inline: "center",
                       });
                     }}
-                    className={`shrink-0 px-4 py-2 rounded-full text-sm font-semibold transition-all duration-200 border cursor-pointer snap-start flex items-center gap-1.5 ${
+                    className={`shrink-0 px-3 py-1.5 md:px-4 md:py-2 rounded-full text-sm font-semibold transition-all duration-200 border cursor-pointer snap-start flex items-center gap-1.5 ${
                       activeIdx === idx
                         ? "bg-brand text-white border-brand shadow-sm"
                         : "bg-surface border-border text-muted hover:text-main hover:bg-bg"
@@ -351,17 +351,17 @@ export default function FaqContent() {
               {/* Right Arrow Button */}
               <button
                 onClick={() => scroll("right")}
-                className="absolute right-0 top-1/2 -translate-y-1/2 z-10 p-1.5 rounded-full border border-border bg-surface hover:bg-bg text-main shadow-xs transition-all cursor-pointer flex items-center justify-center size-8"
+                className="absolute right-0 top-1/2 -translate-y-1/2 z-10 p-1.5 rounded-full border border-border bg-surface hover:bg-bg text-main shadow-xs transition-all cursor-pointer flex items-center justify-center size-7 md:size-8"
                 aria-label="Scroll right"
               >
-                <ChevronRight className="w-4.5 h-4.5" />
+                <ChevronRight className="w-4 h-4 md:w-4.5 md:h-4.5" />
               </button>
             </div>
           </div>
         )}
 
         {/* FAQ Content Area */}
-        <div className="max-w-5xl mx-auto space-y-16 pb-24">
+        <div className="max-w-5xl mx-auto space-y-10 md:space-y-16 pb-6 md:pb-8 px-1 md:px-0">
           {filteredSections.length > 0 ? (
             filteredSections.map((section, sidx) => (
               <motion.section
@@ -374,7 +374,7 @@ export default function FaqContent() {
                 className="scroll-mt-36"
               >
                 {/* Section Title */}
-                <div className="flex items-center gap-3.5 mb-6 border-b border-border/60 pb-3">
+                <div className="flex items-center gap-2 md:gap-3 mb-3 border-b border-border pb-2.5">
                   <div className="p-2 rounded-xl bg-brand/5 text-brand border border-brand/10">
                     <SectionIcon name={section.icon} className="w-5 h-5" />
                   </div>

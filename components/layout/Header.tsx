@@ -208,7 +208,7 @@ export default function Navbar() {
               alt="Zero Headache Logo"
               width={250}
               height={100}
-              className={`w-auto object-contain ${isScrolled ? "h-7.5 sm:h-8.5 md:h-9.5" : "h-8 sm:h-9 md:h-10"} transition-all duration-300`}
+              className={`w-auto object-contain ${isScrolled ? "h-8 sm:h-9 md:h-10" : "h-7.5 sm:h-8.5 md:h-10.5"} transition-all duration-300`}
               priority
             />
           </Link>
@@ -335,20 +335,20 @@ export default function Navbar() {
           >
             <div className="flex flex-row items-center gap-2.5 sm:gap-3.5 w-full pb-2">
               <Link
-                href="/try-our-ai"
-                onClick={() => setIsMobileMenuOpen(false)}
-                className="flex-1 flex items-center justify-center gap-1.5 border-2 border-brand text-brand py-2.25 px-2.75 rounded-xl font-semibold text-md sm:text-lg whitespace-nowrap"
-              >
-                <PhoneIncoming className="w-4 h-4" strokeWidth={2.5} />
-                Try our AI
-              </Link>
-              <Link
                 href="/book-a-call"
                 onClick={() => setIsMobileMenuOpen(false)}
                 className="flex-1 flex items-center justify-center gap-1.5 bg-brand text-white border-2 border-brand py-2.25 px-2.75 rounded-xl font-semibold text-md sm:text-lg whitespace-nowrap"
               >
                 Book a Call
                 <ArrowRight className="w-4.5 h-4.5" strokeWidth={2.5} />
+              </Link>
+              <Link
+                href="/try-our-ai"
+                onClick={() => setIsMobileMenuOpen(false)}
+                className="flex-1 flex items-center justify-center gap-1.5 border-2 border-brand text-brand py-2.25 px-2.75 rounded-xl font-semibold text-md sm:text-lg whitespace-nowrap"
+              >
+                <PhoneIncoming className="w-4 h-4" strokeWidth={2.5} />
+                Try our AI
               </Link>
             </div>
             <nav className="flex flex-col -mt-1">
@@ -360,9 +360,13 @@ export default function Navbar() {
                       <div
                         className={`flex flex-col gap-3 ${isLast ? "" : "border-b border-border"} pb-1`}
                       >
-                        <span className="text-lg font-bold text-main pt-4">
+                        <Link
+                          href={link.href}
+                          onClick={() => setIsMobileMenuOpen(false)}
+                          className="text-lg font-bold text-main pt-4"
+                        >
                           {link.name}
-                        </span>
+                        </Link>
                         <div className="flex flex-col gap-3.5 pl-4 pb-4">
                           {link.dropdown.map((subLink) => (
                             <Link

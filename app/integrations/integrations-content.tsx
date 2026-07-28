@@ -13,9 +13,20 @@ import { integrationsFaqs } from "@/lib/faqs";
 import CircularText from "@/components/shared/circular-text";
 
 export default function IntegrationsContent() {
+  const scrollToSection = (
+    e: React.MouseEvent<HTMLAnchorElement>,
+    id: string
+  ) => {
+    e.preventDefault();
+    const element = document.getElementById(id);
+    if (element) {
+      element.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+
   return (
     <main className="min-h-screen flex flex-col w-full relative bg-bg overflow-hidden items-center z-10">
-      <section className="relative z-10 pt-22 md:pt-32 w-full">
+      <section className="relative z-10 pt-22 pb-14 md:pb-20 md:pt-32 w-full">
         {/* Background Gradients */}
         <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
           <div className="absolute top-[-20%] left-[-10%] w-[60%] h-[60%] rounded-full bg-accent-3/30 filter blur-[150px] animate-glow-1" />
@@ -23,13 +34,13 @@ export default function IntegrationsContent() {
           <div className="absolute bottom-[-10%] left-[10%] w-[50%] h-[50%] rounded-full bg-accent-3/15 filter blur-[150px] animate-glow-3" />
         </div>
 
-        <div className="mx-auto max-w-7xl relative z-10 mb-10 md:mb-20">
-          <div className="text-center mx-auto mb-6 md:mb-12">
+        <div className="mx-auto max-w-7xl relative z-10 px-2 md:px-0">
+          <div className="text-center mx-auto mb-8 md:mb-12">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.25, delay: 0.1 }}
-              className="flex items-center justify-center gap-3 mb-4 md:mb-6 pointer-events-none"
+              className="flex items-center justify-center gap-3 mb-2.5 md:mb-4"
             >
               <div className="h-px w-8 bg-brand/30" />
               <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
@@ -47,9 +58,10 @@ export default function IntegrationsContent() {
                 type: "spring",
                 bounce: 0.3,
               }}
-              className="text-5xl sm:text-6xl md:text-8xl font-serif text-main leading-12.5 sm:leading-tight md:leading-25 tracking-tight md:tracking-[-3.5px] mb-3 md:mb-6 italic mx-auto pointer-events-none"
+              className="ml-2 text-[45px] sm:text-[67.5px] md:text-[90px] font-serif text-main leading-12.5 sm:leading-tight md:leading-25 tracking-tight md:tracking-[-3.5px] mb-3 md:mb-4 italic mx-auto"
             >
-              No New Tools to Learn.{" "}
+              No New Tools to Learn.
+              <br />
               <span className="text-gradient-underline">
                 Nothing to Replace.
               </span>
@@ -64,7 +76,7 @@ export default function IntegrationsContent() {
                 type: "spring",
                 bounce: 0.3,
               }}
-              className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-4xl leading-tight md:leading-snug pointer-events-none"
+              className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-3xl leading-tight md:leading-snug md:px-4"
             >
               <span className="block sm:hidden">
                 Zero Headache links directly to your existing phone numbers,
@@ -73,10 +85,9 @@ export default function IntegrationsContent() {
               </span>
               <span className="hidden sm:inline">
                 Zero Headache links directly to your existing phone numbers,
-                lead channels, calendar, and CRM.{" "}
-                <br className="hidden md:inline" />
-                The moment the AI qualifies and books a lead, the appointment
-                lands on your calendar and updates your CRM in real time.
+                lead channels, calendar, and CRM. The moment the AI qualifies
+                and books a lead, the appointment lands on your calendar and
+                updates your CRM in real time.
               </span>
             </motion.p>
 
@@ -86,11 +97,11 @@ export default function IntegrationsContent() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.25, delay: 0.3 }}
-              className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4 w-full sm:w-auto mx-auto pt-1 md:pt-2"
+              className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4 w-full sm:w-auto mx-auto pt-0.5 md:pt-1"
             >
               <Link
                 href="/book-a-call"
-                className="inline-flex items-center justify-center gap-2 bg-brand text-white hover:text-brand font-semibold px-5 py-2.5 rounded-xl hover:bg-transparent border-2 border-brand transition-all duration-200 shadow-md hover:shadow-lg group text-base md:text-lg text-center cursor-pointer"
+                className="w-fit mx-auto inline-flex items-center justify-center gap-2 bg-brand text-white hover:text-brand font-semibold px-5 py-2.5 rounded-xl hover:bg-transparent border-2 border-brand transition-all duration-200 shadow-md hover:shadow-lg group text-base md:text-lg text-center cursor-pointer"
               >
                 Book a Call
                 <CalendarClock className="w-4 h-4" />
@@ -99,27 +110,31 @@ export default function IntegrationsContent() {
           </div>
 
           {/* Navigation Cards */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-7xl mx-auto relative z-20 pointer-events-none">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 max-w-7xl mx-auto relative z-20">
             {/* Card 1: CRM Integrations */}
             <motion.div
               initial={{ opacity: 0, y: 24 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.25 }}
-              className="flex flex-col items-center text-center p-10 md:p-16 rounded-4xl border border-border bg-surface shadow-sm justify-between"
+              className="flex flex-col items-center text-center p-6 sm:p-10 md:p-12 lg:p-14 rounded-3xl md:rounded-4xl border border-border bg-surface shadow-sm justify-between"
             >
               <div>
-                <h2 className="text-3xl sm:text-4xl md:text-5xl font-sans tracking-tight mb-4 text-brand">
+                <h2 className="text-3xl md:text-5xl tracking-tight mb-4 sm:mb-6 text-brand font-semibold">
                   CRM Integrations
                 </h2>
-                <p className="text-base md:text-lg text-muted font-medium mb-6 max-w-md leading-snug">
+                <p className="text-base md:text-lg text-muted font-medium mb-4 sm:mb-6 max-w-md leading-snug sm:leading-relaxed">
                   We sync leads, calendar events, and job details directly to
                   Salesforce, HubSpot, Zoho, JobNimbus, and many more other
                   CRMs.
                 </p>
               </div>
-              <div className="inline-block px-6 py-3 rounded-xl bg-brand text-white hover:text-brand border border-brand/50 font-sans text-md font-semibold hover:bg-transparent transition-colors">
+              <Link
+                href="#crms"
+                onClick={(e) => scrollToSection(e, "crms")}
+                className="inline-block px-5 sm:px-6 py-2.5 sm:py-3 rounded-xl bg-brand text-white hover:text-brand border border-brand/50 font-sans text-sm sm:text-base font-semibold hover:bg-transparent transition-colors cursor-pointer"
+              >
                 Supports 35+ CRMs
-              </div>
+              </Link>
             </motion.div>
 
             {/* Card 2: Communication Channels */}
@@ -143,25 +158,29 @@ export default function IntegrationsContent() {
                 initial={{ opacity: 0, y: 24 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: 0.25 }}
-                className="flex z-15 flex-col items-center text-center p-10 md:p-16 rounded-4xl bg-zinc-950 text-white border border-border shadow-xl relative overflow-hidden h-full justify-between"
+                className="flex z-15 flex-col items-center text-center p-6 sm:p-10 md:p-12 lg:p-14 rounded-3xl md:rounded-4xl bg-zinc-950 text-white border border-border shadow-xl relative overflow-hidden h-full justify-between"
               >
                 {/* Mesh glowing accents */}
                 <div className="absolute -bottom-20 -right-20 w-64 h-64 bg-brand/35 rounded-full blur-[90px] pointer-events-none z-0" />
                 <div className="absolute -top-20 -left-20 w-64 h-64 bg-accent/20 rounded-full blur-[90px] pointer-events-none z-0" />
 
                 <div className="relative z-10 flex flex-col items-center">
-                  <h2 className="text-3xl sm:text-4xl md:text-5xl font-sans text-accent-2 tracking-tight mb-4">
+                  <h2 className="text-3xl md:text-5xl text-accent-2 tracking-tight mb-4 sm:mb-6 font-semibold">
                     Communication Channels
                   </h2>
-                  <p className="text-base md:text-lg text-white/90 mb-6 max-w-md leading-snug">
+                  <p className="text-base md:text-lg text-white/90 mb-4 sm:mb-6 max-w-md leading-snug sm:leading-relaxed">
                     We connect to multiple channels like voice calls, SMS,
                     email, website chatbots & forms, Facebook & Instagram lead
                     forms & DMs, WhatsApp etc.
                   </p>
                 </div>
-                <div className="inline-block px-6 py-3 rounded-xl border border-accent-2/50 bg-transparent text-accent-2 hover:text-main font-sans text-md font-semibold hover:bg-accent-2 transition-colors">
+                <Link
+                  href="#channels"
+                  onClick={(e) => scrollToSection(e, "channels")}
+                  className="inline-block px-5 sm:px-6 py-2.5 sm:py-3 rounded-xl border border-accent-2/50 bg-transparent text-accent-2 hover:text-main font-sans text-sm sm:text-base font-semibold hover:bg-accent-2 transition-colors relative z-10 cursor-pointer"
+                >
                   Connects with 12 Channels
-                </div>
+                </Link>
               </motion.div>
             </div>
           </div>

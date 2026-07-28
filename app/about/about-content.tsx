@@ -62,9 +62,10 @@ export default function AboutContent() {
                 type: "spring",
                 bounce: 0.3,
               }}
-              className="text-[45px] sm:text-[67.5px] md:text-[90px] font-serif text-main leading-12.5 sm:leading-tight md:leading-25 tracking-tight md:tracking-[-3.5px] mb-3 md:mb-4 italic mx-auto"
+              className="ml-2 text-[45px] sm:text-[67.5px] md:text-[90px] font-serif text-main leading-12.5 sm:leading-tight md:leading-25 tracking-tight md:tracking-[-3.5px] mb-3 md:mb-4 italic mx-auto"
             >
-              We Hated Missed Calls.{" "}
+              We Hated Missed Calls.
+              <br />
               <span className="text-gradient-underline">So We Fixed Them.</span>
             </motion.h1>
 
@@ -77,20 +78,17 @@ export default function AboutContent() {
                 type: "spring",
                 bounce: 0.3,
               }}
-              className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-7xl leading-tight md:leading-snug"
+              className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-3xl leading-tight md:leading-snug md:px-4"
             >
               <span className="block sm:hidden">
-                Built by experts who watched local service businesses lose
-                booked jobs from missed calls. Zero Headache answers instantly
-                and books the job.
+                We kept watching local service businesses lose booked jobs from
+                missed calls. Zero Headache answers instantly & books the job.
               </span>
               <span className="hidden sm:inline">
-                We ran a pharmaceutical company for six years, then spent years
-                building AI systems for clients. The whole time, we kept
-                watching local service businesses lose booked jobs for one
-                reason: they could not get to the phone. Zero Headache answers
-                the second it rings, qualifies the lead and puts the job
-                straight on your calendar.
+                We kept watching local service businesses lose booked jobs for
+                one reason, they could not get to the phone. Zero Headache
+                answers the second it rings, qualifies the lead and puts the job
+                straight on your calendar & CRM.
               </span>
             </motion.p>
 

@@ -40,14 +40,14 @@ export function FaqAccordion({ faqs }: { faqs: FaqItem[] }) {
           >
             <button
               onClick={() => setOpenIdx(isOpen ? null : idx)}
-              className="w-full flex justify-between items-center p-3.5 sm:p-5 md:p-6 text-left cursor-pointer group gap-2.5 sm:gap-4"
+              className="w-full flex justify-between items-center px-3.5 md:px-6 pt-3 md:pt-6 pb-2.75 md:pb-4.75 text-left cursor-pointer group gap-2.5 md:gap-4"
               aria-expanded={isOpen}
             >
               <span
-                className={`text-base md:text-lg font-semibold group-hover:text-brand ${isOpen ? "text-accent" : "text-main"} transition-colors duration-200 flex items-center gap-2 sm:gap-2.5 leading-tight md:leading-snug`}
+                className={`text-[15.5px] md:text-lg font-semibold group-hover:text-brand ${isOpen ? "text-accent" : "text-main"} transition-colors duration-200 flex items-center gap-2.5 md:gap-3 leading-4.25 md:leading-snug`}
               >
                 <HelpCircleIcon
-                  className={`w-4 h-4 sm:w-4.5 sm:h-4.5 shrink-0 group-hover:text-brand ${isOpen ? "text-accent" : "text-main"}`}
+                  className={`w-4 h-4 sm:w-4.5 sm:h-4.5 shrink-0 group-hover:text-brand -mt-px md:-mt-0.5 ${isOpen ? "text-accent" : "text-main"}`}
                 />
                 <span>{faq.question}</span>
               </span>
@@ -69,7 +69,7 @@ export function FaqAccordion({ faqs }: { faqs: FaqItem[] }) {
                   transition={{ duration: 0.2, ease: "easeInOut" }}
                   className="overflow-hidden"
                 >
-                  <div className="px-3.5 sm:px-5 md:px-6 pb-3.5 sm:pb-5 md:pb-6 text-sm md:text-lg leading-tight text-muted md:leading-snug md:leading-normal font-medium border-t border-border pt-3 sm:pt-4">
+                  <div className="px-3.5 sm:px-5 md:px-6 pb-3.5 sm:pb-5 md:pb-6 text-[14px] md:text-base leading-tight text-muted md:leading-snug font-medium border-t border-border pt-3 sm:pt-4">
                     {faq.answer}
                   </div>
                 </motion.div>

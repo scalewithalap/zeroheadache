@@ -279,12 +279,12 @@ h6 {
   border-radius: 10px;
 }
 .sleek-scrollbar::-webkit-scrollbar-thumb {
-  background: var(--accent-2);
+  background: var(--brand);
   border-radius: 100px;
   transition: all 0.2s ease;
 }
 .sleek-scrollbar::-webkit-scrollbar-thumb:hover {
-  background: var(--accent-2);
+  background: var(--brand);
 }
 
 /* Hide scrollbar utility */

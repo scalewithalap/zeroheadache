@@ -118,7 +118,7 @@ export default function CrmPartnersSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.25, delay: 0.2 }}
-          className="text-base md:text-lg text-muted max-w-5xl mx-auto leading-snug font-medium md:px-12"
+          className="text-base md:text-lg text-muted max-w-5xl mx-auto leading-tight md:leading-snug font-medium md:px-12"
         >
           Every lead your AI qualifies lands in your CRM the moment it books. No
           manual entry, no new software to learn, no second dashboard to check.
@@ -127,7 +127,7 @@ export default function CrmPartnersSection() {
       </div>
 
       {/* Flat CRM Grid */}
-      <div className="relative z-10 max-w-7xl mx-auto px-4 mb-12">
+      <div className="relative z-10 max-w-7xl mx-auto mb-6 md:mb-12 px-1 md:px-2">
         <motion.div
           initial="hidden"
           animate={isInView ? "visible" : "hidden"}
@@ -154,7 +154,7 @@ export default function CrmPartnersSection() {
               className="group relative"
             >
               <div
-                className="relative md:p-4 rounded-2xl border bg-surface/80 backdrop-blur-xs transition-all duration-300 flex flex-col items-center justify-center h-28 cursor-pointer select-none overflow-hidden"
+                className="relative md:p-4 rounded-2xl border bg-surface/80 backdrop-blur-xs transition-all duration-300 flex flex-col items-center justify-center h-24 md:h-28 cursor-pointer select-none overflow-hidden"
                 style={{
                   borderColor:
                     hoveredCrm === partner.name
@@ -214,15 +214,15 @@ export default function CrmPartnersSection() {
               hidden: { opacity: 0, y: 15 },
               visible: { opacity: 1, y: 0 },
             }}
-            className="group relative"
+            className="group relative w-full"
           >
-            <div className="relative p-4 rounded-2xl border border-dashed border-border bg-surface/50 transition-all duration-300 flex flex-col items-center justify-center h-28 cursor-default select-none overflow-hidden hover:border-brand hover:bg-surface/80">
-              <div className="relative h-8 w-24 flex items-center justify-center mb-2 mt-1.5">
-                <span className="text-5xl font-light text-muted group-hover:text-brand transition-all duration-300">
+            <div className="relative p-4 rounded-2xl border border-dashed border-border bg-surface/50 transition-all duration-300 flex flex-col items-center justify-center h-24 md:h-28 cursor-default select-none overflow-hidden hover:border-brand hover:bg-surface/80">
+              <div className="relative h-5 md:h-8 w-24 flex items-center justify-center mb-2 mt-1.5">
+                <span className="text-4xl md:text-5xl font-light text-muted group-hover:text-brand transition-all duration-300">
                   +
                 </span>
               </div>
-              <span className="text-sm text-center font-semibold leading-tight tracking-wide text-muted group-hover:text-brand transition-colors duration-300">
+              <span className="text-xs md:text-sm text-center font-semibold leading-tight tracking-wide text-muted group-hover:text-brand transition-colors duration-300">
                 More Coming Soon...
               </span>
             </div>
@@ -231,7 +231,7 @@ export default function CrmPartnersSection() {
       </div>
 
       {/* Google Sheets Highlight Card */}
-      <div className="relative z-10 max-w-3xl mx-auto">
+      <div className="relative z-10 max-w-3xl mx-auto px-1 md:px-2">
         <motion.div
           initial={{ opacity: 0, y: 25 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 25 }}

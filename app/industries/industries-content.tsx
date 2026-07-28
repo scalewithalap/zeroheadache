@@ -26,6 +26,8 @@ import {
   ShieldCheck,
   Droplets,
   Scale,
+  Stethoscope,
+  Building2,
 } from "lucide-react";
 import TestimonialsSection from "@/components/testimonials";
 import { homeFaqs } from "@/lib/faqs";
@@ -42,6 +44,8 @@ const industryIcons: Record<string, React.ReactNode> = {
   roofing: <ShieldCheck className="w-5 h-5 shrink-0" />,
   plumbing: <Droplets className="w-5 h-5 shrink-0" />,
   "law-firms": <Scale className="w-5 h-5 shrink-0" />,
+  dental: <Stethoscope className="w-5 h-5 shrink-0" />,
+  realtors: <Building2 className="w-5 h-5 shrink-0" />,
 };
 
 function AnimatedSection({
@@ -73,7 +77,7 @@ export default function IndustriesContent() {
   return (
     <main className="min-h-screen relative overflow-hidden flex flex-col w-full">
       {/* Hero Section */}
-      <section className="relative bg-bg z-10 pt-22 md:pt-32 pb-5 md:pb-10">
+      <section className="relative bg-bg z-10 pt-22 md:pt-32 pb-7 md:pb-9.5">
         {/* Background Gradients */}
         <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
           <div className="absolute top-[-20%] left-[-10%] w-[60%] h-[60%] rounded-full bg-accent-3/30 filter blur-[150px] animate-glow-1" />
@@ -81,8 +85,8 @@ export default function IndustriesContent() {
           <div className="absolute bottom-[-10%] left-[10%] w-[50%] h-[50%] rounded-full bg-accent-3/15 filter blur-[150px] animate-glow-3" />
         </div>
 
-        <div className="mx-auto max-w-7xl relative z-10 pb-5 md:pb-10 px-4">
-          <div className="text-center mb-4 md:mb-8 relative">
+        <div className="mx-auto max-w-7xl relative z-10 px-2 md:px-0">
+          <div className="text-center relative">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
@@ -105,9 +109,10 @@ export default function IndustriesContent() {
                 type: "spring",
                 bounce: 0.3,
               }}
-              className="text-5xl sm:text-6xl md:text-8xl font-serif text-main leading-12.5 sm:leading-tight md:leading-25 tracking-tight md:tracking-[-3.5px] mb-3 md:mb-6 italic mx-auto"
+              className="ml-2 text-[42px] sm:text-[67.5px] md:text-[90px] font-serif text-main leading-11 sm:leading-tight md:leading-25 tracking-tight md:tracking-[-3.5px] mb-3 md:mb-4 italic mx-auto"
             >
-              Custom-Trained AI.{" "}
+              Custom-Trained AI.
+              <br />
               <span className="text-gradient-underline">
                 Built for Your Industry.
               </span>
@@ -122,7 +127,7 @@ export default function IndustriesContent() {
                 type: "spring",
                 bounce: 0.3,
               }}
-              className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-4xl leading-tight md:leading-snug"
+              className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-3xl leading-tight md:leading-snug"
             >
               <span className="block sm:hidden">
                 See how our custom-trained AI helps local service businesses
@@ -130,9 +135,8 @@ export default function IndustriesContent() {
               </span>
               <span className="hidden sm:inline">
                 From emergency home repairs to high-ticket medical intake, see
-                how we help businesses book more appointments{" "}
-                <br className="hidden md:inline" />
-                and answer every critical inquiry instantly.
+                how we help businesses book more appointments and answer every
+                critical inquiry instantly.
               </span>
             </motion.p>
 
@@ -142,11 +146,11 @@ export default function IndustriesContent() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.25, delay: 0.3 }}
-              className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4 w-full sm:w-auto mx-auto pt-1.75 md:pt-3.5"
+              className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4 w-full sm:w-auto mx-auto pt-0.5 md:pt-1"
             >
               <Link
                 href="/book-a-call"
-                className="inline-flex items-center justify-center gap-2 bg-brand text-white hover:text-brand font-semibold px-5 py-2.5 rounded-xl hover:bg-transparent border-2 border-brand transition-all duration-200 shadow-md hover:shadow-lg group text-base md:text-lg text-center cursor-pointer"
+                className="w-fit mx-auto inline-flex items-center justify-center gap-2 bg-brand text-white hover:text-brand font-semibold px-5 py-2.5 rounded-xl hover:bg-transparent border-2 border-brand transition-all duration-200 shadow-md hover:shadow-lg group text-base md:text-lg text-center cursor-pointer"
               >
                 Talk to an Expert
                 <CalendarClock className="w-4 h-4" />
@@ -158,39 +162,37 @@ export default function IndustriesContent() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.25, delay: 0.35 }}
           >
-            <LogoMarquee className="pt-7 md:pt-14 relative z-10" />
+            <LogoMarquee className="pt-8.5 md:pt-10.5 relative z-10" />
           </motion.div>
         </div>
       </section>
 
       {/* Industries List */}
-      <section className="relative z-10 w-full max-w-7xl mx-auto px-4 space-y-16 bg-surface md:space-y-32 my-9 md:my-18">
+      <section className="relative z-10 w-full max-w-7xl mx-auto px-2 md:px-0 space-y-12 sm:space-y-16 md:space-y-32 bg-surface my-12 md:my-18">
         {industries.map((industry, index) => {
           const isEven = index % 2 === 0;
 
           return (
             <AnimatedSection key={industry.id}>
               <div
-                className={`flex flex-col gap-10 md:gap-16 items-center ${
+                className={`flex flex-col gap-5 md:gap-16 items-center ${
                   isEven ? "md:flex-row" : "md:flex-row-reverse"
                 }`}
               >
                 {/* Text Content */}
-                <div className="w-full md:w-1/2 space-y-4">
-                  <div className="flex items-center gap-3 mb-2">
-                    <div className="w-12 h-12 rounded-xl bg-brand/10 flex items-center justify-center text-brand shrink-0">
-                      {industryIcons[industry.id] || (
-                        <Home className="w-8 h-8 shrink-0" />
-                      )}
+                <div className="w-full md:w-1/2 space-y-4 order-2 md:order-1">
+                  <div className="flex items-center gap-2.5 sm:gap-3 mb-1.5 sm:mb-2">
+                    <div className="w-10 h-10 md:w-12 md:h-12 rounded-lg sm:rounded-xl bg-brand/10 flex items-center justify-center text-brand shrink-0">
+                      {industryIcons[industry.id]}
                     </div>
                     <div>
-                      <h2 className="italic text-3xl md:text-4xl md:text-5xl font-serif text-main leading-tight tracking-tight">
+                      <h2 className="italic text-2xl sm:text-3xl md:text-[44px] lg:text-5xl font-serif text-main leading-tight tracking-tight">
                         {industry.name}
                       </h2>
                     </div>
                   </div>
 
-                  <p className="text-lg md:text-xl text-muted font-medium">
+                  <p className="text-base md:text-xl text-muted font-medium leading-tight md:leading-snug">
                     {industry.tagline} Our AI{" "}
                     <span>
                       {industry.outcome.charAt(0).toLowerCase() +
@@ -206,21 +208,21 @@ export default function IndustriesContent() {
                     );
                     if (!caseStudy) return null;
                     return (
-                      <div className="space-y-4 pt-5 border-t border-border">
-                        <div className="flex items-start gap-3">
-                          <XCircle className="w-4.5 h-4.5 text-accent shrink-0 mt-0.5" />
+                      <div className="space-y-3 sm:space-y-4 pt-3.5 sm:pt-5 border-t border-border">
+                        <div className="flex items-start gap-2.5 sm:gap-3">
+                          <XCircle className="w-3.5 h-3.5 md:w-4.5 md:h-4.5 text-accent shrink-0 mt-0.5 md:mt-1" />
 
-                          <p className="text-sm md:text-base font-medium leading-snug text-main">
+                          <p className="text-sm md:text-base font-medium leading-snug sm:leading-relaxed text-main">
                             <span className="font-semibold text-accent">
                               The Problem Our Client had:
                             </span>{" "}
                             {caseStudy.leak}
                           </p>
                         </div>
-                        <div className="flex items-start gap-3">
-                          <CircleCheckBig className="w-4.5 h-4.5 text-success-dark shrink-0 mt-px" />
+                        <div className="flex items-start gap-2.5 sm:gap-3">
+                          <CircleCheckBig className="w-3.5 h-3.5 md:w-4.5 md:h-4.5 text-success-dark shrink-0 mt-0.5 md:mt-1" />
 
-                          <p className="text-sm md:text-base text-main font-medium leading-snug">
+                          <p className="text-sm md:text-base text-main font-medium leading-snug sm:leading-relaxed">
                             <span className="font-semibold text-success-dark">
                               How We Fixed it:
                             </span>{" "}
@@ -231,23 +233,26 @@ export default function IndustriesContent() {
                     );
                   })()}
 
-                  <div className="pt-4">
+                  <div className="pt-2 sm:pt-4">
                     <Link
                       href={`/industries/${industry.id}`}
-                      className="inline-flex items-center justify-center gap-2 bg-brand text-white hover:text-brand font-semibold px-6 py-3 rounded-xl hover:bg-transparent border-2 border-brand transition-all duration-200 shadow-sm hover:shadow-md text-base cursor-pointer group"
+                      className="w-fit inline-flex items-center justify-center gap-1 md:gap-2 bg-brand text-white hover:text-brand font-semibold px-6 py-1.5 rounded-xl hover:bg-transparent border-2 border-brand transition-all duration-200 shadow-sm hover:shadow-md text-md md:text-lg cursor-pointer group"
                     >
                       Learn more
-                      <ExternalLink className="w-4 h-4" strokeWidth={2.25} />
+                      <ExternalLink
+                        className="w-3.5 h-3.5 sm:w-4 sm:h-4"
+                        strokeWidth={2.25}
+                      />
                     </Link>
                   </div>
                 </div>
 
                 {/* Image Content */}
-                <div className="w-full md:w-1/2">
-                  <div className="relative aspect-4/3 rounded-3xl overflow-hidden shadow-2xl border border-border bg-surface">
+                <div className="w-full md:w-1/2 order-1 md:order-2">
+                  <div className="relative aspect-16/10 sm:aspect-4/3 rounded-2xl sm:rounded-3xl overflow-hidden shadow-xl sm:shadow-2xl border border-border bg-surface">
                     {/* Badge */}
-                    <div className="absolute bottom-5 left-5 z-10 bg-white/10 backdrop-blur-md border border-white/20 px-4 py-1.5 rounded-2xl text-white">
-                      <span className="text-sm md:text-base font-semibold tracking-wide">
+                    <div className="absolute bottom-3 left-3 sm:bottom-5 sm:left-5 z-10 bg-white/10 backdrop-blur-md border border-white/20 px-3 py-1 sm:px-4 sm:py-1.5 rounded-xl sm:rounded-2xl text-white">
+                      <span className="text-xs sm:text-sm md:text-base font-semibold tracking-wide">
                         {industry.subtitle}.
                       </span>
                     </div>
@@ -269,20 +274,21 @@ export default function IndustriesContent() {
       </section>
 
       {/* CTA Section */}
-      <section className="relative z-10 w-full pt-2 md:pt-4 pb-9 md:pb-18 bg-surface">
-        <div className="max-w-7xl mx-auto px-4">
+      <section className="relative z-10 w-full pb-12 md:pb-18 bg-surface overflow-hidden">
+        <div className="max-w-7xl mx-auto px-2 md:px-0">
           <AnimatedSection>
-            <div className="relative overflow-hidden bg-linear-to-tr from-surface to-surface-2 border border-border p-10 md:p-16 rounded-4xl shadow-xl flex flex-col md:flex-row md:items-center justify-between gap-10">
+            <div className="relative overflow-hidden bg-linear-to-tr from-surface to-surface-2 border border-border p-6 sm:p-10 md:p-16 rounded-3xl sm:rounded-4xl shadow-md md:shadow-lg flex flex-col md:flex-row md:items-center justify-between gap-4 sm:gap-8 md:gap-10">
               {/* Background Glows */}
               <div className="absolute -right-32 -top-32 w-96 h-96 rounded-full bg-brand opacity-5 blur-[120px] pointer-events-none" />
               <div className="absolute -left-32 -bottom-32 w-96 h-96 rounded-full bg-accent opacity-5 blur-[120px] pointer-events-none" />
 
-              <div className="space-y-3 relative z-10 text-left">
-                <h2 className="italic text-4xl md:text-6xl font-serif text-main leading-tight font-bold tracking-tight">
-                  Don't see your industry?{" "}
+              <div className="space-y-2 sm:space-y-3 relative z-10 text-center md:text-left">
+                <h2 className="italic text-4xl md:text-6xl font-serif text-main md:leading-tight font-bold tracking-tight">
+                  Don't see your industry?
+                  <br className="inline md:hidden" />{" "}
                   <span className="text-gradient">Let's build it.</span>
                 </h2>
-                <p className="text-base md:text-lg text-muted font-medium">
+                <p className="text-base md:text-lg text-muted font-medium leading-tight md:leading-snug">
                   Our system is fully customizable. If your business depends on
                   answering customers instantly, qualifying leads, and booking
                   appointments, we can train an AI specifically for your
@@ -290,14 +296,14 @@ export default function IndustriesContent() {
                 </p>
               </div>
 
-              <div className="shrink-0 relative z-10">
+              <div className="w-full sm:w-auto shrink-0 relative z-10 flex justify-center">
                 <Link
                   href="/contact"
-                  className="inline-flex items-center justify-center gap-2 bg-brand text-white hover:text-brand font-semibold px-8 py-4 rounded-xl hover:bg-transparent border-2 border-brand transition-all duration-200 shadow-md hover:shadow-xl text-lg md:text-xl cursor-pointer group"
+                  className="w-fit inline-flex items-center justify-center gap-2 bg-brand text-white hover:text-brand font-semibold px-5 py-2.5 md:px-8 md:py-4 rounded-xl hover:bg-transparent border-2 border-brand transition-all duration-200 shadow-md hover:shadow-xl text-base sm:text-lg md:text-xl cursor-pointer group"
                 >
                   Contact Us
                   <ArrowRight
-                    className="w-5 h-5 transition-transform group-hover:translate-x-0.75"
+                    className="w-4 h-4 sm:w-5 sm:h-5 transition-transform group-hover:translate-x-0.75"
                     strokeWidth={2.25}
                   />
                 </Link>

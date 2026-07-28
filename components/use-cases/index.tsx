@@ -99,7 +99,11 @@ const USE_CASES: UseCase[] = [
 
 const MOCK_UIS = [SpeedToLeadMock, ReceptionistMock, OutboundMock];
 
-export default function UseCases() {
+interface UseCasesProps {
+  className?: string;
+}
+
+export default function UseCases({ className }: UseCasesProps) {
   const [activeIdx, setActiveIdx] = useState(0);
 
   const goNext = () => setActiveIdx((prev) => (prev + 1) % USE_CASES.length);
@@ -110,7 +114,7 @@ export default function UseCases() {
 
   return (
     <section
-      className="pt-4 pb-11 md:pt-18 md:pb-18 bg-surface relative overflow-hidden w-full px-2 md:px-0"
+      className={`relative overflow-hidden w-full px-2 md:px-0 bg-surface md:pt-18 md:pb-18 ${className || "pt-4 pb-11"}`}
       id="use-cases"
     >
       <div className="mx-auto max-w-7xl w-full relative z-10">

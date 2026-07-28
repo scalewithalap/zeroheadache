@@ -15,7 +15,7 @@ import {
 
 export const caseStudies = [
   {
-    client: "Gulf Coast Roofing Company",
+    client: "Gulf Coast Roofing",
     vertical: "Roofing",
     icon: ShieldCheck,
     size: "15 Crew Members",
@@ -34,7 +34,7 @@ export const caseStudies = [
     author: "Tom, Owner",
   },
   {
-    client: "Pacific Northwest Realty Brokerage",
+    client: "Australian Realty Brokerage",
     vertical: "Realtors",
     icon: Building2,
     size: "14 Agents",
@@ -53,7 +53,7 @@ export const caseStudies = [
     author: "Priya, Managing Broker",
   },
   {
-    client: "North of England Personal Injury Firm",
+    client: "North of England Law Firm",
     vertical: "Law firms",
     icon: Scale,
     size: "6 Attorneys",
@@ -72,7 +72,7 @@ export const caseStudies = [
     author: "Jessica, Managing Partner",
   },
   {
-    client: "Australian Capital Solar Installer",
+    client: "Australian Solar Installer",
     vertical: "Solar",
     icon: Sun,
     size: "5 Sales Teams",
@@ -91,7 +91,7 @@ export const caseStudies = [
     author: "Amanda, Sales VP",
   },
   {
-    client: "Canadian Prairies Electrical Contractor",
+    client: "Canadian Electrician",
     vertical: "Electrical",
     icon: Zap,
     size: "22 Electricians",
@@ -110,7 +110,7 @@ export const caseStudies = [
     author: "Robert, Master Electrician",
   },
   {
-    client: "Scottish Highlands Home Care Agency",
+    client: "Scottish Home Care Agency",
     vertical: "Home care",
     icon: Home,
     size: "45 Caregivers",
@@ -167,7 +167,7 @@ export const caseStudies = [
     author: "Elena, Managing Partner",
   },
   {
-    client: "Benelux Pest Control Company",
+    client: "Benelux Pest Control",
     vertical: "Pest control",
     icon: Bug,
     size: "8 Route Techs",
@@ -205,7 +205,7 @@ export const caseStudies = [
     author: "David, Clinic Director",
   },
   {
-    client: "Greater Toronto Plumbing Company",
+    client: "Greater Toronto Plumbing",
     vertical: "Plumbing",
     icon: Droplets,
     size: "10 Plumbers",
@@ -224,7 +224,7 @@ export const caseStudies = [
     author: "Daniel, Head Dispatcher",
   },
   {
-    client: "Swiss Lakeside Dental Group",
+    client: "Swiss Lakeside Dentists",
     vertical: "Dental",
     icon: Stethoscope,
     size: "4 Dentists, 2 Locations",
@@ -243,7 +243,7 @@ export const caseStudies = [
     author: "Dr. Lena, Practice Owner",
   },
   {
-    client: "Singapore Commercial Facilities Firm",
+    client: "Singapore Commercial Firm",
     vertical: "Electrical",
     icon: Building2,
     size: "9 Site Engineers",
@@ -262,7 +262,7 @@ export const caseStudies = [
     author: "Wei, Operations Lead",
   },
   {
-    client: "Rhine-Ruhr HVAC Contractor",
+    client: "Berlin HVAC Contractor",
     vertical: "HVAC",
     icon: Wind,
     size: "24 Technicians",

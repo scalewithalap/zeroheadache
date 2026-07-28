@@ -145,7 +145,7 @@ export default function ContactContent() {
                     <Link
                       href="/book-a-call"
                       target="_blank"
-                      className="inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-2.5 sm:py-3 rounded-xl border border-accent-2/50 hover:bg-transparent hover:text-accent-2 text-main font-sans text-base md:text-lg font-semibold bg-accent-2 transition-colors text-center"
+                      className="inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-2.5 sm:py-3 rounded-xl border border-accent-3/50 hover:bg-transparent hover:text-accent-3 text-main font-sans text-base md:text-lg font-semibold bg-accent-3 transition-colors text-center"
                     >
                       Book a Call
                       <CalendarClock className="w-4 h-4" />
@@ -168,7 +168,7 @@ export default function ContactContent() {
               <h3 className="text-3xl md:text-5xl text-brand mb-2.5 sm:mb-4 italic font-semibold underline decoration-2 underline-offset-2">
                 What happens during the call?
               </h3>
-              <p className="text-base md:text-lg leading-tight text-muted md:leading-snug md:leading-relaxed font-medium">
+              <p className="text-base md:text-lg leading-tight text-muted md:leading-snug font-medium">
                 We spend 30 minutes reviewing your workflow for free. We show
                 you exactly how the AI agent handles any lead, books
                 appointments, and syncs with a CRM. We answer every question you
@@ -186,7 +186,7 @@ export default function ContactContent() {
               <h3 className="text-3xl md:text-5xl text-brand mb-2.5 md:mb-4 italic font-semibold underline decoration-2 underline-offset-2">
                 What happens next?
               </h3>
-              <p className="text-base md:text-lg leading-tight text-muted md:leading-snug md:leading-relaxed font-medium">
+              <p className="text-base md:text-lg leading-tight text-muted md:leading-snug font-medium">
                 If we're a fit, we'll provide a fully managed service. We'll
                 build & deploy your agent, craft the rules & scripts, and
                 connect your calendar & CRM. Your AI agent will start booking

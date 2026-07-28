@@ -28,12 +28,12 @@ export default function SolutionsContent() {
           <div className="absolute bottom-[-10%] left-[10%] w-[50%] h-[50%] rounded-full bg-accent-3/15 filter blur-[150px] animate-glow-3" />
         </div>
 
-        <div className="text-center mx-auto max-w-7xl relative">
+        <div className="text-center mx-auto max-w-7xl relative px-2 md:px-0 pb-7 md:pb-9">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.25, delay: 0.1 }}
-            className="flex items-center justify-center gap-3 mb-4 md:mb-6"
+            className="flex items-center justify-center gap-3 mb-2.5 md:mb-4"
           >
             <div className="h-px w-8 bg-brand/30" />
             <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
@@ -50,13 +50,11 @@ export default function SolutionsContent() {
               type: "spring",
               bounce: 0.3,
             }}
-            className="text-5xl sm:text-6xl md:text-8xl font-serif text-main leading-12.5 sm:leading-tight md:leading-25 tracking-tight md:tracking-[-3.5px] mb-3 md:mb-6 italic mx-auto"
+            className="ml-2 text-[45px] sm:text-[67.5px] md:text-[90px] font-serif text-main leading-12.5 sm:leading-tight md:leading-25 tracking-tight md:tracking-[-3.5px] mb-3 md:mb-4 italic mx-auto"
           >
             One Agent, Three Jobs.
             <br />
-            <span className="text-gradient-underline">
-              Done Better than Humans.
-            </span>
+            <span className="text-gradient-underline">Better than Humans.</span>
           </motion.h1>
           <motion.p
             initial={{ opacity: 0, y: 20, filter: "blur(10px)" }}
@@ -67,7 +65,7 @@ export default function SolutionsContent() {
               type: "spring",
               bounce: 0.3,
             }}
-            className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-4xl leading-tight md:leading-snug"
+            className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-3xl leading-tight md:leading-snug md:px-4"
           >
             <span className="block sm:hidden">
               One AI agent that captures leads across every channel, answers
@@ -76,9 +74,8 @@ export default function SolutionsContent() {
             <span className="hidden sm:inline">
               Zero Headache is one AI agent that captures leads across every
               channel, answers every call, and follows up with the ones who went
-              quiet. <br className="hidden md:inline" />
-              It runs 24/7, books straight into your CRM, and never sends a
-              customer to voicemail.
+              quiet. It runs 24/7, books straight into your CRM, and never sends
+              a customer to voicemail.
             </span>
           </motion.p>
 
@@ -88,11 +85,11 @@ export default function SolutionsContent() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.25, delay: 0.3 }}
-            className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4 w-full sm:w-auto mx-auto pt-1.5 md:pt-3"
+            className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4 w-full sm:w-auto mx-auto pt-0.5 md:pt-1"
           >
             <Link
               href="/book-a-call"
-              className="inline-flex items-center justify-center gap-2 bg-brand text-white hover:text-brand font-semibold px-5 py-2.5 rounded-xl hover:bg-transparent border-2 border-brand transition-all duration-200 shadow-md hover:shadow-lg group text-base md:text-lg text-center cursor-pointer"
+              className="w-fit mx-auto inline-flex items-center justify-center gap-2 bg-brand text-white hover:text-brand font-semibold px-5 py-2.5 rounded-xl hover:bg-transparent border-2 border-brand transition-all duration-200 shadow-md hover:shadow-lg group text-base md:text-lg text-center cursor-pointer"
             >
               Book a Call
               <CalendarClock className="w-4 h-4" />
@@ -104,7 +101,7 @@ export default function SolutionsContent() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.25, delay: 0.35 }}
           >
-            <LogoMarquee className="pt-6 md:pt-12 pb-4 md:pb-8 relative z-10" />
+            <LogoMarquee className="pt-8.5 md:pt-10.5 relative z-10" />
           </motion.div>
         </div>
       </section>

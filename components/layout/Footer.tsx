@@ -87,7 +87,7 @@ export default function Footer() {
                 transition: { type: "spring", stiffness: 300, damping: 25 },
               },
             }}
-            className="text-sm sm:text-lg md:text-xl font-medium max-w-full md:max-w-3xl mx-auto mb-4 md:mb-6 text-muted"
+            className="text-sm sm:text-lg md:text-xl font-medium max-w-full md:max-w-3xl mx-auto mb-4 md:mb-6 text-muted leading-tight md:leading-snug"
           >
             Local service businesses lose an average of 40% inbound leads to
             missed calls and slow replies. We deploy a custom AI agent that

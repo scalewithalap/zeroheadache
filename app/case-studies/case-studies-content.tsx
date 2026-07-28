@@ -21,9 +21,9 @@ export default function CaseStudiesContent() {
         <div className="absolute bottom-[-10%] left-[10%] w-[50%] h-[50%] rounded-full bg-accent-3/15 filter blur-[150px] animate-glow-3" />
       </div>
       {/* Hero Section */}
-      <section className="relative flex flex-col items-center pt-22 pb-8 md:pb-16 md:pt-32 mx-auto max-w-7xl w-full">
+      <section className="relative flex flex-col items-center pt-22 pb-10 md:pb-20 md:pt-32 mx-auto max-w-7xl w-full">
         <div className="relative flex flex-col items-center justify-center">
-          <div className="w-full flex flex-col items-center text-center pb-6 md:pb-12">
+          <div className="text-center mx-auto pb-9 md:pb-12 px-2 md:px-0">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
@@ -31,8 +31,8 @@ export default function CaseStudiesContent() {
               className="flex items-center justify-center gap-3 mb-4 md:mb-6"
             >
               <div className="h-px w-8 bg-brand/30" />
-              <p className="text-sm font-sans font-semibold uppercase tracking-[0.2em] text-brand">
-                Real deployments, real numbers
+              <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
+                Proven Results
               </p>
               <div className="h-px w-8 bg-brand/30" />
             </motion.div>
@@ -45,7 +45,7 @@ export default function CaseStudiesContent() {
                 type: "spring",
                 bounce: 0.3,
               }}
-              className="text-5xl sm:text-6xl md:text-8xl font-serif text-main leading-12.5 sm:leading-tight md:leading-25 tracking-tight md:tracking-[-3.5px] mb-3 md:mb-6 italic mx-auto"
+              className="text-5xl ml-2 sm:text-6xl md:text-8xl font-serif text-main leading-12.5 sm:leading-tight md:leading-25 tracking-tight md:tracking-[-3.5px] mb-2.5 md:mb-4 italic mx-auto"
             >
               Real Businesses.{" "}
               <span className="text-gradient-underline">
@@ -61,7 +61,7 @@ export default function CaseStudiesContent() {
                 type: "spring",
                 bounce: 0.3,
               }}
-              className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-4xl leading-tight md:leading-snug"
+              className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-7xl leading-tight md:leading-snug"
             >
               <span className="block sm:hidden">
                 See how our AI answers after-hours inquiries and books qualified
@@ -69,24 +69,23 @@ export default function CaseStudiesContent() {
               </span>
               <span className="hidden sm:inline">
                 See how our AI answers after-hours inquiries and books qualified
-                appointments directly into our clients' calendars and CRMs.{" "}
-                <br className="hidden md:inline" />
+                appointments directly into our clients' calendars and CRMs.
                 Every figure below is the revenue recovered by responding before
                 the competitor did, tracked from the day each agent went live.
               </span>
             </motion.p>
 
-            <TrustLine className="py-6 md:py-8" />
+            <TrustLine className="py-6.5 md:py-8.5" />
 
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.25, delay: 0.3 }}
-              className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4 w-full sm:w-auto mx-auto pt-1 md:pt-2"
+              className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4 w-full sm:w-auto mx-auto"
             >
               <Link
                 href="/book-a-call"
-                className="inline-flex items-center justify-center gap-2 bg-brand text-white hover:text-brand font-semibold px-5 py-2.5 rounded-xl hover:bg-transparent border-2 border-brand transition-all duration-200 shadow-md hover:shadow-lg group text-base md:text-lg text-center cursor-pointer"
+                className="w-fit mx-auto inline-flex items-center justify-center gap-2 bg-brand text-white hover:text-brand font-semibold px-5 py-2.5 rounded-xl hover:bg-transparent border-2 border-brand transition-all duration-200 shadow-md hover:shadow-lg group text-base md:text-lg text-center cursor-pointer"
               >
                 Book a Discovery Call
                 <CalendarClock className="w-4 h-4" />
@@ -100,9 +99,7 @@ export default function CaseStudiesContent() {
       </section>
 
       {/* Use Cases (AI Systems) */}
-      <UseCases />
-
-      <LogoMarquee className="pb-7.5 md:pb-15 bg-surface" />
+      <UseCases className="py-12" />
 
       {/* ─── Testimonials Section ─── */}
       <TestimonialsSection className="bg-bg" />
