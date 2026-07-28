@@ -37,8 +37,8 @@ export default function ChannelsGrid() {
       bgImage:
         "https://images.pexels.com/photos/23496956/pexels-photo-23496956.jpeg",
       gradient: "from-teal-900/95 via-teal-900/60 to-teal-500/20",
-      colSpan: "md:col-span-2 lg:col-span-2",
-      rowSpan: "md:row-span-1 lg:row-span-1",
+      colSpan: "md:col-span-2 md:col-span-2",
+      rowSpan: "md:row-span-1 md:row-span-1",
     },
     {
       slug: "sms-text",
@@ -50,8 +50,8 @@ export default function ChannelsGrid() {
       bgImage:
         "https://images.pexels.com/photos/7968334/pexels-photo-7968334.jpeg",
       gradient: "from-indigo-900/95 via-indigo-900/60 to-indigo-500/20",
-      colSpan: "md:col-span-1 lg:col-span-1",
-      rowSpan: "md:row-span-2 lg:row-span-2",
+      colSpan: "md:col-span-1 md:col-span-1",
+      rowSpan: "md:row-span-2 md:row-span-2",
     },
     {
       slug: "email",
@@ -63,8 +63,8 @@ export default function ChannelsGrid() {
       bgImage:
         "https://images.pexels.com/photos/8284724/pexels-photo-8284724.jpeg",
       gradient: "from-purple-900/95 via-purple-900/60 to-purple-500/20",
-      colSpan: "md:col-span-1 lg:col-span-1",
-      rowSpan: "md:row-span-1 lg:row-span-1",
+      colSpan: "md:col-span-1 md:col-span-1",
+      rowSpan: "md:row-span-1 md:row-span-1",
     },
     {
       slug: "ai-chatbot",
@@ -76,8 +76,8 @@ export default function ChannelsGrid() {
       bgImage:
         "https://cdn.dribbble.com/userupload/47520800/file/efab2740fcce00496bcc843c685fdb4a.png?resize=1504x1128&vertical=center",
       gradient: "from-sky-900/95 via-sky-900/60 to-sky-500/20",
-      colSpan: "md:col-span-2 lg:col-span-2",
-      rowSpan: "md:row-span-1 lg:row-span-1",
+      colSpan: "md:col-span-2 md:col-span-2",
+      rowSpan: "md:row-span-1 md:row-span-1",
     },
     {
       slug: "messenger-dms",
@@ -99,8 +99,8 @@ export default function ChannelsGrid() {
       bgImage:
         "https://images.pexels.com/photos/5426409/pexels-photo-5426409.jpeg",
       gradient: "from-cyan-900/95 via-cyan-900/60 to-cyan-500/20",
-      colSpan: "md:col-span-1 lg:col-span-1",
-      rowSpan: "md:row-span-1 lg:row-span-1",
+      colSpan: "md:col-span-1 md:col-span-1",
+      rowSpan: "md:row-span-1 md:row-span-1",
     },
     {
       slug: "contact-form",
@@ -112,8 +112,8 @@ export default function ChannelsGrid() {
       bgImage:
         "https://images.unsplash.com/photo-1423666639041-f56000c27a9a?q=80&w=1174&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       gradient: "from-purple-900/95 via-purple-900/60 to-purple-500/20",
-      colSpan: "md:col-span-2 lg:col-span-2",
-      rowSpan: "md:row-span-1 lg:row-span-1",
+      colSpan: "md:col-span-2 md:col-span-2",
+      rowSpan: "md:row-span-1 md:row-span-1",
     },
     {
       slug: "facebook-leads",
@@ -135,8 +135,8 @@ export default function ChannelsGrid() {
       bgImage:
         "https://images.pexels.com/photos/3850254/pexels-photo-3850254.jpeg",
       gradient: "from-blue-900/95 via-blue-900/60 to-blue-500/20",
-      colSpan: "md:col-span-1 lg:col-span-1",
-      rowSpan: "md:row-span-2 lg:row-span-2",
+      colSpan: "md:col-span-1 md:col-span-1",
+      rowSpan: "md:row-span-2 md:row-span-2",
     },
     {
       slug: "instagram-dms",
@@ -158,8 +158,8 @@ export default function ChannelsGrid() {
       bgImage:
         "https://images.pexels.com/photos/15189496/pexels-photo-15189496.jpeg",
       gradient: "from-pink-900/95 via-pink-900/60 to-pink-500/20",
-      colSpan: "md:col-span-1 lg:col-span-1",
-      rowSpan: "md:row-span-1 lg:row-span-1",
+      colSpan: "md:col-span-1 md:col-span-1",
+      rowSpan: "md:row-span-1 md:row-span-1",
     },
     {
       slug: "google-lsa",
@@ -181,8 +181,8 @@ export default function ChannelsGrid() {
       bgImage:
         "https://images.pexels.com/photos/4050291/pexels-photo-4050291.jpeg",
       gradient: "from-amber-900/95 via-amber-900/60 to-amber-500/20",
-      colSpan: "md:col-span-2 lg:col-span-2",
-      rowSpan: "md:row-span-1 lg:row-span-1",
+      colSpan: "md:col-span-2 md:col-span-2",
+      rowSpan: "md:row-span-1 md:row-span-1",
     },
     {
       slug: "telegram-dms",
@@ -203,8 +203,8 @@ export default function ChannelsGrid() {
       bgImage:
         "https://images.pexels.com/photos/16841808/pexels-photo-16841808.jpeg",
       gradient: "from-sky-900/95 via-sky-900/60 to-sky-500/20",
-      colSpan: "md:col-span-1 lg:col-span-1",
-      rowSpan: "md:row-span-1 lg:row-span-1",
+      colSpan: "md:col-span-1 md:col-span-1",
+      rowSpan: "md:row-span-1 md:row-span-1",
     },
     {
       slug: "instagram-leads",
@@ -226,8 +226,8 @@ export default function ChannelsGrid() {
       bgImage:
         "https://images.pexels.com/photos/27552013/pexels-photo-27552013.jpeg",
       gradient: "from-fuchsia-900/95 via-fuchsia-900/60 to-fuchsia-500/20",
-      colSpan: "md:col-span-2 lg:col-span-2",
-      rowSpan: "md:row-span-1 lg:row-span-1",
+      colSpan: "md:col-span-2 md:col-span-2",
+      rowSpan: "md:row-span-1 md:row-span-1",
     },
     {
       slug: "whatsapp-dms",
@@ -249,8 +249,8 @@ export default function ChannelsGrid() {
       bgImage:
         "https://images.pexels.com/photos/267392/pexels-photo-267392.jpeg",
       gradient: "from-emerald-900/95 via-emerald-900/60 to-emerald-500/20",
-      colSpan: "md:col-span-2 lg:col-span-2",
-      rowSpan: "md:row-span-1 lg:row-span-1",
+      colSpan: "md:col-span-2 md:col-span-2",
+      rowSpan: "md:row-span-1 md:row-span-1",
     },
   ];
 
@@ -292,7 +292,7 @@ export default function ChannelsGrid() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-sm sm:text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-5xl md:px-6"
+            className="text-base md:text-lg leading-tight text-muted md:leading-snug font-medium mx-auto max-w-5xl md:px-6"
           >
             Your customers do not just call anymore. They text, DM, email, and
             fill out forms, and they expect an answer now. We cover 12 inbound
@@ -302,7 +302,7 @@ export default function ChannelsGrid() {
         </div>
 
         {/* 10 Channels Bento Grid */}
-        <div className="grid grid-flow-row-dense grid-cols-1 md:grid-cols-2 lg:grid-cols-4 auto-rows-75 sm:auto-rows-70 gap-4 md:gap-6">
+        <div className="grid grid-flow-row-dense grid-cols-1 md:grid-cols-2 md:grid-cols-4 auto-rows-75 sm:auto-rows-70 gap-4 md:gap-6">
           {channels.map((channel, idx) => (
             <motion.div
               key={channel.name}

@@ -1,7 +1,7 @@
 # Graph Report - scalewithalap  (2026-07-28)
 
 ## Corpus Check
-- 84 files · ~139,200 words
+- 84 files · ~142,822 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary

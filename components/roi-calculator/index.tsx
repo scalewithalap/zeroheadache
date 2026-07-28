@@ -121,7 +121,7 @@ export default function RoiCalculator({ className }: { className?: string }) {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-sm sm:text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-5xl md:px-6"
+            className="text-base md:text-lg leading-tight text-muted md:leading-snug font-medium mx-auto max-w-5xl md:px-6"
           >
             Move the sliders to match your business. You will see the revenue
             slipping out the back door every month, and the plan that fits your
@@ -131,20 +131,20 @@ export default function RoiCalculator({ className }: { className?: string }) {
         </div>
 
         {/* Calculator Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-6 items-stretch">
           {/* Sliders (Left Column) */}
           <motion.div
             initial={{ opacity: 0, x: -100 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.5, delay: 0.15 }}
-            className="lg:col-span-7 bg-surface border border-border rounded-3xl p-4 sm:p-6 md:p-8 shadow-md flex flex-col justify-between"
+            className="md:col-span-7 bg-surface border border-border rounded-3xl p-4 sm:p-6 md:p-8 shadow-md flex flex-col justify-between"
           >
             <div className="space-y-6 sm:space-y-8">
               {/* Slider 1: Average Job Value */}
               <div>
                 <div className="flex justify-between items-center mb-2.5 sm:mb-3">
-                  <label className="text-sm sm:text-base md:text-lg font-semibold text-main flex items-center gap-1.5">
+                  <label className="text-base md:text-lg font-semibold text-main flex items-center gap-1.5">
                     Average Job Value
                     <button
                       type="button"
@@ -167,7 +167,7 @@ export default function RoiCalculator({ className }: { className?: string }) {
                       </span>
                     </button>
                   </label>
-                  <span className="text-sm sm:text-base md:text-lg font-sans font-bold text-accent bg-accent/10 px-2.5 sm:px-3 py-0.5 sm:py-1 rounded-lg">
+                  <span className="text-base md:text-lg font-sans font-bold text-accent bg-accent/10 px-2.5 sm:px-3 py-0.5 sm:py-1 rounded-lg">
                     {formatCurrency(avgValue)} / job
                   </span>
                 </div>
@@ -190,7 +190,7 @@ export default function RoiCalculator({ className }: { className?: string }) {
               {/* Slider 2: Inbound Leads / Month */}
               <div>
                 <div className="flex justify-between items-center mb-2.5 sm:mb-3">
-                  <label className="text-sm sm:text-base md:text-lg font-semibold text-main flex items-center gap-1.5">
+                  <label className="text-base md:text-lg font-semibold text-main flex items-center gap-1.5">
                     Inbound Leads / Month
                     <button
                       type="button"
@@ -214,7 +214,7 @@ export default function RoiCalculator({ className }: { className?: string }) {
                       </span>
                     </button>
                   </label>
-                  <span className="text-sm sm:text-base md:text-lg font-sans font-bold text-brand bg-brand/10 px-2.5 sm:px-3 py-0.5 sm:py-1 rounded-lg">
+                  <span className="text-base md:text-lg font-sans font-bold text-brand bg-brand/10 px-2.5 sm:px-3 py-0.5 sm:py-1 rounded-lg">
                     {leadsPerMonth} leads
                   </span>
                 </div>
@@ -237,7 +237,7 @@ export default function RoiCalculator({ className }: { className?: string }) {
               {/* Slider 3: % Leads Missed */}
               <div>
                 <div className="flex justify-between items-center mb-2.5 sm:mb-3">
-                  <label className="text-sm sm:text-base md:text-lg font-semibold text-main flex items-center gap-1.5">
+                  <label className="text-base md:text-lg font-semibold text-main flex items-center gap-1.5">
                     Leads Currently Missed (%)
                     <button
                       type="button"
@@ -260,7 +260,7 @@ export default function RoiCalculator({ className }: { className?: string }) {
                       </span>
                     </button>
                   </label>
-                  <span className="text-sm sm:text-base md:text-lg font-sans font-bold text-accent bg-accent/10 px-2.5 sm:px-3 py-0.5 sm:py-1 rounded-lg">
+                  <span className="text-base md:text-lg font-sans font-bold text-accent bg-accent/10 px-2.5 sm:px-3 py-0.5 sm:py-1 rounded-lg">
                     {missedPercent}%
                   </span>
                 </div>
@@ -283,7 +283,7 @@ export default function RoiCalculator({ className }: { className?: string }) {
               {/* Slider 4: Booking Rate (%) */}
               <div>
                 <div className="flex justify-between items-center mb-2.5 sm:mb-3">
-                  <label className="text-sm sm:text-base md:text-lg font-semibold text-main flex items-center gap-1.5">
+                  <label className="text-base md:text-lg font-semibold text-main flex items-center gap-1.5">
                     Qualified Lead Booking Rate (%)
                     <button
                       type="button"
@@ -306,7 +306,7 @@ export default function RoiCalculator({ className }: { className?: string }) {
                       </span>
                     </button>
                   </label>
-                  <span className="text-sm sm:text-base md:text-lg font-sans font-bold text-brand bg-brand/10 px-2.5 sm:px-3 py-0.5 sm:py-1 rounded-lg">
+                  <span className="text-base md:text-lg font-sans font-bold text-brand bg-brand/10 px-2.5 sm:px-3 py-0.5 sm:py-1 rounded-lg">
                     {bookingRate}%
                   </span>
                 </div>
@@ -329,7 +329,7 @@ export default function RoiCalculator({ className }: { className?: string }) {
 
             {/* Formula Callout */}
             <div className="border-t border-border/80 pt-4 sm:pt-6 mt-6 sm:mt-8">
-              <label className="text-sm sm:text-base md:text-lg font-semibold text-main flex items-center gap-1.5 mb-2 sm:mb-2.5">
+              <label className="text-base md:text-lg font-semibold text-main flex items-center gap-1.5 mb-2 sm:mb-2.5">
                 Projection Methodology
                 <button
                   type="button"
@@ -395,7 +395,7 @@ export default function RoiCalculator({ className }: { className?: string }) {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.5, delay: 0.15 }}
-            className="lg:col-span-5 bg-zinc-950 text-white border border-zinc-700 rounded-3xl p-3.5 sm:p-6 shadow-xl flex flex-col relative overflow-hidden group"
+            className="md:col-span-5 bg-zinc-950 text-white border border-zinc-700 rounded-3xl p-3.5 sm:p-6 shadow-xl flex flex-col relative overflow-hidden group"
           >
             {/* Animated Mesh glowing accents */}
             <div className="absolute -bottom-32 -right-32 w-96 h-96 bg-brand/20 rounded-full blur-[100px] pointer-events-none group-hover:bg-brand/30 transition-colors duration-1000" />
@@ -503,7 +503,7 @@ export default function RoiCalculator({ className }: { className?: string }) {
                   <p className="text-accent-3 text-lg sm:text-xl font-semibold mb-2 sm:mb-3">
                     Included in all plans
                   </p>
-                  <div className="grid grid-cols-2 w-full items-center gap-y-2 sm:gap-y-2.5 sm:gap-x-8 text-sm sm:text-base md:text-lg">
+                  <div className="grid grid-cols-2 w-full items-center gap-y-2 sm:gap-y-2.5 sm:gap-x-8 text-base md:text-lg">
                     <div className="flex items-center gap-1 md:gap-1.5">
                       <CircleCheckBig className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-white/85 shrink-0" />
                       <span>24/7 availability</span>

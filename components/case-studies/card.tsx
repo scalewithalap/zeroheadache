@@ -100,7 +100,7 @@ export default function CaseStudiesCard() {
           </button>
 
           {/* The Dark Base Card */}
-          <div className="bg-zinc-950 shadow-xl shadow-brand/20 border border-border rounded-4xl grid grid-cols-1 lg:grid-cols-12 items-stretch text-left hover:border-brand/40 transition-all duration-500 relative">
+          <div className="bg-zinc-950 shadow-xl shadow-brand/20 border border-border rounded-4xl grid grid-cols-1 md:grid-cols-12 items-stretch text-left hover:border-brand/40 transition-all duration-500 relative">
             {/* Inner wrapper for hidden overflows (keeps mesh glows contained) */}
             <div className="absolute inset-0 rounded-4xl overflow-hidden z-0 pointer-events-none">
               {/* Mesh glowing accents */}
@@ -175,7 +175,7 @@ export default function CaseStudiesCard() {
             {/* Metrics Highlights - Floating Widgets */}
             <div className="md:col-span-4 p-8 md:p-12 relative md:pl-6 flex flex-col justify-center gap-6">
               {/* Widget 1: Duration & Appointments */}
-              <div className="bg-bg backdrop-blur-md border rounded-3xl p-6 shadow-lg relative overflow-hidden group/widget hover:border-brand/80 transition-all duration-500 lg:-translate-x-6 hover:-translate-y-1">
+              <div className="bg-bg backdrop-blur-md border rounded-3xl p-6 shadow-lg relative overflow-hidden group/widget hover:border-brand/80 transition-all duration-500 md:-translate-x-6 hover:-translate-y-1">
                 <div className="flex flex-col gap-1 relative">
                   <div className="flex items-center gap-1.25 mb-2">
                     <CalendarClock
@@ -189,9 +189,9 @@ export default function CaseStudiesCard() {
                   <div className="flex items-baseline gap-1.5">
                     <span className="text-5xl font-serif font-bold text-brand">
                       {
-                        caseStudies[
-                          currentIndex
-                        ].results.appointments.split(" ")[0]
+                        caseStudies[currentIndex].results.appointments.split(
+                          " ",
+                        )[0]
                       }
                       <sup>+</sup>{" "}
                       <span className="text-4xl font-serif font-bold text-main">
@@ -204,9 +204,7 @@ export default function CaseStudiesCard() {
                           const words = formatted.split(" ");
                           if (words.length >= 2) {
                             const lastTwo = words.slice(-2).join(" ");
-                            const remaining = words
-                              .slice(0, -2)
-                              .join(" ");
+                            const remaining = words.slice(0, -2).join(" ");
                             return (
                               <>
                                 in {remaining}{" "}
@@ -234,7 +232,7 @@ export default function CaseStudiesCard() {
               </div>
 
               {/* Widget 2: SLA & Answer Rate */}
-              <div className="bg-bg backdrop-blur-md border rounded-2xl p-6 shadow-lg flex justify-between relative overflow-hidden group/widget hover:border-accent/80 transition-all duration-500 lg:translate-x-4 z-20 hover:-translate-y-1">
+              <div className="bg-bg backdrop-blur-md border rounded-2xl p-6 shadow-lg flex justify-between relative overflow-hidden group/widget hover:border-accent/80 transition-all duration-500 md:translate-x-4 z-20 hover:-translate-y-1">
                 <div className="flex flex-col gap-1 relative">
                   <div className="flex items-center gap-1.25 mb-2">
                     <Clock
@@ -267,7 +265,7 @@ export default function CaseStudiesCard() {
               </div>
 
               {/* Widget 3: Recovered Revenue */}
-              <div className="bg-bg backdrop-blur-md border rounded-3xl p-6 shadow-lg relative overflow-hidden group/widget hover:shadow-[0_16px_50px_rgba(4,0,224,0.15)] hover:border-brand/80 transition-all duration-500 lg:-translate-x-12 z-30 transform hover:-translate-y-2">
+              <div className="bg-bg backdrop-blur-md border rounded-3xl p-6 shadow-lg relative overflow-hidden group/widget hover:shadow-[0_16px_50px_rgba(4,0,224,0.15)] hover:border-brand/80 transition-all duration-500 md:-translate-x-12 z-30 transform hover:-translate-y-2">
                 <div className="flex items-center gap-1.25 mb-4">
                   <TrendingUp
                     className="w-3.5 h-3.5 text-brand -mt-px shrink-0"

@@ -96,7 +96,7 @@ export default function IndustryPageContent({
 
       {/* Split hero: text left, image right */}
       <section className="relative z-10 w-full max-w-7xl mx-auto mb-9 md:mb-18">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 lg:gap-8 items-center">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-8 items-center">
           {/* Left: text */}
           <motion.div
             initial={{ opacity: 0, x: -20 }}
@@ -168,9 +168,9 @@ export default function IndustryPageContent({
       {/* Body */}
       <section className="relative z-10 w-full bg-surface pt-6 md:pt-12 pb-9 md:pb-18">
         <div className="max-w-7xl mx-auto px-4">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-10 items-start">
             {/* Main column */}
-            <div className="lg:col-span-8 space-y-8">
+            <div className="md:col-span-8 space-y-8">
               {/* Real-world impact with numbers */}
               {caseStudy && (
                 <AnimatedSection>
@@ -316,7 +316,7 @@ export default function IndustryPageContent({
             </div>
 
             {/* Sticky sidebar */}
-            <aside className="lg:col-span-4 space-y-5">
+            <aside className="md:col-span-4 space-y-5">
               <div className="bg-surface border border-border rounded-3xl p-6 shadow-xs space-y-3">
                 <h4 className="text-2xl md:text-3xl font-serif text-main mb-2">
                   Other Industries

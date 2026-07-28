@@ -147,7 +147,7 @@ export default function UseCases() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-sm sm:text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-5xl md:px-6"
+            className="text-base md:text-lg leading-tight text-muted md:leading-snug font-medium mx-auto max-w-5xl md:px-6"
           >
             Whether they call, text, DM, or fill out a form, your AI agent
             answers instantly, pre-qualifies, and books directly into your CRM.
@@ -161,7 +161,7 @@ export default function UseCases() {
             {/* Left Arrow Button (Desktop only) */}
             <button
               onClick={goPrev}
-              className="absolute -left-6 z-20 p-2.5 rounded-full border border-border bg-surface hover:bg-bg text-main shadow-md transition-all cursor-pointer hidden lg:flex items-center justify-center size-10 md:size-12 top-1/2 -translate-y-1/2"
+              className="absolute -left-6 z-20 p-2.5 rounded-full border border-border bg-surface hover:bg-bg text-main shadow-md transition-all cursor-pointer hidden md:flex items-center justify-center size-10 md:size-12 top-1/2 -translate-y-1/2"
               aria-label="Go to Previous"
             >
               <ChevronLeft className="w-5 h-5 md:w-6 md:h-6" />
@@ -260,7 +260,7 @@ export default function UseCases() {
             {/* Right Arrow Button (Desktop only) */}
             <button
               onClick={goNext}
-              className="absolute -right-6 z-20 p-2.5 rounded-full border border-border bg-surface hover:bg-bg text-main shadow-md transition-all cursor-pointer hidden lg:flex items-center justify-center size-10 md:size-12 top-1/2 -translate-y-1/2"
+              className="absolute -right-6 z-20 p-2.5 rounded-full border border-border bg-surface hover:bg-bg text-main shadow-md transition-all cursor-pointer hidden md:flex items-center justify-center size-10 md:size-12 top-1/2 -translate-y-1/2"
               aria-label="Go to Next"
             >
               <ChevronRight className="w-5 h-5 md:w-6 md:h-6" />

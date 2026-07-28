@@ -123,9 +123,9 @@ export default function TryOurAiContent() {
       {/* ─── How It Works ─── */}
       <section className="w-full pt-4 md:pt-8 pb-9 md:pb-18 relative z-10 px-2 md:px-0">
         <div className="max-w-7xl mx-auto">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 pt-8 md:pt-12 border-t border-border items-stretch">
-            <div className="lg:col-span-5 flex flex-col h-full">
-              <h2 className="text-4xl md:text-5xl font-serif text-main font-semibold md:mb-4 leading-tight tracking-tight italic order-2 md:order-1 mt-6 md:mt-0">
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-12 pt-4 md:pt-10 md:border-t border-border items-stretch">
+            <div className="md:col-span-5 flex flex-col h-full">
+              <h2 className="text-4xl md:text-5xl font-serif text-main font-semibold md:mb-4 leading-tight tracking-tight italic order-2 md:order-1 mt-4 md:mt-0">
                 The full call, start to finish.
               </h2>
               <motion.div
@@ -133,7 +133,7 @@ export default function TryOurAiContent() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ duration: 0.4, delay: 0.2 }}
-                className="relative w-full flex-1 aspect-4/3 lg:aspect-auto rounded-3xl overflow-hidden border border-border/60 shadow-sm min-h-64 sm:min-h-75 order-1 lg:order-2"
+                className="relative w-full flex-1 aspect-4/3 md:aspect-auto rounded-3xl overflow-hidden border border-border/60 shadow-sm min-h-64 sm:min-h-75 order-1 md:order-2"
               >
                 <AnimatePresence mode="popLayout">
                   <motion.div
@@ -159,12 +159,12 @@ export default function TryOurAiContent() {
               </motion.div>
             </div>
 
-            <div className="lg:col-span-7 space-y-8 flex flex-col justify-center">
-              <div className="border-l-3 border-accent pl-6 md:pl-8 space-y-3 py-1.5 md:py-3">
-                <h3 className="text-2xl md:text-3xl font-serif font-semibold text-brand italic">
+            <div className="md:col-span-7 space-y-5 sm:space-y-6 md:space-y-8 flex flex-col justify-center">
+              <div className="border-l-2 md:border-l-3 border-accent pl-4 sm:pl-6 md:pl-8 space-y-1.5 sm:space-y-2 md:space-y-3 py-1 sm:py-2 md:py-3">
+                <h3 className="text-xl sm:text-2xl md:text-3xl font-serif font-semibold text-brand italic">
                   1. The AI picks up your call.
                 </h3>
-                <p className="text-muted leading-relaxed font-medium text-lg">
+                <p className="text-base md:text-lg text-muted font-medium leading-snug sm:leading-relaxed">
                   Dial{" "}
                   <Link
                     href="tel:+14244607084"
@@ -177,33 +177,33 @@ export default function TryOurAiContent() {
                 </p>
               </div>
 
-              <div className="border-l-3 border-accent pl-6 md:pl-8 space-y-3 py-1.5 md:py-3">
-                <h3 className="text-2xl md:text-3xl font-serif font-semibold text-brand italic">
+              <div className="border-l-2 md:border-l-3 border-accent pl-4 sm:pl-6 md:pl-8 space-y-1.5 sm:space-y-2 md:space-y-3 py-1 sm:py-2 md:py-3">
+                <h3 className="text-xl sm:text-2xl md:text-3xl font-serif font-semibold text-brand italic">
                   2. It asks about your business.
                 </h3>
-                <p className="text-muted leading-relaxed font-medium text-lg">
+                <p className="text-base md:text-lg text-muted font-medium leading-snug sm:leading-relaxed">
                   The agent collects your name, company name, industry, number
                   of locations, what CRM you use, etc. These are the details we
                   need to prepare for the call.
                 </p>
               </div>
 
-              <div className="border-l-3 border-accent pl-6 md:pl-8 space-y-3 py-1.5 md:py-3">
-                <h3 className="text-2xl md:text-3xl font-serif font-semibold text-brand italic">
+              <div className="border-l-2 md:border-l-3 border-accent pl-4 sm:pl-6 md:pl-8 space-y-1.5 sm:space-y-2 md:space-y-3 py-1 sm:py-2 md:py-3">
+                <h3 className="text-xl sm:text-2xl md:text-3xl font-serif font-semibold text-brand italic">
                   3. It books a 30-minute meeting.
                 </h3>
-                <p className="text-muted leading-relaxed font-medium text-lg">
+                <p className="text-base md:text-lg text-muted font-medium leading-snug sm:leading-relaxed">
                   The agent checks our calendar for open slots and schedules a
                   30-minute call with our team. You pick the time that works for
                   you, right there on the phone.
                 </p>
               </div>
 
-              <div className="border-l-3 border-accent pl-6 md:pl-8 space-y-3 py-1.5 md:py-3">
-                <h3 className="text-2xl md:text-3xl font-serif font-semibold text-brand italic">
+              <div className="border-l-2 md:border-l-3 border-accent pl-4 sm:pl-6 md:pl-8 space-y-1.5 sm:space-y-2 md:space-y-3 py-1 sm:py-2 md:py-3">
+                <h3 className="text-xl sm:text-2xl md:text-3xl font-serif font-semibold text-brand italic">
                   4. You get a confirmation.
                 </h3>
-                <p className="text-muted leading-relaxed font-medium text-lg">
+                <p className="text-base md:text-lg text-muted font-medium leading-snug sm:leading-relaxed">
                   After the call ends, you receive a booking confirmation by
                   email or SMS with the date, time, and a calendar invite. No
                   follow-up needed from our side.
@@ -215,14 +215,14 @@ export default function TryOurAiContent() {
       </section>
 
       {/* ─── What to Expect ─── */}
-      <section className="w-full bg-surface py-12 md:py-18 relative z-10">
+      <section className="w-full bg-surface py-12 md:py-18 relative z-10 px-2 md:px-0">
         <div className="max-w-7xl mx-auto">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 0.25, delay: 0.1 }}
-            className="flex items-center justify-center gap-3 mb-4"
+            className="flex items-center justify-center gap-3 mb-2.5 md:mb-4"
           >
             <div className="h-px w-8 bg-brand/30" />
             <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
@@ -235,7 +235,7 @@ export default function TryOurAiContent() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl md:text-6xl text-main mb-2.5 md:mb-4 leading-none ml-2 tracking-[-0.5] text-center"
+            className="italic text-4xl sm:text-5xl md:text-6xl text-main mb-2.5 md:mb-3.5 leading-9.5 md:leading-none ml-2 tracking-[-0.5] text-center"
           >
             Here's What the Call{" "}
             <span className="text-gradient-underline">Sounds Like.</span>
@@ -245,30 +245,30 @@ export default function TryOurAiContent() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="mx-auto text-base md:text-lg text-muted text-center leading-snug font-medium max-w-3xl mb-4 md:mb-8"
+            className="mx-auto text-base md:text-lg text-muted text-center leading-snug font-medium max-w-3xl mb-6 md:mb-8"
           >
             The first card lists what the agent will say and do. The second
             lists what to listen for so you can judge the quality yourself.
           </motion.p>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-8">
             {/* What the AI does on the call */}
             <motion.div
               initial={{ opacity: 0, x: -20 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true, margin: "-60px" }}
               transition={{ duration: 0.4 }}
-              className="p-8 md:p-10 rounded-2xl border border-border bg-bg shadow-sm"
+              className="p-5 sm:p-8 md:p-10 rounded-2xl md:rounded-3xl border border-border bg-bg shadow-sm"
             >
-              <div className="flex items-center gap-3 mb-6">
-                <div className="w-10 h-10 rounded-xl bg-brand/5 border border-brand/20 flex items-center justify-center">
-                  <BotMessageSquare className="w-5 h-5 text-brand" />
+              <div className="flex items-center gap-3 mb-4 sm:mb-6">
+                <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-brand/5 border border-brand/20 flex items-center justify-center shrink-0">
+                  <BotMessageSquare className="w-4.5 h-4.5 sm:w-5 sm:h-5 text-brand" />
                 </div>
-                <h3 className="text-xl sm:text-2xl md:text-3xl italic text-brand">
+                <h3 className="text-2xl md:text-3xl italic font-serif font-bold text-brand">
                   What the AI does on the call
                 </h3>
               </div>
-              <ul className="space-y-3.5">
+              <ul className="space-y-2.5 md:space-y-3.5">
                 {[
                   "Picks up and greets you by your business name.",
                   "Asks your name, company, industry, and location count.",
@@ -276,9 +276,9 @@ export default function TryOurAiContent() {
                   "Pulls open slots from our calendar and reads them to you.",
                   "Books a 30-minute meeting and sends you a confirmation.",
                 ].map((item) => (
-                  <li key={item} className="flex items-center gap-3">
+                  <li key={item} className="flex items-center gap-2.5 sm:gap-3">
                     <CircleCheckBig className="w-4 h-4 text-brand shrink-0" />
-                    <span className="text-main text-base md:text-lg font-medium">
+                    <span className="text-main text-sm md:text-lg font-medium leading-tight md:leading-snug">
                       {item}
                     </span>
                   </li>
@@ -292,17 +292,17 @@ export default function TryOurAiContent() {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true, margin: "-60px" }}
               transition={{ duration: 0.4, delay: 0.1 }}
-              className="p-8 md:p-10 rounded-2xl border border-border bg-bg shadow-sm"
+              className="p-5 sm:p-8 md:p-10 rounded-2xl md:rounded-3xl border border-border bg-bg shadow-sm"
             >
-              <div className="flex items-center gap-3 mb-6">
-                <div className="w-10 h-10 rounded-xl bg-accent/5 border border-accent/20 flex items-center justify-center">
-                  <Ear className="w-5 h-5 text-accent" />
+              <div className="flex items-center gap-3 mb-4 sm:mb-6">
+                <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-accent/5 border border-accent/20 flex items-center justify-center shrink-0">
+                  <Ear className="w-4.5 h-4.5 sm:w-5 sm:h-5 text-accent" />
                 </div>
-                <h3 className="text-xl sm:text-2xl md:text-3xl italic text-accent">
+                <h3 className="text-2xl md:text-3xl italic font-serif font-bold text-accent">
                   What to pay attention to
                 </h3>
               </div>
-              <ul className="space-y-3.5">
+              <ul className="space-y-2.5 sm:space-y-3.5">
                 {[
                   "How fast it picks up. Should be under 10 seconds.",
                   "Whether the voice sounds like a person or a recording.",
@@ -310,9 +310,9 @@ export default function TryOurAiContent() {
                   "Whether it sounds conversational or reading a checklist.",
                   "If you'd trust this voice to answer your business line.",
                 ].map((item) => (
-                  <li key={item} className="flex items-center gap-3">
+                  <li key={item} className="flex items-center gap-2.5 sm:gap-3">
                     <CircleCheckBig className="w-4 h-4 text-accent shrink-0" />
-                    <span className="text-main text-base md:text-lg font-medium">
+                    <span className="text-main text-sm md:text-lg font-medium leading-tight md:leading-snug">
                       {item}
                     </span>
                   </li>

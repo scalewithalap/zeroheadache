@@ -218,7 +218,7 @@ export default function ComparisonTable() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-sm sm:text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-5xl"
+            className="text-base md:text-lg leading-tight text-muted md:leading-snug font-medium mx-auto max-w-5xl"
           >
             Voicemail loses 80% of callers. Human receptionists cost $3,000+ a
             month and miss calls when lines are busy. DIY bots take weeks to

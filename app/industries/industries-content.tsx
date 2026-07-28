@@ -171,12 +171,12 @@ export default function IndustriesContent() {
           return (
             <AnimatedSection key={industry.id}>
               <div
-                className={`flex flex-col gap-10 lg:gap-16 items-center ${
-                  isEven ? "lg:flex-row" : "lg:flex-row-reverse"
+                className={`flex flex-col gap-10 md:gap-16 items-center ${
+                  isEven ? "md:flex-row" : "md:flex-row-reverse"
                 }`}
               >
                 {/* Text Content */}
-                <div className="w-full lg:w-1/2 space-y-4">
+                <div className="w-full md:w-1/2 space-y-4">
                   <div className="flex items-center gap-3 mb-2">
                     <div className="w-12 h-12 rounded-xl bg-brand/10 flex items-center justify-center text-brand shrink-0">
                       {industryIcons[industry.id] || (
@@ -184,7 +184,7 @@ export default function IndustriesContent() {
                       )}
                     </div>
                     <div>
-                      <h2 className="italic text-3xl md:text-4xl lg:text-5xl font-serif text-main leading-tight tracking-tight">
+                      <h2 className="italic text-3xl md:text-4xl md:text-5xl font-serif text-main leading-tight tracking-tight">
                         {industry.name}
                       </h2>
                     </div>
@@ -243,7 +243,7 @@ export default function IndustriesContent() {
                 </div>
 
                 {/* Image Content */}
-                <div className="w-full lg:w-1/2">
+                <div className="w-full md:w-1/2">
                   <div className="relative aspect-4/3 rounded-3xl overflow-hidden shadow-2xl border border-border bg-surface">
                     {/* Badge */}
                     <div className="absolute bottom-5 left-5 z-10 bg-white/10 backdrop-blur-md border border-white/20 px-4 py-1.5 rounded-2xl text-white">

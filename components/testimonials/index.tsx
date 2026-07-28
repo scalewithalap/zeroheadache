@@ -46,7 +46,7 @@ export default function TestimonialsSection({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.25, delay: 0.2 }}
-          className="text-sm sm:text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-5xl md:px-6"
+          className="text-base md:text-lg leading-tight text-muted md:leading-snug font-medium mx-auto max-w-5xl md:px-6"
         >
           See how local service operators use our AI agent to answer the leads
           while you're busy on the job, qualify leads instantly & keep their

@@ -74,7 +74,7 @@ export default function IndustryCarousel() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-sm sm:text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-6xl md:px-10"
+            className="text-base md:text-lg leading-tight text-muted md:leading-snug font-medium mx-auto max-w-6xl md:px-10"
           >
             Your business is not generic, and your AI should not be either. We
             train it on your industry's exact questions, emergencies, and

@@ -44,7 +44,7 @@ export function FaqAccordion({ faqs }: { faqs: FaqItem[] }) {
               aria-expanded={isOpen}
             >
               <span
-                className={`text-sm sm:text-base md:text-lg font-semibold group-hover:text-brand ${isOpen ? "text-accent" : "text-main"} transition-colors duration-200 flex items-center gap-2 sm:gap-2.5 leading-tight md:leading-snug`}
+                className={`text-base md:text-lg font-semibold group-hover:text-brand ${isOpen ? "text-accent" : "text-main"} transition-colors duration-200 flex items-center gap-2 sm:gap-2.5 leading-tight md:leading-snug`}
               >
                 <HelpCircleIcon
                   className={`w-4 h-4 sm:w-4.5 sm:h-4.5 shrink-0 group-hover:text-brand ${isOpen ? "text-accent" : "text-main"}`}
@@ -69,7 +69,7 @@ export function FaqAccordion({ faqs }: { faqs: FaqItem[] }) {
                   transition={{ duration: 0.2, ease: "easeInOut" }}
                   className="overflow-hidden"
                 >
-                  <div className="px-3.5 sm:px-5 md:px-6 pb-3.5 sm:pb-5 md:pb-6 text-sm md:text-lg text-muted leading-snug md:leading-normal font-medium border-t border-border pt-3 sm:pt-4">
+                  <div className="px-3.5 sm:px-5 md:px-6 pb-3.5 sm:pb-5 md:pb-6 text-sm md:text-lg leading-tight text-muted md:leading-snug md:leading-normal font-medium border-t border-border pt-3 sm:pt-4">
                     {faq.answer}
                   </div>
                 </motion.div>
@@ -148,7 +148,7 @@ export default function Faq({ className, faqs = homeFaqs }: FaqProps) {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-sm sm:text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-4xl md:px-10"
+            className="text-base md:text-lg leading-tight text-muted md:leading-snug font-medium mx-auto max-w-4xl md:px-10"
           >
             Setup, pricing, what the AI can and cannot say, who owns your data,
             and how the guarantee actually works. If something here does not

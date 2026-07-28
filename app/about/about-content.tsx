@@ -38,8 +38,8 @@ export default function AboutContent() {
           <div className="absolute top-[30%] right-[-20%] w-[70%] h-[70%] rounded-full bg-accent-3/15 filter blur-[150px] animate-glow-3" />
         </div>
 
-        <div className="mx-auto max-w-7xl relative z-10">
-          <div className="text-center mb-4 md:mb-8 relative">
+        <div className="mx-auto max-w-7xl relative z-10 px-2 md:px-0">
+          <div className="text-center mb-8 md:mb-12 relative">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
@@ -62,7 +62,7 @@ export default function AboutContent() {
                 type: "spring",
                 bounce: 0.3,
               }}
-              className="text-5xl sm:text-6xl md:text-8xl font-serif text-main leading-12.5 sm:leading-tight md:leading-25 tracking-tight md:tracking-[-3.5px] mb-3 md:mb-6 italic mx-auto"
+              className="text-[45px] sm:text-[67.5px] md:text-[90px] font-serif text-main leading-12.5 sm:leading-tight md:leading-25 tracking-tight md:tracking-[-3.5px] mb-3 md:mb-4 italic mx-auto"
             >
               We Hated Missed Calls.{" "}
               <span className="text-gradient-underline">So We Fixed Them.</span>
@@ -77,7 +77,7 @@ export default function AboutContent() {
                 type: "spring",
                 bounce: 0.3,
               }}
-              className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-4xl leading-tight md:leading-snug"
+              className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-7xl leading-tight md:leading-snug"
             >
               <span className="block sm:hidden">
                 Built by experts who watched local service businesses lose
@@ -88,29 +88,28 @@ export default function AboutContent() {
                 We ran a pharmaceutical company for six years, then spent years
                 building AI systems for clients. The whole time, we kept
                 watching local service businesses lose booked jobs for one
-                reason: they could not get to the phone.{" "}
-                <br className="hidden md:inline" />
-                Zero Headache answers the second it rings, qualifies the lead
-                and puts the job straight on your calendar.
+                reason: they could not get to the phone. Zero Headache answers
+                the second it rings, qualifies the lead and puts the job
+                straight on your calendar.
               </span>
             </motion.p>
 
-            <TrustLine className="pt-4 md:pt-8" />
+            <TrustLine className="pt-7 md:pt-9" />
           </div>
 
           {/* Contact Cards Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 pt-2 mb-12 md:mb-16">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 mb-12 md:mb-16">
             {/* AI Agent Card */}
             <motion.div
               initial={{ opacity: 0, y: 24 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.25 }}
-              className="flex flex-col items-center text-center p-6 md:p-12 rounded-4xl border border-border bg-surface shadow-sm"
+              className="flex flex-col items-center text-center p-6 sm:p-10 md:p-12 lg:p-14 rounded-3xl md:rounded-4xl border border-border bg-surface shadow-sm"
             >
-              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-sans tracking-tight mb-6 text-brand">
+              <h2 className="text-3xl md:text-5xl tracking-tight mb-4 sm:mb-6 text-brand font-semibold">
                 Our Mission
               </h2>
-              <p className="text-lg md:text-xl text-muted font-medium mb-8 leading-normal">
+              <p className="text-base md:text-lg text-muted font-medium mb-3 md:mb-4 leading-snug sm:leading-relaxed">
                 Zero Headache stops missing leads for local service businesses.
                 We build AI agents that responds to leads, qualify the leads,
                 book the appointments, and sync everything to your CRM. So
@@ -119,7 +118,7 @@ export default function AboutContent() {
               </p>
               <Link
                 href="/pricing"
-                className="inline-block px-6 py-3 rounded-xl bg-brand text-white hover:text-brand border border-brand/50 font-sans text-lg tracking-wide font-medium hover:bg-transparent transition-colors"
+                className="inline-block px-5 sm:px-6 py-2.5 sm:py-3 rounded-xl bg-brand text-white hover:text-brand border border-brand/50 font-sans text-sm sm:text-base tracking-wide font-semibold hover:bg-transparent transition-colors"
               >
                 Explore Pricing
               </Link>
@@ -146,37 +145,34 @@ export default function AboutContent() {
                 initial={{ opacity: 0, y: 24 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: 0.35 }}
-                className="flex z-15 flex-col items-center text-center p-6 md:p-12 rounded-4xl bg-zinc-950 text-white border border-border shadow-xl relative overflow-hidden h-full"
+                className="flex z-15 flex-col items-center text-center p-6 sm:p-10 md:p-12 lg:p-14 rounded-3xl md:rounded-4xl bg-zinc-950 text-white border border-border shadow-xl relative overflow-hidden h-full"
               >
                 {/* Mesh glowing accents */}
                 <div className="absolute -bottom-20 -right-20 w-64 h-64 bg-brand/35 rounded-full blur-[90px] pointer-events-none z-0" />
                 <div className="absolute -top-20 -left-20 w-64 h-64 bg-accent/20 rounded-full blur-[90px] pointer-events-none z-0" />
 
-                <div className="relative z-10 flex flex-col items-center">
-                  <h2 className="text-3xl sm:text-4xl lg:text-5xl font-sans text-accent tracking-tight mb-6">
-                    Our Vision
-                  </h2>
-                  <p className="text-lg md:text-xl text-white/85 font-medium mb-8 leading-normal">
-                    Consumers expect immediate answers. We provide a fully
-                    managed service so local businesses can answer every lead
-                    and schedule every job 24 hours a day. This eliminates the
-                    need for human dispatchers and ensures no lead is lost to
-                    voicemail.
-                  </p>
-                  <Link
-                    href="/book-a-call"
-                    className="inline-block px-6 py-3 rounded-xl border border-success/50 hover:bg-transparent hover:text-success text-main font-sans text-lg font-semibold bg-success transition-colors"
-                  >
-                    Book a Call
-                  </Link>
-                </div>
+                <h2 className="text-3xl md:text-5xl text-accent tracking-tight mb-3 sm:mb-6 font-semibold">
+                  Our Vision
+                </h2>
+                <p className="text-base md:text-lg text-white/85 font-medium mb-3 md:mb-4 leading-snug sm:leading-relaxed">
+                  Consumers expect immediate answers. We provide a fully managed
+                  service so local businesses can answer every lead and schedule
+                  every job 24 hours a day. This eliminates the need for human
+                  dispatchers and ensures no lead is lost to voicemail.
+                </p>
+                <Link
+                  href="/book-a-call"
+                  className="inline-block px-5 sm:px-6 py-2.5 sm:py-3 rounded-xl border border-success/50 hover:bg-transparent hover:text-success text-main font-sans text-sm sm:text-base font-semibold bg-success transition-colors"
+                >
+                  Book a Call
+                </Link>
               </motion.div>
             </div>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 pt-8 md:pt-12 border-t border-border items-stretch">
-            <div className="lg:col-span-5 flex flex-col h-full">
-              <h2 className="text-3xl md:text-5xl font-serif text-main font-semibold mb-2.5 md:mb-4 leading-13.5 tracking-tight italic">
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 pt-8 md:pt-12 border-t border-border items-stretch">
+            <div className="md:col-span-5 flex flex-col h-full">
+              <h2 className="text-4xl md:text-5xl font-serif text-main font-semibold md:mb-4 leading-10.5 md:leading-13.5 tracking-tight italic order-2 md:order-1 mt-4 md:mt-0">
                 Three things we know to be true about local businesses.
               </h2>
               <motion.div
@@ -184,7 +180,7 @@ export default function AboutContent() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ duration: 0.4, delay: 0.2 }}
-                className="relative w-full flex-1 aspect-4/3 lg:aspect-auto rounded-3xl overflow-hidden border border-border/60 shadow-sm"
+                className="relative w-full flex-1 aspect-4/3 md:aspect-auto rounded-3xl overflow-hidden border border-border/60 shadow-sm min-h-64 sm:min-h-75 order-1 md:order-2"
               >
                 <AnimatePresence mode="popLayout">
                   <motion.div
@@ -211,12 +207,12 @@ export default function AboutContent() {
               </motion.div>
             </div>
 
-            <div className="lg:col-span-7 space-y-10">
-              <div className="border-l-3 border-accent pl-6 md:pl-8 space-y-3 py-2 md:py-4">
-                <h3 className="text-2xl md:text-3xl font-serif font-semibold text-brand italic">
+            <div className="md:col-span-7 space-y-6 sm:space-y-8 md:space-y-10 flex flex-col justify-center">
+              <div className="border-l-2 md:border-l-3 border-accent pl-4 sm:pl-6 md:pl-8 space-y-2 md:space-y-3 py-1.5 sm:py-2 md:py-4">
+                <h3 className="text-2xl md:text-3xl font-semibold text-brand italic leading-7 md:leading-tight">
                   1. Operators should focus on the work, not the phone.
                 </h3>
-                <p className="text-muted leading-relaxed font-medium text-lg">
+                <p className="text-base md:text-lg text-muted font-medium leading-tight sm:leading-snug">
                   Running a local service business requires direct attention to
                   the job at hand. Answering incoming calls interrupts the
                   workflow. Relying on technicians to double as dispatchers
@@ -224,11 +220,11 @@ export default function AboutContent() {
                 </p>
               </div>
 
-              <div className="border-l-3 border-accent pl-6 md:pl-8 space-y-3 py-2 md:py-4">
-                <h3 className="text-2xl md:text-3xl font-serif font-semibold text-brand italic">
+              <div className="border-l-2 md:border-l-3 border-accent pl-4 sm:pl-6 md:pl-8 space-y-2 md:space-y-3 py-1.5 sm:py-2 md:py-4">
+                <h3 className="text-2xl md:text-3xl font-semibold text-brand italic leading-7 md:leading-tight">
                   2. Marketing is useless if nobody answers.
                 </h3>
-                <p className="text-muted leading-relaxed font-medium text-lg">
+                <p className="text-base md:text-lg text-muted font-medium leading-tight sm:leading-snug">
                   Businesses pay to drive traffic to their websites and phone
                   numbers. When a lead reaches voicemail, they usually hang up
                   and call a competitor. A lead answered within two minutes is
@@ -237,11 +233,11 @@ export default function AboutContent() {
                 </p>
               </div>
 
-              <div className="border-l-3 border-accent pl-6 md:pl-8 space-y-3 py-2 md:py-4">
-                <h3 className="text-2xl md:text-3xl font-serif font-semibold text-brand italic">
+              <div className="border-l-2 md:border-l-3 border-accent pl-4 sm:pl-6 md:pl-8 space-y-2 md:space-y-3 py-1.5 sm:py-2 md:py-4">
+                <h3 className="text-2xl md:text-3xl font-semibold text-brand italic leading-7 md:leading-tight">
                   3. Response time determines who gets the job.
                 </h3>
-                <p className="text-muted leading-relaxed font-medium text-lg">
+                <p className="text-base md:text-lg text-muted font-medium leading-tight sm:leading-snug">
                   Customers prioritize immediate communication when hiring local
                   services. The first business to answer the phone and schedule
                   the job wins it 80% of the time. Speed beats price. Speed

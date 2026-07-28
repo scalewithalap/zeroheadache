@@ -99,7 +99,7 @@ export default function IntegrationsContent() {
           </div>
 
           {/* Navigation Cards */}
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-7xl mx-auto relative z-20 pointer-events-none">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-7xl mx-auto relative z-20 pointer-events-none">
             {/* Card 1: CRM Integrations */}
             <motion.div
               initial={{ opacity: 0, y: 24 }}
@@ -108,7 +108,7 @@ export default function IntegrationsContent() {
               className="flex flex-col items-center text-center p-10 md:p-16 rounded-4xl border border-border bg-surface shadow-sm justify-between"
             >
               <div>
-                <h2 className="text-3xl sm:text-4xl lg:text-5xl font-sans tracking-tight mb-4 text-brand">
+                <h2 className="text-3xl sm:text-4xl md:text-5xl font-sans tracking-tight mb-4 text-brand">
                   CRM Integrations
                 </h2>
                 <p className="text-base md:text-lg text-muted font-medium mb-6 max-w-md leading-snug">
@@ -150,7 +150,7 @@ export default function IntegrationsContent() {
                 <div className="absolute -top-20 -left-20 w-64 h-64 bg-accent/20 rounded-full blur-[90px] pointer-events-none z-0" />
 
                 <div className="relative z-10 flex flex-col items-center">
-                  <h2 className="text-3xl sm:text-4xl lg:text-5xl font-sans text-accent-2 tracking-tight mb-4">
+                  <h2 className="text-3xl sm:text-4xl md:text-5xl font-sans text-accent-2 tracking-tight mb-4">
                     Communication Channels
                   </h2>
                   <p className="text-base md:text-lg text-white/90 mb-6 max-w-md leading-snug">

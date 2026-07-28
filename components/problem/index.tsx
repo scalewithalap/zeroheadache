@@ -83,14 +83,14 @@ function ProblemInteractive() {
   }, []);
 
   return (
-    <div className="flex flex-col lg:flex-row gap-6 items-stretch w-full relative">
+    <div className="flex flex-col md:flex-row gap-6 items-stretch w-full relative">
       {/* Left Column: DYNAMIC VISUAL DASHBOARD CARD (Framed Visuals + Notification) */}
       <motion.div
         initial={{ opacity: 0, x: -100 }}
         whileInView={{ opacity: 1, x: 0 }}
         viewport={{ once: true, margin: "-100px" }}
         transition={{ duration: 0.5, delay: 0.1 }}
-        className="w-full lg:w-105 lg:shrink-0 bg-surface border border-border rounded-3xl p-4 shadow-lg flex flex-col gap-4 relative justify-between ring-1 ring-black/5"
+        className="w-full md:w-105 md:shrink-0 bg-surface border border-border rounded-3xl p-4 shadow-lg flex flex-col gap-4 relative justify-between ring-1 ring-black/5"
       >
         {/* Framed Image Container */}
         <div className="relative h-60 w-full rounded-2xl overflow-hidden bg-surface-2 flex-1 min-h-55 shadow-inner">
@@ -370,7 +370,7 @@ export default function ProblemTimeline() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-sm sm:text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-6xl md:px-8"
+            className="text-base md:text-lg leading-tight text-muted md:leading-snug font-medium mx-auto max-w-6xl md:px-8"
           >
             Under the hood. Mid-treatment. On a roof. With a client. That is
             when the phone rings, and it goes to voicemail. When a caller hits

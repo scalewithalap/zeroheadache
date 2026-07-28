@@ -9,11 +9,11 @@ import { ExternalLink } from "lucide-react";
 export default function TeamSection({ className }: { className?: string }) {
   return (
     <section
-      className={`relative z-10 w-full ${
+      className={`relative z-10 w-full px-2 md:px-0 ${
         className || "bg-surface py-12 md:py-18"
       }`}
     >
-      <div className="mx-auto max-w-7xl px-4">
+      <div className="mx-auto max-w-7xl">
         <div className="text-center mb-4 md:mb-8 relative">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -24,7 +24,8 @@ export default function TeamSection({ className }: { className?: string }) {
           >
             <div className="h-px w-8 bg-brand/30" />
             <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
-              The People Behind Zero Headache
+              The Brains Behind
+              <span className="hidden md:inline"> Zero Headache</span>
             </p>
             <div className="h-px w-8 bg-brand/30" />
           </motion.div>
@@ -47,17 +48,22 @@ export default function TeamSection({ className }: { className?: string }) {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-sm sm:text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-5xl md:px-6"
+            className="text-base md:text-lg leading-tight text-muted md:leading-snug font-medium mx-auto max-w-6xl md:px-10"
           >
-            Zero Headache has an entire team dedicated to supporting you and
-            your business. One of our founder has experience in building AI
-            systems for clients across the globe, and has experience running
-            businesses smoothly. The other founder is a lawyer who has
-            experience keeping businesses compliant with latest regulations.
+            <span className="block md:hidden">
+              Our founders combine years of building global AI systems with
+              hands-on business operations and legal compliance.
+            </span>
+            <span className="hidden md:inline">
+              Zero Headache is backed by a team dedicated to your business. Our
+              founders bring deep experience in building global AI systems,
+              running operations smoothly, and keeping deployments compliant
+              with strict regulations.
+            </span>
           </motion.p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 items-stretch">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 items-stretch">
           {/* Member 1: Alap Putatunda */}
           <motion.div
             initial={{ opacity: 0, y: 24 }}
@@ -82,21 +88,21 @@ export default function TeamSection({ className }: { className?: string }) {
                     Alap Putatunda
                   </h3>
                   <p className="text-sm md:text-base text-muted font-medium">
-                    Co-founder and AI Engineer
+                    Co-founder and CEO
                   </p>
                 </div>
               </div>
 
-              <p className="text-muted leading-relaxed font-medium text-base sm:text-lg mb-4">
-                Ran a pharmaceutical company for six years and exited, then
-                spent years building AI systems, automations, and websites for
-                clients. He writes the telephony routing, the AI pipelines, and
-                the booking infrastructure behind every deployment. When you
-                call our AI CSR, you are calling something he built.
+              <p className="md:leading-snug text-muted leading-tight font-medium text-base md:text-lg mb-4">
+                Ran a pharmaceutical company for six years, then stepped back
+                from running it day to day and spent years building AI systems,
+                automations, and websites for clients. He writes the telephony
+                routing, the AI pipelines, and the booking infrastructure behind
+                every deployment.
               </p>
             </div>
 
-            <div className="pt-5 border-t border-border flex items-center justify-between">
+            <div className="pt-5 border-t border-border flex flex-col md:flex-row items-center justify-between">
               <span className="text-xs uppercase tracking-wider text-muted font-sans font-medium">
                 Personal Portfolio
               </span>
@@ -135,21 +141,22 @@ export default function TeamSection({ className }: { className?: string }) {
                     Adv. Sayani Pal
                   </h3>
                   <p className="text-sm md:text-base text-muted font-medium">
-                    Co-founder and Legal Counsel
+                    Co-founder and COO
                   </p>
                 </div>
               </div>
 
-              <p className="text-muted leading-relaxed font-medium text-base sm:text-lg mb-4">
-                An advocate who drafted the HIPAA business associate agreements,
-                the call-recording consent policy, and the DPDP and GDPR
-                positions on this site. She reviews every client deployment in a
-                regulated vertical before it goes live, and she is the grievance
-                officer named in the privacy policy.
+              <p className="text-muted leading-tight md:leading-snug font-medium text-base md:text-lg mb-4">
+                A practicing advocate who handles civil and commercial
+                litigation in West Bengal, and oversees legal compliance and
+                operations for Zero Headache. She drafted our BAA agreements
+                (HIPAA), consent policies, and DPDP/GDPR positions, and reviews
+                every deployment in healthcare, law, and other regulated fields
+                before it goes live.
               </p>
             </div>
 
-            <div className="pt-5 border-t border-border flex items-center justify-between">
+            <div className="pt-5 border-t border-border flex flex-col md:flex-row items-center justify-between">
               <span className="text-xs uppercase tracking-wider text-muted font-sans font-medium">
                 Legal and compliance
               </span>

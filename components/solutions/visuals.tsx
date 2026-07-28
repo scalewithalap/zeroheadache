@@ -57,7 +57,7 @@ export function SpeedToLeadSystem() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-6xl"
+            className="text-base md:text-lg leading-tight text-muted md:leading-snug font-medium mx-auto max-w-6xl"
           >
             An AI agent that responds to your chats, SMS, emails, and DMs in
             seconds. It asks the right questions, books jobs straight onto your
@@ -79,7 +79,7 @@ export function SpeedToLeadSystem() {
               <div className="relative z-10 flex flex-col justify-between h-full">
                 {/* Top: Narrative Copy */}
                 <div className="space-y-3.5 text-left">
-                  <h3 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-[-0.5] italic leading-[1.15] text-brand">
+                  <h3 className="text-3xl md:text-4xl md:text-5xl font-bold tracking-[-0.5] italic leading-[1.15] text-brand">
                     Every text, chat, email & DM answered right away, even while
                     you sleep.
                   </h3>
@@ -93,7 +93,7 @@ export function SpeedToLeadSystem() {
                 </div>
 
                 {/* Bottom: Simple list */}
-                <div className="flex flex-col gap-3.5 md:gap-4 text-left mt-8 lg:mt-auto leading-0">
+                <div className="flex flex-col gap-3.5 md:gap-4 text-left mt-8 md:mt-auto leading-0">
                   {[
                     "Responds to text messages, web chats, emails, and DMs in seconds.",
                     "Instantly texts new website form-fills while they still have their phone in hand.",
@@ -329,7 +329,7 @@ export function SpeedToLeadSystem() {
 
               {/* CENTER COPY */}
               <div className="relative z-10 max-w-xl mx-auto">
-                <h3 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-[-0.5] italic leading-[1.15] text-brand mb-2">
+                <h3 className="text-3xl md:text-4xl md:text-5xl font-bold tracking-[-0.5] italic leading-[1.15] text-brand mb-2">
                   No new software to learn.
                 </h3>
                 <p className="text-base md:text-lg text-muted font-medium leading-relaxed">
@@ -383,7 +383,7 @@ export function ReceptionistSystem() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-4xl"
+            className="text-base md:text-lg leading-tight text-muted md:leading-snug font-medium mx-auto max-w-4xl"
           >
             Your team should be on the job, not triaging calls. A traditional
             answering service means hold times, wrong messages, and high fees
@@ -417,7 +417,7 @@ export function ReceptionistSystem() {
               <div className="relative z-10 flex flex-col justify-between h-full">
                 {/* Top: Narrative Copy */}
                 <div className="space-y-3.5 text-left">
-                  <h3 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-[-0.5] italic leading-[1.15] text-accent">
+                  <h3 className="text-3xl md:text-4xl md:text-5xl font-bold tracking-[-0.5] italic leading-[1.15] text-accent">
                     Never lose another job because you were busy with operations
                     or away from your phone.
                   </h3>
@@ -432,7 +432,7 @@ export function ReceptionistSystem() {
                 </div>
 
                 {/* Bottom: Simple list */}
-                <div className="flex flex-col gap-3.5 md:gap-4 text-left mt-8 lg:mt-auto leading-0">
+                <div className="flex flex-col gap-3.5 md:gap-4 text-left mt-8 md:mt-auto leading-0">
                   {[
                     "Picks up every call in <10 seconds, completely eliminating hold times.",
                     "Securely reads your live service calendar to automatically book new jobs.",
@@ -620,7 +620,7 @@ export function ReceptionistSystem() {
 
               {/* CENTER COPY */}
               <div className="relative z-10 max-w-xl mx-auto">
-                <h3 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-[-0.5] italic leading-[1.15] text-accent mb-2">
+                <h3 className="text-3xl md:text-4xl md:text-5xl font-bold tracking-[-0.5] italic leading-[1.15] text-accent mb-2">
                   Works with your existing number.
                 </h3>
                 <p className="text-base md:text-lg text-muted font-medium leading-relaxed">
@@ -716,7 +716,7 @@ export function OutboundSystem() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-4xl"
+            className="text-base md:text-lg leading-tight text-muted md:leading-snug font-medium mx-auto max-w-4xl"
           >
             Answering leads is half of it. The other half is the revenue sitting
             in leads that went quiet, customers who no-showed, and past clients
@@ -738,7 +738,7 @@ export function OutboundSystem() {
               <div className="relative z-10 flex flex-col justify-between h-full">
                 {/* Top: Narrative Copy */}
                 <div className="space-y-3.5 text-left">
-                  <h3 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-[-0.5] italic leading-[1.15] text-brand">
+                  <h3 className="text-3xl md:text-4xl md:text-5xl font-bold tracking-[-0.5] italic leading-[1.15] text-brand">
                     Stop wasting your team's time manually chasing down cold
                     leads & no-shows.
                   </h3>
@@ -752,7 +752,7 @@ export function OutboundSystem() {
                 </div>
 
                 {/* Bottom: Simple list */}
-                <div className="flex flex-col gap-3.5 md:gap-4 text-left mt-8 lg:mt-auto leading-0">
+                <div className="flex flex-col gap-3.5 md:gap-4 text-left mt-8 md:mt-auto leading-0">
                   {[
                     "Follows up with cold leads and unbooked quotes on a smart, automated cadence.",
                     "Sends texts, emails, and calls to no-shows until they rebook or opt out.",
@@ -1000,7 +1000,7 @@ export function OutboundSystem() {
 
               {/* CENTER COPY */}
               <div className="relative z-10 max-w-xl mx-auto">
-                <h3 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-[-0.5] italic leading-[1.15] text-brand mb-2">
+                <h3 className="text-3xl md:text-4xl md:text-5xl font-bold tracking-[-0.5] italic leading-[1.15] text-brand mb-2">
                   Zero manual follow-ups.
                 </h3>
                 <p className="text-base md:text-lg text-muted font-medium leading-relaxed">

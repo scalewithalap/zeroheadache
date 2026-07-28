@@ -44,7 +44,7 @@ export default function FounderNote() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-sm sm:text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-5xl md:px-6"
+            className="text-base md:text-lg leading-tight text-muted md:leading-snug font-medium mx-auto max-w-5xl md:px-6"
           >
             You shouldn't lose money just because you couldn't get to the phone.
             We built Zero Headache to turn those missed calls into booked jobs.
@@ -86,7 +86,7 @@ export default function FounderNote() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ duration: 0.4, delay: 0.3 }}
-                className="text-sm sm:text-base md:text-lg text-muted font-medium leading-tight md:leading-snug mb-5 sm:mb-8 space-y-2 sm:space-y-3 list-disc pl-5 sm:pl-5.5 marker:text-brand/80 marker:text-lg sm:marker:text-xl"
+                className="text-base md:text-lg text-muted font-medium leading-tight md:leading-snug mb-5 sm:mb-8 space-y-2 sm:space-y-3 list-disc pl-5 sm:pl-5.5 marker:text-brand/80 marker:text-lg sm:marker:text-xl"
               >
                 <li>
                   We build, deploy, and actively manage a custom AI agent for

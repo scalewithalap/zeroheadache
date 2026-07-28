@@ -116,7 +116,7 @@ export default function BookACallContent() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-50px" }}
               transition={{ duration: 0.25, delay: 0.2 }}
-              className="text-sm sm:text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-4xl"
+              className="text-base md:text-lg leading-tight text-muted md:leading-snug font-medium mx-auto max-w-4xl"
             >
               We map your intake channels & CRM, then build a custom AI that
               uses your existing tools to answer inquiries and book
@@ -180,7 +180,7 @@ export default function BookACallContent() {
           </div>
 
           {/* Fallback Email Notice */}
-          <div className="flex md:items-center justify-center gap-2 text-left text-sm sm:text-base md:text-lg leading-tight md:leading-snug text-muted font-medium px-4 md:text-center">
+          <div className="flex md:items-center justify-center gap-2 text-left text-base md:text-lg leading-tight md:leading-snug text-muted font-medium px-4 md:text-center">
             <CircleQuestionMark className="w-4 h-4 text-brand shrink-0" />
             <span>
               Want other ways to contact us? Then check out{" "}

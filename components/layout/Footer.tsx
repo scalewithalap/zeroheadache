@@ -108,14 +108,14 @@ export default function Footer() {
           >
             <Link
               href="/book-a-call"
-              className="flex-1 sm:flex-initial inline-flex items-center hover:scale-105 justify-center gap-1.5 bg-brand text-white font-semibold px-3.5 sm:px-6 py-2.5 rounded-xl transition-all duration-200 shadow-md group cursor-pointer text-sm sm:text-base md:text-lg whitespace-nowrap"
+              className="flex-1 sm:flex-initial inline-flex items-center hover:scale-105 justify-center gap-1.5 bg-brand text-white font-semibold px-3.5 sm:px-6 py-2.5 rounded-xl transition-all duration-200 shadow-md group cursor-pointer text-base md:text-lg whitespace-nowrap"
             >
               Book a Call
               <CalendarClock className="w-4 h-4 transition-transform duration-300 group-hover:rotate-12 group-hover:scale-110" />
             </Link>
             <Link
               href="/pricing"
-              className="flex-1 sm:flex-initial gap-1.25 inline-flex items-center hover:scale-105 justify-center border border-border bg-surface hover:bg-bg text-main text-sm sm:text-base md:text-lg font-semibold px-3.5 sm:px-6 py-2.5 rounded-xl transition-all duration-200 cursor-pointer group whitespace-nowrap"
+              className="flex-1 sm:flex-initial gap-1.25 inline-flex items-center hover:scale-105 justify-center border border-border bg-surface hover:bg-bg text-main text-base md:text-lg font-semibold px-3.5 sm:px-6 py-2.5 rounded-xl transition-all duration-200 cursor-pointer group whitespace-nowrap"
             >
               <DollarSign className="w-4 h-4 transition-transform duration-300 group-hover:-rotate-12 group-hover:scale-110" />
               Explore Pricing

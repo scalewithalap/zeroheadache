@@ -160,7 +160,7 @@ export default function HowItWorks({
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-sm sm:text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-5xl"
+            className="text-base md:text-lg leading-tight text-muted md:leading-snug font-medium mx-auto max-w-5xl"
           >
             We do the whole build. Your AI agent gets wired into your existing
             phone numbers, lead channels, calendar, and CRM. Nothing to rip out,

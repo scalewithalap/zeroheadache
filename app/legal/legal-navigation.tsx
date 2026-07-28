@@ -112,7 +112,7 @@ export default function LegalNavigation() {
   return (
     <>
       {/* MOBILE NAVIGATION DROPDOWN */}
-      <div className="lg:hidden w-full relative">
+      <div className="md:hidden w-full relative">
         <button
           onClick={() => setIsDropdownOpen(!isDropdownOpen)}
           className="w-full flex items-center justify-between bg-surface border border-border px-5 py-4 rounded-2xl font-semibold text-main shadow-xs"
@@ -152,7 +152,7 @@ export default function LegalNavigation() {
       </div>
 
       {/* DESKTOP SIDEBAR NAVIGATION */}
-      <aside className="hidden lg:block lg:col-span-4 sticky bg-surface border border-border p-4 rounded-3xl shadow-xs space-y-2">
+      <aside className="hidden md:block md:col-span-4 sticky bg-surface border border-border p-4 rounded-3xl shadow-xs space-y-2">
         <nav className="flex flex-col gap-1">
           {legalLinks.map((link) => {
             const LinkIcon = link.icon;

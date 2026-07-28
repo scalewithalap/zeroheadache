@@ -71,7 +71,7 @@ export default function Pricing() {
     >
       <div className="mx-auto max-w-7xl w-full z-10">
         {/* Pricing Cards Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 sm:gap-8 items-stretch mb-8 sm:mb-12">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 items-stretch mb-8 sm:mb-12">
           {plans.map((plan, index) => (
             <motion.div
               initial={{ opacity: 0, y: 30 }}
@@ -85,7 +85,7 @@ export default function Pricing() {
               key={plan.name}
               className={`rounded-3xl p-5 sm:p-7 md:p-8 flex flex-col justify-between relative transition-all duration-300 ${
                 plan.popular
-                  ? "bg-bg/70 scale-99 md:scale-100 shadow-xl ring-1 ring-success-dark lg:-mt-4 lg:mb-4"
+                  ? "bg-bg/70 scale-99 md:scale-100 shadow-xl ring-1 ring-success-dark md:-mt-4 md:mb-4"
                   : "bg-surface border border-border shadow-lg"
               }`}
             >
@@ -223,7 +223,7 @@ export default function Pricing() {
           transition={{ duration: 0.5, ease: "easeOut" }}
           className="p-4 sm:p-6 bg-brand/5 border border-brand/20 rounded-2xl text-left"
         >
-          <p className="text-sm sm:text-base md:text-lg text-main font-medium leading-relaxed">
+          <p className="text-base md:text-lg text-main font-medium leading-relaxed">
             <span className="font-bold text-brand">
               First 30-day Performance Guarantee.
               <sup className="text-xs">##</sup>
@@ -330,7 +330,7 @@ export default function Pricing() {
                 <ShieldCheck className="w-5 h-5 sm:w-7 sm:h-7 text-brand shrink-0" />
                 <span>Enterprise or Regulated Practice?</span>
               </h3>
-              <p className="text-sm sm:text-base md:text-lg text-main leading-snug font-medium mb-6 sm:mb-8">
+              <p className="text-base md:text-lg text-main leading-snug font-medium mb-6 sm:mb-8">
                 Running more than 10 locations, or a regulated practice? We sign
                 BAAs for healthcare, configure zero-data-retention for
                 high-security verticals, and pin data to your required region.
