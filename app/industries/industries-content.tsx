@@ -122,14 +122,16 @@ export default function IndustriesContent() {
                 type: "spring",
                 bounce: 0.3,
               }}
-              className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-4xl leading-tight md:leading-snug mb-7"
+              className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-4xl leading-tight md:leading-snug"
             >
               <span className="block sm:hidden">
-                See how our custom-trained AI helps local service businesses answer every lead instantly and book more appointments 24/7.
+                See how our custom-trained AI helps local service businesses
+                answer every lead instantly and book more appointments 24/7.
               </span>
               <span className="hidden sm:inline">
-                From emergency home repairs to high-ticket medical intake, see how
-                we help businesses book more appointments <br className="hidden md:inline" />
+                From emergency home repairs to high-ticket medical intake, see
+                how we help businesses book more appointments{" "}
+                <br className="hidden md:inline" />
                 and answer every critical inquiry instantly.
               </span>
             </motion.p>

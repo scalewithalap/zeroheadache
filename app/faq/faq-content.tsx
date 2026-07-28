@@ -256,15 +256,17 @@ export default function FaqContent() {
               type: "spring",
               bounce: 0.3,
             }}
-            className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-4xl leading-tight md:leading-snug mb-7"
+            className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-4xl leading-tight md:leading-snug"
           >
             <span className="block sm:hidden">
-              Find answers to common questions about Zero Headache setup, lead-booking automation, CRM integrations, and billing.
+              Find answers to common questions about Zero Headache setup,
+              lead-booking automation, CRM integrations, and billing.
             </span>
             <span className="hidden sm:inline">
               Got questions? Find answers to the most common ones regarding how
               Zero Headache operates. <br className="hidden md:inline" />
-              This section covers system setup, automated lead-booking, CRM integrations, and account billing.
+              This section covers system setup, automated lead-booking, CRM
+              integrations, and account billing.
             </span>
           </motion.p>
 

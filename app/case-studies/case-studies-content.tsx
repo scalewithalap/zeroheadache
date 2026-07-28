@@ -61,18 +61,18 @@ export default function CaseStudiesContent() {
                 type: "spring",
                 bounce: 0.3,
               }}
-              className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-4xl leading-tight md:leading-snug mb-7"
+              className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-4xl leading-tight md:leading-snug"
             >
               <span className="block sm:hidden">
-                See how our AI answers after-hours inquiries and books qualified appointments directly into our clients' calendars & CRMs.
+                See how our AI answers after-hours inquiries and books qualified
+                appointments directly into our clients' calendars & CRMs.
               </span>
               <span className="hidden sm:inline">
                 See how our AI answers after-hours inquiries and books qualified
                 appointments directly into our clients' calendars and CRMs.{" "}
                 <br className="hidden md:inline" />
-                Every figure below is the revenue recovered by responding
-                before the competitor did, tracked from the day each agent went
-                live.
+                Every figure below is the revenue recovered by responding before
+                the competitor did, tracked from the day each agent went live.
               </span>
             </motion.p>
 

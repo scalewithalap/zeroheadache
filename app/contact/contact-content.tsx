@@ -61,15 +61,17 @@ export default function ContactContent() {
                 type: "spring",
                 bounce: 0.3,
               }}
-              className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-4xl leading-tight md:leading-snug mb-7"
+              className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-4xl leading-tight md:leading-snug"
             >
               <span className="block sm:hidden">
-                Speak with our AI receptionist to test voice and latency yourself, or reach out via email or calendar booking.
+                Speak with our AI receptionist to test voice and latency
+                yourself, or reach out via email or calendar booking.
               </span>
               <span className="hidden sm:inline">
                 Speak with our AI receptionist to test the voice and the latency
                 yourself. <br className="hidden md:inline" />
-                Want a human instead? Email or book a call and we will get back to you as soon as possible.
+                Want a human instead? Email or book a call and we will get back
+                to you as soon as possible.
               </span>
             </motion.p>
 

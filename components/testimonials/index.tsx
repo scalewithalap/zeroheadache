@@ -15,7 +15,7 @@ export default function TestimonialsSection({
     <section
       className={`relative z-10 w-full py-12 md:py-18 ${className || "bg-bg"}`}
     >
-      <div className="text-center mb-4 md:mb-8 relative">
+      <div className="text-center mb-4 md:mb-8 relative px-2 md:px-0">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -49,7 +49,7 @@ export default function TestimonialsSection({
           className="text-sm sm:text-base md:text-lg text-muted leading-snug font-medium mx-auto max-w-5xl md:px-6"
         >
           See how local service operators use our AI agent to answer the leads
-          while you're busy on the job, qualify leads instantly, and keep their
+          while you're busy on the job, qualify leads instantly & keep their
           calendars full.
         </motion.p>
       </div>

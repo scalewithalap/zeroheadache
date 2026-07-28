@@ -26,7 +26,7 @@ export default function Hero() {
         <div className="absolute bottom-[-20%] left-[0%] w-[60%] h-[60%] rounded-full bg-accent-3/20 filter blur-[150px] animate-glow-3" />
       </div>
 
-      <div className="relative mx-auto px-2 md:px-0 w-full z-10 flex flex-col items-center justify-center pt-21.5 pb-8 md:pt-30 md:pb-12 min-h-fit md:min-h-screen">
+      <div className="relative mx-auto px-2 md:px-0 w-full z-10 flex flex-col items-center justify-center pt-20.5 pb-8 md:pt-28 md:pb-12 min-h-fit md:min-h-screen">
         {/* Background Video (Constrained to this content block only) */}
         <div className="absolute inset-0 z-0 w-full h-full pointer-events-none opacity-25">
           <video
@@ -124,7 +124,7 @@ export default function Hero() {
               type: "spring",
               bounce: 0.3,
             }}
-            className="text-base sm:text-lg md:text-xl text-main mb-7 font-medium mx-auto max-w-4xl leading-tight md:leading-snug"
+            className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-4xl leading-tight md:leading-snug"
           >
             <span className="block sm:hidden">
               Fully managed AI Agent for local service businesses that answers
@@ -149,12 +149,12 @@ export default function Hero() {
               type: "spring",
               bounce: 0.5,
             }}
-            className="w-full flex flex-col items-center justify-center mb-4 md:mb-8"
+            className="w-full flex flex-col items-center justify-center"
           >
-            <TrustLine />
+            <TrustLine className="py-7 md:py-8" />
 
             {/* Hero Pill CTA */}
-            <div className="flex flex-col sm:flex-row items-center justify-center gap-2.5 md:gap-3.5 mt-7 md:max-w-xl px-4">
+            <div className="flex flex-col sm:flex-row items-center justify-center gap-2.5 md:gap-3.5 md:max-w-xl px-4">
               <Link
                 href="/book-a-call"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brand text-white font-semibold text-base sm:text-lg md:text-xl px-5 py-2.25 sm:px-6 sm:py-2.75 rounded-xl border-2 border-brand transition-all duration-300 shadow-md hover:shadow-lg hover:border-accent hover:bg-accent hover:-translate-y-0.5 group cursor-pointer text-center"
@@ -183,7 +183,7 @@ export default function Hero() {
         </div>
         {/* Seamless Transition Gradient to Next Section */}
         <div className="absolute bottom-0 left-0 right-0 h-64 bg-linear-to-t from-surface to-transparent pointer-events-none z-0" />
-        <LogoMarquee className="pt-4 relative z-10" />
+        <LogoMarquee className="pt-6 md:pt-10 relative z-10" />
       </div>
 
       <TestimonialMarquee className="pb-8 md:pb-2 bg-surface relative z-10" />

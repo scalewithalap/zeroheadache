@@ -42,9 +42,9 @@ export default function TryOurAiContent() {
         <div className="absolute bottom-[-10%] left-[10%] w-[50%] h-[50%] rounded-full bg-accent-3/15 filter blur-[150px] animate-glow-3" />
       </div>
 
-      <div className="flex flex-col items-center text-center relative z-10 max-w-7xl mx-auto pt-22 md:pt-32 w-full">
+      <div className="flex flex-col items-center text-center relative z-10 max-w-7xl mx-auto pt-22 pb-2 md:pt-32 w-full px-2 md:px-0">
         {/* Hero Section */}
-        <div className="text-center mb-4 md:mb-8 relative w-full px-4">
+        <div className="text-center relative w-full">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -67,7 +67,7 @@ export default function TryOurAiContent() {
               type: "spring",
               bounce: 0.3,
             }}
-            className="text-5xl sm:text-6xl md:text-8xl font-serif text-main leading-12.5 sm:leading-tight md:leading-25 tracking-tight md:tracking-[-3.5px] mb-3 md:mb-6 italic mx-auto"
+            className="text-5xl ml-2 sm:text-6xl md:text-8xl font-serif text-main leading-12.5 sm:leading-tight md:leading-25 tracking-tight md:tracking-[-3.5px] mb-3 md:mb-6 italic mx-auto"
           >
             Hear It Before{" "}
             <span className="text-gradient-underline">You Hire It.</span>
@@ -82,20 +82,21 @@ export default function TryOurAiContent() {
               type: "spring",
               bounce: 0.3,
             }}
-            className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-4xl leading-tight md:leading-snug mb-7"
+            className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-4xl leading-tight md:leading-snug"
           >
             <span className="block sm:hidden">
-              Call our AI agent now. It picks up in under 10 seconds, qualifies your inquiry, and books a meeting straight into our calendar.
+              Call our AI CSR now. It picks up in under 10 seconds, qualifies
+              your inquiry, and books a meeting straight into our calendar.
             </span>
             <span className="hidden sm:inline">
-              Call our AI agent. It picks up in under 10 seconds, asks qualifying
-              questions, and determines if you fit our ideal customer profile. <br className="hidden md:inline" />
-              It then books a meeting on our calendar. Judge the voice quality and
-              latency yourself.
+              Call our AI CSR. It picks up in under 10 seconds, asks qualifying
+              questions, and determines if you fit our ideal customer profile.
+              It then books a meeting on our calendar. Judge the voice quality
+              and latency yourself.
             </span>
           </motion.p>
         </div>
-        <TrustLine />
+        <TrustLine className="pt-6.5 md:pt-7 mb-2" />
       </div>
 
       {/* Direct Call Section */}
@@ -103,28 +104,28 @@ export default function TryOurAiContent() {
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.25, delay: 0.4 }}
-        className="w-full max-w-2xl mx-auto px-4 text-center mt-2 md:mt-4"
+        className="w-full max-w-2xl mx-auto text-center mt-2 md:mt-4 px-2 md:px-0"
       >
         <Link
           href="tel:+14244607084"
-          className="inline-flex items-center shadow-lg justify-center gap-3 bg-brand text-white font-semibold text-xl md:text-2xl px-8 py-4 rounded-xl border-2 border-brand transition-all duration-300 hover:shadow-xl hover:border-accent hover:bg-accent hover:-translate-y-0.5 group cursor-pointer"
+          className="inline-flex items-center shadow-lg justify-center gap-3 bg-brand text-white font-semibold text-lg md:text-2xl py-2.5 px-5 md:px-8 md:py-4 rounded-xl border-2 border-brand transition-all duration-300 hover:shadow-xl hover:border-accent hover:bg-accent hover:-translate-y-0.5 group cursor-pointer"
         >
-          <PhoneIncoming className="w-6 h-6 transition-transform duration-200 group-hover:scale-110" />
+          <PhoneIncoming className="md:w-6 md:h-6 w-4.5 h-4.5 transition-transform duration-200 group-hover:scale-110" />
           +1 (424) 460-7084
         </Link>
-        <p className="text-muted font-medium mt-4 text-xs md:text-sm mx-auto max-w-md">
+        <p className="text-muted font-medium mt-4 text-xs md:text-sm mx-auto max-w-md leading-tight md:leading-snug">
           Call from your mobile. It picks up in &lt;10 seconds. Available 24/7.
-          <br />
-          If you would not let it answer your phones, neither would we.
+          <br className="hidden md:inline" /> If you would not let it answer
+          your phones, neither would we.
         </p>
       </motion.div>
 
       {/* ─── How It Works ─── */}
-      <section className="w-full pt-4 md:pt-8 pb-9 md:pb-18 relative z-10">
+      <section className="w-full pt-4 md:pt-8 pb-9 md:pb-18 relative z-10 px-2 md:px-0">
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 pt-8 md:pt-12 border-t border-border items-stretch">
             <div className="lg:col-span-5 flex flex-col h-full">
-              <h2 className="text-3xl md:text-5xl font-serif text-main font-semibold mb-2.5 md:mb-4 leading-13.5 tracking-tight italic">
+              <h2 className="text-4xl md:text-5xl font-serif text-main font-semibold md:mb-4 leading-tight tracking-tight italic order-2 md:order-1 mt-6 md:mt-0">
                 The full call, start to finish.
               </h2>
               <motion.div
@@ -132,7 +133,7 @@ export default function TryOurAiContent() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ duration: 0.4, delay: 0.2 }}
-                className="relative w-full flex-1 aspect-4/3 lg:aspect-auto rounded-3xl overflow-hidden border border-border/60 shadow-sm min-h-75"
+                className="relative w-full flex-1 aspect-4/3 lg:aspect-auto rounded-3xl overflow-hidden border border-border/60 shadow-sm min-h-64 sm:min-h-75 order-1 lg:order-2"
               >
                 <AnimatePresence mode="popLayout">
                   <motion.div

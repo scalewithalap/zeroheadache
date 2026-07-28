@@ -67,10 +67,11 @@ export default function SolutionsContent() {
               type: "spring",
               bounce: 0.3,
             }}
-            className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-4xl leading-tight md:leading-snug mb-7"
+            className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-4xl leading-tight md:leading-snug"
           >
             <span className="block sm:hidden">
-              One AI agent that captures leads across every channel, answers every call, and books straight into your calendar & CRM 24/7.
+              One AI agent that captures leads across every channel, answers
+              every call, and books straight into your calendar & CRM 24/7.
             </span>
             <span className="hidden sm:inline">
               Zero Headache is one AI agent that captures leads across every

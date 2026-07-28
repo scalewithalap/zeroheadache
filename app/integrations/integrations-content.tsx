@@ -64,15 +64,19 @@ export default function IntegrationsContent() {
                 type: "spring",
                 bounce: 0.3,
               }}
-              className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-4xl leading-tight md:leading-snug mb-7 pointer-events-none"
+              className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-4xl leading-tight md:leading-snug pointer-events-none"
             >
               <span className="block sm:hidden">
-                Zero Headache links directly to your existing phone numbers, lead channels, calendar, and CRM to book appointments in real time.
+                Zero Headache links directly to your existing phone numbers,
+                lead channels, calendar, and CRM to book appointments in real
+                time.
               </span>
               <span className="hidden sm:inline">
-                Zero Headache links directly to your existing phone numbers, lead
-                channels, calendar, and CRM. <br className="hidden md:inline" />
-                The moment the AI qualifies and books a lead, the appointment lands on your calendar and updates your CRM in real time.
+                Zero Headache links directly to your existing phone numbers,
+                lead channels, calendar, and CRM.{" "}
+                <br className="hidden md:inline" />
+                The moment the AI qualifies and books a lead, the appointment
+                lands on your calendar and updates your CRM in real time.
               </span>
             </motion.p>
 

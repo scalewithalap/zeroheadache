@@ -77,17 +77,21 @@ export default function AboutContent() {
                 type: "spring",
                 bounce: 0.3,
               }}
-              className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-4xl leading-tight md:leading-snug mb-7"
+              className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-4xl leading-tight md:leading-snug"
             >
               <span className="block sm:hidden">
-                Built by experts who watched local service businesses lose booked jobs from missed calls. Zero Headache answers instantly and books the job.
+                Built by experts who watched local service businesses lose
+                booked jobs from missed calls. Zero Headache answers instantly
+                and books the job.
               </span>
               <span className="hidden sm:inline">
                 We ran a pharmaceutical company for six years, then spent years
-                building AI systems for clients. The whole time, we kept watching
-                local service businesses lose booked jobs for one reason: they
-                could not get to the phone. <br className="hidden md:inline" />
-                Zero Headache answers the second it rings, qualifies the lead and puts the job straight on your calendar.
+                building AI systems for clients. The whole time, we kept
+                watching local service businesses lose booked jobs for one
+                reason: they could not get to the phone.{" "}
+                <br className="hidden md:inline" />
+                Zero Headache answers the second it rings, qualifies the lead
+                and puts the job straight on your calendar.
               </span>
             </motion.p>
 
