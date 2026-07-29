@@ -400,7 +400,7 @@ export default function ProblemTimeline() {
                 Stop Wasting Ad Spend.
               </h4>
             </div>
-            <p className="text-sm md:text-base font-medium text-muted leading-tight md:leading-snug max-w-[98%]">
+            <p className="text-sm md:text-base font-medium text-muted leading-tight md:leading-snug max-w-[99%]">
               Keep your ads, website, and SEO exactly as they are. We plug into
               Google LSA, Facebook and Instagram lead ads, your website forms,
               and your web chat. The leads you are already paying for get
@@ -424,11 +424,12 @@ export default function ProblemTimeline() {
                 Pay for Booked Jobs, not Minutes.
               </h4>
             </div>
-            <p className="text-sm md:text-base font-medium text-muted leading-tight md:leading-snug max-w-[98%]">
-              One flat monthly price, based on how many appointments land on
-              your calendar. There are no per-minute charges and no per-text
-              fees. You pay for qualified bookings. You pay for qualified booked
-              appointments, not for the phone ringing.
+            <p className="text-sm md:text-base font-medium text-muted leading-tight md:leading-snug max-w-[99%]">
+              Your monthly price is based on the number of qualified
+              appointments that land on your calendar. No per-minute charges, no
+              per-text fees, no overage surprises. Every plan includes the AI
+              agent, CRM syncing, call routing, and ongoing optimization. If the
+              appointment didn't book, you don't pay for it.
             </p>
           </motion.div>
         </div>

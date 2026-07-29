@@ -157,7 +157,7 @@ export function ReceptionistSystem() {
                     href="/book-a-call"
                     className="inline-flex items-center gap-2 bg-brand hover:bg-accent text-white font-bold text-md md:text-lg px-5 py-2.5 md:px-6 md:py-3 rounded-xl transition-all duration-200 shadow-md cursor-pointer"
                   >
-                    Talk to Us
+                    Talk to an Expert
                     <PhoneOutgoing className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
                   </Link>
                 </div>

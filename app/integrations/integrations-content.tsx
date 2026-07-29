@@ -192,7 +192,7 @@ export default function IntegrationsContent() {
         <CrmPartnersSection />
       </div>
 
-      {/* 10 Channels Coverage and Integrations Grid */}
+      {/* 12 Channels Coverage and Integrations Grid */}
       <div id="channels" className="w-full">
         <ChannelsGrid />
       </div>

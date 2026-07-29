@@ -96,7 +96,7 @@ export default function Home() {
       {/* Interactive ROI Calculator */}
       <RoiCalculator />
 
-      {/* 10 Channels Coverage and Integrations Grid */}
+      {/* 12 Channels Coverage and Integrations Grid */}
       <ChannelsGrid />
 
       {/* CRM Partners Section */}

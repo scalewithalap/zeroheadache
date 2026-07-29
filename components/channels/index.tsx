@@ -301,7 +301,7 @@ export default function ChannelsGrid() {
           </motion.p>
         </div>
 
-        {/* 10 Channels Bento Grid */}
+        {/* 12 Channels Bento Grid */}
         <div className="grid grid-flow-row-dense grid-cols-1 md:grid-cols-4 auto-rows-75 sm:auto-rows-70 gap-4 md:gap-6">
           {channels.map((channel, idx) => (
             <motion.div

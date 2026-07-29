@@ -37,9 +37,9 @@ export default function TeamSection({ className }: { className?: string }) {
             transition={{ duration: 0.25, delay: 0.15 }}
             className="italic text-4xl sm:text-5xl md:text-6xl text-main mb-2.5 md:mb-3.5 leading-9.5 md:leading-none ml-2 tracking-[-0.5]"
           >
-            Meet the Team that{" "}
+            Meet the Team Behind{" "}
             <span className="text-gradient-underline">
-              Makes the Magic Happens.
+              the Platform.
             </span>
           </motion.h3>
 

@@ -128,7 +128,7 @@ export default function Footer() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.25 }}
-            className="hidden md:flex flex-wrap items-center justify-center gap-x-3 sm:gap-x-6 gap-y-2 text-xs sm:text-md text-main font-sans mt-6 sm:mt-8 border-t border-border pt-4 sm:pt-6 px-2 sm:px-0"
+            className="hidden md:flex flex-wrap items-center justify-center gap-x-3 sm:gap-x-6 gap-y-2 text-md text-main font-sans mt-6 sm:mt-8 border-t border-border pt-4 sm:pt-6 px-2 sm:px-0"
           >
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-brand shrink-0" />

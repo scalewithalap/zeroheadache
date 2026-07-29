@@ -313,7 +313,7 @@ export default function Navbar() {
           <div className="hidden md:flex items-center gap-3">
             <Link
               href="/try-our-ai"
-              className="inline-flex items-center justify-center gap-1.5 bg-transparent text-brand hover:bg-brand hover:text-white font-semibold text-base px-4 py-1.5 rounded-xl border-2 border-brand transition-all duration-200 shadow-sm cursor-pointer"
+              className="hidden items-center justify-center gap-1.5 bg-transparent text-brand hover:bg-brand hover:text-white font-semibold text-base px-4 py-1.5 rounded-xl border-2 border-brand transition-all duration-200 shadow-sm cursor-pointer"
             >
               <PhoneIncoming className="w-4 h-4 mt-0.5" />
               Try Our AI

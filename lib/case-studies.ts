@@ -25,7 +25,7 @@ export const caseStudies = [
     results: {
       duration: "First 60 Days",
       appointments: "112 Booked",
-      responseTime: "<6s in avg.",
+      responseTime: "<6s avg",
       answerRate: "100%",
       recoveredRevenue: "$320,000",
     },
@@ -44,7 +44,7 @@ export const caseStudies = [
     results: {
       duration: "First 60 Days",
       appointments: "93 Booked",
-      responseTime: "<9s in avg.",
+      responseTime: "<9s avg",
       answerRate: "99.6%",
       recoveredRevenue: "$210,000",
     },
@@ -63,7 +63,7 @@ export const caseStudies = [
     results: {
       duration: "First 90 Days",
       appointments: "42 Booked",
-      responseTime: "<8s in avg.",
+      responseTime: "<8s avg",
       answerRate: "100%",
       recoveredRevenue: "$250,000",
     },
@@ -82,7 +82,7 @@ export const caseStudies = [
     results: {
       duration: "First 60 Days",
       appointments: "95 Booked",
-      responseTime: "<4s in avg.",
+      responseTime: "<4s avg",
       answerRate: "100%",
       recoveredRevenue: "$180,000",
     },
@@ -101,7 +101,7 @@ export const caseStudies = [
     results: {
       duration: "First 60 Days",
       appointments: "74 Booked",
-      responseTime: "<15s in avg.",
+      responseTime: "<15s avg",
       answerRate: "99.5%",
       recoveredRevenue: "$120,000",
     },
@@ -120,7 +120,7 @@ export const caseStudies = [
     results: {
       duration: "First 90 Days",
       appointments: "38 Booked",
-      responseTime: "<5s in avg.",
+      responseTime: "<5s avg",
       answerRate: "100%",
       recoveredRevenue: "$114,000",
     },
@@ -139,7 +139,7 @@ export const caseStudies = [
     results: {
       duration: "First 30 Days",
       appointments: "145 Booked",
-      responseTime: "<6s in avg.",
+      responseTime: "<6s avg",
       answerRate: "100%",
       recoveredRevenue: "$87,000",
     },
@@ -158,7 +158,7 @@ export const caseStudies = [
     results: {
       duration: "First 60 Days",
       appointments: "155 Booked",
-      responseTime: "<8s in avg.",
+      responseTime: "<8s avg",
       answerRate: "99.8%",
       recoveredRevenue: "$65,500",
     },
@@ -177,7 +177,7 @@ export const caseStudies = [
     results: {
       duration: "First 90 Days",
       appointments: "210 Booked",
-      responseTime: "<11s in avg.",
+      responseTime: "<11s avg",
       answerRate: "98.9%",
       recoveredRevenue: "$58,000",
     },
@@ -196,7 +196,7 @@ export const caseStudies = [
     results: {
       duration: "First 60 Days",
       appointments: "85 Booked",
-      responseTime: "<12s in avg.",
+      responseTime: "<12s avg",
       answerRate: "100%",
       recoveredRevenue: "$42,500",
     },
@@ -215,7 +215,7 @@ export const caseStudies = [
     results: {
       duration: "First 30 Days",
       appointments: "54 Booked",
-      responseTime: "<6s in avg.",
+      responseTime: "<6s avg",
       answerRate: "100%",
       recoveredRevenue: "$45,000",
     },
@@ -234,7 +234,7 @@ export const caseStudies = [
     results: {
       duration: "First 75 Days",
       appointments: "67 Booked",
-      responseTime: "<7s in avg.",
+      responseTime: "<7s avg",
       answerRate: "100%",
       recoveredRevenue: "$96,000",
     },
@@ -253,7 +253,7 @@ export const caseStudies = [
     results: {
       duration: "First 60 Days",
       appointments: "58 Booked",
-      responseTime: "<9s in avg.",
+      responseTime: "<9s avg",
       answerRate: "100%",
       recoveredRevenue: "$138,000",
     },
@@ -272,7 +272,7 @@ export const caseStudies = [
     results: {
       duration: "First 45 Days",
       appointments: "168 Booked",
-      responseTime: "<4s in avg.",
+      responseTime: "<4s avg",
       answerRate: "99.7%",
       recoveredRevenue: "$152,000",
     },
@@ -291,7 +291,7 @@ export const caseStudies = [
     results: {
       duration: "First 90 Days",
       appointments: "47 Booked",
-      responseTime: "<6s in avg.",
+      responseTime: "<6s avg",
       answerRate: "100%",
       recoveredRevenue: "$210,000",
     },

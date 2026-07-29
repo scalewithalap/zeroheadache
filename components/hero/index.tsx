@@ -6,7 +6,14 @@ import Link from "next/link";
 import { TestimonialMarquee } from "../shared/testimonials-marquee";
 import { LogoMarquee } from "../shared/logo-marquee";
 import { TrustLine } from "../shared/trust-line";
-import { CalendarClock, PhoneIncoming } from "lucide-react";
+import {
+  Calendar,
+  CalendarClock,
+  CircleDollarSign,
+  PhoneIncoming,
+  ShieldCheck,
+  Zap,
+} from "lucide-react";
 
 export default function Hero() {
   const videoRef = useRef<HTMLVideoElement>(null);
@@ -56,7 +63,7 @@ export default function Hero() {
               type: "spring",
               bounce: 0.4,
             }}
-            className="text-muted flex items-center mb-8 md:mb-10 max-w-fit mx-auto"
+            className="text-muted flex items-center mb-8 max-w-fit mx-auto"
           >
             <svg
               xmlns="http://www.w3.org/2000/svg"
@@ -103,7 +110,7 @@ export default function Hero() {
               type: "spring",
               bounce: 0.3,
             }}
-            className="text-5xl sm:text-6xl md:text-8xl font-serif text-main leading-12.5 sm:leading-tight md:leading-25 tracking-tight md:tracking-[-3.5px] mb-3 md:mb-6 italic"
+            className="text-5xl sm:text-6xl md:text-8xl font-serif text-main leading-12.5 md:leading-24.5 tracking-tight md:tracking-[-3.5px] mb-3 md:mb-6 italic"
           >
             <span className="text-[54px] sm:text-[length:inherit]">
               You Didn't Build Your Business to
@@ -124,7 +131,7 @@ export default function Hero() {
               type: "spring",
               bounce: 0.3,
             }}
-            className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-4xl leading-tight md:leading-snug"
+            className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-5xl leading-tight md:leading-snug"
           >
             <span className="block sm:hidden">
               Fully managed AI Agent for local service businesses that answers
@@ -134,9 +141,8 @@ export default function Hero() {
             <span className="hidden sm:inline">
               Fully managed AI Agent for local service businesses that responds
               to every call, text, DM & form, 24/7. It qualifies leads and books
-              appointments straight into your calendar & CRM.{" "}
-              <br className="hidden md:inline" />
-              You & your team focus on the jobs, we keep your schedule full.
+              appointments straight into your calendar & CRM. You & your team
+              focus on the jobs, we keep your schedule full.
             </span>
           </motion.p>
 
@@ -151,7 +157,7 @@ export default function Hero() {
             }}
             className="w-full flex flex-col items-center justify-center"
           >
-            <TrustLine className="py-7 md:py-8" />
+            <TrustLine className="py-7" />
 
             {/* Hero Pill CTA */}
             <div className="flex flex-col sm:flex-row items-center justify-center gap-2.5 md:gap-3.5 md:max-w-xl px-4">
@@ -159,7 +165,7 @@ export default function Hero() {
                 href="/book-a-call"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brand text-white font-semibold text-base sm:text-lg md:text-xl px-5 py-2.25 sm:px-6 sm:py-2.75 rounded-xl border-2 border-brand transition-all duration-300 shadow-md hover:shadow-lg hover:border-accent hover:bg-accent hover:-translate-y-0.5 group cursor-pointer text-center"
               >
-                <span className="mt-px">Book an Intake Audit</span>
+                <span className="mt-px">Book a Free Audit</span>
                 <CalendarClock
                   size={18}
                   className="sm:w-5 sm:h-5"
@@ -178,6 +184,17 @@ export default function Hero() {
                 />
                 <span className="mt-px">Talk to Our AI</span>
               </Link>
+            </div>
+            <div className="hidden md:flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-md text-main font-sans mt-2.5">
+              <span className="flex items-center gap-1 font-medium text-muted">
+                <ShieldCheck className="w-3.5 h-3.5 text-brand shrink-0" />
+                Picks up every call in &lt;10s
+              </span>
+              <span className="hidden sm:inline text-black/50">•</span>
+              <span className="flex items-center gap-1 font-medium text-muted">
+                <Calendar className="w-3.5 h-3.5 text-brand shrink-0" />
+                Live in &lt;7 Business Days
+              </span>
             </div>
           </motion.div>
         </div>
