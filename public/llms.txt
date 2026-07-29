@@ -14,7 +14,7 @@
 - [Case studies](https://zeroheadache.co/case-studies): Real deployment results from roofing, HVAC, legal, solar, dental, and more
 - [FAQ](https://zeroheadache.co/faq): 60+ answers across general, pricing, technical, compliance, and channel topics
 - [Solutions](https://zeroheadache.co/solutions): The three core AI systems Zero Headache offers
-- [Contact](https://zeroheadache.co/contact): Reach the team at contact@zeroheadache.co
+- [Contact](https://zeroheadache.co/contact): Reach the team at hello@zeroheadache.co
 - [Book a call](https://zeroheadache.co/book-a-call): Schedule a discovery call
 
 ### Channels covered

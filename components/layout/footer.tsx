@@ -499,8 +499,8 @@ export default function Footer() {
             </p>
             <div className="hidden md:flex items-center gap-1.5 hover:text-accent transition-colors cursor-pointer">
               <Mail className="w-4 h-4" />
-              <Link href="mailto:contact@zeroheadache.co" className="">
-                contact@zeroheadache.co
+              <Link href="mailto:hello@zeroheadache.co" className="">
+                hello@zeroheadache.co
               </Link>
             </div>
           </motion.div>

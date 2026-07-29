@@ -66,10 +66,10 @@ export default function RefundPolicyPage() {
             written notice sent at least 7 days prior to your next renewal date
             to{" "}
             <Link
-              href="mailto:contact@zeroheadache.co"
+              href="mailto:hello@zeroheadache.co"
               className="text-brand font-semibold"
             >
-              contact@zeroheadache.co
+              hello@zeroheadache.co
             </Link>
             . Your service will remain active until the end of your final
             pre-paid billing cycle. We do not provide prorated refunds.
@@ -102,9 +102,9 @@ export default function RefundPolicyPage() {
           <p>
             If you have a billing concern or want to dispute a charge, contact
             our support team at{" "}
-            <Link href="mailto:contact@zeroheadache.co">
+            <Link href="mailto:hello@zeroheadache.co">
               <code className="text-brand font-semibold">
-                contact@zeroheadache.co
+                hello@zeroheadache.co
               </code>
             </Link>{" "}
             before initiating a chargeback with your bank. We will review your

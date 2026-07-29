@@ -106,13 +106,13 @@ export default function TryOurAiContent() {
         transition={{ duration: 0.25, delay: 0.4 }}
         className="w-full max-w-2xl mx-auto text-center mt-2 md:mt-4 px-2 md:px-0"
       >
-        <Link
-          href="tel:+14244607084"
-          className="inline-flex items-center shadow-lg justify-center gap-3 bg-brand text-white font-semibold text-lg md:text-2xl py-2.5 px-5 md:px-8 md:py-4 rounded-xl border-2 border-brand transition-all duration-300 hover:shadow-xl hover:border-accent hover:bg-accent hover:-translate-y-0.5 group cursor-pointer"
-        >
-          <PhoneIncoming className="md:w-6 md:h-6 w-4.5 h-4.5 transition-transform duration-200 group-hover:scale-110" />
-          +1 (424) 460-7084
-        </Link>
+        <div className="inline-flex items-center justify-center gap-2.5 md:gap-3 bg-brand/60 text-white/90 font-semibold text-lg md:text-2xl py-2.5 px-4 md:px-7 md:py-4 rounded-xl border-2 border-brand/40 cursor-not-allowed select-none shadow-md opacity-85">
+          <PhoneIncoming className="md:w-6 md:h-6 w-4.5 h-4.5 text-white/80 shrink-0" />
+          <span>+1 (424) 460-70**</span>
+          <span className="text-[10px] md:text-xs font-sans font-bold bg-accent text-white px-2.5 py-0.5 md:py-1 rounded-full uppercase tracking-wider border border-white/20 shadow-xs shrink-0">
+            Coming Soon
+          </span>
+        </div>
         <p className="text-muted font-medium mt-4 text-xs md:text-sm mx-auto max-w-md leading-tight md:leading-snug">
           Call from your mobile. It picks up in &lt;10 seconds. Available 24/7.
           <br className="hidden md:inline" /> If you would not let it answer

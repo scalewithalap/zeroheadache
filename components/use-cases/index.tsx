@@ -184,8 +184,18 @@ export default function UseCases({ className }: UseCasesProps) {
                   initial={{ opacity: 0, x: 30 }}
                   animate={{ opacity: 1, x: 0 }}
                   exit={{ opacity: 0, x: -30 }}
+                  drag="x"
+                  dragConstraints={{ left: 0, right: 0 }}
+                  dragElastic={0.2}
+                  onDragEnd={(_e, { offset }) => {
+                    if (offset.x < -50) {
+                      goNext();
+                    } else if (offset.x > 50) {
+                      goPrev();
+                    }
+                  }}
                   transition={{ duration: 0.3 }}
-                  className="relative bg-bg border border-border rounded-2xl md:rounded-3xl overflow-hidden grid grid-cols-1 md:grid-cols-12 h-full w-full"
+                  className="relative bg-bg border border-border rounded-2xl md:rounded-3xl overflow-hidden grid grid-cols-1 md:grid-cols-12 h-full w-full touch-pan-y"
                 >
                   {activeIdx === 0 && (
                     <div className="absolute -bottom-12 -left-12 w-40 h-40 bg-accent/8 rounded-full blur-[50px] pointer-events-none" />

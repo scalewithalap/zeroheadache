@@ -39,9 +39,9 @@ export default function HipaaPage() {
             HIPAA-aligned configuration has been enabled on your account. The
             BAA and the zero-data-retention option are paid add-ons, scoped and
             priced during your onboarding call. Contact us at{" "}
-            <Link href="mailto:contact@zeroheadache.co">
+            <Link href="mailto:hello@zeroheadache.co">
               <code className="text-brand font-semibold">
-                contact@zeroheadache.co
+                hello@zeroheadache.co
               </code>
             </Link>{" "}
             before your go-live date if you operate in a regulated healthcare

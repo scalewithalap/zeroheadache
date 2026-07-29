@@ -103,9 +103,9 @@ export default function SlaPage() {
           <p>
             If you believe your account qualifies for the 30-day performance
             guarantee, please notify{" "}
-            <Link href="mailto:contact@zeroheadache.co">
+            <Link href="mailto:hello@zeroheadache.co">
               <code className="text-brand font-semibold">
-                contact@zeroheadache.co
+                hello@zeroheadache.co
               </code>
             </Link>{" "}
             within <strong>15 days</strong> of the end of your first 30-day

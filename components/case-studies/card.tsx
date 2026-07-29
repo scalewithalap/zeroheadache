@@ -75,11 +75,21 @@ export default function CaseStudiesCard() {
           initial="enter"
           animate="center"
           exit="exit"
+          drag="x"
+          dragConstraints={{ left: 0, right: 0 }}
+          dragElastic={0.2}
+          onDragEnd={(_e, { offset }) => {
+            if (offset.x < -50) {
+              handleNext();
+            } else if (offset.x > 50) {
+              handlePrev();
+            }
+          }}
           transition={{
             x: { type: "spring", stiffness: 300, damping: 30 },
             opacity: { duration: 0.2 },
           }}
-          className="w-full relative group px-2 md:px-0"
+          className="w-full relative group px-2 md:px-0 touch-pan-y"
         >
           {/* Left Arrow Button (Desktop) */}
           <button

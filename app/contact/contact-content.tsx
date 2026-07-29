@@ -137,10 +137,10 @@ export default function ContactContent() {
                   </p>
                   <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-2.5 sm:gap-4 w-full">
                     <Link
-                      href="mailto:contact@zeroheadache.co"
+                      href="mailto:hello@zeroheadache.co"
                       className="inline-block px-5 sm:px-6 py-2.5 sm:py-3 rounded-xl border border-success/50 hover:bg-transparent hover:text-success text-main font-sans text-base md:text-lg font-semibold bg-success transition-colors text-center"
                     >
-                      contact@zeroheadache.co
+                      hello@zeroheadache.co
                     </Link>
                     <Link
                       href="/book-a-call"

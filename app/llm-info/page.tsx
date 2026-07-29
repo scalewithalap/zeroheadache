@@ -125,7 +125,7 @@ export default function LlmInfoPage() {
   const fullSections = markdownToSections(llmsFullTxt);
 
   return (
-    <main className="min-h-screen bg-surface relative">
+    <main className="min-h-screen bg-surface relative overflow-hidden">
       <div className="mx-auto max-w-7xl px-4 pt-24 pb-12 md:pt-32 md:pb-18">
         {/* Page header */}
         <div className="mb-12">
