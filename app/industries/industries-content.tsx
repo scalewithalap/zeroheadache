@@ -101,8 +101,8 @@ export default function IndustriesContent() {
             </motion.div>
 
             <motion.h1
-              initial={{ opacity: 0, y: 30, filter: "blur(10px)", scale: 0.95 }}
-              animate={{ opacity: 1, y: 0, filter: "blur(0px)", scale: 1 }}
+              initial={{ opacity: 0, y: 30, scale: 0.95 }}
+              animate={{ opacity: 1, y: 0, scale: 1 }}
               transition={{
                 duration: 1,
                 delay: 0.2,
@@ -119,8 +119,8 @@ export default function IndustriesContent() {
             </motion.h1>
 
             <motion.p
-              initial={{ opacity: 0, y: 20, filter: "blur(10px)" }}
-              animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
               transition={{
                 duration: 1,
                 delay: 0.2,
@@ -279,8 +279,8 @@ export default function IndustriesContent() {
           <AnimatedSection>
             <div className="relative overflow-hidden bg-linear-to-tr from-surface to-surface-2 border border-border p-6 sm:p-10 md:p-16 rounded-3xl sm:rounded-4xl shadow-md md:shadow-lg flex flex-col md:flex-row md:items-center justify-between gap-4 sm:gap-8 md:gap-10">
               {/* Background Glows */}
-              <div className="absolute -right-32 -top-32 w-96 h-96 rounded-full bg-brand opacity-5 blur-[120px] pointer-events-none" />
-              <div className="absolute -left-32 -bottom-32 w-96 h-96 rounded-full bg-accent opacity-5 blur-[120px] pointer-events-none" />
+              <div className="absolute -right-32 -top-32 w-96 h-96 rounded-full bg-brand opacity-5 blur-[120px] pointer-events-none glow-orb" />
+              <div className="absolute -left-32 -bottom-32 w-96 h-96 rounded-full bg-accent opacity-5 blur-[120px] pointer-events-none glow-orb" />
 
               <div className="space-y-2 sm:space-y-3 relative z-10 text-center md:text-left">
                 <h2 className="italic text-4xl md:text-6xl font-serif text-main md:leading-tight font-bold tracking-tight">

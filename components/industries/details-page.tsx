@@ -185,7 +185,7 @@ export default function IndustryPageContent({
               {caseStudy && (
                 <AnimatedSection>
                   <div className="relative overflow-hidden bg-linear-to-br from-surface to-bg border border-border p-5 sm:p-7 md:p-9 rounded-2xl sm:rounded-3xl shadow-md space-y-3 md:space-y-5">
-                    <div className="absolute -right-20 -top-20 w-64 h-64 rounded-full bg-brand opacity-5 blur-[80px]" />
+                    <div className="absolute -right-20 -top-20 w-64 h-64 rounded-full bg-brand opacity-5 blur-[80px] glow-orb" />
                     <div className="flex items-center gap-3">
                       <div className="p-2 sm:p-2.5 rounded-lg bg-accent/3 text-accent border border-accent/25 shrink-0">
                         <caseStudy.icon className="w-4.25 h-4.25 sm:w-5 sm:h-5" />
@@ -305,7 +305,7 @@ export default function IndustryPageContent({
                   ))}
                 </div>
                 <div className="relative overflow-hidden bg-linear-to-tr from-bg to-surface border border-border py-5 px-6 sm:py-8 sm:px-12 rounded-2xl sm:rounded-3xl mt-4 md:mt-8 flex flex-col justify-between gap-2.5 md:gap-4 shadow-md">
-                  <div className="absolute -right-20 -top-20 w-64 h-64 rounded-full bg-brand opacity-5 blur-[80px]" />
+                  <div className="absolute -right-20 -top-20 w-64 h-64 rounded-full bg-brand opacity-5 blur-[80px] glow-orb" />
                   <h3 className="text-3xl md:text-5xl text-main leading-8.5 md:leading-12 italic font-bold tracking-tight">
                     {industry.headlinePrefix}{" "}
                     <span className="text-gradient">

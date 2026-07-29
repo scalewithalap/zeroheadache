@@ -50,8 +50,8 @@ export default function IntegrationsContent() {
             </motion.div>
 
             <motion.h1
-              initial={{ opacity: 0, y: 30, filter: "blur(10px)", scale: 0.95 }}
-              animate={{ opacity: 1, y: 0, filter: "blur(0px)", scale: 1 }}
+              initial={{ opacity: 0, y: 30, scale: 0.95 }}
+              animate={{ opacity: 1, y: 0, scale: 1 }}
               transition={{
                 duration: 1,
                 delay: 0.2,
@@ -68,8 +68,8 @@ export default function IntegrationsContent() {
             </motion.h1>
 
             <motion.p
-              initial={{ opacity: 0, y: 20, filter: "blur(10px)" }}
-              animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
               transition={{
                 duration: 1,
                 delay: 0.2,
@@ -161,8 +161,8 @@ export default function IntegrationsContent() {
                 className="flex z-15 flex-col items-center text-center p-6 sm:p-10 md:p-12 lg:p-14 rounded-3xl md:rounded-4xl bg-zinc-950 text-white border border-border shadow-xl relative overflow-hidden h-full justify-between"
               >
                 {/* Mesh glowing accents */}
-                <div className="absolute -bottom-20 -right-20 w-64 h-64 bg-brand/35 rounded-full blur-[90px] pointer-events-none z-0" />
-                <div className="absolute -top-20 -left-20 w-64 h-64 bg-accent/20 rounded-full blur-[90px] pointer-events-none z-0" />
+                <div className="absolute -bottom-20 -right-20 w-64 h-64 bg-brand/35 rounded-full blur-[90px] pointer-events-none z-0 glow-orb" />
+                <div className="absolute -top-20 -left-20 w-64 h-64 bg-accent/20 rounded-full blur-[90px] pointer-events-none z-0 glow-orb" />
 
                 <div className="relative z-10 flex flex-col items-center">
                   <h2 className="text-3xl md:text-5xl text-accent-2 tracking-tight mb-4 sm:mb-6 font-semibold">

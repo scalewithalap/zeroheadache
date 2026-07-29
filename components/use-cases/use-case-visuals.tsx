@@ -31,7 +31,7 @@ export function SpeedToLeadMock() {
   return (
     <div className="relative w-full h-full min-h-90 md:min-h-95 flex flex-col justify-center items-center px-4 md:px-6 overflow-hidden py-6 md:py-6">
       {/* Background decoration */}
-      <div className="absolute -top-16 -right-16 w-48 h-48 bg-brand/5 rounded-full blur-[50px] pointer-events-none" />
+      <div className="absolute -top-16 -right-16 w-48 h-48 bg-brand/5 rounded-full blur-[50px] pointer-events-none glow-orb" />
 
       {/* Step indicators */}
       <div className="flex items-center gap-2 mb-4 z-10">
@@ -47,7 +47,7 @@ export function SpeedToLeadMock() {
 
       {/* Animated cards */}
       <div className="relative w-full max-w-md z-10 flex flex-col justify-center my-auto">
-        <AnimatePresence mode="wait">
+        <AnimatePresence mode="popLayout">
           {step === 0 && (
             <motion.div
               key="stl-arrive"
@@ -353,7 +353,7 @@ export function ReceptionistMock() {
   return (
     <div className="relative w-full h-full min-h-90 md:min-h-95 flex flex-col justify-center items-center p-4 md:p-6 overflow-hidden">
       {/* Background decoration */}
-      <div className="absolute -bottom-12 -right-12 w-40 h-40 bg-accent/8 rounded-full blur-[50px] pointer-events-none" />
+      <div className="absolute -bottom-12 -right-12 w-40 h-40 bg-accent/8 rounded-full blur-[50px] pointer-events-none glow-orb" />
 
       {/* Step indicators */}
       <div className="flex items-center gap-2 mb-4 z-10">
@@ -369,7 +369,7 @@ export function ReceptionistMock() {
 
       {/* Animated cards */}
       <div className="relative w-full max-w-md z-10 flex flex-col justify-center my-auto">
-        <AnimatePresence mode="wait">
+        <AnimatePresence mode="popLayout">
           {step === 0 && (
             <motion.div
               key="rec-ring"
@@ -628,7 +628,7 @@ export function OutboundMock() {
   return (
     <div className="relative w-full h-full flex flex-col justify-center items-center p-4 md:p-6 overflow-hidden">
       {/* Background decoration */}
-      <div className="absolute -top-16 -right-16 w-48 h-48 bg-brand/5 rounded-full blur-[60px] pointer-events-none" />
+      <div className="absolute -top-16 -right-16 w-48 h-48 bg-brand/5 rounded-full blur-[60px] pointer-events-none glow-orb" />
 
       {/* Step indicators */}
       <div className="flex items-center gap-2 mb-4 z-10">
@@ -644,7 +644,7 @@ export function OutboundMock() {
 
       {/* Animated cards */}
       <div className="relative w-full max-w-md z-10 flex flex-col justify-center my-auto">
-        <AnimatePresence mode="wait">
+        <AnimatePresence mode="popLayout">
           {step === 0 && (
             <motion.div
               key="out-trigger"

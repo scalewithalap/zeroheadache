@@ -9,10 +9,8 @@ import { TrustLine } from "../shared/trust-line";
 import {
   Calendar,
   CalendarClock,
-  CircleDollarSign,
   PhoneIncoming,
   ShieldCheck,
-  Zap,
 } from "lucide-react";
 
 export default function Hero() {
@@ -55,8 +53,8 @@ export default function Hero() {
         {/* Typography & Conversion Copy */}
         <div className="relative z-10 w-full flex flex-col items-center text-center max-w-6xl">
           <motion.div
-            initial={{ opacity: 0, y: 20, filter: "blur(10px)" }}
-            animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
             transition={{
               duration: 0.8,
               delay: 0.1,
@@ -102,8 +100,8 @@ export default function Hero() {
           </motion.div>
 
           <motion.h1
-            initial={{ opacity: 0, y: 30, filter: "blur(10px)", scale: 0.95 }}
-            animate={{ opacity: 1, y: 0, filter: "blur(0px)", scale: 1 }}
+            initial={{ opacity: 0, y: 30, scale: 0.95 }}
+            animate={{ opacity: 1, y: 0, scale: 1 }}
             transition={{
               duration: 1,
               delay: 0.2,
@@ -123,8 +121,8 @@ export default function Hero() {
           </motion.h1>
 
           <motion.p
-            initial={{ opacity: 0, y: 20, filter: "blur(10px)" }}
-            animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
             transition={{
               duration: 1,
               delay: 0.2,

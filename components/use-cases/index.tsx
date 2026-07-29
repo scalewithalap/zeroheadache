@@ -178,7 +178,7 @@ export default function UseCases({ className }: UseCasesProps) {
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.5, delay: 0.2 }}
             >
-              <AnimatePresence mode="wait">
+              <AnimatePresence mode="popLayout">
                 <motion.div
                   key={activeIdx}
                   initial={{ opacity: 0, x: 30 }}
@@ -194,17 +194,18 @@ export default function UseCases({ className }: UseCasesProps) {
                       goPrev();
                     }
                   }}
-                  transition={{ duration: 0.3 }}
+                  transition={{ duration: 0.2 }}
+                  style={{ willChange: "transform" }}
                   className="relative bg-bg border border-border rounded-2xl md:rounded-3xl overflow-hidden grid grid-cols-1 md:grid-cols-12 h-full w-full touch-pan-y"
                 >
                   {activeIdx === 0 && (
-                    <div className="absolute -bottom-12 -left-12 w-40 h-40 bg-accent/8 rounded-full blur-[50px] pointer-events-none" />
+                    <div className="absolute -bottom-12 -left-12 w-40 h-40 bg-accent/8 rounded-full blur-[50px] pointer-events-none glow-orb" />
                   )}
                   {activeIdx === 1 && (
-                    <div className="absolute -top-15 -left-15 w-48 h-48 bg-accent/8 rounded-full blur-[60px] pointer-events-none" />
+                    <div className="absolute -top-15 -left-15 w-48 h-48 bg-accent/8 rounded-full blur-[60px] pointer-events-none glow-orb" />
                   )}
                   {activeIdx === 2 && (
-                    <div className="absolute -bottom-12 -left-12 w-40 h-40 bg-accent/8 rounded-full blur-[50px] pointer-events-none" />
+                    <div className="absolute -bottom-12 -left-12 w-40 h-40 bg-accent/8 rounded-full blur-[50px] pointer-events-none glow-orb" />
                   )}
                   {/* ─── Left: Text Content ─── */}
                   <div className="px-4 md:px-12 py-4.5 md:py-10 flex flex-col justify-between h-full md:col-span-8">

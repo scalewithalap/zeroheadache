@@ -146,14 +146,15 @@ export default function IndustryCarousel() {
           transition={{ duration: 0.5, delay: 0.2 }}
           className="max-w-7xl mx-auto w-full"
         >
-          <AnimatePresence mode="wait">
+          <AnimatePresence mode="popLayout">
             <motion.div
               key={activeIdx}
               initial={{ opacity: 0, x: 20 }}
               animate={{ opacity: 1, x: 0 }}
               exit={{ opacity: 0, x: -20 }}
-              transition={{ duration: 0.3 }}
-              className="bg-surface-2/50 border border-border rounded-3xl overflow-hidden  grid grid-cols-1 md:grid-cols-12 h-full animate-fade-in-up"
+              transition={{ duration: 0.2 }}
+              style={{ willChange: "transform" }}
+              className="bg-surface-2/50 border border-border rounded-3xl overflow-hidden grid grid-cols-1 md:grid-cols-12 h-full"
             >
               {/* Image side (md:col-span-6) */}
               <div className="relative h-48 sm:h-64 md:h-full md:min-h-full w-full bg-surface-3 md:col-span-6">

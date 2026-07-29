@@ -31,7 +31,7 @@ export default function CaseStudiesCard() {
 
   const slideVariants = {
     enter: (dir: number) => ({
-      x: dir > 0 ? 100 : -100,
+      x: dir > 0 ? 60 : -60,
       opacity: 0,
     }),
     center: {
@@ -39,7 +39,7 @@ export default function CaseStudiesCard() {
       opacity: 1,
     },
     exit: (dir: number) => ({
-      x: dir < 0 ? 100 : -100,
+      x: dir < 0 ? 60 : -60,
       opacity: 0,
     }),
   };
@@ -67,7 +67,7 @@ export default function CaseStudiesCard() {
         />
       </motion.div>
 
-      <AnimatePresence initial={false} custom={direction} mode="wait">
+      <AnimatePresence initial={false} custom={direction} mode="popLayout">
         <motion.div
           key={currentIndex}
           custom={direction}
@@ -86,9 +86,10 @@ export default function CaseStudiesCard() {
             }
           }}
           transition={{
-            x: { type: "spring", stiffness: 300, damping: 30 },
-            opacity: { duration: 0.2 },
+            x: { type: "spring", stiffness: 400, damping: 35 },
+            opacity: { duration: 0.15 },
           }}
+          style={{ willChange: "transform" }}
           className="w-full relative group px-2 md:px-0 touch-pan-y"
         >
           {/* Left Arrow Button (Desktop) */}
@@ -114,8 +115,8 @@ export default function CaseStudiesCard() {
             {/* Inner wrapper for hidden overflows (keeps mesh glows contained) */}
             <div className="absolute inset-0 rounded-3xl md:rounded-4xl overflow-hidden z-0 pointer-events-none">
               {/* Mesh glowing accents */}
-              <div className="absolute -bottom-20 -right-20 w-96 h-96 bg-brand/30 rounded-full blur-[120px] pointer-events-none" />
-              <div className="absolute -top-20 -left-20 w-96 h-96 bg-accent/20 rounded-full blur-[120px] pointer-events-none" />
+              <div className="absolute -bottom-20 -right-20 w-96 h-96 bg-brand/30 rounded-full blur-[120px] pointer-events-none glow-orb" />
+              <div className="absolute -top-20 -left-20 w-96 h-96 bg-accent/20 rounded-full blur-[120px] pointer-events-none glow-orb" />
             </div>
 
             {/* Info and narrative column */}

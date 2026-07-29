@@ -96,6 +96,13 @@ html.lenis {
 .lenis-scrolling iframe {
   pointer-events: none;
 }
+/* GPU-promoted glow orb — apply to every background blur element */
+.glow-orb {
+  will-change: transform;
+  contain: paint;
+  transform: translateZ(0);
+  backface-visibility: hidden;
+}
 
 /* Fluid mesh gradient animation */
 @keyframes ambient-glow {
@@ -115,16 +122,40 @@ html.lenis {
 
 .animate-glow-1 {
   animation: ambient-glow 15s infinite ease-in-out;
+  will-change: transform;
+  contain: paint;
 }
 
 .animate-glow-2 {
   animation: ambient-glow 20s infinite ease-in-out 2s;
+  will-change: transform;
+  contain: paint;
 }
 
 .animate-glow-3 {
   animation: ambient-glow 18s infinite ease-in-out 4s;
+  will-change: transform;
+  contain: paint;
 }
 
+/* Mobile: reduce glow blur radius to cut GPU work */
+@media (max-width: 767px) {
+  .glow-orb,
+  .animate-glow-1,
+  .animate-glow-2,
+  .animate-glow-3 {
+    filter: blur(80px) !important;
+  }
+}
+
+/* Respect reduced-motion preference */
+@media (prefers-reduced-motion: reduce) {
+  .animate-glow-1,
+  .animate-glow-2,
+  .animate-glow-3 {
+    animation: none;
+  }
+}
 /* Ambient hub glow — used by HowItWorks' diagram hub nodes.
    Reads --hub-glow-color set inline per step so one rule serves every accent. */
 @keyframes hub-glow {

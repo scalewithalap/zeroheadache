@@ -253,8 +253,8 @@ function ProblemInteractive() {
         className="z-10 flex-1 w-full relative p-5 md:p-7 rounded-3xl bg-zinc-900 border border-zinc-800 shadow-xl overflow-hidden flex flex-col justify-between h-full"
       >
         {/* Mesh glowing accents */}
-        <div className="absolute -bottom-20 -right-20 w-64 h-64 bg-brand/35 rounded-full blur-[90px] pointer-events-none" />
-        <div className="absolute -top-20 -left-20 w-64 h-64 bg-accent/20 rounded-full blur-[90px] pointer-events-none" />
+        <div className="absolute -bottom-20 -right-20 w-64 h-64 bg-brand/35 rounded-full blur-[90px] pointer-events-none glow-orb" />
+        <div className="absolute -top-20 -left-20 w-64 h-64 bg-accent/20 rounded-full blur-[90px] pointer-events-none glow-orb" />
 
         <div className="relative z-10 flex flex-col h-full justify-between gap-6">
           <div>

@@ -398,8 +398,8 @@ export default function RoiCalculator({ className }: { className?: string }) {
             className="md:col-span-5 bg-zinc-950 text-white border border-zinc-700 rounded-3xl p-3.5 sm:p-6 shadow-xl flex flex-col relative overflow-hidden group"
           >
             {/* Animated Mesh glowing accents */}
-            <div className="absolute -bottom-32 -right-32 w-96 h-96 bg-brand/20 rounded-full blur-[100px] pointer-events-none group-hover:bg-brand/30 transition-colors duration-1000" />
-            <div className="absolute -top-32 -left-32 w-96 h-96 bg-accent/10 rounded-full blur-[100px] pointer-events-none group-hover:bg-accent/20 transition-colors duration-1000" />
+            <div className="absolute -bottom-32 -right-32 w-96 h-96 bg-brand/20 rounded-full blur-[100px] pointer-events-none glow-orb group-hover:bg-brand/30 transition-colors duration-1000" />
+            <div className="absolute -top-32 -left-32 w-96 h-96 bg-accent/10 rounded-full blur-[100px] pointer-events-none glow-orb group-hover:bg-accent/20 transition-colors duration-1000" />
 
             <div className="relative flex flex-col h-full">
               {/* Header */}
