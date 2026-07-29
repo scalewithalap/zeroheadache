@@ -46,7 +46,7 @@ export default function Hero() {
         </div>
 
         {/* Typography & Conversion Copy */}
-        <div className="relative z-10 w-full flex flex-col items-center text-center max-w-6xl px-2 md:px-0">
+        <div className="relative z-10 w-full flex flex-col items-center text-center max-w-6xl">
           <motion.div
             initial={{ opacity: 0, y: 20, filter: "blur(10px)" }}
             animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
@@ -105,7 +105,7 @@ export default function Hero() {
             }}
             className="text-5xl sm:text-6xl md:text-8xl font-serif text-main leading-12.5 sm:leading-tight md:leading-25 tracking-tight md:tracking-[-3.5px] mb-3 md:mb-6 italic"
           >
-            <span className="text-[55px] sm:text-[length:inherit]">
+            <span className="text-[54px] sm:text-[length:inherit]">
               You Didn't Build Your Business to
             </span>
             <br className="hidden sm:inline" />

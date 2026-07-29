@@ -8,7 +8,6 @@ import TestimonialsSection from "@/components/testimonials";
 import Faq from "@/components/faq";
 import { caseStudiesFaqs } from "@/lib/faqs";
 import UseCases from "@/components/use-cases";
-import { LogoMarquee } from "@/components/shared/logo-marquee";
 import CaseStudiesCard from "@/components/case-studies/card";
 
 export default function CaseStudiesContent() {

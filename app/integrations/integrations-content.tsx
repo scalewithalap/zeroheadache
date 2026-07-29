@@ -15,7 +15,7 @@ import CircularText from "@/components/shared/circular-text";
 export default function IntegrationsContent() {
   const scrollToSection = (
     e: React.MouseEvent<HTMLAnchorElement>,
-    id: string
+    id: string,
   ) => {
     e.preventDefault();
     const element = document.getElementById(id);

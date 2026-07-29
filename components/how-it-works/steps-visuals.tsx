@@ -8,7 +8,6 @@ import {
   TrendingUp,
   Calendar,
   Activity,
-  PhoneIncoming,
   Database,
   CircleCheckBig,
   BotMessageSquare,

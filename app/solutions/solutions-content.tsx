@@ -8,15 +8,26 @@ import TestimonialsSection from "@/components/testimonials";
 import FounderNote from "@/components/founder";
 import Faq from "@/components/faq";
 import { solutionsFaqs } from "@/lib/faqs";
-import {
-  SpeedToLeadSystem,
-  ReceptionistSystem,
-  OutboundSystem,
-} from "@/components/solutions/visuals";
+
 import { TrustLine } from "@/components/shared/trust-line";
 import { LogoMarquee } from "@/components/shared/logo-marquee";
+import { SpeedToLeadSystem } from "@/components/solutions/speed-to-lead-section";
+import { ReceptionistSystem } from "@/components/solutions/receptionist-system-section";
+import { OutboundSystem } from "@/components/solutions/outbound-system-section";
 
 export default function SolutionsContent() {
+  React.useEffect(() => {
+    if (typeof window !== "undefined" && window.location.hash) {
+      const hash = window.location.hash.substring(1);
+      setTimeout(() => {
+        const element = document.getElementById(hash);
+        if (element) {
+          element.scrollIntoView({ behavior: "smooth" });
+        }
+      }, 100);
+    }
+  }, []);
+
   return (
     <main className="min-h-screen bg-bg relative overflow-hidden">
       {/* Hero Section */}

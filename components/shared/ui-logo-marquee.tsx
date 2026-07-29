@@ -44,8 +44,6 @@ export interface LogoLoopProps {
   style?: React.CSSProperties;
 }
 
-const LOGO_HEIGHT = 36;
-
 const ANIMATION_CONFIG = {
   SMOOTH_TAU: 0.25,
   MIN_COPIES: 2,

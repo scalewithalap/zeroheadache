@@ -7,9 +7,12 @@ const eslintConfig = defineConfig([
   ...nextTs,
   {
     files: [
-      "app/**/*.{ts,tsx}",
-      "components/**/*.{ts,tsx}",
-      "lib/**/*.{ts,tsx}",
+      "app/**/*.ts",
+      "app/**/*.tsx",
+      "components/**/*.ts",
+      "components/**/*.tsx",
+      "lib/**/*.ts",
+      "lib/**/*.tsx",
     ],
     rules: {
       "@typescript-eslint/no-explicit-any": "error",
@@ -20,7 +23,7 @@ const eslintConfig = defineConfig([
     },
   },
   {
-    files: ["tests/**/*.{ts,tsx}"],
+    files: ["tests/**/*.ts", "tests/**/*.tsx"],
     rules: {
       "@typescript-eslint/no-explicit-any": "off",
     },

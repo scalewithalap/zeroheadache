@@ -109,12 +109,26 @@ export default function Navbar() {
     realtors: <Building2 className="w-5 h-5 shrink-0" />,
   };
 
+  const handleSmoothScroll = (
+    e: React.MouseEvent<HTMLAnchorElement>,
+    href: string,
+  ) => {
+    if (href.includes("#")) {
+      const [targetPath, hash] = href.split("#");
+      const currentPath = window.location.pathname;
+
+      if (currentPath === targetPath || (targetPath === "" && hash)) {
+        e.preventDefault();
+        const element = document.getElementById(hash);
+        if (element) {
+          element.scrollIntoView({ behavior: "smooth" });
+          window.history.pushState(null, "", href);
+        }
+      }
+    }
+  };
+
   const navLinks: NavLink[] = [
-    {
-      name: "Pricing",
-      href: "/pricing",
-      icon: <DollarSign className="w-4 h-4 shrink-0" strokeWidth={2.5} />,
-    },
     {
       name: "Solutions",
       href: "/solutions",
@@ -183,6 +197,11 @@ export default function Navbar() {
       ],
     },
     {
+      name: "Pricing",
+      href: "/pricing",
+      icon: <DollarSign className="w-4 h-4 shrink-0" strokeWidth={2.5} />,
+    },
+    {
       name: "FAQs",
       href: "/faq",
       icon: <HelpCircle className="w-4 h-4 shrink-0" strokeWidth={2.5} />,
@@ -248,6 +267,7 @@ export default function Navbar() {
                         <Link
                           key={subLink.name}
                           href={subLink.href}
+                          onClick={(e) => handleSmoothScroll(e, subLink.href)}
                           className={`group flex ${
                             subLink.subtitle
                               ? "items-start gap-3.5 py-2.5"
@@ -372,7 +392,10 @@ export default function Navbar() {
                             <Link
                               key={subLink.name}
                               href={subLink.href}
-                              onClick={() => setIsMobileMenuOpen(false)}
+                              onClick={(e) => {
+                                setIsMobileMenuOpen(false);
+                                handleSmoothScroll(e, subLink.href);
+                              }}
                               className="flex items-center gap-3 text-sm font-semibold text-muted hover:text-brand transition-colors duration-150"
                             >
                               {subLink.icon}
