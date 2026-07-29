@@ -194,7 +194,7 @@ export default function Pricing() {
               {/* Action Buttons */}
               <div className="space-y-2 pt-2">
                 <Link
-                  href={`/pricing?plan=${plan.name.toLowerCase()}`}
+                  href="/book-a-call"
                   className={`w-full flex items-center justify-center gap-2 font-semibold text-base sm:text-lg px-4 sm:px-6 py-2.5 sm:py-3 rounded-xl transition-all duration-200 text-center cursor-pointer ${
                     plan.popular
                       ? "bg-brand hover:bg-transparent text-white hover:text-brand border border-brand shadow-lg"
@@ -205,10 +205,10 @@ export default function Pricing() {
                   <ArrowRight className="w-4 h-4" />
                 </Link>
                 <Link
-                  href="/book-a-call"
+                  href="/pricing#roi-calculator"
                   className="w-full inline-flex items-center font-semibold justify-center text-sm md:text-[15px] underline underline-offset-2 hover:text-brand text-main transition-colors py-1.5 sm:py-2 text-center cursor-pointer"
                 >
-                  Book a Discovery Call
+                  Calculate Your ROI First
                 </Link>
               </div>
             </motion.div>

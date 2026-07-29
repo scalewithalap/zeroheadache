@@ -8,6 +8,7 @@ import {
   ChevronRight,
   CircleCheckBig,
   ExternalLink,
+  ArrowRight,
 } from "lucide-react";
 import { motion, AnimatePresence } from "motion/react";
 
@@ -230,6 +231,26 @@ export default function IndustryCarousel() {
               </div>
             </motion.div>
           </AnimatePresence>
+        </motion.div>
+
+        {/* Link to /industries */}
+        <motion.div
+          initial={{ opacity: 0, y: 15 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.4, delay: 0.35 }}
+          className="mt-3 md:mt-6 text-center"
+        >
+          <Link
+            href="/industries"
+            className="inline-flex items-center gap-1.25 md:gap-2 text-sm md:text-lg font-sans font-semibold text-brand hover:text-accent transition-colors group cursor-pointer"
+          >
+            Explore all the Industries We Serve
+            <ArrowRight
+              className="w-4 h-4 md:w-5 md:h-5 transition-transform group-hover:translate-x-1"
+              strokeWidth={2.25}
+            />
+          </Link>
         </motion.div>
       </div>
     </section>

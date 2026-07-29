@@ -103,6 +103,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
+      data-scroll-behavior="smooth"
       className={`${instrumentSerif.variable} ${bricolageGrotesque.variable} h-full antialiased sleek-scrollbar`}
       suppressHydrationWarning
     >
