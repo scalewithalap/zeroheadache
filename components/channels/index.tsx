@@ -276,7 +276,7 @@ export default function ChannelsGrid() {
             <div className="h-px w-8 bg-brand/30" />
           </motion.div>
 
-          <motion.h3
+          <motion.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -285,7 +285,7 @@ export default function ChannelsGrid() {
           >
             Any Channel. Any Time.{" "}
             <span className="text-gradient-underline">Booked Instantly.</span>
-          </motion.h3>
+          </motion.h2>
 
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -357,9 +357,10 @@ export default function ChannelsGrid() {
                   </p>
                   <Link
                     href="/faq#channels-coverage"
+                    aria-label={`View coverage details for ${channel.name}`}
                     className={`bg-surface text-main border border-border px-5 py-2.5 rounded-xl ${getHoverClass(channel.slug)} text-sm font-semibold transition-all shadow-sm w-fit inline-block`}
                   >
-                    Learn more
+                    Channel Details
                   </Link>
                 </div>
               </div>

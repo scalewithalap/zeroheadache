@@ -57,7 +57,7 @@ export default function IndustryCarousel() {
             <div className="h-px w-8 bg-brand/30" />
           </motion.div>
 
-          <motion.h3
+          <motion.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -68,7 +68,7 @@ export default function IndustryCarousel() {
             <span className="text-gradient-underline">
               How Your Customers Actually Buy.
             </span>
-          </motion.h3>
+          </motion.h2>
 
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -219,9 +219,10 @@ export default function IndustryCarousel() {
                   <span className="pr-1">{industries[activeIdx].outcome}</span>
                   <Link
                     href={`/industries/${industries[activeIdx].id}`}
+                    aria-label={`View full AI playbook for ${industries[activeIdx].name}`}
                     className="inline-flex items-center gap-1 text-sm md:text-base hover:underline font-bold text-accent hover:text-brand"
                   >
-                    Learn more
+                    Industry Playbook
                     <ExternalLink
                       className="w-3 sm:w-3.5 h-3 sm:h-3.5"
                       strokeWidth={2.5}

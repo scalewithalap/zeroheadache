@@ -127,7 +127,7 @@ export default function LegalNavigation() {
         </button>
 
         {isDropdownOpen && (
-          <div className="absolute top-[64px] left-0 right-0 z-50 bg-surface border border-border rounded-2xl shadow-xl p-3 flex flex-col gap-1 max-h-[360px] overflow-y-auto mt-2">
+          <div className="absolute top-16 left-0 right-0 z-50 bg-surface border border-border rounded-2xl shadow-xl p-3 flex flex-col gap-1 max-h-90 overflow-y-auto mt-2">
             {legalLinks.map((link) => {
               const LinkIcon = link.icon;
               return (

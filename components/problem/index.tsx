@@ -259,7 +259,7 @@ function ProblemInteractive() {
         <div className="relative z-10 flex flex-col h-full justify-between gap-6">
           <div>
             {" "}
-            <h4 className="font-semibold text-[28px] md:text-[38px] relative z-10 mb-4.5 leading-tight md:leading-snug text-white tracking-[-0.5]">
+            <h3 className="font-semibold text-[28px] md:text-[38px] relative z-10 mb-4.5 leading-tight md:leading-snug text-white tracking-[-0.5]">
               Every time a customer dials the{" "}
               <span className="inline-block relative text-accent-2">
                 next{" "}
@@ -289,7 +289,7 @@ function ProblemInteractive() {
                 lead capture
               </span>{" "}
               problem. And that is fixable this week.
-            </h4>
+            </h3>
             <div className="flex flex-col gap-5 mt-6">
               {/* Reality vs Solution Side-by-Side */}
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -352,7 +352,7 @@ export default function ProblemTimeline() {
             <div className="h-px w-8 bg-brand/30" />
           </motion.div>
 
-          <motion.h3
+          <motion.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -363,7 +363,7 @@ export default function ProblemTimeline() {
             <span className="text-gradient-underline">
               Your Hands are Full.
             </span>
-          </motion.h3>
+          </motion.h2>
 
           <motion.p
             initial={{ opacity: 0, y: 20 }}

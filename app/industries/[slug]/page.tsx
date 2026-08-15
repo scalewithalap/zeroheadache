@@ -38,7 +38,7 @@ export async function generateMetadata({
       siteName: "Zero Headache",
       images: [
         {
-          url: "/og.webp",
+          url: "/opengraph.webp",
           width: 1200,
           height: 630,
           alt: `${industry.name} — AI Lead Capture & Booking with Zero Headache`,
@@ -51,7 +51,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title,
       description,
-      images: ["/og.webp"],
+      images: ["/opengraph.webp"],
     },
   };
 }

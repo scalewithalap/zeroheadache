@@ -144,7 +144,7 @@ export default function HowItWorks({
             <div className="h-px w-8 bg-brand/30" />
           </motion.div>
 
-          <motion.h3
+          <motion.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -153,7 +153,7 @@ export default function HowItWorks({
           >
             From First Ring to Booked Job,{" "}
             <span className="text-gradient-underline">Done for You.</span>
-          </motion.h3>
+          </motion.h2>
 
           <motion.p
             initial={{ opacity: 0, y: 20 }}

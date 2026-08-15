@@ -41,11 +41,18 @@ export default function Hero() {
             playsInline
             autoPlay
             loop
-            preload="metadata"
+            preload="none"
+            aria-hidden="true"
           >
             <source
               src="https://videos.pexels.com/video-files/8347698/8347698-sd_960_540_25fps.mp4"
               type="video/mp4"
+            />
+            <track
+              kind="captions"
+              src="data:text/vtt,WEBVTT"
+              label="No speech"
+              default
             />
           </video>
         </div>

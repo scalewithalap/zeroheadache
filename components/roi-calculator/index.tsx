@@ -103,7 +103,7 @@ export default function RoiCalculator({ className }: { className?: string }) {
             <div className="h-px w-8 bg-brand/30" />
           </motion.div>
 
-          <motion.h3
+          <motion.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -114,7 +114,7 @@ export default function RoiCalculator({ className }: { className?: string }) {
             <span className="text-gradient-underline">
               Unanswered Leads Cost You?
             </span>
-          </motion.h3>
+          </motion.h2>
 
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -144,7 +144,7 @@ export default function RoiCalculator({ className }: { className?: string }) {
               {/* Slider 1: Average Job Value */}
               <div>
                 <div className="flex justify-between items-center mb-2.5 sm:mb-3">
-                  <label className="text-base md:text-lg font-semibold text-main flex items-center gap-1.5">
+                  <label htmlFor="roi-avg-value" className="text-base md:text-lg font-semibold text-main flex items-center gap-1.5 cursor-pointer">
                     Average Job Value
                     <button
                       type="button"
@@ -172,6 +172,8 @@ export default function RoiCalculator({ className }: { className?: string }) {
                   </span>
                 </div>
                 <input
+                  id="roi-avg-value"
+                  aria-label="Average Job Value in dollars"
                   type="range"
                   min="100"
                   max="9500"
@@ -190,7 +192,7 @@ export default function RoiCalculator({ className }: { className?: string }) {
               {/* Slider 2: Inbound Leads / Month */}
               <div>
                 <div className="flex justify-between items-center mb-2.5 sm:mb-3">
-                  <label className="text-base md:text-lg font-semibold text-main flex items-center gap-1.5">
+                  <label htmlFor="roi-leads-month" className="text-base md:text-lg font-semibold text-main flex items-center gap-1.5 cursor-pointer">
                     Inbound Leads / Month
                     <button
                       type="button"
@@ -219,6 +221,8 @@ export default function RoiCalculator({ className }: { className?: string }) {
                   </span>
                 </div>
                 <input
+                  id="roi-leads-month"
+                  aria-label="Inbound leads per month"
                   type="range"
                   min="10"
                   max="1000"
@@ -237,7 +241,7 @@ export default function RoiCalculator({ className }: { className?: string }) {
               {/* Slider 3: % Leads Missed */}
               <div>
                 <div className="flex justify-between items-center mb-2.5 sm:mb-3">
-                  <label className="text-base md:text-lg font-semibold text-main flex items-center gap-1.5">
+                  <label htmlFor="roi-missed-percent" className="text-base md:text-lg font-semibold text-main flex items-center gap-1.5 cursor-pointer">
                     Leads Currently Missed (%)
                     <button
                       type="button"
@@ -265,6 +269,8 @@ export default function RoiCalculator({ className }: { className?: string }) {
                   </span>
                 </div>
                 <input
+                  id="roi-missed-percent"
+                  aria-label="Percentage of leads currently missed"
                   type="range"
                   min="10"
                   max="80"
@@ -283,7 +289,7 @@ export default function RoiCalculator({ className }: { className?: string }) {
               {/* Slider 4: Booking Rate (%) */}
               <div>
                 <div className="flex justify-between items-center mb-2.5 sm:mb-3">
-                  <label className="text-base md:text-lg font-semibold text-main flex items-center gap-1.5">
+                  <label htmlFor="roi-booking-rate" className="text-base md:text-lg font-semibold text-main flex items-center gap-1.5 cursor-pointer">
                     Qualified Lead Booking Rate (%)
                     <button
                       type="button"
@@ -311,6 +317,8 @@ export default function RoiCalculator({ className }: { className?: string }) {
                   </span>
                 </div>
                 <input
+                  id="roi-booking-rate"
+                  aria-label="Qualified lead booking rate percentage"
                   type="range"
                   min="10"
                   max="90"

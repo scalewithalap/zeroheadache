@@ -102,7 +102,7 @@ export default function CrmPartnersSection() {
           <div className="h-px w-8 bg-brand/30" />
         </motion.div>
 
-        <motion.h3
+        <motion.h2
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
@@ -111,7 +111,7 @@ export default function CrmPartnersSection() {
         >
           Your Existing CRM.{" "}
           <span className="text-gradient-underline">Synced in Seconds.</span>
-        </motion.h3>
+        </motion.h2>
 
         <motion.p
           initial={{ opacity: 0, y: 20 }}
@@ -179,6 +179,8 @@ export default function CrmPartnersSection() {
                   <img
                     src={partner.logo}
                     alt={partner.name}
+                    width={48}
+                    height={48}
                     className={`object-contain max-h-full w-auto transition-all duration-300 ${
                       partner.name === "GoHighLevel"
                         ? "scale-[1.25] group-hover:scale-[1.35]"
@@ -246,18 +248,20 @@ export default function CrmPartnersSection() {
             <img
               src="/logos/googlesheets.svg"
               alt="Google Sheets"
+              width={40}
+              height={40}
               className="object-contain group-hover:scale-105 w-8 h-8 md:w-10 md:h-10"
             />
           </div>
 
           <div className="flex-1 w-full">
-            <h4 className="text-2xl md:text-3xl font-bold text-brand mb-2.5 md:mb-1 leading-7.5 md:leading-snug">
+            <h3 className="text-2xl md:text-3xl font-bold text-brand mb-2.5 md:mb-1 leading-7.5 md:leading-snug">
               No real CRM yet? No problem. <br className="inline md:hidden" />
               <span className="underline underline-offset-2 decoration-accent decoration-[1.75px]">
                 We've got you covered.
               </span>
               🤝
-            </h4>
+            </h3>
             <p className="text-sm md:text-base text-muted font-medium leading-tight md:leading-snug">
               Every plan includes Google Sheets as a free fallback. Your
               bookings land in a Sheets file from day one, and we wire up a real

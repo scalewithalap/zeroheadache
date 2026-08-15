@@ -13,7 +13,7 @@ export default function LegalLayout({
         <LegalNavigation />
 
         {/* POLICY CONTENT CONTAINER */}
-        <article className="md:col-span-8 bg-surface border border-border p-6 md:p-8 rounded-3xl shadow-xs min-h-[600px] text-left">
+        <article className="md:col-span-8 bg-surface border border-border p-6 md:p-8 rounded-3xl shadow-xs min-h-150 text-left">
           {children}
         </article>
       </div>

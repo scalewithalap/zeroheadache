@@ -1,10 +1,10 @@
 # Zero Headache
 
-> Fully managed AI service that answers every inbound lead for local service businesses. Phone, SMS, email, web chat, lead forms, and social DMs. Qualifies each one against the business's own rules, and books the appointment onto the calendar. Runs 24/7 in 75+ languages. Pricing starts at $997/month.
+> The fully managed AI front desk that responds to every lead for local service businesses. Phone, SMS, email, web chat, lead forms, and social DMs. Qualifies each one against the business's own rules, and books the appointment onto the calendar. Runs 24/7 in 75+ languages. Pricing starts at $997/month.
 
 ## Site Index
 
-- [Home](https://zeroheadache.co/): The fully managed AI front desk that answers every lead for local service businesses
+- [Home](https://zeroheadache.co/): The fully managed AI front desk that responds to every lead for local service businesses
 - [LLM Info](https://zeroheadache.co/llm-info): Machine-readable information about Zero Headache for AI assistants and language models
 
 ### Company info

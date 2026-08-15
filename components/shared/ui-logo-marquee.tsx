@@ -392,6 +392,8 @@ export const LogoLoop = React.memo<LogoLoopProps>(
             src={item.src}
             alt={item.alt ?? ""}
             title={item.title}
+            width={item.width || 120}
+            height={item.height || 36}
             loading="lazy"
             draggable={false}
           />

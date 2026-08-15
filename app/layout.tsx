@@ -22,7 +22,7 @@ const bricolageGrotesque = Bricolage_Grotesque({
 
 export const metadata: Metadata = {
   title:
-    "Zero Headache - The fully managed AI front desk that answers every lead for local service businesses.",
+    "Zero Headache - The fully managed AI front desk that responds to every lead for local service businesses.",
   description:
     "Zero Headache answers, qualifies, and books every lead across 12 channels, 24/7, and syncs each booking to your CRM.",
   metadataBase: new URL("https://zeroheadache.co"),
@@ -31,17 +31,17 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title:
-      "Zero Headache - The fully managed AI front desk that answers every lead for local service businesses.",
+      "Zero Headache - The fully managed AI front desk that responds to every lead for local service businesses.",
     description:
       "Zero Headache answers every lead across 12 channels, 24/7, and books the appointment straight into your calendar & CRM.",
     url: "https://zeroheadache.co",
     siteName: "Zero Headache",
     images: [
       {
-        url: "/og.webp",
+        url: "/opengraph.webp",
         width: 1200,
         height: 630,
-        alt: "Zero Headache - The fully managed AI front desk that answers every lead for local service businesses.",
+        alt: "Zero Headache - The fully managed AI front desk that responds to every lead for local service businesses.",
       },
     ],
     locale: "en_US",
@@ -50,10 +50,10 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title:
-      "Zero Headache - The fully managed AI front desk that answers every lead for local service businesses.",
+      "Zero Headache - The fully managed AI front desk that responds to every lead for local service businesses.",
     description:
       "Zero Headache answers every lead across 12 channels, 24/7, and books the appointment straight into your calendar & CRM.",
-    images: ["/og.webp"],
+    images: ["/opengraph.webp"],
   },
 };
 
@@ -67,7 +67,7 @@ const organizationSchema = {
       url: "https://zeroheadache.co",
       logo: "https://zeroheadache.co/logo.webp",
       description:
-        "Fully managed AI service that answers every inbound lead for local service businesses, qualifies each one, and books the appointment into your calendar & CRM. 24/7 across 12 channels.",
+        "The fully managed AI front desk that responds to every lead for local service businesses, qualifies each one, and books the appointment into your calendar & CRM. 24/7 across 12 channels.",
       founder: {
         "@type": "Person",
         name: "Alap Putatunda",

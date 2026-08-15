@@ -202,7 +202,7 @@ export default function ComparisonTable() {
             <div className="h-px w-8 bg-brand/30" />
           </motion.div>
 
-          <motion.h3
+          <motion.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -211,7 +211,7 @@ export default function ComparisonTable() {
           >
             The Old Way Keeps Charging You{" "}
             <span className="text-gradient-underline">for Nothing.</span>
-          </motion.h3>
+          </motion.h2>
 
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -237,7 +237,7 @@ export default function ComparisonTable() {
           >
             <thead>
               <tr>
-                <th className="p-4 text-left text-xs font-bold uppercase tracking-wider text-muted/65 w-1/4 align-bottom pb-8 border-b border-border">
+                <th className="p-4 text-left text-xs font-bold uppercase tracking-wider text-main/80 w-1/4 align-bottom pb-8 border-b border-border">
                   Comparison Criteria
                 </th>
                 <motion.th

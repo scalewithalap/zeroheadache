@@ -136,7 +136,7 @@ export default function UseCases({ className }: UseCasesProps) {
             <div className="h-px w-8 bg-brand/30" />
           </motion.div>
 
-          <motion.h3
+          <motion.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -145,7 +145,7 @@ export default function UseCases({ className }: UseCasesProps) {
           >
             Never Lose Another Lead to{" "}
             <span className="text-gradient-underline">Slow Responses.</span>
-          </motion.h3>
+          </motion.h2>
 
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -247,6 +247,7 @@ export default function UseCases({ className }: UseCasesProps) {
                     <div className="pt-6 md:pt-8 flex items-center gap-4 w-full mx-auto justify-center md:justify-start">
                       <Link
                         href="/book-a-call"
+                        aria-label="Book a call to discuss our AI systems"
                         className="inline-flex items-center justify-center gap-1.5 bg-brand text-white font-semibold text-base md:text-lg px-4 py-1.5 md:px-6 md:py-1.75 rounded-xl hover:bg-transparent hover:text-brand border-2 border-brand transition-color duration-200 shadow-md cursor-pointer"
                       >
                         Book a Call
@@ -254,9 +255,10 @@ export default function UseCases({ className }: UseCasesProps) {
                       </Link>
                       <Link
                         href="/solutions"
-                        className="inline-flex items-center justify-center gap-1.5 hover:bg-brand hover:text-white font-semibold text-base md:text-lg px-4 py-1.5 md:px-6 md:py-1.75 rounded-xl bg-transparent text-brand border-2 border-brand transition-color duration-200 shadow-md cursor-pointer"
+                        aria-label="Explore all AI front-desk and phone solutions"
+                        className="inline-flex items-center justify-center gap-1.5 hover:bg-brand hover:text-white font-semibold text-base md:text-lg px-4 py-1.5 md:px-6 md:py-1.75 rounded-xl bg-transparent text-brand border-2 border-brand transition-colors duration-200 shadow-md cursor-pointer"
                       >
-                        Learn more
+                        Explore Solutions
                         <ExternalLink
                           className="w-3.5 h-3.5 md:w-4 md:h-4"
                           strokeWidth={2.25}
@@ -294,18 +296,22 @@ export default function UseCases({ className }: UseCasesProps) {
             </button>
 
             {/* Mobile & Tablet Pagination Dots */}
-            <div className="flex justify-center items-center gap-2">
+            <div className="flex justify-center items-center gap-0.5">
               {USE_CASES.map((_, idx) => (
                 <button
                   key={idx}
                   onClick={() => setActiveIdx(idx)}
-                  className={`h-2 rounded-full transition-all duration-300 ${
-                    activeIdx === idx
-                      ? "w-6 bg-brand"
-                      : "w-2 bg-brand/30 hover:bg-brand/50"
-                  }`}
+                  className="p-2 min-w-7 min-h-7 flex items-center justify-center cursor-pointer"
                   aria-label={`Go to slide ${idx + 1}`}
-                />
+                >
+                  <span
+                    className={`h-2 rounded-full transition-all duration-300 block ${
+                      activeIdx === idx
+                        ? "w-6 bg-brand"
+                        : "w-2 bg-brand/30 hover:bg-brand/50"
+                    }`}
+                  />
+                </button>
               ))}
             </div>
 
@@ -340,9 +346,10 @@ export default function UseCases({ className }: UseCasesProps) {
               live, your next month is free.{" "}
               <Link
                 href="/legal/sla-terms"
+                aria-label="View 30-day performance guarantee and SLA terms"
                 className="inline-flex items-center text-brand font-medium underline gap-1.25 cursor-pointer"
               >
-                Learn more
+                View SLA Terms
                 <ExternalLink
                   className="w-3.5 h-3.5 mt-px"
                   strokeWidth={2.25}

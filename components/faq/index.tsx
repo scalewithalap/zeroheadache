@@ -132,7 +132,7 @@ export default function Faq({ className, faqs = homeFaqs }: FaqProps) {
             <div className="h-px w-8 bg-brand/30" />
           </motion.div>
 
-          <motion.h3
+          <motion.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -141,7 +141,7 @@ export default function Faq({ className, faqs = homeFaqs }: FaqProps) {
           >
             Straight Answers,{" "}
             <span className="text-gradient-underline">No Fine Print.</span>
-          </motion.h3>
+          </motion.h2>
 
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -168,6 +168,8 @@ export default function Faq({ className, faqs = homeFaqs }: FaqProps) {
               <Search className="w-4.5 h-4.5" />
             </div>
             <input
+              id="faq-search-input"
+              aria-label="Search frequently asked questions"
               type="text"
               placeholder="Search questions or keywords..."
               value={searchQuery}

@@ -236,9 +236,10 @@ export default function IndustriesContent() {
                   <div className="pt-2 sm:pt-4">
                     <Link
                       href={`/industries/${industry.id}`}
+                      aria-label={`Explore AI solutions for ${industry.name}`}
                       className="w-fit inline-flex items-center justify-center gap-1 md:gap-2 bg-brand text-white hover:text-brand font-semibold px-6 py-1.5 rounded-xl hover:bg-transparent border-2 border-brand transition-all duration-200 shadow-sm hover:shadow-md text-md md:text-lg cursor-pointer group"
                     >
-                      Learn more
+                      Explore {industry.name}
                       <ExternalLink
                         className="w-3.5 h-3.5 sm:w-4 sm:h-4"
                         strokeWidth={2.25}

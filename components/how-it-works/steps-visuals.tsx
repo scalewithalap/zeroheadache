@@ -117,7 +117,10 @@ export function ConnectAndGoLiveVisual() {
       {/* Base container */}
       <motion.div className="relative flex items-center justify-center w-full h-full scale-[0.6] sm:scale-[0.82] md:scale-100 origin-center">
         {/* SVG Network Paths with Bezier Curves */}
-        <svg className="absolute inset-0 w-full h-full pointer-events-none">
+        <svg
+          className="absolute inset-0 w-full h-full pointer-events-none overflow-visible"
+          viewBox="-300 -300 600 600"
+        >
           <defs>
             <filter id="glow">
               <feGaussianBlur stdDeviation="3" result="coloredBlur" />
@@ -140,7 +143,7 @@ export function ConnectAndGoLiveVisual() {
             return (
               <path
                 key={`path-${idx}`}
-                d={`M 50% 50% Q calc(50% + ${cx}px) calc(50% + ${cy}px) calc(50% + ${x}px) calc(50% + ${y}px)`}
+                d={`M 0 0 Q ${cx} ${cy} ${x} ${y}`}
                 stroke="rgba(20, 20, 30, 0.08)"
                 strokeWidth="2"
                 fill="none"
@@ -721,6 +724,8 @@ export function BookAndSyncVisual() {
                     <img
                       src="https://i.pravatar.cc/100?img=33"
                       alt="John Doe"
+                      width={28}
+                      height={28}
                       className="size-6 sm:size-7 rounded-full object-cover border border-border"
                     />
                     <div>

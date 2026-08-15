@@ -23,7 +23,7 @@ function TestimonialCard({
           src={testimonial.avatar}
           alt={testimonial.name}
           fill
-          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 180px, 200px"
+          sizes="(max-width: 640px) 360px, (max-width: 1024px) 180px, 200px"
           className="object-cover"
         />
       </div>
@@ -40,9 +40,9 @@ function TestimonialCard({
 
           {/* Title */}
           {testimonial.title && (
-            <h4 className="text-xl md:text-2xl italic font-bold font-serif text-brand leading-none mt-1 mb-2">
+            <p className="text-xl md:text-2xl italic font-bold font-serif text-brand leading-none mt-1 mb-2">
               {testimonial.title}.
-            </h4>
+            </p>
           )}
 
           {/* Quote */}
@@ -188,18 +188,22 @@ export const TestimonialMarquee = memo(function TestimonialMarquee({
         </button>
 
         {/* Mobile & Tablet Pagination Dots */}
-        <div className="flex justify-center items-center gap-2">
+        <div className="flex justify-center items-center gap-0.5">
           {TESTIMONIALS.map((_, idx) => (
             <button
               key={idx}
               onClick={() => scrollToCard(idx)}
-              className={`h-2 rounded-full transition-all duration-300 ${
-                activeIdx === idx
-                  ? "w-6 bg-brand"
-                  : "w-2 bg-brand/30 hover:bg-brand/50"
-              }`}
-              aria-label={`Go to slide ${idx + 1}`}
-            />
+              className="p-2 min-w-7 min-h-7 flex items-center justify-center cursor-pointer"
+              aria-label={`Go to testimonial slide ${idx + 1}`}
+            >
+              <span
+                className={`h-2 rounded-full transition-all duration-300 block ${
+                  activeIdx === idx
+                    ? "w-6 bg-brand"
+                    : "w-2 bg-brand/30 hover:bg-brand/50"
+                }`}
+              />
+            </button>
           ))}
         </div>
 
