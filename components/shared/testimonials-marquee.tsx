@@ -23,7 +23,7 @@ function TestimonialCard({
           src={testimonial.avatar}
           alt={testimonial.name}
           fill
-          sizes="(max-width: 640px) 360px, (max-width: 1024px) 180px, 200px"
+          sizes="(max-width: 640px) 450px, (max-width: 1024px) 500px, 550px"
           className="object-cover"
         />
       </div>

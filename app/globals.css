@@ -328,3 +328,10 @@ h6 {
   -ms-overflow-style: none; /* IE and Edge */
   scrollbar-width: none; /* Firefox */
 }
+
+/* Defer rendering of heavy below-the-fold content (Modern Web Guidance) */
+.section-deferred {
+  content-visibility: auto;
+  contain-intrinsic-size: auto none auto 700px;
+}
+

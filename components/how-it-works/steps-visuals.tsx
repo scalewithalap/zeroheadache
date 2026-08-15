@@ -116,42 +116,7 @@ export function ConnectAndGoLiveVisual() {
     <div className="relative w-full min-h-60 sm:min-h-70 md:absolute md:inset-0 flex items-center justify-center overflow-hidden">
       {/* Base container */}
       <motion.div className="relative flex items-center justify-center w-full h-full scale-[0.6] sm:scale-[0.82] md:scale-100 origin-center">
-        {/* SVG Network Paths with Bezier Curves */}
-        <svg
-          className="absolute inset-0 w-full h-full pointer-events-none overflow-visible"
-          viewBox="-300 -300 600 600"
-        >
-          <defs>
-            <filter id="glow">
-              <feGaussianBlur stdDeviation="3" result="coloredBlur" />
-              <feMerge>
-                <feMergeNode in="coloredBlur" />
-                <feMergeNode in="SourceGraphic" />
-              </feMerge>
-            </filter>
-          </defs>
-
-          {nodes.map((node, idx) => {
-            const radius = node.radius;
-            const radian = (node.angle * Math.PI) / 180;
-            // Add a slight offset to create curved paths instead of straight lines
-            const cx = Math.cos(radian + 0.3) * (radius * 0.4);
-            const cy = Math.sin(radian + 0.3) * (radius * 0.4);
-            const x = Math.cos(radian) * radius;
-            const y = Math.sin(radian) * radius;
-
-            return (
-              <path
-                key={`path-${idx}`}
-                d={`M 0 0 Q ${cx} ${cy} ${x} ${y}`}
-                stroke="rgba(20, 20, 30, 0.08)"
-                strokeWidth="2"
-                fill="none"
-              />
-            );
-          })}
-        </svg>
-
+        
         {/* Orbiting Nodes, Paths & Flying Particles */}
         {nodes.map((node, idx) => {
           const radius = node.radius;
@@ -386,6 +351,7 @@ export function AnswerAndQualifyVisual() {
               >
                 {/* Wave 1: Primary Brand (Blue) */}
                 <motion.path
+                  d="M 10 25 Q 25 10 40 25 T 70 25 T 90 25"
                   fill="none"
                   stroke="#0400e1"
                   strokeWidth="2.5"
@@ -410,6 +376,7 @@ export function AnswerAndQualifyVisual() {
                 />
                 {/* Wave 2: Accent */}
                 <motion.path
+                  d="M 10 25 Q 20 35 45 25 T 80 15 T 90 25"
                   fill="none"
                   stroke="#ff5623"
                   strokeWidth="2"
@@ -432,6 +399,7 @@ export function AnswerAndQualifyVisual() {
                 />
                 {/* Wave 3: Success */}
                 <motion.path
+                  d="M 10 25 Q 30 15 50 25 T 90 35"
                   fill="none"
                   stroke="#9883ff"
                   strokeWidth="2"

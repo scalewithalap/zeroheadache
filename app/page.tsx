@@ -88,25 +88,39 @@ export default function Home() {
       <ProblemTimeline />
 
       {/* 4 Step Integration Process */}
-      <HowItWorks />
+      <div className="section-deferred">
+        <HowItWorks />
+      </div>
 
       {/* Industry verticals carousel */}
-      <IndustryCarousel />
+      <div className="section-deferred">
+        <IndustryCarousel />
+      </div>
 
       {/* Interactive ROI Calculator */}
-      <RoiCalculator />
+      <div className="section-deferred">
+        <RoiCalculator />
+      </div>
 
       {/* 12 Channels Coverage and Integrations Grid */}
-      <ChannelsGrid />
+      <div className="section-deferred">
+        <ChannelsGrid />
+      </div>
 
       {/* CRM Partners Section */}
-      <CrmPartnersSection />
+      <div className="section-deferred">
+        <CrmPartnersSection />
+      </div>
 
       {/* Competitor comparison matrix */}
-      <ComparisonTable />
+      <div className="section-deferred">
+        <ComparisonTable />
+      </div>
 
       {/* Interactive FAQs Accordion */}
-      <Faq className="bg-surface -mt-12 md:-mt-56" />
+      <div className="section-deferred">
+        <Faq className="bg-surface -mt-12 md:-mt-56" />
+      </div>
     </main>
   );
 }

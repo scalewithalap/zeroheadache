@@ -106,9 +106,8 @@ function ProblemInteractive() {
                 src={trade.image}
                 alt={trade.label}
                 fill
-                sizes="(max-width: 768px) 100vw, 500px"
+                sizes="(max-width: 768px) 100vw, 720px"
                 className="object-cover pointer-events-none"
-                priority={idx === 0}
               />
             </motion.div>
           ))}

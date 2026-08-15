@@ -9,53 +9,69 @@ export default function SmoothScroll({
   children: React.ReactNode;
 }) {
   useEffect(() => {
-    // Respect prefers-reduced-motion system preference for accessibility
+    // Only run Lenis on devices with a mouse/trackpad pointer; touch screens use native momentum scroll
+    if (typeof window === "undefined") return;
+    const isTouch = !window.matchMedia("(pointer: fine)").matches;
     const prefersReducedMotion = window.matchMedia(
       "(prefers-reduced-motion: reduce)",
     ).matches;
-    if (prefersReducedMotion) return;
+    if (isTouch || prefersReducedMotion) return;
 
-    const lenis = new Lenis({
-      duration: 1.2,
-      easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-      orientation: "vertical",
-      gestureOrientation: "vertical",
-      smoothWheel: true,
-      wheelMultiplier: 1.0,
-    });
-
+    let lenis: Lenis | null = null;
     let animationFrameId: number;
+    let handlePointerDown: ((e: PointerEvent) => void) | null = null;
 
-    function raf(time: number) {
-      lenis.raf(time);
-      animationFrameId = requestAnimationFrame(raf);
-    }
+    const initLenis = () => {
+      lenis = new Lenis({
+        duration: 1.1,
+        easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+        orientation: "vertical",
+        gestureOrientation: "vertical",
+        smoothWheel: true,
+        wheelMultiplier: 1.0,
+      });
 
-    animationFrameId = requestAnimationFrame(raf);
-
-    // Only halt Lenis scroll inertia when the user clicks an interactive element (button, link, etc.)
-    // so general scrolling stays ultra-smooth while button clicks register instantly on the first try.
-    const handlePointerDown = (e: PointerEvent) => {
-      const target = e.target as HTMLElement | null;
-      const isInteractive = target?.closest(
-        "button, a, input, select, textarea, [role='button'], [tabindex], .cursor-pointer",
-      );
-
-      if (isInteractive && lenis.isSmooth) {
-        lenis.scrollTo(lenis.actualScroll, { immediate: true });
+      function raf(time: number) {
+        if (lenis) {
+          lenis.raf(time);
+          animationFrameId = requestAnimationFrame(raf);
+        }
       }
-    };
 
-    window.addEventListener("pointerdown", handlePointerDown, {
-      capture: true,
-    });
+      animationFrameId = requestAnimationFrame(raf);
 
-    return () => {
-      window.removeEventListener("pointerdown", handlePointerDown, {
+      handlePointerDown = (e: PointerEvent) => {
+        const target = e.target as HTMLElement | null;
+        const isInteractive = target?.closest(
+          "button, a, input, select, textarea, [role='button'], [tabindex], .cursor-pointer",
+        );
+
+        if (isInteractive && lenis && lenis.isSmooth) {
+          lenis.scrollTo(lenis.actualScroll, { immediate: true });
+        }
+      };
+
+      window.addEventListener("pointerdown", handlePointerDown, {
         capture: true,
       });
+    };
+
+    if ("requestIdleCallback" in window) {
+      window.requestIdleCallback(initLenis);
+    } else {
+      setTimeout(initLenis, 200);
+    }
+
+    return () => {
+      if (handlePointerDown) {
+        window.removeEventListener("pointerdown", handlePointerDown, {
+          capture: true,
+        });
+      }
       cancelAnimationFrame(animationFrameId);
-      lenis.destroy();
+      if (lenis) {
+        lenis.destroy();
+      }
     };
   }, []);
 

@@ -37,14 +37,35 @@ const CurvedLoop: FC<CurvedLoopProps> = ({
     );
   }, [marqueeText]);
 
+  const containerRef = useRef<HTMLDivElement | null>(null);
   const measureRef = useRef<SVGTextElement | null>(null);
   const textPathRef = useRef<SVGTextPathElement | null>(null);
   const pathRef = useRef<SVGPathElement | null>(null);
   const [spacing, setSpacing] = useState(0);
   const [offset, setOffset] = useState(0);
   const [isDragging, setIsDragging] = useState(false);
+  const [isInView, setIsInView] = useState(false);
   const uid = useId();
   const pathId = `curve-${uid}`;
+
+  // Observe visibility to run RAF loop only when visible in viewport
+  useEffect(() => {
+    const el = containerRef.current;
+    if (!el || typeof IntersectionObserver === "undefined") {
+      setIsInView(true);
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        setIsInView(entry.isIntersecting);
+      },
+      { rootMargin: "200px" },
+    );
+
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
 
   // Dynamically calculate viewBox height and wavy path to prevent vertical clipping
   const absCurve = Math.abs(curveAmount);
@@ -131,7 +152,7 @@ const CurvedLoop: FC<CurvedLoopProps> = ({
   }, [spacing]);
 
   useEffect(() => {
-    if (!spacing || !ready) return;
+    if (!spacing || !ready || !isInView) return;
     let frame = 0;
     const step = () => {
       if (!dragRef.current && textPathRef.current) {
@@ -154,7 +175,7 @@ const CurvedLoop: FC<CurvedLoopProps> = ({
     };
     frame = requestAnimationFrame(step);
     return () => cancelAnimationFrame(frame);
-  }, [spacing, speed, ready]);
+  }, [spacing, speed, ready, isInView]);
 
   const onPointerDown = (e: PointerEvent) => {
     if (!interactive) return;
@@ -192,6 +213,7 @@ const CurvedLoop: FC<CurvedLoopProps> = ({
 
   return (
     <div
+      ref={containerRef}
       className={`flex items-center justify-center w-full ${containerClassName}`}
       style={{ visibility: ready ? "visible" : "hidden", cursor: cursorStyle }}
       onPointerDown={onPointerDown}

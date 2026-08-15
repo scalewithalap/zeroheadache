@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useEffect } from "react";
+import { useRef, useEffect, useState } from "react";
 import { motion } from "motion/react";
 import Link from "next/link";
 import { TestimonialMarquee } from "../shared/testimonials-marquee";
@@ -15,12 +15,29 @@ import {
 
 export default function Hero() {
   const videoRef = useRef<HTMLVideoElement>(null);
+  const [loadVideo, setLoadVideo] = useState(false);
+  const [isVideoReady, setIsVideoReady] = useState(false);
 
   useEffect(() => {
-    if (videoRef.current) {
+    // Defer loading heavy background video until after critical resources & paint
+    const timer = setTimeout(() => {
+      if (typeof window !== "undefined") {
+        if ("requestIdleCallback" in window) {
+          window.requestIdleCallback(() => setLoadVideo(true));
+        } else {
+          setLoadVideo(true);
+        }
+      }
+    });
+
+    return () => clearTimeout(timer);
+  }, []);
+
+  useEffect(() => {
+    if (loadVideo && videoRef.current) {
       videoRef.current.playbackRate = 1.25;
     }
-  }, []);
+  }, [loadVideo]);
 
   return (
     <section className="relative min-h-screen flex flex-col items-center overflow-hidden bg-bg select-none w-full">
@@ -32,30 +49,38 @@ export default function Hero() {
       </div>
 
       <div className="relative mx-auto px-2 md:px-0 w-full z-10 flex flex-col items-center justify-center pt-20.5 pb-8 md:pt-28 md:pb-12 min-h-fit md:min-h-screen">
-        {/* Background Video (Constrained to this content block only) */}
-        <div className="absolute inset-0 z-0 w-full h-full pointer-events-none opacity-25">
-          <video
-            ref={videoRef}
-            className="absolute inset-0 w-full h-full object-cover min-h-screen"
-            muted
-            playsInline
-            autoPlay
-            loop
-            preload="none"
-            aria-hidden="true"
+        {/* Background Video (Deferred & Smooth Fade-In) */}
+        {loadVideo && (
+          <div
+            className={`absolute inset-0 z-0 w-full h-full pointer-events-none transition-opacity duration-1000 ease-out ${
+              isVideoReady ? "opacity-25" : "opacity-0"
+            }`}
           >
-            <source
-              src="https://videos.pexels.com/video-files/8347698/8347698-sd_960_540_25fps.mp4"
-              type="video/mp4"
-            />
-            <track
-              kind="captions"
-              src="data:text/vtt,WEBVTT"
-              label="No speech"
-              default
-            />
-          </video>
-        </div>
+            <video
+              ref={videoRef}
+              className="absolute inset-0 w-full h-full object-cover min-h-screen"
+              muted
+              playsInline
+              autoPlay
+              loop
+              preload="auto"
+              onPlaying={() => setIsVideoReady(true)}
+              onLoadedData={() => setIsVideoReady(true)}
+              aria-hidden="true"
+            >
+              <source
+                src="https://videos.pexels.com/video-files/8347698/8347698-sd_960_540_25fps.mp4"
+                type="video/mp4"
+              />
+              <track
+                kind="captions"
+                src="data:text/vtt,WEBVTT"
+                label="No speech"
+                default
+              />
+            </video>
+          </div>
+        )}
 
         {/* Typography & Conversion Copy */}
         <div className="relative z-10 w-full flex flex-col items-center text-center max-w-6xl">

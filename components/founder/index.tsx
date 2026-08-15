@@ -150,7 +150,6 @@ export default function FounderNote() {
                 fill
                 sizes="(max-width: 768px) 100vw, 40vw"
                 className="object-cover object-[center_10%]"
-                priority
               />
             </motion.div>
           </motion.div>

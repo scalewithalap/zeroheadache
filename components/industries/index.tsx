@@ -165,7 +165,6 @@ export default function IndustryCarousel() {
                   fill
                   sizes="(max-width: 768px) 100vw, 50vw"
                   className="object-cover"
-                  priority
                 />
                 <div className="absolute inset-0 bg-linear-to-r to-accent/10 from-brand/10 via-brand/10" />
               </div>

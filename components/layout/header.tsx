@@ -58,26 +58,44 @@ export default function Navbar() {
   useEffect(() => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 20);
-
-      const darkElements = document.querySelectorAll(
-        ".bg-zinc-950, .bg-zinc-900, footer, [class*='bg-[#0b0b12]']",
-      );
-      let overDark = false;
-      const headerHeight = 80;
-
-      darkElements.forEach((el) => {
-        const rect = el.getBoundingClientRect();
-        if (rect.top <= headerHeight && rect.bottom >= 0) {
-          overDark = true;
-        }
-      });
-      setIsOverDarkSection(overDark);
     };
 
     handleScroll();
     window.addEventListener("scroll", handleScroll, { passive: true });
+
+    // Use IntersectionObserver to detect dark sections without forced reflows
+    if (typeof IntersectionObserver !== "undefined") {
+      const darkElements = document.querySelectorAll(
+        ".bg-zinc-950, .bg-zinc-900, footer, [class*='bg-[#0b0b12]'], #channels",
+      );
+
+      const intersectingMap = new Map<Element, boolean>();
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            intersectingMap.set(entry.target, entry.isIntersecting);
+          });
+          const anyDark = Array.from(intersectingMap.values()).some(Boolean);
+          setIsOverDarkSection(anyDark);
+        },
+        {
+          // Header height is 80px: check if element intersects the top 80px of viewport
+          rootMargin: "0px 0px -90% 0px",
+          threshold: 0,
+        },
+      );
+
+      darkElements.forEach((el) => observer.observe(el));
+
+      return () => {
+        window.removeEventListener("scroll", handleScroll);
+        observer.disconnect();
+      };
+    }
+
     return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
+  }, [pathname]);
 
   useEffect(() => {
     if (isMobileMenuOpen) {
