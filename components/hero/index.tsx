@@ -230,7 +230,7 @@ export default function Hero() {
         </div>
         {/* Seamless Transition Gradient to Next Section */}
         <div className="absolute bottom-0 left-0 right-0 h-64 bg-linear-to-t from-surface to-transparent pointer-events-none z-0" />
-        <LogoMarquee className="pt-6 md:pt-10 relative z-10" />
+        <LogoMarquee className="pt-8 md:pt-10 relative z-10" />
       </div>
 
       <TestimonialMarquee className="pb-8 md:pb-2 bg-surface relative z-10" />

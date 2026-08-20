@@ -281,11 +281,25 @@ h6 {
 }
 
 .logo-marquee-track {
-  animation: marquee-scroll-left 30s linear infinite;
+  animation: marquee-scroll-left var(--logoloop-duration, 45s) linear infinite;
+  will-change: transform;
+  transform: translate3d(0, 0, 0);
+  backface-visibility: hidden;
+  contain: layout paint;
+}
+
+.logo-marquee-track.direction-right {
+  animation: marquee-scroll-right var(--logoloop-duration, 45s) linear infinite;
 }
 
 .logo-marquee-track:hover {
   animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logo-marquee-track {
+    animation-play-state: paused;
+  }
 }
 
 .testimonial-track-left {

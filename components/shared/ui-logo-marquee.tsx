@@ -23,7 +23,8 @@ export type LogoItem = LogoNodeItem | LogoImageItem;
 
 export interface LogoLoopProps {
   logos: LogoItem[];
-  speed?: number;
+  speed?: number; // Duration in seconds or scroll speed factor
+  duration?: number | string; // Explicit duration (e.g. 45 or "45s")
   direction?: "left" | "right" | "up" | "down";
   width?: number | string;
   gap?: number;
@@ -42,19 +43,33 @@ const cx = (...parts: Array<string | false | null | undefined>) =>
 export const LogoLoop = memo<LogoLoopProps>(
   ({
     logos,
+    speed = 45,
+    duration,
+    direction = "left",
     gap = 48,
     pauseOnHover = true,
-    scaleOnHover = false,
+    scaleOnHover = true,
     renderItem,
     ariaLabel = "Partner logos",
     className,
     style,
   }) => {
+    // Determine the animation duration (seconds)
+    const animationDuration = useMemo(() => {
+      if (duration) {
+        return typeof duration === "number" ? `${duration}s` : duration;
+      }
+      if (typeof speed === "number") {
+        return `${speed}s`;
+      }
+      return "45s";
+    }, [speed, duration]);
+
     const renderLogoItem = (item: LogoItem, key: React.Key) => {
       if (renderItem) {
         return (
           <li
-            className="flex-none leading-none mr-(--logoloop-gap)"
+            className="flex-none leading-none flex items-center justify-center mr-(--logoloop-gap) group/item"
             key={key}
             role="listitem"
           >
@@ -68,9 +83,8 @@ export const LogoLoop = memo<LogoLoopProps>(
       const content = isNodeItem ? (
         <span
           className={cx(
-            "inline-flex items-center justify-center h-8 sm:h-9 [&>svg]:h-full [&>svg]:w-auto",
-            scaleOnHover &&
-              "transition-transform duration-300 ease-in-out group-hover/item:scale-110",
+            "inline-flex items-center justify-center h-7 sm:h-8 md:h-9 max-h-9 [&>svg]:h-full [&>svg]:w-auto [&>svg]:max-h-9 transition-transform duration-300 ease-out",
+            scaleOnHover && "group-hover/item:scale-105",
           )}
           aria-hidden={!item.href && !item.ariaLabel}
         >
@@ -80,16 +94,15 @@ export const LogoLoop = memo<LogoLoopProps>(
         // eslint-disable-next-line @next/next/no-img-element
         <img
           className={cx(
-            "h-8 sm:h-9 w-auto block object-contain select-none pointer-events-none",
-            scaleOnHover &&
-              "transition-transform duration-300 ease-in-out group-hover/item:scale-110",
+            "h-7 sm:h-8 md:h-9 w-auto max-w-35 block object-contain select-none pointer-events-none transition-transform duration-300 ease-out",
+            scaleOnHover && "group-hover/item:scale-105",
           )}
           src={item.src}
           alt={item.alt ?? ""}
           title={item.title}
           width={item.width || 120}
           height={item.height || 36}
-          loading="lazy"
+          loading="eager"
           decoding="async"
           draggable={false}
         />
@@ -101,7 +114,7 @@ export const LogoLoop = memo<LogoLoopProps>(
 
       const inner = item.href ? (
         <a
-          className="inline-flex items-center no-underline rounded transition-opacity duration-200 hover:opacity-80 focus-visible:outline focus-visible:outline-current"
+          className="inline-flex items-center no-underline rounded transition-all duration-200 hover:opacity-80 focus-visible:outline focus-visible:outline-current"
           href={item.href}
           aria-label={itemAriaLabel || "logo link"}
           target="_blank"
@@ -115,7 +128,7 @@ export const LogoLoop = memo<LogoLoopProps>(
 
       return (
         <li
-          className="flex-none leading-none mr-(--logoloop-gap)"
+          className="flex-none leading-none flex items-center justify-center mr-(--logoloop-gap) group/item"
           key={key}
           role="listitem"
         >
@@ -128,14 +141,15 @@ export const LogoLoop = memo<LogoLoopProps>(
       () =>
         ({
           "--logoloop-gap": `${gap}px`,
+          "--logoloop-duration": animationDuration,
         }) as React.CSSProperties,
-      [gap],
+      [gap, animationDuration],
     );
 
     return (
       <div
         className={cx(
-          "relative overflow-x-hidden w-full group select-none",
+          "relative overflow-hidden w-full group select-none contain-paint",
           className,
         )}
         style={{ ...cssVariables, ...style }}
@@ -145,6 +159,7 @@ export const LogoLoop = memo<LogoLoopProps>(
         <div
           className={cx(
             "flex flex-row w-max logo-marquee-track will-change-transform",
+            direction === "right" && "direction-right",
             pauseOnHover && "hover:[animation-play-state:paused]",
           )}
         >

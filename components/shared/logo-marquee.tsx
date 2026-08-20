@@ -1,6 +1,6 @@
 "use client";
 
-import { memo, useState, useEffect } from "react";
+import { memo } from "react";
 import {
   OpenAI,
   Claude,
@@ -13,7 +13,8 @@ import {
 } from "@lobehub/icons";
 import LogoLoop, { LogoItem } from "./ui-logo-marquee";
 
-const iconClass = "h-full w-auto shrink-0 object-contain pointer-events-none";
+const iconClass =
+  "h-7 sm:h-8 md:h-9 w-auto shrink-0 object-contain pointer-events-none";
 
 const PARTNER_LOGOS = [
   { name: "AccuLynx", src: "/logos/acculynx.svg" },
@@ -67,15 +68,15 @@ const partnerLogoItems: LogoItem[] = PARTNER_LOGOS.map((logo) => ({
 }));
 
 const iconItems: LogoItem[] = [
-  { node: <Claude.Color size={34} className={iconClass} />, title: "Claude" },
-  { node: <OpenAI size={34} className={iconClass} />, title: "OpenAI" },
-  { node: <Gemini.Color size={34} className={iconClass} />, title: "Gemini" },
-  { node: <Grok size={34} className={iconClass} />, title: "Grok" },
-  { node: <Meta.Color size={34} className={iconClass} />, title: "Meta" },
-  { node: <Notion size={34} className={iconClass} />, title: "Notion" },
-  { node: <Aws.Color size={34} className={iconClass} />, title: "AWS" },
+  { node: <Claude.Color size={32} className={iconClass} />, title: "Claude" },
+  { node: <OpenAI size={32} className={iconClass} />, title: "OpenAI" },
+  { node: <Gemini.Color size={32} className={iconClass} />, title: "Gemini" },
+  { node: <Grok size={32} className={iconClass} />, title: "Grok" },
+  { node: <Meta.Color size={32} className={iconClass} />, title: "Meta" },
+  { node: <Notion size={32} className={iconClass} />, title: "Notion" },
+  { node: <Aws.Color size={32} className={iconClass} />, title: "AWS" },
   {
-    node: <GoogleCloud.Color size={34} className={iconClass} />,
+    node: <GoogleCloud.Color size={32} className={iconClass} />,
     title: "Google Cloud",
   },
 ];
@@ -87,54 +88,37 @@ interface LogoMarqueeProps {
   speed?: number;
   pauseOnHover?: boolean;
   gap?: number;
-  mobileGap?: number;
+  direction?: "left" | "right";
 }
 
 export const LogoMarquee = memo(function LogoMarquee({
   className,
-  speed = 80,
+  speed = 45,
   pauseOnHover = true,
-  gap = 64,
-  mobileGap = 42,
+  gap = 52,
+  direction = "left",
 }: LogoMarqueeProps) {
-  const [responsiveGap, setResponsiveGap] = useState<number>(mobileGap);
-
-  useEffect(() => {
-    const updateGap = () => {
-      if (window.innerWidth < 640) {
-        setResponsiveGap(mobileGap);
-      } else if (window.innerWidth < 1024) {
-        setResponsiveGap(Math.round((mobileGap + gap) / 2));
-      } else {
-        setResponsiveGap(gap);
-      }
-    };
-
-    updateGap();
-    window.addEventListener("resize", updateGap);
-    return () => window.removeEventListener("resize", updateGap);
-  }, [gap, mobileGap]);
-
   return (
     <div
-      className={`w-screen relative left-1/2 -translate-x-1/2 overflow-x-hidden flex flex-col items-center justify-center ${className || "md:py-4 py-2"}`}
+      className={`w-full max-w-full overflow-hidden flex flex-col items-center justify-center ${className || "md:py-4 py-2"}`}
     >
       <div
-        className="w-full overflow-hidden flex flex-col items-center justify-center"
+        className="w-full overflow-hidden flex flex-col items-center justify-center relative contain-paint"
         style={{
           maskImage:
-            "linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%)",
+            "linear-gradient(to right, transparent 0, black 48px, black calc(100% - 48px), transparent 100%)",
           WebkitMaskImage:
-            "linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%)",
+            "linear-gradient(to right, transparent 0, black 48px, black calc(100% - 48px), transparent 100%)",
         }}
       >
         <LogoLoop
           logos={ALL_MARQUEE_LOGOS}
           speed={speed}
-          direction="left"
-          gap={responsiveGap}
+          direction={direction}
+          gap={gap}
           width="100%"
           pauseOnHover={pauseOnHover}
+          scaleOnHover={true}
           ariaLabel="Integrations and AI partner logos"
         />
       </div>
