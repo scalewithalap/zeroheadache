@@ -35,6 +35,11 @@ export default function CrmPartnersSection() {
     },
     { name: "GoHighLevel", logo: "/logos/highlevel.svg", color: "#1565D8" },
     { name: "Jobber", logo: "/logos/jobber.webp", color: "#4E9D2D" },
+    {
+      name: "Housecall Pro",
+      logo: "/logos/housecallpro.webp",
+      color: "#0078D4",
+    },
     { name: "Salesforce", logo: "/logos/salesforce.svg", color: "#00A1E0" },
     { name: "JobNimbus", logo: "/logos/jobnimbus.svg", color: "#1B4965" },
     {
