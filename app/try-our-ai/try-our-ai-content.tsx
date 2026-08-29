@@ -13,13 +13,12 @@ import { TrustLine } from "@/components/shared/trust-line";
 import TestimonialsSection from "@/components/testimonials";
 import Faq from "@/components/faq";
 import { tryOurAiFaqs } from "@/lib/faqs";
-import Link from "next/link";
 import ComparisonTable from "@/components/comparison";
 
 const DEMO_IMAGES = [
-  "https://images.pexels.com/photos/6627447/pexels-photo-6627447.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "https://images.pexels.com/photos/4254162/pexels-photo-4254162.jpeg?auto=compress&cs=tinysrgb&w=800",
   "https://images.pexels.com/photos/5463575/pexels-photo-5463575.jpeg?auto=compress&cs=tinysrgb&w=800",
-  "https://images.pexels.com/photos/29372734/pexels-photo-29372734.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "https://images.pexels.com/photos/37704251/pexels-photo-37704251.jpeg?auto=compress&cs=tinysrgb&w=800",
   "https://images.pexels.com/photos/32055757/pexels-photo-32055757.jpeg?auto=compress&cs=tinysrgb&w=800",
 ];
 
@@ -165,15 +164,9 @@ export default function TryOurAiContent() {
                   1. The AI picks up your call.
                 </h3>
                 <p className="text-base md:text-lg text-muted font-medium leading-snug sm:leading-relaxed">
-                  Dial{" "}
-                  <Link
-                    href="tel:+14244607084"
-                    className="underline font-semibold"
-                  >
-                    +1 (424) 460-7084
-                  </Link>
-                  . The agent answers in under 10 seconds and greets you the
-                  same way it would greet a customer calling your business.
+                  As soon you dial our number, our AI picks up in under 10
+                  seconds and greets you the same way it would greet a customer
+                  calling your business.
                 </p>
               </div>
 
@@ -182,9 +175,9 @@ export default function TryOurAiContent() {
                   2. It asks about your business.
                 </h3>
                 <p className="text-base md:text-lg text-muted font-medium leading-snug sm:leading-relaxed">
-                  The agent collects your name, company name, industry, number
-                  of locations, what CRM you use, etc. These are the details we
-                  need to prepare for the call.
+                  Then our AI collects your name, company name, industry, number
+                  of locations, what CRM you use, etc. These are the details
+                  that we need to prepare for the call.
                 </p>
               </div>
 

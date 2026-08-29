@@ -13,41 +13,60 @@ export interface IndustryItem {
 export const industries: IndustryItem[] = [
   {
     id: "realtors",
-    name: "Realtors & Contractors",
+    name: "Realtors & Real Estate",
     image:
       "https://images.pexels.com/photos/7641860/pexels-photo-7641860.jpeg?auto=compress&cs=tinysrgb&w=1000",
     tagline:
-      "The buyer who texts at 9 PM is touring with whoever replies first.",
+      "The buyer or seller who messages after hours tours with the first agent who replies.",
     questions: [
-      "Are you looking to buy, sell, or book a new-construction site visit?",
-      "What is your timeline, and have you been pre-approved for financing?",
-      "Which area or neighborhood are you focused on?",
+      "Are you looking to buy, sell, or schedule a property walkthrough?",
+      "What is your target price range and neighborhood?",
+      "Have you been pre-approved for a mortgage, or are you paying cash?",
     ],
     outcome:
-      "Books the showing or the site visit while the lead is still on the message, and logs the budget and timeline into your CRM.",
+      "Books showings and listing consultations while logging buyer budget and pre-approval status into your CRM.",
     headlinePrefix:
-      "A buyer or seller who reaches out after hours tours with the first agent who replies.",
-    headlineHighlight: "Make sure that is you.",
-    subtitle: "Buyers, sellers & new builds",
+      "A buyer who messages at 9 PM tours with whoever replies first.",
+    headlineHighlight: "Never let an inquiry sit in your inbox overnight.",
+    subtitle: "Buyers, sellers & showings",
   },
-
   {
-    id: "hvac",
-    name: "HVAC",
+    id: "auto-repair",
+    name: "Auto Repair",
     image:
-      "https://images.pexels.com/photos/5463587/pexels-photo-5463587.jpeg?auto=compress&cs=tinysrgb&w=1000",
-    tagline:
-      "No heat, no cooling, or no ventilation. Booked in seconds, day or night.",
+      "https://images.pexels.com/photos/4489749/pexels-photo-4489749.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    tagline: "Fill your service bays while your technicians focus on the cars.",
     questions: [
-      "Are you completely without heat or cooling right now?",
-      "Do you own the property, or are you renting?",
-      "Roughly how old is your current system?",
+      "What is the year, make, and model of your vehicle?",
+      "What symptoms are you experiencing: warning lights, strange noises, or brake issues?",
+      "Do you need towing assistance, or can you drive the car in for drop-off?",
     ],
     outcome:
-      "Routes real emergencies to the next open technician slot, even at 2 AM.",
-    headlinePrefix: "No heat in January. No AC in July.",
-    headlineHighlight: "Your phone should never go to voicemail.",
-    subtitle: "Heating, ventilation & AC",
+      "Collects vehicle details and symptoms, then reserves drop-off slots on your shop schedule.",
+    headlinePrefix:
+      "Customers calling with car troubles call the next garage if put on hold.",
+    headlineHighlight:
+      "Answer every driver instantly and reserve the service bay.",
+    subtitle: "Brakes, engines & diagnostics",
+  },
+  {
+    id: "commercial-cleaning",
+    name: "Commercial Cleaning",
+    image:
+      "https://images.pexels.com/photos/6196238/pexels-photo-6196238.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    tagline:
+      "Book commercial walkthroughs and recurring office cleaning contracts.",
+    questions: [
+      "What type of facility is this: office, medical clinic, school, or retail space?",
+      "What is the approximate square footage of the space?",
+      "How many days per week do you require cleaning services?",
+    ],
+    outcome:
+      "Gathers facility specs, square footage, and cleaning frequency, then books a walkthrough inspection on your calendar.",
+    headlinePrefix: "Facility managers need reliable cleaning quotes fast.",
+    headlineHighlight:
+      "Schedule the on-site walkthrough before they look elsewhere.",
+    subtitle: "Offices, janitorial & floor care",
   },
   {
     id: "electrical",
@@ -55,16 +74,16 @@ export const industries: IndustryItem[] = [
     image:
       "https://images.pexels.com/photos/8486936/pexels-photo-8486936.jpeg?auto=compress&cs=tinysrgb&w=1000",
     tagline:
-      "From a tripped panel at midnight to a full industrial rewiring, booked either way, before you hang up.",
+      "From emergency panel trips to full rewiring quotes, booked before you hang up.",
     questions: [
-      "Is this a residential or industrial/commercial property?",
-      "Is this an electrical emergency, a panel upgrade, or a scheduled installation or inspection?",
-      "Do you own the property, and do you know your panel's current amp capacity?",
+      "Is this a residential or commercial property?",
+      "Is this an outage, a panel upgrade, or a scheduled installation?",
+      "Do you know the current amp service on your electrical panel?",
     ],
     outcome:
-      "Routes true emergencies to the next open technician, and books installations and inspections to a proper site visit after confirming property details.",
-    headlinePrefix: "A tripped panel at midnight. A rewiring quote by morning.",
-    headlineHighlight: "Both booked before your competitor wakes up.",
+      "Routes power outages and hazard calls to emergency dispatch, and schedules site visits for panel upgrades and installations.",
+    headlinePrefix: "A tripped breaker panel at midnight. A quote by morning.",
+    headlineHighlight: "Both booked before your competitor answers.",
     subtitle: "Wiring, panels & repairs",
   },
   {
@@ -72,18 +91,75 @@ export const industries: IndustryItem[] = [
     name: "Plumbing",
     image:
       "https://images.pexels.com/photos/34938441/pexels-photo-34938441.jpeg?auto=compress&cs=tinysrgb&w=1000",
-    tagline: "Stop the damage, book the dispatch, all in the same call.",
+    tagline: "Stop the damage and book the dispatch on the first call.",
     questions: [
-      "Is there an active leak or flooding happening right now?",
-      "Have you been able to shut off the water at the main valve?",
-      "Is the issue affecting one fixture or the whole property?",
+      "Is there an active leak or water backup right now?",
+      "Have you shut off the water at the main valve?",
+      "Is the problem affecting one fixture or the entire property?",
     ],
     outcome:
-      "Talks the caller through the shut-off valve while quietly booking the emergency dispatch behind the scenes.",
-    headlinePrefix: "A burst pipe floods $10,000 in damage per hour.",
+      "Guides the caller to the main shut-off valve while booking the emergency dispatch.",
+    headlinePrefix: "An active burst pipe causes damage every minute.",
     headlineHighlight:
-      "Our AI picks up and talks them through the shut-off valve.",
+      "Our AI answers immediately and dispatches your on-call technician.",
     subtitle: "Pipes, drains & water heaters",
+  },
+  {
+    id: "hvac",
+    name: "HVAC",
+    image:
+      "https://images.pexels.com/photos/5463587/pexels-photo-5463587.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    tagline:
+      "No heat in winter or AC failure in summer. Booked in seconds, day or night.",
+    questions: [
+      "Are you without heating or cooling right now?",
+      "Do you own the property or are you renting?",
+      "How old is your current heating or cooling system?",
+    ],
+    outcome:
+      "Routes urgent system failures to your on-call technicians and books diagnostic visits into open calendar slots.",
+    headlinePrefix: "No heat in January or no AC in July.",
+    headlineHighlight: "Your phone lines stay open and answered 24/7.",
+    subtitle: "Heating, ventilation & AC",
+  },
+  {
+    id: "home-renovation",
+    name: "Home Renovation",
+    image:
+      "https://images.pexels.com/photos/4981799/pexels-photo-4981799.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    tagline:
+      "Qualify project scope, budget, and timeline before scheduling consultations.",
+    questions: [
+      "What type of renovation project is this: kitchen, bathroom, basement, or full addition?",
+      "Do you own the home, and do you have an estimated budget range in mind?",
+      "What is your ideal start date for construction?",
+    ],
+    outcome:
+      "Confirms property ownership, renovation scope, and budget expectations before booking on-site estimates.",
+    headlinePrefix:
+      "High-ticket renovation projects start with a timely conversation.",
+    headlineHighlight:
+      "Qualify renovation scope and schedule the design consultation.",
+    subtitle: "Kitchens, baths & additions",
+  },
+  {
+    id: "roofers",
+    name: "Roofers",
+    image:
+      "https://images.pexels.com/photos/37704251/pexels-photo-37704251.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    tagline:
+      "Beat competing roofers to the storm inspection and the insurance claim.",
+    questions: [
+      "What is your roof material: asphalt shingle, metal, or tile?",
+      "Do you have active interior leaks or visible storm damage?",
+      "Have you already filed an insurance claim for this repair?",
+    ],
+    outcome:
+      "Flags active roof leaks for priority inspection and books the assessment before adjusters arrive.",
+    headlinePrefix:
+      "After a storm, homeowners call several roofers in an hour.",
+    headlineHighlight: "The contractor who inspects first secures the job.",
+    subtitle: "Storm damage, leaks & replacements",
   },
   {
     id: "pest-control",
@@ -91,142 +167,70 @@ export const industries: IndustryItem[] = [
     image:
       "https://images.pexels.com/photos/4176305/pexels-photo-4176305.jpeg?auto=compress&cs=tinysrgb&w=1000",
     tagline:
-      "Same-day dispatch for emergencies. Recurring revenue on autopilot.",
+      "Same-day dispatch for active infestations. Recurring service plans on schedule.",
     questions: [
-      "What are you seeing: ants, rodents, termites, or something else?",
-      "Is this a residential or commercial property?",
-      "Would you prefer a one-time treatment or an ongoing protection plan?",
+      "What pest activity are you seeing: termites, rodents, ants, or bed bugs?",
+      "Is this for a single-family home, apartment, or commercial building?",
+      "Are you looking for a one-time treatment or an ongoing prevention plan?",
     ],
     outcome:
-      "Books same-day inspections for active infestations and quietly upsells the recurring protection plan.",
-    headlinePrefix: "Nobody waits on a pest emergency.",
-    headlineHighlight: "They call the next name on Google in 90 seconds.",
+      "Schedules same-day inspections for active pests and introduces your recurring maintenance plans.",
+    headlinePrefix: "Homeowners do not wait when they find termites.",
+    headlineHighlight: "They book with the first company that answers.",
     subtitle: "Termites, rodents & treatments",
   },
   {
-    id: "roofing",
-    name: "Roofing",
+    id: "junk-removal",
+    name: "Junk Removal",
     image:
-      "https://images.pexels.com/photos/37704251/pexels-photo-37704251.jpeg?auto=compress&cs=tinysrgb&w=1000",
-    tagline:
-      "Beat the next five roofers to the inspection, and the insurance claim.",
+      "https://images.pexels.com/photos/15432186/pexels-photo-15432186.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    tagline: "Turn photo DMs and haul inquiries into booked truck slots.",
     questions: [
-      "What's the roof material: shingle, metal, or tile?",
-      "Do you have active leaking or interior water damage right now?",
-      "Have you already started an insurance claim for this damage?",
+      "What items do you need hauled away, and roughly how many truckloads?",
+      "Are the items located inside the property, on the curb, or in a garage?",
+      "What date do you need the removal completed by?",
     ],
     outcome:
-      "Flags active leaks as same-day emergencies and locks in the inspection before the adjuster even calls.",
-    headlinePrefix: "After a storm, homeowners call five roofers in one hour.",
-    headlineHighlight: "The one who inspects first wins the claim.",
-    subtitle: "Storms, leaks & replacements",
+      "Collects job details and photos via SMS or DM, provides baseline estimate ranges, and books pickup windows.",
+    headlinePrefix: "Estate cleanouts and remodel debris move quickly.",
+    headlineHighlight:
+      "Capture the haul before the homeowner calls another truck.",
+    subtitle: "Cleanouts, hauling & disposal",
   },
   {
     id: "solar",
-    name: "Solar & Energy",
+    name: "Solar Installation",
     image:
       "https://images.pexels.com/photos/4254162/pexels-photo-4254162.jpeg?auto=compress&cs=tinysrgb&w=1000",
-    tagline: "Qualify the homeowner before your rep wastes the drive.",
-    questions: [
-      "What's your average monthly electric bill?",
-      "Do you own your home outright, or is there a mortgage on it?",
-      "Is any part of your roof shaded by trees for most of the day?",
-    ],
-    outcome:
-      "Filters out renters and shaded roofs instantly, so your reps only drive to homes that actually qualify.",
-    headlinePrefix: "Half your solar leads are renters or shaded roofs.",
-    headlineHighlight: "Stop wasting your reps' drive time.",
-    subtitle: "Panels, installation & site visits",
-  },
-  {
-    id: "law-firms",
-    name: "Attorneys & Law Firms",
-    image:
-      "https://images.pexels.com/photos/8112175/pexels-photo-8112175.jpeg?auto=compress&cs=tinysrgb&w=1000",
-    tagline: "The firm that answers first is the firm that gets the case.",
-    questions: [
-      "Have you already retained another attorney for this matter?",
-      "What type of matter is this: personal injury, family law, immigration, or something else?",
-      "Is there an upcoming court date or filing deadline we should know about?",
-    ],
-    outcome:
-      "Delivers a clean, conflict-checked intake to your desk before the caller dials the next firm on the list.",
-    headlinePrefix: "The accident victim calling at 9 PM stops dialing",
-    headlineHighlight: "the moment someone picks up.",
-    subtitle: "Injury, family & commercial",
-  },
-  {
-    id: "weight-loss",
-    name: "Weight Loss Clinics",
-    image:
-      "https://images.pexels.com/photos/12599543/pexels-photo-12599543.jpeg?auto=compress&cs=tinysrgb&w=1000",
     tagline:
-      "Semaglutide demand doesn't stop at 5 PM. Be the clinic that picks up first.",
+      "Qualify homeowners and roof conditions before your reps drive out.",
     questions: [
-      "Are you interested in a GLP-1 program like semaglutide or tirzepatide, or another weight-management plan?",
-      "Is this your first time exploring medical weight-loss treatment?",
-      "Would you like to book an intake consultation, or do you have questions about pricing and plans first?",
+      "What is your average monthly electric bill?",
+      "Do you own your home, and is your roof shaded by trees?",
+      "Roughly how old is your current roof?",
     ],
     outcome:
-      "Books the intake consultation while interest is highest, and flags high-intent GLP-1 inquiries so your team follows up first.",
-    headlinePrefix:
-      "Every GLP-1 inquiry you miss is a $3,000+ patient your competitor books.",
-    headlineHighlight: "We answer them all.",
-    subtitle: "Semaglutide, GLP-1 & diet plan",
+      "Filters out renters and unsuitable roofs before booking site consultations on your reps' calendars.",
+    headlinePrefix: "Unqualified solar leads waste hours of drive time.",
+    headlineHighlight:
+      "Qualify roof suitability and utility bills before scheduling.",
+    subtitle: "Panels, batteries & consultations",
   },
   {
-    id: "med-spas",
-    name: "Med Spas & Aesthetics",
+    id: "garage-door-repair",
+    name: "Garage Door Repair",
     image:
-      "https://images.pexels.com/photos/3985356/pexels-photo-3985356.jpeg?auto=compress&cs=tinysrgb&w=1000",
-    tagline:
-      "Turn a 10pm DM or web chat into tomorrow's highest-ticket booking.",
+      "https://images.pexels.com/photos/8986038/pexels-photo-8986038.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    tagline: "Broken springs and trapped cars booked on the first ring.",
     questions: [
-      "Which treatment caught your interest: injectables, laser, or a skin treatment?",
-      "Have you visited us before, or would this be your first time?",
-      "Would you like a free consultation first, or book straight into treatment?",
+      "Is your car currently trapped inside the garage?",
+      "Did a spring snap, or is the opener motor not responding?",
+      "Is this a single or double-car garage door?",
     ],
     outcome:
-      "Books the consultation while the interest is still hot, and hands your team full context before they even say hello.",
-    headlinePrefix: "That 10 PM DM asking about Botox pricing?",
-    headlineHighlight: "It's tomorrow's $1,200 appointment.",
-    subtitle: "Botox, injectables & aesthetics",
-  },
-  {
-    id: "dental",
-    name: "Dentists & Dental Clinics",
-    image:
-      "https://images.pexels.com/photos/5355924/pexels-photo-5355924.jpeg?auto=compress&cs=tinysrgb&w=1000",
-    tagline:
-      "After-hours implant and Invisalign inquiries book with whoever answers first.",
-    questions: [
-      "Is this for a routine cleaning, a specific treatment like implants or Invisalign, or a dental emergency?",
-      "Are you an existing patient, or would this be your first visit?",
-      "Would you like to book a consultation, or do you have questions about pricing and financing first?",
-    ],
-    outcome:
-      "Books the consultation while the patient is still on the call, and routes anything clinical to the on-call dentist.",
-    headlinePrefix:
-      "The patient who calls at 7 PM books with the clinic that picks up.",
-    headlineHighlight: "Be that clinic.",
-    subtitle: "Implants, Invisalign & cleanings",
-  },
-  {
-    id: "home-care",
-    name: "Home & Elder Care",
-    image:
-      "https://images.pexels.com/photos/7224926/pexels-photo-7224926.jpeg?auto=compress&cs=tinysrgb&w=1000",
-    tagline: "Answer the hardest call families make, the moment they make it.",
-    questions: [
-      "Is this care being arranged for yourself or for a loved one?",
-      "What level of support is needed: companionship, post-surgery, or 24/7 nursing care?",
-      "How soon does care need to begin?",
-    ],
-    outcome:
-      "Books a care assessment while the family is still deciding who to trust, before they call the next agency.",
-    headlinePrefix:
-      "Families choosing home care call every agency on the page.",
-    headlineHighlight: "The first one to answer wins.",
-    subtitle: "Healthcare, nursing & elder care",
+      "Prioritizes trapped vehicles for emergency tech routing and books replacement quotes directly into your CRM.",
+    headlinePrefix: "A homeowner with a car trapped inside needs help now.",
+    headlineHighlight: "Our AI books the repair window within seconds.",
+    subtitle: "Springs, openers & track repairs",
   },
 ];

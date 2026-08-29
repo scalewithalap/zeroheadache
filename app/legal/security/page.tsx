@@ -23,7 +23,7 @@ export default function SecurityPage() {
         <p>
           This page describes the technical and organizational measures Zero
           Headache uses to protect personal data processed through the Service.
-          It forms part of our Data Processing Agreement and our HIPAA-aligned
+          It forms part of our Data Processing Agreement and our security
           configuration.
         </p>
 
@@ -52,9 +52,9 @@ export default function SecurityPage() {
           <p>
             The Service is hosted on cloud infrastructure with region-pinned
             storage for clients who require data residency. EU clients can have
-            data processed and stored in the European Union. US healthcare
-            clients can have PHI processed and stored in the United States. See
-            the Sub-processor List for the hosting providers and their regions.
+            data processed and stored in the European Union. US clients can have
+            data processed and stored in the United States. See the Sub-processor
+            List for the hosting providers and their regions.
           </p>
         </div>
 
@@ -90,11 +90,10 @@ export default function SecurityPage() {
             instructed by the client, or until the end of the service
             relationship. The default retention period for call recordings and
             transcripts is 6 months unless you instruct us otherwise, and the
-            zero-data-retention option, available as a paid add-on, for
-            healthcare clients purges them after CRM sync. On termination,
-            client data is returned or deleted at the client's direction. Data
-            and traffic logs are retained for at least one year, as required by
-            India's DPDP Rules 2025.
+            zero-data-retention option, available as a paid add-on, purges them
+            immediately after CRM sync. On termination, client data is returned
+            or deleted at the client's direction. Data and traffic logs are
+            retained for at least one year, as required by applicable regulations.
           </p>
         </div>
 

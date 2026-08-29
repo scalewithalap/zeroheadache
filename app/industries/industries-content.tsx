@@ -16,36 +16,36 @@ import { caseStudies } from "@/lib/case-studies";
 import { TrustLine } from "@/components/shared/trust-line";
 import { LogoMarquee } from "@/components/shared/logo-marquee";
 import {
-  HeartPlus,
   Sparkles,
-  Home,
   Wind,
   Zap,
   Bug,
   Sun,
   ShieldCheck,
   Droplets,
-  Scale,
-  Stethoscope,
   Building2,
+  Warehouse,
+  Trash2,
+  Wrench,
+  Hammer,
 } from "lucide-react";
 import TestimonialsSection from "@/components/testimonials";
 import { homeFaqs } from "@/lib/faqs";
 import Faq from "@/components/faq";
 
 const industryIcons: Record<string, React.ReactNode> = {
-  "weight-loss": <HeartPlus className="w-5 h-5 shrink-0" />,
-  "med-spas": <Sparkles className="w-5 h-5 shrink-0" />,
-  "home-care": <Home className="w-5 h-5 shrink-0" />,
-  hvac: <Wind className="w-5 h-5 shrink-0" />,
-  electrical: <Zap className="w-5 h-5 shrink-0" />,
-  "pest-control": <Bug className="w-5 h-5 shrink-0" />,
-  solar: <Sun className="w-5 h-5 shrink-0" />,
-  roofing: <ShieldCheck className="w-5 h-5 shrink-0" />,
-  plumbing: <Droplets className="w-5 h-5 shrink-0" />,
-  "law-firms": <Scale className="w-5 h-5 shrink-0" />,
-  dental: <Stethoscope className="w-5 h-5 shrink-0" />,
   realtors: <Building2 className="w-5 h-5 shrink-0" />,
+  "auto-repair": <Wrench className="w-5 h-5 shrink-0" />,
+  "commercial-cleaning": <Sparkles className="w-5 h-5 shrink-0" />,
+  electrical: <Zap className="w-5 h-5 shrink-0" />,
+  plumbing: <Droplets className="w-5 h-5 shrink-0" />,
+  hvac: <Wind className="w-5 h-5 shrink-0" />,
+  "home-renovation": <Hammer className="w-5 h-5 shrink-0" />,
+  roofers: <ShieldCheck className="w-5 h-5 shrink-0" />,
+  "pest-control": <Bug className="w-5 h-5 shrink-0" />,
+  "junk-removal": <Trash2 className="w-5 h-5 shrink-0" />,
+  solar: <Sun className="w-5 h-5 shrink-0" />,
+  "garage-door-repair": <Warehouse className="w-5 h-5 shrink-0" />,
 };
 
 function AnimatedSection({
@@ -134,9 +134,9 @@ export default function IndustriesContent() {
                 answer every lead instantly and book more appointments 24/7.
               </span>
               <span className="hidden sm:inline">
-                From emergency home repairs to high-ticket medical intake, see
-                how we help businesses book more appointments and answer every
-                critical inquiry instantly.
+                From emergency home repairs to high-ticket renovation quotes,
+                see how we help businesses book more appointments and answer
+                every critical inquiry instantly.
               </span>
             </motion.p>
 
@@ -203,7 +203,7 @@ export default function IndustriesContent() {
                   {(() => {
                     const caseStudy = caseStudies.find(
                       (c) =>
-                        c.vertical.toLowerCase().replace(" ", "-") ===
+                        c.vertical.toLowerCase().replaceAll(" ", "-") ===
                         industry.id,
                     );
                     if (!caseStudy) return null;

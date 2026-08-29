@@ -1,6 +1,3 @@
-import Link from "next/link";
-import React from "react";
-
 export const metadata = {
   title: "Acceptable Use Policy (AUP) — Zero Headache",
   description:
@@ -43,17 +40,12 @@ export default function AcceptableUsePage() {
             </li>
             <li>Send deceptive or harassing messages.</li>
             <li>
-              Give regulated advice. The agents are built for lead qualification
-              and booking.
+              Give regulated professional advice. The agents are built for lead
+              qualification and appointment scheduling only.
             </li>
             <li>
-              Process protected health information (PHI) unless you have signed
-              a Business Associate Agreement with us and we have enabled a
-              HIPAA-aligned workspace on your account. See our{" "}
-              <Link href="/legal/hipaa" className="text-brand">
-                HIPAA and PHI Position
-              </Link>
-              .
+              Capture raw credit card numbers or sensitive biometric records
+              directly over call audio without proper encryption authorization.
             </li>
             <li>
               Break the terms of service of the third-party platforms you

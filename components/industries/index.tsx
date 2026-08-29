@@ -19,7 +19,7 @@ export default function IndustryCarousel() {
   const [activeIdx, setActiveIdx] = useState(0);
   const currentIndustry = industries[activeIdx];
   const caseStudy = caseStudies.find(
-    (c) => c.vertical.toLowerCase().replace(" ", "-") === currentIndustry.id,
+    (c) => c.vertical.toLowerCase().replaceAll(" ", "-") === currentIndustry.id,
   );
 
   const scrollRef = useRef<HTMLDivElement>(null);

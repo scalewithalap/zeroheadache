@@ -84,8 +84,11 @@ const organizationSchema = {
         availableLanguage: ["English"],
       },
       sameAs: [
-        "https://x.com/scalewithalap",
-        "https://www.linkedin.com/in/scalewithalap",
+        "https://x.com/zeroheadacheAI",
+        "https://www.linkedin.com/company/zeroheadahceai",
+        "https://www.instagram.com/zeroheadacheai/",
+        "https://www.facebook.com/zeroheadacheAI/",
+        "https://www.threads.com/@zeroheadacheai",
       ],
       areaServed: ["US", "GB", "EU", "AU", "NZ", "AE", "IN", "JP", "SG"],
     },

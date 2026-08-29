@@ -30,7 +30,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "Who is this service designed for?",
         answer:
-          "Zero Headache is built for service-based businesses that depend on inbound leads: HVAC contractors, plumbers, roofers, dental practices, law firms, med spas, real estate agents, insurance agencies, and similar verticals. If your revenue depends on answering the phone and booking appointments, and you are losing leads to missed calls or slow follow-ups, this service is built for you.",
+          "Zero Headache is built for service businesses that depend on inbound leads: plumbers, HVAC contractors, electricians, roofers, pest control operators, solar installers, garage door repair shops, junk haulers, commercial cleaners, auto mechanics, realtors, and home renovation contractors. If your revenue depends on answering calls and booking appointments, this service is built for you.",
       },
       {
         question: "Will this replace my receptionist or existing office staff?",
@@ -40,7 +40,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "What is specifically not included in the service?",
         answer:
-          "We do not run marketing campaigns, manage Google Ads or Facebook Ads, build websites, perform SEO optimizations, or generate new leads. We also do not provide medical, legal, or financial advice to callers. If a caller asks for subject-matter guidance, the system immediately routes them to a human on your team.",
+          "We do not run marketing campaigns, manage Google Ads or Facebook Ads, build websites, perform SEO optimizations, or generate new leads. We also do not provide legal or financial advice to callers. If a caller asks for subject-matter guidance outside your playbook, the system immediately routes them to a human on your team.",
       },
       {
         question: "Is this a traditional call center?",
@@ -194,7 +194,7 @@ export const faqSections: FaqSection[] = [
         question:
           "What happens if the AI encounters a question it cannot answer?",
         answer:
-          "The system is restricted to your trained scope. If a caller asks something outside that scope (such as specific medical or legal advice), the system escalates the conversation to your team.",
+          "The system is restricted to your trained scope. If a caller asks something outside that scope (such as custom technical diagnostics or complex pricing), the system escalates the conversation to your team.",
       },
       {
         question: "How is the AI trained for my specific business?",
@@ -241,15 +241,15 @@ export const faqSections: FaqSection[] = [
     icon: "ShieldCheck",
     faqs: [
       {
-        question: "Can Zero Headache operate in HIPAA-regulated environments?",
+        question: "How does Zero Headache keep customer data secure?",
         answer:
-          "Yes. We offer HIPAA business associate agreements (BAAs) and zero-data-retention as paid add-ons for healthcare practices, scoped and priced during the onboarding call. The AI qualifies and books appointments based on your approved rules and does not provide medical advice. If medical questions arise, the system escalates to a human.",
+          "All customer data is encrypted in transit and at rest. We support zero-data-retention configurations where call audio and transcripts are automatically purged immediately after syncing to your CRM.",
       },
       {
         question:
-          "Is the service safe for law firms and other regulated fields?",
+          "Is the service compliant with call recording and telecommunications regulations?",
         answer:
-          "Yes. The AI operates within your defined rules and does not provide legal advice. For matters requiring professional judgment, the system escalates to your team. Zero-data-retention configurations are available for high-security requirements.",
+          "Yes. The system complies with TCPA, FCC guidelines, state two-party consent recording regulations, and CTIA messaging standards. Call recording announcements and opt-out workflows are configured during onboarding.",
       },
       {
         question: "What is your SLA guarantee?",
@@ -263,9 +263,9 @@ export const faqSections: FaqSection[] = [
       },
       {
         question:
-          "What security options are available for sensitive industries?",
+          "What security options are available for multi-location businesses?",
         answer:
-          "We offer encryption, zero-data-retention configurations, and HIPAA BAA signing as a paid add-on for healthcare. Franchise and enterprise organizations can request custom compliance arrangements.",
+          "We offer encryption, zero-data-retention configurations, and dedicated database tenancy for enterprise and franchise accounts.",
       },
       {
         question: "How does Zero Headache ensure I never miss a lead?",

@@ -328,16 +328,15 @@ export default function Pricing() {
             <div className="mb-6 md:mb-12 w-full mx-auto">
               <h3 className="text-xl sm:text-3xl md:text-4xl font-serif text-brand font-bold mb-3 sm:mb-4 flex items-center gap-1.5">
                 <ShieldCheck className="w-5 h-5 sm:w-7 sm:h-7 text-brand shrink-0" />
-                <span>Enterprise or Regulated Practice?</span>
+                <span>Enterprise or Multi-Location Franchise?</span>
               </h3>
               <p className="text-base md:text-lg text-main leading-snug font-medium mb-6 sm:mb-8">
-                Running more than 10 locations, or a regulated practice? We sign
-                BAAs for healthcare, configure zero-data-retention for
-                high-security verticals, and pin data to your required region.
-                Multi-location billing and per-location analytics are included
-                today. Per-location access controls and a unified franchise
-                dashboard are on our roadmap. We will tell you the exact date
-                before you sign.
+                Running more than 10 locations, or a multi-crew operation? We
+                configure zero-data-retention for high-security environments,
+                pin data to your required region, and manage custom telephony
+                routing. Multi-location billing and per-location analytics are
+                included. Per-location access controls and a unified franchise
+                dashboard are on our roadmap.
               </p>
 
               <ul className="grid grid-cols-1 md:grid-cols-2 gap-x-3 gap-y-2.5 sm:gap-y-3 text-xs sm:text-base md:text-[17px] text-main mb-4 font-medium">
@@ -347,7 +346,7 @@ export default function Pricing() {
                     strokeWidth={2.5}
                   />
                   <span>
-                    Get signed HIPAA business associate agreements (BAA).
+                    Priority model capacity & dedicated provider access.
                   </span>
                 </li>
                 <li className="flex items-center gap-2">
@@ -356,7 +355,7 @@ export default function Pricing() {
                     strokeWidth={2.5}
                   />
                   <span>
-                    Zero-data-retention: audio and transcripts purged after CRM
+                    Zero-data-retention: audio & transcripts purged after CRM
                     sync.
                   </span>
                 </li>

@@ -90,7 +90,7 @@ export default function ComparisonTable() {
 
     {
       feature: "Languages Supported",
-      zeroHeadache: "75+, auto-detected",
+      zeroHeadache: "75+ (auto-detected)",
       voicemail: "English only",
       receptionist: "Limited",
       diyBot: "EN only or limited",

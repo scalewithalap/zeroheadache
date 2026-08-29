@@ -17,7 +17,7 @@ export function TrustLine({
   const avatars = [
     {
       src: "/testimonials/sipho.webp",
-      label: "Sipho Mahlangu, roofing, Johannesburg",
+      label: "Sipho Mahlangu, roofer, Johannesburg",
     },
     {
       src: "/testimonials/hamish.webp",
@@ -25,15 +25,15 @@ export function TrustLine({
     },
     {
       src: "/testimonials/sander.webp",
-      label: "Sander de Vries, dental practices, Amsterdam",
+      label: "Sander de Vries, garage door repair, Amsterdam",
     },
     {
       src: "/testimonials/camille.webp",
-      label: "Camille Laurent, med spas, Paris",
+      label: "Camille Laurent, solar installation, Paris",
     },
     {
       src: "/testimonials/lucia.webp",
-      label: "Lucía Vargas, cleaning services, Madrid",
+      label: "Lucía Vargas, commercial cleaning, Madrid",
     },
   ];
 

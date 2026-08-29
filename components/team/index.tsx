@@ -38,9 +38,7 @@ export default function TeamSection({ className }: { className?: string }) {
             className="italic text-4xl sm:text-5xl md:text-6xl text-main mb-2.5 md:mb-3.5 leading-9.5 md:leading-none ml-2 tracking-[-0.5]"
           >
             Meet the Team Behind{" "}
-            <span className="text-gradient-underline">
-              the Platform.
-            </span>
+            <span className="text-gradient-underline">the Platform.</span>
           </motion.h3>
 
           <motion.p
@@ -94,11 +92,12 @@ export default function TeamSection({ className }: { className?: string }) {
               </div>
 
               <p className="md:leading-snug text-muted leading-tight font-medium text-base md:text-lg mb-4">
-                Ran a pharmaceutical company for six years, then stepped back
-                from running it day to day and spent years building AI systems,
-                automations, and websites for clients. He writes the telephony
-                routing, the AI pipelines, and the booking infrastructure behind
-                every deployment.
+                Technical founder and Full-Stack AI Engineer who previously
+                spent 6+ years as Co-founder & CTO of a pharmaceutical company,
+                scaling it to 20+ team members and $784K+ in revenue. He
+                architects the voice telephony routing, multi-channel AI
+                pipelines, and calendar booking infrastructure behind Zero
+                Headache.
               </p>
             </div>
 
@@ -148,11 +147,10 @@ export default function TeamSection({ className }: { className?: string }) {
 
               <p className="text-muted leading-tight md:leading-snug font-medium text-base md:text-lg mb-4">
                 A practicing advocate who handles civil and commercial
-                litigation in West Bengal, and oversees legal compliance and
-                operations for Zero Headache. She drafted our BAA agreements
-                (HIPAA), consent policies, and DPDP/GDPR positions, and reviews
-                every deployment in healthcare, law, and other regulated fields
-                before it goes live.
+                litigation, and oversees legal compliance and operations for
+                Zero Headache. She drafted our call consent policies, TCPA
+                protocols, and DPDP or GDPR positions, and reviews our
+                enterprise telecommunications and data compliance standards.
               </p>
             </div>
 

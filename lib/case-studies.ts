@@ -1,46 +1,27 @@
 import {
-  Sparkles,
-  Home,
   Wind,
   Zap,
   Bug,
   Sun,
   ShieldCheck,
   Droplets,
-  Scale,
-  HeartPlus,
-  Stethoscope,
   Building2,
+  Warehouse,
+  Trash2,
+  Sparkles,
+  Wrench,
+  Hammer,
 } from "lucide-react";
 
 export const caseStudies = [
-  {
-    client: "Gulf Coast Roofing",
-    vertical: "Roofing",
-    icon: ShieldCheck,
-    size: "15 Crew Members",
-    leak: "After storms, homeowners call five roofers in the same hour. Calls were missed while crews were on active roofs, and the first roofer to inspect a storm-damage claim usually won it.",
-    action:
-      "Enabled 24/7 inbound voice response to confirm active leaking, check insurance claim status, and schedule inspections directly into the CRM.",
-    results: {
-      duration: "First 60 Days",
-      appointments: "112 Booked",
-      responseTime: "<6s avg",
-      answerRate: "100%",
-      recoveredRevenue: "$320,000",
-    },
-    quote:
-      "First roofer on the roof wins the claim. Now every storm call gets answered right away, and the inspection is on my calendar before the homeowner dials the next company on the list.",
-    author: "Tom, Owner",
-  },
   {
     client: "Australian Realty Brokerage",
     vertical: "Realtors",
     icon: Building2,
     size: "14 Agents",
-    leak: "Buyers texting after open houses and sellers submitting web inquiries at night were going unanswered until morning, by which point they had booked a showing with the next agent who replied.",
+    leak: "Buyers texting after open houses and sellers submitting inquiries at night went unanswered until the next morning.",
     action:
-      "Deployed an inbound SMS and web chat flow that qualifies buyer or seller intent, timeline, and pre-approval status, then books the showing or listing consultation directly into the CRM.",
+      "Deployed an inbound SMS and chat flow that qualifies buyer intent, timeline, and financing status, then books listing consultations.",
     results: {
       duration: "First 60 Days",
       appointments: "93 Booked",
@@ -49,55 +30,55 @@ export const caseStudies = [
       recoveredRevenue: "$210,000",
     },
     quote:
-      "The buyer who texts at 9 PM is not waiting till morning, they are texting the next agent. Now the inquiry gets a reply in seconds, the showing goes on my calendar, and I walk in to a full day instead of an empty inbox.",
+      "A buyer who texts at 9 PM does not wait until morning. The AI replies in seconds, schedules the showing, and logs financing details in our CRM.",
     author: "Priya, Managing Broker",
   },
   {
-    client: "North of England Law Firm",
-    vertical: "Law firms",
-    icon: Scale,
-    size: "6 Attorneys",
-    leak: "Accident victims calling at 9 PM stopped dialing the moment someone picked up, and the firm was losing high-value cases to larger 24/7 firms.",
+    client: "Manchester Auto Centre",
+    vertical: "Auto Repair",
+    icon: Wrench,
+    size: "8 Service Bays",
+    leak: "Service advisors were on phone calls answering basic estimate questions instead of attending to vehicles on the shop floor.",
     action:
-      "Set up an automated inbound line to perform initial conflict checks, qualify the matter type, and book the intake consultation in the CRM.",
-    results: {
-      duration: "First 90 Days",
-      appointments: "42 Booked",
-      responseTime: "<8s avg",
-      answerRate: "100%",
-      recoveredRevenue: "$250,000",
-    },
-    quote:
-      "In personal injury, the first firm to answer gets the case. Now we never miss a lead, and a clean, conflict-checked intake form is on my desk by the time I walk in.",
-    author: "Jessica, Managing Partner",
-  },
-  {
-    client: "Australian Solar Installer",
-    vertical: "Solar",
-    icon: Sun,
-    size: "5 Sales Teams",
-    leak: "Sales reps were wasting 15 hours a week driving to homes that were rented, heavily shaded, or had electric bills too low to qualify.",
-    action:
-      "Deployed an automated qualification flow via web chat and SMS to verify homeownership and roof shade before scheduling site visits in the CRM.",
+      "Configured automated call answering to gather vehicle make, model, and symptoms, reserving drop-off slots on the bay schedule.",
     results: {
       duration: "First 60 Days",
-      appointments: "95 Booked",
-      responseTime: "<4s avg",
+      appointments: "175 Booked",
+      responseTime: "<6s avg",
       answerRate: "100%",
-      recoveredRevenue: "$180,000",
+      recoveredRevenue: "$89,000",
     },
     quote:
-      "Solar leads are expensive, and driving to a shaded roof is a complete waste of a day. The agent filters out the homes that do not qualify, so my reps only drive to ones worth the trip.",
-    author: "Amanda, Sales VP",
+      "My advisors can focus on the vehicles in front of them now. Inbound calls get answered, details are logged, and drop-off slots are reserved.",
+    author: "Hamish, General Manager",
+  },
+  {
+    client: "Apex Commercial Cleaning",
+    vertical: "Commercial Cleaning",
+    icon: Sparkles,
+    size: "35 Cleaners",
+    leak: "Property managers requesting facility cleaning walkthroughs after business hours booked with whichever janitorial company responded first.",
+    action:
+      "Implemented an automated intake assistant that captures square footage, cleaning frequency, and facility type to book on-site walkthroughs.",
+    results: {
+      duration: "First 90 Days",
+      appointments: "62 Booked",
+      responseTime: "<7s avg",
+      answerRate: "100%",
+      recoveredRevenue: "$142,000",
+    },
+    quote:
+      "Facility managers send RFPs and walkthrough requests after hours. Answering in seconds allows us to get on-site before other bids arrive.",
+    author: "Elena, Business Development Director",
   },
   {
     client: "Canadian Electrician",
     vertical: "Electrical",
     icon: Zap,
     size: "22 Electricians",
-    leak: "Technicians were dispatched to low-value residential quotes while urgent, high-value commercial jobs were lost to missed calls.",
+    leak: "Technicians were dispatched to low-value residential calls while urgent commercial electrical contracts were missed.",
     action:
-      "Configured inbound routing to distinguish between emergency tripped panels and scheduled rewiring quotes, logging property details into the CRM.",
+      "Configured inbound routing to distinguish between emergency panel outages and scheduled rewiring estimates, logging specs into the CRM.",
     results: {
       duration: "First 60 Days",
       appointments: "74 Booked",
@@ -106,112 +87,17 @@ export const caseStudies = [
       recoveredRevenue: "$120,000",
     },
     quote:
-      "We used to waste drive time on unqualified leads. Now the agent confirms the panel specs and property ownership before it dispatches anyone, and the commercial emergencies get priority.",
+      "We used to waste drive time on unqualified inquiries. Now the agent confirms panel specs and property ownership before dispatching anyone.",
     author: "Robert, Master Electrician",
-  },
-  {
-    client: "Scottish Home Care Agency",
-    vertical: "Home care",
-    icon: Home,
-    size: "45 Caregivers",
-    leak: "Families needing urgent post-hospital care after hours hit voicemail and immediately called the next agency on Google.",
-    action:
-      "Set up an empathetic 24/7 inbound voice assistant that qualifies the required care level and schedules in-home assessments directly in the CRM.",
-    results: {
-      duration: "First 90 Days",
-      appointments: "38 Booked",
-      responseTime: "<5s avg",
-      answerRate: "100%",
-      recoveredRevenue: "$114,000",
-    },
-    quote:
-      "Families calling at 2 AM need someone to pick up. The agent answers right away, works out what level of care they need, and books the assessment. They can get back to sleep knowing it is handled.",
-    author: "Michael, Agency Owner",
-  },
-  {
-    client: "Texas HVAC Contractor",
-    vertical: "HVAC",
-    icon: Wind,
-    size: "18 Dispatch Vehicles",
-    leak: "Extreme weather events caused more than 20% of emergency repair calls to drop because the dispatch line flooded.",
-    action:
-      "Integrated concurrent inbound voice handling to verify homeownership, assess system age, and drop emergency jobs directly into the dispatch board.",
-    results: {
-      duration: "First 30 Days",
-      appointments: "145 Booked",
-      responseTime: "<6s avg",
-      answerRate: "100%",
-      recoveredRevenue: "$87,000",
-    },
-    quote:
-      "During a heatwave our lines flood and real emergencies slip through. The agent takes the surge, confirms which calls are actual emergencies, and routes the confirmed jobs to our on-call techs.",
-    author: "Sarah, Operations Director",
-  },
-  {
-    client: "Catalan Med Spa Group",
-    vertical: "Med spas",
-    icon: Sparkles,
-    size: "3 Locations",
-    leak: "Prospective patients asking for aesthetic treatment pricing late at night abandoned the chat when forced to wait for morning staff replies.",
-    action:
-      "Deployed an AI-driven chat flow to handle pricing inquiries, confirm new patient status, and schedule appointments straight into the CRM.",
-    results: {
-      duration: "First 60 Days",
-      appointments: "155 Booked",
-      responseTime: "<8s avg",
-      answerRate: "99.8%",
-      recoveredRevenue: "$65,500",
-    },
-    quote:
-      "Our highest-intent leads come in at 10 PM. Now something answers their questions and secures the booking there and then, instead of losing them to whoever they message next.",
-    author: "Elena, Managing Partner",
-  },
-  {
-    client: "Benelux Pest Control",
-    vertical: "Pest control",
-    icon: Bug,
-    size: "8 Route Techs",
-    leak: "Customers spotting active termite activity called competitors if forced to wait on hold for more than 90 seconds.",
-    action:
-      "Implemented an instant SMS follow-up for web inquiries to qualify infestation type and book same-day inspections in the CRM.",
-    results: {
-      duration: "First 90 Days",
-      appointments: "210 Booked",
-      responseTime: "<11s avg",
-      answerRate: "98.9%",
-      recoveredRevenue: "$58,000",
-    },
-    quote:
-      "People do not wait when they see termites. The agent locks in the inspection right away, and it even mentions our recurring protection plan before my tech gets there.",
-    author: "James, General Manager",
-  },
-  {
-    client: "Lombardy Wellness Clinic",
-    vertical: "Weight loss",
-    icon: HeartPlus,
-    size: "4 Practitioners",
-    leak: "High-intent GLP-1 inquiries arriving via Instagram DMs after 5 PM were going unanswered until the next day, with roughly 40% of those leads dropping off.",
-    action:
-      "Implemented an automated SMS and web chat response protocol that qualifies treatment history and books intake consultations directly into the CRM.",
-    results: {
-      duration: "First 60 Days",
-      appointments: "85 Booked",
-      responseTime: "<12s avg",
-      answerRate: "100%",
-      recoveredRevenue: "$42,500",
-    },
-    quote:
-      "We were losing patients to clinics that answered DMs faster. Now my calendar is full of qualified GLP-1 consults before I open the door in the morning.",
-    author: "David, Clinic Director",
   },
   {
     client: "Greater Toronto Plumbing",
     vertical: "Plumbing",
     icon: Droplets,
     size: "10 Plumbers",
-    leak: "Frantic callers dealing with burst pipes were hanging up and calling competitors when sent to an after-hours answering service.",
+    leak: "Callers dealing with burst pipes after hours hung up and dialed competitors when routed to a generic answering service.",
     action:
-      "Configured a voice AI to guide callers through shutting off the main water valve while simultaneously dispatching the on-call plumber in the CRM.",
+      "Configured AI voice triage to guide callers through shutting off the main water valve while dispatching the on-call plumber in the CRM.",
     results: {
       duration: "First 30 Days",
       appointments: "54 Booked",
@@ -220,83 +106,140 @@ export const caseStudies = [
       recoveredRevenue: "$45,000",
     },
     quote:
-      "The agent walks the homeowner through shutting off the main valve while it dispatches my truck. The customer saves thousands in water damage, and I get the job.",
+      "The agent walks the homeowner through shutting off the main valve while it dispatches my truck. The customer prevents water damage, and we secure the job.",
     author: "Daniel, Head Dispatcher",
   },
   {
-    client: "Swiss Lakeside Dentists",
-    vertical: "Dental",
-    icon: Stethoscope,
-    size: "4 Dentists, 2 Locations",
-    leak: "After-hours implant and Invisalign inquiries from working professionals were going to voicemail, and patients were booking with chain clinics that had online scheduling.",
-    action:
-      "Deployed a HIPAA-aware inbound voice and chat flow that books consultations, answers common treatment questions within approved limits, and routes anything clinical to the on-call dentist.",
-    results: {
-      duration: "First 75 Days",
-      appointments: "67 Booked",
-      responseTime: "<7s avg",
-      answerRate: "100%",
-      recoveredRevenue: "$96,000",
-    },
-    quote:
-      "My patients work during the day and call in the evening. Before, they hit voicemail and booked with the chain down the road. Now the phone gets answered, the consult goes on my calendar, and I never have to give clinical advice through a bot, which was the part I was worried about.",
-    author: "Dr. Lena, Practice Owner",
-  },
-  {
-    client: "Singapore Commercial Firm",
-    vertical: "Electrical",
-    icon: Building2,
-    size: "9 Site Engineers",
-    leak: "Facility managers at office towers reported tripped panels and riser faults outside business hours, and the on-call engineer was missing calls while already on a job.",
-    action:
-      "Configured inbound triage that separates life-safety faults from routine maintenance, logs the building and panel details, and books the next available engineer slot in the CRM.",
-    results: {
-      duration: "First 60 Days",
-      appointments: "58 Booked",
-      responseTime: "<9s avg",
-      answerRate: "100%",
-      recoveredRevenue: "$138,000",
-    },
-    quote:
-      "A tripped riser at a tower at midnight is not the same job as a routine lighting check. The agent works out which one it is, grabs the building and panel details, and books the right engineer. My team stops playing phone tag at 1 AM.",
-    author: "Wei, Operations Lead",
-  },
-  {
-    client: "Berlin HVAC Contractor",
+    client: "Texas HVAC Contractor",
     vertical: "HVAC",
     icon: Wind,
-    size: "24 Technicians",
-    leak: "During a summer heatwave, the office could not answer fast enough and callers were booking with the next installer on Google within minutes.",
+    size: "18 Dispatch Vehicles",
+    leak: "Extreme weather events caused more than 20% of emergency repair calls to drop when the dispatch line became overloaded.",
     action:
-      "Deployed concurrent inbound voice handling with German-language qualification, verifying building type and system age, and booking diagnostic visits directly into the dispatch CRM.",
+      "Integrated concurrent voice handling to verify property ownership, assess system age, and log emergency jobs on the dispatch board.",
     results: {
-      duration: "First 45 Days",
-      appointments: "168 Booked",
-      responseTime: "<4s avg",
-      answerRate: "99.7%",
-      recoveredRevenue: "$152,000",
-    },
-    quote:
-      "In a heatwave every installer in the city is busy. The difference between getting the job and losing it is who picks up. We pick up now, every time, in German, and the job is on the board before the caller hangs up.",
-    author: "Klaus, Managing Director",
-  },
-  {
-    client: "Nordic Family Law Practice",
-    vertical: "Law firms",
-    icon: Scale,
-    size: "5 Attorneys",
-    leak: "Potential clients calling about divorce and custody matters outside office hours were leaving voicemails that went unanswered until the next day, by which point they had spoken to another firm.",
-    action:
-      "Set up a sensitive after-hours inbound line that performs conflict checks, qualifies the matter type, and books a confidential consultation in the CRM without recording sensitive detail.",
-    results: {
-      duration: "First 90 Days",
-      appointments: "47 Booked",
+      duration: "First 30 Days",
+      appointments: "145 Booked",
       responseTime: "<6s avg",
       answerRate: "100%",
-      recoveredRevenue: "$210,000",
+      recoveredRevenue: "$87,000",
     },
     quote:
-      "Family law callers at night are anxious, and they do not leave voicemails, they call the next firm. The agent picks up, does the conflict check, and books the consult. They do not get legal advice, and they do not get a machine that does not understand the situation either.",
-    author: "Ingrid, Senior Partner",
+      "During summer heatwaves our lines flood and real emergencies slip through. The agent takes the surge, confirms emergencies, and routes jobs directly to our on-call techs.",
+    author: "Sarah, Operations Director",
+  },
+  {
+    client: "Heritage Home Renovation",
+    vertical: "Home Renovation",
+    icon: Hammer,
+    size: "4 Project Teams",
+    leak: "High-budget kitchen and bathroom renovation inquiries stalled because project managers were tied up on job sites during the day.",
+    action:
+      "Deployed automated qualification to confirm homeownership, scope of renovation, and budget range before scheduling design consultations.",
+    results: {
+      duration: "First 60 Days",
+      appointments: "48 Booked",
+      responseTime: "<10s avg",
+      answerRate: "100%",
+      recoveredRevenue: "$265,000",
+    },
+    quote:
+      "Renovation projects are high-ticket and require qualification. The agent screens budget expectations and books consultations with serious homeowners.",
+    author: "Mark, Principal Contractor",
+  },
+  {
+    client: "Gulf Coast Roofing",
+    vertical: "Roofers",
+    icon: ShieldCheck,
+    size: "15 Crew Members",
+    leak: "Homeowners called several roofers within the same hour after storms. Calls went to voicemail while crews worked on roofs.",
+    action:
+      "Enabled 24/7 voice response to verify active leaks, record insurance claim status, and schedule inspections in the CRM.",
+    results: {
+      duration: "First 60 Days",
+      appointments: "112 Booked",
+      responseTime: "<6s avg",
+      answerRate: "100%",
+      recoveredRevenue: "$320,000",
+    },
+    quote:
+      "The first roofer on-site usually wins the insurance claim. Now storm calls get answered immediately and inspections are locked on my calendar.",
+    author: "Tom, Owner",
+  },
+  {
+    client: "Benelux Pest Control",
+    vertical: "Pest Control",
+    icon: Bug,
+    size: "8 Route Techs",
+    leak: "Customers seeing active termite swarms abandoned calls when placed on hold for more than 90 seconds.",
+    action:
+      "Implemented instant SMS and voice follow-up to identify infestation type and schedule same-day inspection visits in the CRM.",
+    results: {
+      duration: "First 90 Days",
+      appointments: "210 Booked",
+      responseTime: "<11s avg",
+      answerRate: "98.9%",
+      recoveredRevenue: "$58,000",
+    },
+    quote:
+      "Callers do not wait when they find termites. The agent books the inspection window right away and introduces our recurring protection plan.",
+    author: "James, General Manager",
+  },
+  {
+    client: "Metro Hauling & Junk",
+    vertical: "Junk Removal",
+    icon: Trash2,
+    size: "6 Hauling Crews",
+    leak: "Photo quote requests submitted on Instagram and web forms went unaddressed for hours while trucks were on routes.",
+    action:
+      "Set up automated SMS and DM intake that receives job photos, estimates truck space requirements, and books pickup windows.",
+    results: {
+      duration: "First 60 Days",
+      appointments: "130 Booked",
+      responseTime: "<8s avg",
+      answerRate: "99.2%",
+      recoveredRevenue: "$68,000",
+    },
+    quote:
+      "People want a fast ballpark and a pickup date. The AI responds within seconds, gets the details, and puts the job directly on the route schedule.",
+    author: "Marcus, Co-Founder",
+  },
+  {
+    client: "Australian Solar Installer",
+    vertical: "Solar",
+    icon: Sun,
+    size: "5 Sales Teams",
+    leak: "Sales reps spent hours driving to properties that were rented or had heavily shaded roofs that did not qualify.",
+    action:
+      "Deployed automated qualification via web chat and SMS to verify homeownership and roof shade before booking site consultations.",
+    results: {
+      duration: "First 60 Days",
+      appointments: "95 Booked",
+      responseTime: "<4s avg",
+      answerRate: "100%",
+      recoveredRevenue: "$180,000",
+    },
+    quote:
+      "Driving to a shaded roof is a waste of a sales rep's day. The agent filters out properties that do not qualify so reps only visit viable homes.",
+    author: "Amanda, Sales VP",
+  },
+  {
+    client: "Midwest Garage Door Solutions",
+    vertical: "Garage Door Repair",
+    icon: Warehouse,
+    size: "12 Service Vans",
+    leak: "Homeowners with cars trapped behind broken torsion springs called multiple repair services until someone answered immediately.",
+    action:
+      "Deployed 24/7 inbound voice response to identify spring breaks, confirm door dimensions, and dispatch emergency repair techs.",
+    results: {
+      duration: "First 45 Days",
+      appointments: "88 Booked",
+      responseTime: "<5s avg",
+      answerRate: "100%",
+      recoveredRevenue: "$76,000",
+    },
+    quote:
+      "When a spring snaps on a Monday morning, people need a technician immediately. The AI books the service slot before they dial the next shop.",
+    author: "Dave, Service Manager",
   },
 ];

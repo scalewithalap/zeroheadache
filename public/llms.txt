@@ -11,7 +11,7 @@
 
 - [About](https://zeroheadache.co/about): Who we are, the founder, and why this exists
 - [Pricing](https://zeroheadache.co/pricing): Three plans from $997/month to $2,997/month, flat-rate and outcome-based billing
-- [Case studies](https://zeroheadache.co/case-studies): Real deployment results from roofing, HVAC, legal, solar, dental, and more
+- [Case studies](https://zeroheadache.co/case-studies): Real deployment results from roofers, HVAC, electrical, plumbing, auto repair, real estate, and more
 - [FAQ](https://zeroheadache.co/faq): 60+ answers across general, pricing, technical, compliance, and channel topics
 - [Solutions](https://zeroheadache.co/solutions): The three core AI systems Zero Headache offers
 - [Contact](https://zeroheadache.co/contact): Reach the team at hello@zeroheadache.co
@@ -34,16 +34,18 @@
 
 ### Industries
 
-- [Weight-loss & wellness clinics](https://zeroheadache.co/industries/weight-loss-wellness-clinics)
-- [Med spas & aesthetics](https://zeroheadache.co/industries/medspas-aesthetics-centers)
-- [Elderly care & in-home services](https://zeroheadache.co/industries/elderly-care-in-home-services)
-- [HVAC & repairing services](https://zeroheadache.co/industries/hvac-repairing-services)
-- [Electricians & electrical services](https://zeroheadache.co/industries/electricians-electrical-services)
-- [Pest & termite control services](https://zeroheadache.co/industries/pest-termite-control-services)
-- [Solar panel installation services](https://zeroheadache.co/industries/solar-panel-installation-services)
-- [Roofing & exterior services](https://zeroheadache.co/industries/roofing-exteriors-services)
-- [Plumbing & cleaning services](https://zeroheadache.co/industries/plumbing-cleaning-services)
-- [Law firms & legal practices](https://zeroheadache.co/industries/law-firms-legal-practices)
+- [Realtors & Real Estate](https://zeroheadache.co/industries/realtors)
+- [Auto Repair](https://zeroheadache.co/industries/auto-repair)
+- [Commercial Cleaning](https://zeroheadache.co/industries/commercial-cleaning)
+- [Electrical](https://zeroheadache.co/industries/electrical)
+- [Plumbing](https://zeroheadache.co/industries/plumbing)
+- [HVAC](https://zeroheadache.co/industries/hvac)
+- [Home Renovation](https://zeroheadache.co/industries/home-renovation)
+- [Roofers](https://zeroheadache.co/industries/roofers)
+- [Pest Control](https://zeroheadache.co/industries/pest-control)
+- [Junk Removal](https://zeroheadache.co/industries/junk-removal)
+- [Solar Installation](https://zeroheadache.co/industries/solar)
+- [Garage Door Repair](https://zeroheadache.co/industries/garage-door-repair)
 
 ### Integrations
 
@@ -70,7 +72,7 @@
 Most local service businesses lose leads to speed. A customer calls at 9 PM, gets voicemail, and dials the next name on the list. A DM sits unread until morning. A form submission goes to an inbox someone checks at lunch. The lead cools in minutes.
 
 Real examples from deployments:
-- A wellness clinic lost roughly 40% of after-hours GLP-1 inquiries because DMs went unanswered until morning.
+- A real estate agency lost inquiries from evening property listing browsers because messages went unreturned until the next morning.
 - An HVAC contractor dropped more than 20% of emergency repair calls during a heatwave because the dispatch line flooded.
 - A roofing company missed storm-damage calls while crews were on other roofs.
 - A plumber's after-hours answering service sent burst-pipe callers to voicemail.
@@ -128,18 +130,18 @@ If the same lead reaches out on two channels, the agent recognizes them contextu
 
 ## Industries served
 
-- HVAC and heating/cooling, emergency calls worth $450 to $2,500
-- Plumbing, burst pipes can cause $10,000/hour in damage; the agent walks callers through shutoff
-- Roofing and exterior contractors, first roofer to inspect a storm claim usually wins it
-- Electrical contractors, separates midnight panel emergencies from scheduled rewiring quotes
-- Pest and termite control, books same-day inspections and offers recurring protection plans
-- Solar installers, verifies homeownership, electric bill, and roof shade before dispatch
-- Med spas and aesthetics, books late-night consultations while interest is highest
-- Weight-loss and wellness clinics, qualifies GLP-1 inquiries and books intake consultations
-- Law firms, conflict checks, matter qualification, and intake booking. The first firm to answer gets the case.
-- Elderly care and in-home services, answers at 2 AM with warmth, qualifies care level, books assessments
-
-Dental practices are supported on a case-by-case basis with HIPAA-aware handling and business associate agreements. A dedicated dental industry page is on the roadmap.
+- Realtors & Real Estate: qualifies buyer budget, financing pre-approval, and books property showings
+- Auto Repair: captures vehicle make, model, symptoms, and reserves bay drop-off slots
+- Commercial Cleaning: gathers square footage, cleaning frequency, facility specs, and books on-site walkthroughs
+- Electrical: separates emergency panel trips from scheduled rewiring quotes and upgrades
+- Plumbing: guides callers through main water shut-off while booking urgent technician dispatch
+- HVAC: 24/7 coverage for no-heat or AC breakdowns worth $450 to $2,500
+- Home Renovation: verifies homeownership, project scope, and budget before booking design estimates
+- Roofers: first roofer to inspect storm damage or active leaks usually wins the insurance job
+- Pest Control: books same-day inspections for active infestations and recurring protection plans
+- Junk Removal: collects photos and haul requirements over SMS/DM to reserve truck slots
+- Solar Installation: verifies homeownership, monthly power bills, and roof shade before dispatch
+- Garage Door Repair: prioritizes trapped vehicles and broken springs for immediate tech routing
 
 ---
 
@@ -188,7 +190,7 @@ Every phone call is answered in under 10 seconds, 24/7, while a call line is ava
 
 ## CRM integrations
 
-Natively supports: Salesforce, HubSpot, Zoho CRM, Pipedrive, GoHighLevel, ServiceTitan, Jobber, JobNimbus, AccuLynx, Dentrix, Clio, Follow Up Boss, Close, Dynamics 365, and more. Google Sheets is free on every plan. Custom webhook integrations are $495 one-time.
+Natively supports: ServiceTitan, Jobber, JobNimbus, AccuLynx, Follow Up Boss, Housecall Pro, Salesforce, HubSpot, Zoho CRM, Pipedrive, GoHighLevel, Close, Dynamics 365, and more. Google Sheets is free on every plan. Custom webhook integrations are $495 one-time.
 
 Data syncs in real time, not in batches. The moment a lead books, the booking, transcript, and customer details push to the CRM instantly.
 
@@ -196,12 +198,13 @@ Data syncs in real time, not in batches. The moment a lead books, the booking, t
 
 ## Compliance and security
 
-- HIPAA: Business associate agreements and zero-data-retention options for healthcare practices
-- Legal: Agent stays inside qualification and booking rules, gives no legal advice
-- Messaging: Opt-in/opt-out, country-specific rules, quiet hours, CAN-SPAM compliance
+- TCPA and Telephony: Automatic opt-in/opt-out management, quiet hours, and call recording consent disclosures
+- Booking Guardrails: Agent stays strictly inside approved qualification rules and gives no professional advice
+- Messaging: Opt-in/opt-out, country-specific rules, CTIA guidelines, CAN-SPAM compliance
 - Data ownership: The business owns all lead data, transcripts, and booking records
-- Security: Encryption in transit and at rest, access controls, audit logging
-- Resilience: Multi-region with automatic failover
+- Security: Encryption in transit (TLS 1.2+) and at rest (AES-256), access controls, audit logging
+- Zero Data Retention: Optional CRM-sync purge for high-security multi-location enterprises
+- Resilience: Multi-region cloud hosting with automatic failover
 
 ---
 
@@ -220,7 +223,7 @@ No technical knowledge required. The business keeps the number its customers kno
 
 ## About the founder
 
-Alap Putatunda founded and runs Zero Headache. He ran a pharmaceutical company for six years and exited, then spent years building AI systems, automations, and websites for clients before starting Zero Headache. He runs it as a solo technical founder.
+Alap Putatunda is the technical founder and Full-Stack AI Engineer behind Zero Headache. He previously spent 6+ years as Co-founder & CTO of a pharmaceutical company (Pharmison Valentes), scaling it to a 20+ member team and over Rs.7.5 Crore ($784K+ USD) in revenue before transitioning to a non-executive Director role on the Board. He specializes in AI-native product development, agentic orchestration, and provider-agnostic LLM systems, engineering the voice telephony, multi-channel lead qualification pipelines, and CRM integrations behind Zero Headache. Portfolio: https://scalewithalap.com/
 
 ---
 
@@ -254,16 +257,16 @@ Within 7 business days of the onboarding call.
 No. Zero Headache plugs into the existing phone numbers, lead channels, and CRM platforms.
 
 **Which CRMs do you integrate with?**
-Salesforce, HubSpot, Zoho, Pipedrive, GoHighLevel, ServiceTitan, Jobber, JobNimbus, AccuLynx, Dentrix, Clio, Follow Up Boss, Close, Dynamics 365, and more. Google Sheets is a free fallback on every plan.
+ServiceTitan, Jobber, JobNimbus, AccuLynx, Follow Up Boss, Housecall Pro, Salesforce, HubSpot, Zoho, Pipedrive, GoHighLevel, Close, Dynamics 365, and more. Google Sheets is a free fallback on every plan.
 
 **How many languages does the agent support?**
 Over 75. It detects the customer's language and responds in that language.
 
 **What happens if the agent can't answer a question?**
-It never freelances. If a caller asks for medical advice, legal guidance, or anything outside its trained scope, it escalates to a human immediately.
+It never freelances. If a caller asks for advice outside its trained scope or presents an edge case, it transfers or routes the call to a human immediately.
 
-**Can it handle HIPAA-regulated environments?**
-Yes. Business associate agreements and zero-data-retention options are available.
+**Can it handle multi-location operations?**
+Yes. Zero Headache supports multi-crew routing, shared quotas, multi-location billing, and enterprise zero-data-retention options.
 
 **What is the SLA?**
 Every phone call is answered in under 10 seconds, 24/7, while a call line is available. Text, email, DM, and form inquiries get a response in under 60 seconds. 99.5% monthly uptime SLA, with a pro-rated credit as the remedy. First 30-day performance guarantee: if we do not match the agreed booked appointments in the first 30 days after going live, your second month is free.

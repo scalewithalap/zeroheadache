@@ -142,8 +142,8 @@ export function OutboundSystem() {
                     US$112,000+
                   </h3>
                   <p className="text-main/90 font-semibold text-md md:text-lg mt-2 sm:mt-2.5 leading-snug">
-                    A family dental practice in Ohio re-engaged 315 overdue
-                    patients and billed $112,000 in services over 120 days.
+                    An HVAC & plumbing contractor in Ohio re-engaged 315 overdue
+                    service agreements and billed $112,000 in repairs over 120 days.
                   </p>
                 </div>
                 <div className="mt-4">

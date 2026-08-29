@@ -20,7 +20,6 @@ import {
   Accessibility,
   MessageCircle,
   Lock,
-  Activity,
   UserCog,
   EyeOff,
 } from "lucide-react";
@@ -71,11 +70,6 @@ const legalLinks = [
     name: "Security & Data Protection",
     href: "/legal/security",
     icon: Lock,
-  },
-  {
-    name: "HIPAA & PHI Position",
-    href: "/legal/hipaa",
-    icon: Activity,
   },
   {
     name: "GDPR Data Subject Rights",

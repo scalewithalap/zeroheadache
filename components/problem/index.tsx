@@ -17,11 +17,11 @@ interface TradeOption {
 
 const TRADES: TradeOption[] = [
   {
-    label: "dentist",
+    label: "realtor",
     image:
-      "https://images.pexels.com/photos/5622241/pexels-photo-5622241.jpeg?auto=compress&cs=tinysrgb&w=1000",
-    activity: "Mid-treatment",
-    leadType: "Invisalign Consultation.",
+      "https://images.pexels.com/photos/36729675/pexels-photo-36729675.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    activity: "Handing over keys",
+    leadType: "House Rental Inquiry.",
     value: "$3,500",
   },
   {
@@ -33,20 +33,12 @@ const TRADES: TradeOption[] = [
     value: "$6,200",
   },
   {
-    label: "attorney",
-    image:
-      "https://images.pexels.com/photos/8112231/pexels-photo-8112231.jpeg?auto=compress&cs=tinysrgb&w=1000",
-    activity: "With a client",
-    leadType: "Personal Injury Case.",
-    value: "$4,500",
-  },
-  {
     label: "plumber",
     image:
       "https://images.pexels.com/photos/6419128/pexels-photo-6419128.jpeg?auto=compress&cs=tinysrgb&w=1000",
-    activity: "Under the hood",
+    activity: "Under a sink",
     leadType: "Main Line Clog (Emergency).",
-    value: "$950",
+    value: "$1,050",
   },
 ];
 
@@ -275,7 +267,8 @@ function ProblemInteractive() {
                   </motion.span>
                 </AnimatePresence>
               </span>{" "}
-              on Google, you lose{" "}
+              on Google, you <br className="hidden md:inline" />
+              lose{" "}
               <span className="underline underline-offset-3 decoration-2 decoration-accent">
                 booked jobs
               </span>{" "}
@@ -371,10 +364,10 @@ export default function ProblemTimeline() {
             transition={{ duration: 0.25, delay: 0.2 }}
             className="text-base md:text-lg leading-tight text-muted md:leading-snug font-medium mx-auto max-w-6xl md:px-8"
           >
-            Under the hood. Mid-treatment. On a roof. With a client. That is
-            when the phone rings, and it goes to voicemail. When a caller hits
-            voicemail, they hang up and dial the next name on Google. Eight out
-            of ten of them book with whoever picks up first.
+            Handing over keys. On a roof. Under a sink. That is when the phone
+            rings, and it goes to voicemail. When a caller hits voicemail, they
+            hang up and dial the next name on Google. Eight out of ten of them
+            book with whoever picks up first.
           </motion.p>
         </div>
 

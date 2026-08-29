@@ -75,7 +75,7 @@ export default function FounderNote() {
                 <blockquote className="relative z-10 text-xl md:text-4xl font-serif text-main leading-tight md:leading-snug italic font-medium">
                   I kept watching local businesses lose booked jobs for one
                   reason. The phone rang while they were on a roof, under a
-                  sink, or with a patient. When a customer calls, they need an
+                  sink, or with a client. When a customer calls, they need an
                   answer in that moment, not a callback in an hour. We built
                   Zero Headache to be that answer.
                 </blockquote>
@@ -117,7 +117,7 @@ export default function FounderNote() {
                     Co-Founder & CEO
                   </div>
                 </div>
-                <div className="flex flex-col items-end justify-center gap-0.75 md:gap-1.75 pt-2 md:pt-1.25">
+                <div className="flex flex-col items-end justify-center gap-0.75 md:gap-1.75 pt-2 md:pt-3.5 md:mt-0.5">
                   <div className="text-[11px] md:text-xs uppercase tracking-wider text-muted font-sans font-medium leading-none">
                     Know More About Me 👇
                   </div>

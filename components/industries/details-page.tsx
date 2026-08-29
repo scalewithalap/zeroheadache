@@ -9,20 +9,20 @@ import {
   CalendarClock,
   ChevronRight,
   CircleCheckBig,
-  HeartPlus,
   Sparkles,
-  Home,
   Wind,
   Zap,
   Bug,
   Sun,
   ShieldCheck,
   Droplets,
-  Scale,
   ArrowUpLeft,
   Headset,
-  Stethoscope,
   Building2,
+  Warehouse,
+  Trash2,
+  Wrench,
+  Hammer,
 } from "lucide-react";
 import { IndustryItem, industries } from "@/lib/industries";
 import { caseStudies } from "@/lib/case-studies";
@@ -34,23 +34,23 @@ import Faq from "../faq";
 // Pull the first matching case study for an industry by vertical name.
 function caseStudyFor(industry: IndustryItem) {
   return caseStudies.find(
-    (c) => c.vertical.toLowerCase().replace(" ", "-") === industry.id,
+    (c) => c.vertical.toLowerCase().replaceAll(" ", "-") === industry.id,
   );
 }
 
 const industryIcons: Record<string, React.ReactNode> = {
-  "weight-loss": <HeartPlus className="w-4 h-4 shrink-0" />,
-  "med-spas": <Sparkles className="w-4 h-4 shrink-0" />,
-  "home-care": <Home className="w-4 h-4 shrink-0" />,
-  hvac: <Wind className="w-4 h-4 shrink-0" />,
-  electrical: <Zap className="w-4 h-4 shrink-0" />,
-  "pest-control": <Bug className="w-4 h-4 shrink-0" />,
-  solar: <Sun className="w-4 h-4 shrink-0" />,
-  roofing: <ShieldCheck className="w-4 h-4 shrink-0" />,
-  plumbing: <Droplets className="w-4 h-4 shrink-0" />,
-  "law-firms": <Scale className="w-4 h-4 shrink-0" />,
-  dental: <Stethoscope className="w-4 h-4 shrink-0" />,
   realtors: <Building2 className="w-4 h-4 shrink-0" />,
+  "auto-repair": <Wrench className="w-4 h-4 shrink-0" />,
+  "commercial-cleaning": <Sparkles className="w-4 h-4 shrink-0" />,
+  electrical: <Zap className="w-4 h-4 shrink-0" />,
+  plumbing: <Droplets className="w-4 h-4 shrink-0" />,
+  hvac: <Wind className="w-4 h-4 shrink-0" />,
+  "home-renovation": <Hammer className="w-4 h-4 shrink-0" />,
+  roofers: <ShieldCheck className="w-4 h-4 shrink-0" />,
+  "pest-control": <Bug className="w-4 h-4 shrink-0" />,
+  "junk-removal": <Trash2 className="w-4 h-4 shrink-0" />,
+  solar: <Sun className="w-4 h-4 shrink-0" />,
+  "garage-door-repair": <Warehouse className="w-4 h-4 shrink-0" />,
 };
 
 function AnimatedSection({

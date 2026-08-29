@@ -101,7 +101,7 @@ zeroheadache/
 │   ├── page.tsx              # Landing page composition
 │   ├── globals.css           # Tailwind v4 theme tokens & CSS utilities
 │   ├── industries/           # Industry-specific playbook routes
-│   └── legal/                # Compliance & legal policy pages (GDPR, CCPA, HIPAA, SLA)
+│   └── legal/                # Compliance & legal policy pages (GDPR, CCPA, DPA, SLA)
 ├── components/               # Modular React UI components
 │   ├── hero/                 # Hero section & deferred media
 │   ├── use-cases/            # 3 AI systems interactive showcase

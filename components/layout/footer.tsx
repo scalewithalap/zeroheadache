@@ -19,7 +19,7 @@ export default function Footer() {
   return (
     <>
       {/* FINAL CTA SECTION */}
-      <section className="cta-gradient pt-12 pb-8 md:pt-18 md:pb-6 text-main relative overflow-hidden text-center w-full px-2 md:px-0">
+      <section className="cta-gradient pt-12 pb-8 md:pt-18 md:pb-12 text-main relative overflow-hidden text-center w-full px-2 md:px-0">
         {/* Background animation blobs */}
         <div className="absolute inset-0 z-0 pointer-events-none opacity-80">
           <div className="absolute opacity-70 top-[10%] left-[25%] w-87.5 h-87.5 rounded-full bg-accent/15 filter blur-3xl animate-glow-1" />
@@ -206,7 +206,7 @@ export default function Footer() {
               </p>
               <div className="flex flex-wrap items-center gap-2.5 sm:gap-3 mt-0.5 md:mt-1">
                 <Link
-                  href="https://x.com/scalewithalap"
+                  href="https://x.com/zeroheadacheAI"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-9 h-9 sm:w-10 sm:h-10 rounded-full flex items-center justify-center bg-white/5 border border-zinc-700 hover:bg-white/10 transition-all duration-200 text-white/70 hover:text-accent"
@@ -227,7 +227,7 @@ export default function Footer() {
                   />
                 </Link>
                 <Link
-                  href="https://www.linkedin.com/in/scalewithalap"
+                  href="https://www.linkedin.com/company/zeroheadahceai"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-9 h-9 sm:w-10 sm:h-10 rounded-full flex items-center justify-center bg-white/5 border border-zinc-700 hover:bg-white/10 transition-all duration-200 text-white/70 hover:text-accent"
@@ -243,28 +243,7 @@ export default function Footer() {
                   </svg>
                 </Link>
                 <Link
-                  href="https://github.com/scalewithalap/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="w-9 h-9 sm:w-10 sm:h-10 rounded-full flex items-center justify-center bg-white/5 border border-zinc-700 hover:bg-white/10 transition-all duration-200 text-white/70 hover:text-accent"
-                  aria-label="GitHub"
-                >
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="2"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    className="w-4 h-4"
-                  >
-                    <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
-                    <path d="M9 18c-4.51 2-5-2-7-2" />
-                  </svg>
-                </Link>
-                <Link
-                  href="https://www.instagram.com/scalewithalap"
+                  href="https://www.instagram.com/zeroheadacheai/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-9 h-9 sm:w-10 sm:h-10 rounded-full flex items-center justify-center bg-white/5 border border-zinc-700 hover:bg-white/10 transition-all duration-200 text-white/70 hover:text-accent"
@@ -286,21 +265,21 @@ export default function Footer() {
                   />
                 </Link>
                 <Link
-                  href="https://www.youtube.com/@scalewithalap"
+                  href="https://www.facebook.com/zeroheadacheAI/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-9 h-9 sm:w-10 sm:h-10 rounded-full flex items-center justify-center bg-white/5 border border-zinc-700 hover:bg-white/10 transition-all duration-200 text-white/70 hover:text-accent"
-                  aria-label="YouTube"
+                  aria-label="Facebook"
                 >
                   <span
                     className="w-4 h-4 bg-current cursor-pointer"
                     style={{
-                      maskImage: "url(https://cdn.simpleicons.org/youtube)",
+                      maskImage: "url(https://cdn.simpleicons.org/facebook)",
                       maskRepeat: "no-repeat",
                       maskPosition: "center",
                       maskSize: "contain",
                       WebkitMaskImage:
-                        "url(https://cdn.simpleicons.org/youtube)",
+                        "url(https://cdn.simpleicons.org/facebook)",
                       WebkitMaskRepeat: "no-repeat",
                       WebkitMaskPosition: "center",
                       WebkitMaskSize: "contain",
@@ -308,7 +287,7 @@ export default function Footer() {
                   />
                 </Link>
                 <Link
-                  href="https://www.threads.com/@scalewithalap"
+                  href="https://www.threads.com/@zeroheadacheai"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-9 h-9 sm:w-10 sm:h-10 rounded-full flex items-center justify-center bg-white/5 border border-zinc-700 hover:bg-white/10 transition-all duration-200 text-white/70 hover:text-accent"
@@ -467,7 +446,7 @@ export default function Footer() {
                       <Link href="/legal/sla-terms">SLA Guarantee</Link>
                     </li>
                     <li className="hover:text-accent transition-colors">
-                      <Link href="/legal/hipaa">HIPAA Compliance</Link>
+                      <Link href="/legal/security">Security & Privacy</Link>
                     </li>
                     <li className="hover:text-accent transition-colors">
                       <Link href="/legal/acceptable-use">Acceptable Use</Link>

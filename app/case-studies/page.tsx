@@ -4,14 +4,14 @@ import CaseStudiesContent from "./case-studies-content";
 export const metadata: Metadata = {
   title: "Case Studies — Zero Headache",
   description:
-    "Real deployment results from roofing, HVAC, solar, legal, med spa, and more. See how businesses recovered $42K–$320K in revenue with 98–100% answer rates.",
+    "Real deployment results from roofers, HVAC, solar, legal, med spa, and more. See how businesses recovered $42K–$320K in revenue with 98–100% answer rates.",
   alternates: {
     canonical: "/case-studies",
   },
   openGraph: {
     title: "Case Studies — Zero Headache",
     description:
-      "Real deployment results from roofing, HVAC, solar, legal, med spa, and more. See how businesses recovered $42K–$320K in revenue with 98–100% answer rates.",
+      "Real deployment results from roofers, HVAC, solar, legal, med spa, and more. See how businesses recovered $42K–$320K in revenue with 98–100% answer rates.",
     url: "https://zeroheadache.co/case-studies",
     siteName: "Zero Headache",
     locale: "en_US",

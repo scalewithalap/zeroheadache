@@ -12,10 +12,10 @@ import CircularText from "@/components/shared/circular-text";
 import TeamSection from "@/components/team";
 
 const ABOUT_IMAGES = [
-  "https://images.pexels.com/photos/7876144/pexels-photo-7876144.jpeg?auto=compress&cs=tinysrgb&w=800",
-  "https://images.pexels.com/photos/16442684/pexels-photo-16442684.jpeg?auto=compress&cs=tinysrgb&w=800",
-  "https://images.pexels.com/photos/27928761/pexels-photo-27928761.jpeg?auto=compress&cs=tinysrgb&w=800",
-  "https://images.pexels.com/photos/3985332/pexels-photo-3985332.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "https://images.pexels.com/photos/6196238/pexels-photo-6196238.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "https://images.pexels.com/photos/4176305/pexels-photo-4176305.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "https://images.pexels.com/photos/34938441/pexels-photo-34938441.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "https://images.pexels.com/photos/5463587/pexels-photo-5463587.jpeg?auto=compress&cs=tinysrgb&w=800",
 ];
 
 export default function AboutContent() {
@@ -183,13 +183,10 @@ export default function AboutContent() {
                 <AnimatePresence mode="popLayout">
                   <motion.div
                     key={currentImageIndex}
-                    initial={{ opacity: 0, scale: 1.1 }}
-                    animate={{ opacity: 1, scale: 1.18 }}
+                    initial={{ opacity: 0 }}
+                    animate={{ opacity: 1 }}
                     exit={{ opacity: 0 }}
-                    transition={{
-                      opacity: { duration: 0.8 },
-                      scale: { duration: 5.3, ease: "easeOut" },
-                    }}
+                    transition={{ duration: 0.6 }}
                     className="absolute inset-0 w-full h-full"
                   >
                     <Image
