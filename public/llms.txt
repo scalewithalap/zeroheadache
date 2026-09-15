@@ -55,15 +55,21 @@
 
 - [Privacy policy](https://zeroheadache.co/legal/privacy-policy)
 - [Terms of service](https://zeroheadache.co/legal/terms-of-service)
-- [AI disclosure](https://zeroheadache.co/legal/ai-disclosure)
+- [SLA terms / Guarantee](https://zeroheadache.co/legal/sla-terms)
+- [Refund & billing policy](https://zeroheadache.co/legal/refund-policy)
 - [Data Processing Agreement (DPA)](https://zeroheadache.co/legal/dpa)
-- [Subprocessors](https://zeroheadache.co/legal/subprocessors)
-- [Cookie Policy](https://zeroheadache.co/legal/cookie-policy)
-- [Acceptable Use](https://zeroheadache.co/legal/acceptable-use)
-- [SMS Terms](https://zeroheadache.co/legal/sms-terms)
-- [Call Recording Policy](https://zeroheadache.co/legal/call-recording)
-- [SLA Terms](https://zeroheadache.co/legal/sla-terms)
-- [Refund Policy](https://zeroheadache.co/legal/refund-policy)
+- [Subprocessor list](https://zeroheadache.co/legal/subprocessors)
+- [Cookie policy](https://zeroheadache.co/legal/cookie-policy)
+- [Acceptable use policy](https://zeroheadache.co/legal/acceptable-use)
+- [AI disclosure statement](https://zeroheadache.co/legal/ai-disclosure)
+- [Call recording & consent](https://zeroheadache.co/legal/call-recording)
+- [SMS / messaging terms](https://zeroheadache.co/legal/sms-terms)
+- [DPDP Act compliance](https://zeroheadache.co/legal/dpdp)
+- [Accessibility statement](https://zeroheadache.co/legal/accessibility)
+- [Security & data protection](https://zeroheadache.co/legal/security)
+- [GDPR data subject rights](https://zeroheadache.co/legal/gdpr)
+- [California privacy notice (CCPA)](https://zeroheadache.co/legal/ccpa)
+- [WhatsApp messaging compliance](https://zeroheadache.co/legal/whatsapp)
 
 ---
 
@@ -214,10 +220,10 @@ Most businesses go live within 7 business days:
 
 1. Discovery call — walk through the platform, learn the business's lead handling
 2. Playbook build — custom qualification playbook from actual operations, not a template
-3. Channel and CRM wiring — connect existing phone number, lead channels, CRM
+3. Channel and CRM wiring — assign dedicated local AI phone number, configure conditional call forwarding, connect lead channels, calendar & CRM
 4. Go-live — agent is switched on, team walks in to dispatch-ready booked jobs
 
-No technical knowledge required. The business keeps the number its customers know and the tools its team already uses.
+No technical knowledge required. The business keeps its existing number via call forwarding and continues using the tools its team already knows.
 
 ---
 
@@ -248,13 +254,14 @@ The agent detects when a caller prefers a human and transfers them to the busine
 A flat monthly subscription includes a set number of conversations and booked appointments. No per-minute charges, no per-text fees, no token costs. Going over the allotment is billed at a flat overage rate.
 
 **Are there hidden fees?**
-No. Phone number hosting, AI processing, voice synthesis, message delivery, and platform access are bundled in.
+No. Dedicated AI phone number, incoming call processing, outbound AI calls (if needed), AI voice synthesis, SMS/email/DM delivery, and platform access are bundled in.
 
 **How fast can we go live?**
 Within 7 business days of the onboarding call.
 
 **Do we need to change our phone number or software?**
-No. Zero Headache plugs into the existing phone numbers, lead channels, and CRM platforms.
+No. We assign your AI agent a dedicated local phone number. If you want to keep your existing business number as the primary point of contact, you simply set up conditional call forwarding through your carrier so unanswered or after-hours calls route directly to your AI agent. You can also use the dedicated number on your website, Google Business Profile, and ads.
+
 
 **Which CRMs do you integrate with?**
 ServiceTitan, Jobber, JobNimbus, AccuLynx, Follow Up Boss, Housecall Pro, Salesforce, HubSpot, Zoho, Pipedrive, GoHighLevel, Close, Dynamics 365, and more. Google Sheets is a free fallback on every plan.

@@ -69,7 +69,8 @@ export function TrustLine({
         } gap-px md:gap-0.75`}
       >
         <p className="text-sm md:text-lg font-sans font-semibold text-main leading-tight">
-          Trusted by <span className="text-brand underline">250+ Founders</span>
+          Trusted by{" "}
+          <span className="text-brand underline">120+ Operators</span>
         </p>
         <p className="text-sm md:text-base font-sans font-medium text-main/85 leading-tight">
           AI Front Desk for Service Businesses.

@@ -40,7 +40,7 @@ export default function HowItWorks({
     {
       num: "01",
       title: "Connect Your Stack & Go Live in Days",
-      desc: "We plug directly into your existing phone numbers, lead channels (SMS, Web Chat, Lead forms, WhatsApp, Messenger, Instagram, etc.), and CRM platforms like JobNimbus or HubSpot. There is nothing to rip out or migrate. Your AI agent's qualification rules are custom-built around your actual business operations and service areas, not a generic template.",
+      desc: "We assign your AI agent a dedicated local phone number, connect your digital channels (SMS, Web Chat, Lead forms, WhatsApp, Messenger, Instagram, etc.), and sync directly with your CRM. There is nothing to rip out or migrate. Your AI agent's qualification rules are custom-built around your actual business operations and service areas, not a generic template.",
       bullets: [
         "Keep your existing phone numbers & software",
         "Integrates natively with JobNimbus, HubSpot & more",
@@ -162,10 +162,10 @@ export default function HowItWorks({
             transition={{ duration: 0.25, delay: 0.2 }}
             className="text-base md:text-lg leading-tight text-muted md:leading-snug font-medium mx-auto max-w-5xl"
           >
-            We do the whole build. Your AI agent gets wired into your existing
-            phone numbers, lead channels, calendar, and CRM. Nothing to rip out,
-            nothing for you to configure. Most businesses are live in under 7
-            business days.
+            We do the whole build for you. Your AI agent gets a dedicated local
+            phone line, connection with your lead sources, and seamless calendar
+            & CRM sync. Nothing to learn, nothing for you to setup. Most
+            businesses go live within 7 days.
           </motion.p>
         </div>
 

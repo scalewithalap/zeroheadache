@@ -336,10 +336,11 @@ export function ReceptionistSystem() {
                   Works with your existing number.
                 </h3>
                 <p className="text-xs sm:text-base md:text-lg text-muted font-medium leading-tight md:leading-relaxed">
-                  Keep your current phone number while AI handles every call.
-                  The AI agent connects to your existing VOIP or business line.
-                  It reads your live service calendar to book appointments and
-                  pushes the complete call transcript straight into your CRM.
+                  We assign your AI agent a dedicated local phone number that
+                  works alongside your business line. Keep your current number
+                  as the primary contact with simple conditional call forwarding
+                  when lines are busy or after hours, or use your dedicated AI
+                  line directly on your website, Google profile, and ads.
                 </p>
               </div>
             </motion.div>

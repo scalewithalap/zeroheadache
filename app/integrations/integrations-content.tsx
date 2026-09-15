@@ -79,15 +79,17 @@ export default function IntegrationsContent() {
               className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-3xl leading-tight md:leading-snug md:px-4"
             >
               <span className="block sm:hidden">
-                Zero Headache links directly to your existing phone numbers,
-                lead channels, calendar, and CRM to book appointments in real
-                time.
+                Zero Headache assigns a dedicated phone number to your AI agent
+                that works alongside your existing number. It answers calls,
+                qualifies leads across channels, and books jobs into your
+                calendar & CRM in real time.
               </span>
               <span className="hidden sm:inline">
-                Zero Headache links directly to your existing phone numbers,
-                lead channels, calendar, and CRM. The moment the AI qualifies
-                and books a lead, the appointment lands on your calendar and
-                updates your CRM in real time.
+                Zero Headache provides your AI agent with a dedicated local
+                phone number that works alongside your existing business line
+                via simple call forwarding. It answers calls, qualifies leads
+                across all your channels, and books appointments straight into
+                your calendar & CRM in real time.
               </span>
             </motion.p>
 

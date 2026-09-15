@@ -12,7 +12,7 @@ import {
   XCircle,
 } from "lucide-react";
 import { industries } from "@/lib/industries";
-import { caseStudies } from "@/lib/case-studies";
+
 import { TrustLine } from "@/components/shared/trust-line";
 import { LogoMarquee } from "@/components/shared/logo-marquee";
 import {
@@ -200,38 +200,28 @@ export default function IndustriesContent() {
                     </span>
                   </p>
 
-                  {(() => {
-                    const caseStudy = caseStudies.find(
-                      (c) =>
-                        c.vertical.toLowerCase().replaceAll(" ", "-") ===
-                        industry.id,
-                    );
-                    if (!caseStudy) return null;
-                    return (
-                      <div className="space-y-3 sm:space-y-4 pt-3.5 sm:pt-5 border-t border-border">
-                        <div className="flex items-start gap-2.5 sm:gap-3">
-                          <XCircle className="w-3.5 h-3.5 md:w-4.5 md:h-4.5 text-accent shrink-0 mt-0.5 md:mt-1" />
+                  <div className="space-y-3 sm:space-y-4 pt-3.5 sm:pt-5 border-t border-border">
+                    <div className="flex items-start gap-2.5 sm:gap-3">
+                      <XCircle className="w-3.5 h-3.5 md:w-4.5 md:h-4.5 text-accent shrink-0 mt-0.5 md:mt-1" />
 
-                          <p className="text-sm md:text-base font-medium leading-snug sm:leading-relaxed text-main">
-                            <span className="font-semibold text-accent">
-                              The Problem Our Client had:
-                            </span>{" "}
-                            {caseStudy.leak}
-                          </p>
-                        </div>
-                        <div className="flex items-start gap-2.5 sm:gap-3">
-                          <CircleCheckBig className="w-3.5 h-3.5 md:w-4.5 md:h-4.5 text-success-dark shrink-0 mt-0.5 md:mt-1" />
+                      <p className="text-sm md:text-base font-medium leading-snug sm:leading-relaxed text-main">
+                        <span className="font-semibold text-accent">
+                          The problem businesses face:
+                        </span>{" "}
+                        {industry.problem}
+                      </p>
+                    </div>
+                    <div className="flex items-start gap-2.5 sm:gap-3">
+                      <CircleCheckBig className="w-3.5 h-3.5 md:w-4.5 md:h-4.5 text-success-dark shrink-0 mt-0.5 md:mt-1" />
 
-                          <p className="text-sm md:text-base text-main font-medium leading-snug sm:leading-relaxed">
-                            <span className="font-semibold text-success-dark">
-                              How We Fixed it:
-                            </span>{" "}
-                            {caseStudy.action}
-                          </p>
-                        </div>
-                      </div>
-                    );
-                  })()}
+                      <p className="text-sm md:text-base text-main font-medium leading-snug sm:leading-relaxed">
+                        <span className="font-semibold text-success-dark">
+                          How we fix it:
+                        </span>{" "}
+                        {industry.solution}
+                      </p>
+                    </div>
+                  </div>
 
                   <div className="pt-2 sm:pt-4">
                     <Link

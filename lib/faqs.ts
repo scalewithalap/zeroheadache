@@ -80,7 +80,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "Are there hidden fees, per-minute charges, or token costs?",
         answer:
-          "No. Your subscription covers phone number integration, AI processing, voice synthesis, SMS/email/DM delivery, and platform access. You are never billed for raw AI tokens, per-minute call durations, or SMS segments separately.",
+          "No. Your subscription covers your dedicated AI phone number, incoming call processing, AI voice synthesis, SMS/email/DM delivery, and platform access. You are never billed for raw AI tokens, per-minute call durations, or SMS segments separately.",
       },
       {
         question: "What does the one-time setup fee cover?",
@@ -120,12 +120,12 @@ export const faqSections: FaqSection[] = [
       {
         question: "Do I need to change my phone number or existing software?",
         answer:
-          "No. Zero Headache integrates with your existing phone numbers, lead channels, and CRM software. There is no need to migrate data or replace the tools your team currently uses.",
+          "No. We assign your AI agent a dedicated local phone number that works alongside your existing business line. If you want to keep your current phone number as the primary point of contact, you simply set up conditional call forwarding through your carrier so unanswered or busy calls forward straight to your AI agent. You can also use your dedicated AI number directly on your website, Google Business Profile, and ads.",
       },
       {
         question: "What do you build during the onboarding process?",
         answer:
-          "We build a custom qualification playbook based on your business operations, including service areas, job types, qualification criteria, scheduling rules, and CRM mappings. We also configure telephony trunk lines and webhook routing, and perform testing before go-live.",
+          "We build a custom qualification playbook based on your business operations, including service areas, job types, qualification criteria, scheduling rules, and CRM mappings. We also provision your dedicated local phone number, configure call routing and webhooks, and perform live end-to-end testing before launch.",
       },
       {
         question: "What if I have multiple locations?",

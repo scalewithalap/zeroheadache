@@ -181,104 +181,107 @@ export default function IndustryPageContent({
           <div className="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8 items-start">
             {/* Main column */}
             <div className="md:col-span-8 space-y-6 sm:space-y-8">
-              {/* Real-world impact with numbers */}
-              {caseStudy && (
-                <AnimatedSection>
-                  <div className="relative overflow-hidden bg-linear-to-br from-surface to-bg border border-border p-5 sm:p-7 md:p-9 rounded-2xl sm:rounded-3xl shadow-md space-y-3 md:space-y-5">
-                    <div className="absolute -right-20 -top-20 w-64 h-64 rounded-full bg-brand opacity-5 blur-[80px] glow-orb" />
-                    <div className="flex items-center gap-3">
-                      <div className="p-2 sm:p-2.5 rounded-lg bg-accent/3 text-accent border border-accent/25 shrink-0">
-                        <caseStudy.icon className="w-4.25 h-4.25 sm:w-5 sm:h-5" />
-                      </div>
-                      <div className="flex flex-col gap-0.5 sm:gap-1 justify-center">
-                        <span className="text-sm md:text-base uppercase font-bold tracking-wide text-accent leading-none">
-                          Proven Results
-                        </span>
-                        <span className="text-xs md:text-sm text-muted font-medium leading-none">
-                          From a {industry.name.toLowerCase()} business.
-                        </span>
-                      </div>
-                    </div>
+              {/* Real-world impact with numbers (toggleable) */}
+              {(() => {
+                const SHOW_CASE_STUDIES = false;
+                if (!SHOW_CASE_STUDIES || !caseStudy) return null;
+                return (
+                  <>
+                    <AnimatedSection>
+                      <div className="relative overflow-hidden bg-linear-to-br from-surface to-bg border border-border p-5 sm:p-7 md:p-9 rounded-2xl sm:rounded-3xl shadow-md space-y-3 md:space-y-5">
+                        <div className="absolute -right-20 -top-20 w-64 h-64 rounded-full bg-brand opacity-5 blur-[80px] glow-orb" />
+                        <div className="flex items-center gap-3">
+                          <div className="p-2 sm:p-2.5 rounded-lg bg-accent/3 text-accent border border-accent/25 shrink-0">
+                            <caseStudy.icon className="w-4.25 h-4.25 sm:w-5 sm:h-5" />
+                          </div>
+                          <div className="flex flex-col gap-0.5 sm:gap-1 justify-center">
+                            <span className="text-sm md:text-base uppercase font-bold tracking-wide text-accent leading-none">
+                              Proven Results
+                            </span>
+                            <span className="text-xs md:text-sm text-muted font-medium leading-none">
+                              From a {industry.name.toLowerCase()} business.
+                            </span>
+                          </div>
+                        </div>
 
-                    <p className="text-lg md:text-xl text-main leading-tight md:leading-snug font-medium italic flex flex-col gap-2.5">
-                      "{caseStudy.quote}"
-                      <span className="text-sm md:text-base text-muted font-medium not-italic">
-                        — {caseStudy.author}, {caseStudy.client}
-                      </span>
-                    </p>
+                        <p className="text-lg md:text-xl text-main leading-tight md:leading-snug font-medium italic flex flex-col gap-2.5">
+                          "{caseStudy.quote}"
+                          <span className="text-sm md:text-base text-muted font-medium not-italic">
+                            — {caseStudy.author}, {caseStudy.client}
+                          </span>
+                        </p>
 
-                    <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6 pt-4 border-t border-border">
-                      <div>
-                        <div className="text-2xl md:text-3xl font-bold text-brand font-serif">
-                          {caseStudy.results.appointments}
-                        </div>
-                        <div className="text-xs md:text-sm text-muted font-medium uppercase">
-                          Within {caseStudy.results.duration}
+                        <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6 pt-4 border-t border-border">
+                          <div>
+                            <div className="text-2xl md:text-3xl font-bold text-brand font-serif">
+                              {caseStudy.results.appointments}
+                            </div>
+                            <div className="text-xs md:text-sm text-muted font-medium uppercase">
+                              Within {caseStudy.results.duration}
+                            </div>
+                          </div>
+                          <div>
+                            <div className="text-2xl md:text-3xl font-bold text-brand font-serif">
+                              {caseStudy.results.responseTime}
+                            </div>
+                            <div className="text-xs md:text-sm text-muted font-medium uppercase">
+                              Response Time
+                            </div>
+                          </div>
+                          <div>
+                            <div className="text-2xl md:text-3xl font-bold text-brand font-serif">
+                              {caseStudy.results.answerRate}
+                            </div>
+                            <div className="text-xs md:text-sm text-muted font-medium uppercase">
+                              Calls Answered
+                            </div>
+                          </div>
+                          <div>
+                            <div className="text-2xl md:text-3xl font-bold text-brand font-serif">
+                              {caseStudy.results.recoveredRevenue}
+                            </div>
+                            <div className="text-xs md:text-sm text-muted font-medium uppercase">
+                              Revenue Recovered
+                            </div>
+                          </div>
                         </div>
                       </div>
-                      <div>
-                        <div className="text-2xl md:text-3xl font-bold text-brand font-serif">
-                          {caseStudy.results.responseTime}
-                        </div>
-                        <div className="text-xs md:text-sm text-muted font-medium uppercase">
-                          Response Time
-                        </div>
-                      </div>
-                      <div>
-                        <div className="text-2xl md:text-3xl font-bold text-brand font-serif">
-                          {caseStudy.results.answerRate}
-                        </div>
-                        <div className="text-xs md:text-sm text-muted font-medium uppercase">
-                          Calls Answered
-                        </div>
-                      </div>
-                      <div>
-                        <div className="text-2xl md:text-3xl font-bold text-brand font-serif">
-                          {caseStudy.results.recoveredRevenue}
-                        </div>
-                        <div className="text-xs md:text-sm text-muted font-medium uppercase">
-                          Revenue Recovered
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </AnimatedSection>
-              )}
+                    </AnimatedSection>
 
-              {/* Before / After, pulled from the matching case study */}
-              {caseStudy && (
-                <AnimatedSection>
-                  <h2 className="text-3xl text-brand mb-1.5 md:mb-3">
-                    Before & After with{" "}
-                    <span className="hidden md:inline">Zero Headache</span>
-                    <span className="inline md:hidden">ZH's AI</span>
-                  </h2>
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
-                    <div className="rounded-xl sm:rounded-2xl border border-accent/20 bg-accent/5 p-4 sm:p-6 shadow-md">
-                      <div className="flex items-center gap-2 mb-1.25 md:mb-2">
-                        <XCircle className="w-3.5 h-3.5 md:w-4 md:h-4 text-accent shrink-0" />
-                        <span className="text-sm md:text-base font-bold uppercase tracking-wider text-accent mt-px">
-                          The Problem
-                        </span>
+                    <AnimatedSection>
+                      <h2 className="text-3xl text-brand mb-1.5 md:mb-3">
+                        Before & After with{" "}
+                        <span className="hidden md:inline">Zero Headache</span>
+                        <span className="inline md:hidden">ZH's AI</span>
+                      </h2>
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
+                        <div className="rounded-xl sm:rounded-2xl border border-accent/20 bg-accent/5 p-4 sm:p-6 shadow-md">
+                          <div className="flex items-center gap-2 mb-1.25 md:mb-2">
+                            <XCircle className="w-3.5 h-3.5 md:w-4 md:h-4 text-accent shrink-0" />
+                            <span className="text-sm md:text-base font-bold uppercase tracking-wider text-accent mt-px">
+                              The Problem
+                            </span>
+                          </div>
+                          <p className="text-sm sm:text-base md:text-lg text-main font-medium leading-tight sm:leading-snug">
+                            {caseStudy.leak}
+                          </p>
+                        </div>
+                        <div className="rounded-xl sm:rounded-2xl border border-success-dark/20 bg-success-dark/5 p-4 sm:p-6 shadow-md">
+                          <div className="flex items-center gap-2 mb-1.25 md:mb-2">
+                            <CircleCheckBig className="w-3.5 h-3.5 md:w-4 md:h-4 text-success-dark shrink-0" />
+                            <span className="text-sm md:text-base font-bold uppercase tracking-wider mt-px text-success-dark">
+                              The Solution
+                            </span>
+                          </div>
+                          <p className="text-sm sm:text-base md:text-lg text-main font-medium leading-tight sm:leading-snug">
+                            {caseStudy.action}
+                          </p>
+                        </div>
                       </div>
-                      <p className="text-sm sm:text-base md:text-lg text-main font-medium leading-tight sm:leading-snug">
-                        {caseStudy.leak}
-                      </p>
-                    </div>
-                    <div className="rounded-xl sm:rounded-2xl border border-success-dark/20 bg-success-dark/5 p-4 sm:p-6 shadow-md">
-                      <div className="flex items-center gap-2 mb-1.25 md:mb-2">
-                        <CircleCheckBig className="w-3.5 h-3.5 md:w-4 md:h-4 text-success-dark shrink-0" />
-                        <span className="text-sm md:text-base font-bold uppercase tracking-wider mt-px text-success-dark">
-                          The Solution
-                        </span>
-                      </div>
-                      <p className="text-sm sm:text-base md:text-lg text-main font-medium leading-tight sm:leading-snug">
-                        {caseStudy.action}
-                      </p>
-                    </div>
-                  </div>
-                </AnimatedSection>
-              )}
+                    </AnimatedSection>
+                  </>
+                );
+              })()}
 
               {/* Three examples of qualifying questions */}
               <AnimatedSection>

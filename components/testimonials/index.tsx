@@ -1,8 +1,10 @@
 "use client";
 
-import React from "react";
 import { motion } from "motion/react";
 import { TestimonialMarquee } from "../shared/testimonials-marquee";
+import FoundingOffer from "./founding-offer";
+import { SHOW_TESTIMONIALS } from "@/lib/feature-flags";
+
 
 interface TestimonialsSectionProps {
   className?: string;
@@ -11,6 +13,10 @@ interface TestimonialsSectionProps {
 export default function TestimonialsSection({
   className,
 }: TestimonialsSectionProps) {
+  if (!SHOW_TESTIMONIALS) {
+    return <FoundingOffer className={className} />;
+  }
+
   return (
     <section
       className={`relative z-10 w-full py-12 md:py-18 ${className || "bg-bg"}`}
@@ -25,7 +31,7 @@ export default function TestimonialsSection({
         >
           <div className="h-px w-8 bg-brand/30" />
           <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
-            What Our Customers Say?
+            What Our Customers Say
           </p>
           <div className="h-px w-8 bg-brand/30" />
         </motion.div>

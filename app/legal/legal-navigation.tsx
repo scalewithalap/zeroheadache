@@ -24,7 +24,12 @@ import {
   EyeOff,
 } from "lucide-react";
 
-const legalLinks = [
+import { SHOW_ALL_LEGAL_PAGES } from "@/lib/feature-flags";
+
+export { SHOW_ALL_LEGAL_PAGES };
+
+
+export const allLegalLinks = [
   { name: "Privacy Policy", href: "/legal/privacy-policy", icon: ShieldCheck },
   { name: "Terms of Service", href: "/legal/terms-of-service", icon: Scale },
   { name: "SLA Terms / Guarantee", href: "/legal/sla-terms", icon: HelpCircle },
@@ -87,6 +92,16 @@ const legalLinks = [
     icon: MessageCircle,
   },
 ];
+
+const legalLinks = SHOW_ALL_LEGAL_PAGES
+  ? allLegalLinks
+  : allLegalLinks.filter(
+      (link) =>
+        link.href === "/legal/privacy-policy" ||
+        link.href === "/legal/terms-of-service" ||
+        link.href === "/legal/refund-policy" ||
+        link.href === "/legal/cookie-policy",
+    );
 
 export default function LegalNavigation() {
   const pathname = usePathname();

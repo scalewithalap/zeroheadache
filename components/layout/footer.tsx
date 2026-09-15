@@ -15,6 +15,8 @@ import { LogoMarquee } from "../shared/logo-marquee";
 import Link from "next/link";
 import Image from "next/image";
 
+const SHOW_CASE_STUDIES_LINK = false;
+
 export default function Footer() {
   return (
     <>
@@ -311,7 +313,7 @@ export default function Footer() {
               </div>
             </motion.div>
 
-            {/* Column 2: Nav links */}
+            {/* Navigation Columns: Product, Company, Industries, Legal & Policies (Equal Spacing) */}
             <motion.div
               variants={{
                 hidden: { opacity: 0, y: 20 },
@@ -321,8 +323,9 @@ export default function Footer() {
                   transition: { type: "spring", stiffness: 300, damping: 25 },
                 },
               }}
-              className="sm:col-span-1 md:col-span-4 grid grid-cols-2 gap-4 md:pl-4"
+              className="sm:col-span-2 md:col-span-8 grid grid-cols-2 sm:grid-cols-4 gap-6 sm:gap-8 lg:gap-10 w-full"
             >
+              {/* Column 1: Product */}
               <div>
                 <div className="underline underline-offset-2 text-sm sm:text-md font-sans uppercase tracking-wider text-white/90 mb-3 sm:mb-4">
                   Product
@@ -336,6 +339,18 @@ export default function Footer() {
                       Pricing
                     </Link>
                   </li>
+                  {(() => {
+                    return (
+                      <li>
+                        <Link
+                          href={!SHOW_CASE_STUDIES_LINK ? "/solutions" : "#"}
+                          className="hover:text-accent transition-colors"
+                        >
+                          {!SHOW_CASE_STUDIES_LINK ? "Solutions" : null}
+                        </Link>
+                      </li>
+                    );
+                  })()}
                   <li>
                     <Link
                       href="/industries"
@@ -352,16 +367,22 @@ export default function Footer() {
                       Integrations
                     </Link>
                   </li>
-                  <li>
-                    <Link
-                      href="/case-studies"
-                      className="hover:text-accent transition-colors"
-                    >
-                      Case Studies
-                    </Link>
-                  </li>
+                  {(() => {
+                    return (
+                      <li>
+                        <Link
+                          href={SHOW_CASE_STUDIES_LINK ? "/case-studies" : "#"}
+                          className="hover:text-accent transition-colors"
+                        >
+                          {SHOW_CASE_STUDIES_LINK ? "Case Studies" : null}
+                        </Link>
+                      </li>
+                    );
+                  })()}
                 </ul>
               </div>
+
+              {/* Column 2: Company */}
               <div>
                 <div className="underline underline-offset-2 text-sm sm:text-md font-sans uppercase tracking-wider text-white/90 mb-3 sm:mb-4">
                   Company
@@ -401,61 +422,68 @@ export default function Footer() {
                   </li>
                 </ul>
               </div>
-            </motion.div>
 
-            {/* Column 3: Legal */}
-            <motion.div
-              variants={{
-                hidden: { opacity: 0, y: 20 },
-                visible: {
-                  opacity: 1,
-                  y: 0,
-                  transition: { type: "spring", stiffness: 300, damping: 25 },
-                },
-              }}
-              className="sm:col-span-1 md:col-span-4 md:pl-4"
-            >
-              <div className="grid grid-cols-2 gap-4">
-                <div>
-                  <div className="underline underline-offset-2 text-sm sm:text-md font-sans uppercase tracking-wider text-white/90 mb-3 sm:mb-4">
-                    Policies
-                  </div>
-                  <ul className="space-y-2 text-sm sm:text-md font-medium text-white/70">
-                    <li className="hover:text-accent transition-colors">
-                      <Link href="/legal/terms-of-service">
-                        Terms of Service
-                      </Link>
-                    </li>
-                    <li className="hover:text-accent transition-colors">
-                      <Link href="/legal/privacy-policy">Privacy Policy</Link>
-                    </li>
-                    <li className="hover:text-accent transition-colors">
-                      <Link href="/legal/refund-policy">Refund Policy</Link>
-                    </li>
-                    <li className="hover:text-accent transition-colors">
-                      <Link href="/legal/cookie-policy">Cookie Policy</Link>
-                    </li>
-                  </ul>
+              {/* Column 3: Industries */}
+              <div>
+                <div className="underline underline-offset-2 text-sm sm:text-md font-sans uppercase tracking-wider text-white/90 mb-3 sm:mb-4">
+                  Industries
                 </div>
-                <div>
-                  <div className="underline underline-offset-2 text-sm sm:text-md font-sans uppercase tracking-wider text-white/90 mb-3 sm:mb-4">
-                    Legal
-                  </div>
-                  <ul className="space-y-2 text-sm sm:text-md font-medium text-white/70">
-                    <li className="hover:text-accent transition-colors">
-                      <Link href="/legal/sla-terms">SLA Guarantee</Link>
-                    </li>
-                    <li className="hover:text-accent transition-colors">
-                      <Link href="/legal/security">Security & Privacy</Link>
-                    </li>
-                    <li className="hover:text-accent transition-colors">
-                      <Link href="/legal/acceptable-use">Acceptable Use</Link>
-                    </li>
-                    <li className="hover:text-accent transition-colors">
-                      <Link href="/legal/dpa">Data Processing</Link>
-                    </li>
-                  </ul>
+                <ul className="space-y-2 text-sm sm:text-md font-medium text-white/70">
+                  <li>
+                    <Link
+                      href="/industries/hvac"
+                      className="hover:text-accent transition-colors"
+                    >
+                      HVAC
+                    </Link>
+                  </li>
+                  <li>
+                    <Link
+                      href="/industries/realtors"
+                      className="hover:text-accent transition-colors"
+                    >
+                      Realtors
+                    </Link>
+                  </li>
+                  <li>
+                    <Link
+                      href="/industries/plumbing"
+                      className="hover:text-accent transition-colors"
+                    >
+                      Plumbers
+                    </Link>
+                  </li>
+
+                  <li>
+                    <Link
+                      href="/industries/electrical"
+                      className="hover:text-accent transition-colors"
+                    >
+                      Electricians
+                    </Link>
+                  </li>
+                </ul>
+              </div>
+
+              {/* Column 4: Legal & Policies */}
+              <div>
+                <div className="underline underline-offset-2 text-sm sm:text-md font-sans uppercase tracking-wider text-white/90 mb-3 sm:mb-4">
+                  Legal
                 </div>
+                <ul className="space-y-2 text-sm sm:text-md font-medium text-white/70">
+                  <li className="hover:text-accent transition-colors">
+                    <Link href="/legal/terms-of-service">Terms of Service</Link>
+                  </li>
+                  <li className="hover:text-accent transition-colors">
+                    <Link href="/legal/privacy-policy">Privacy Policy</Link>
+                  </li>
+                  <li className="hover:text-accent transition-colors">
+                    <Link href="/legal/cookie-policy">Cookie Policy</Link>
+                  </li>
+                  <li className="hover:text-accent transition-colors">
+                    <Link href="/legal/refund-policy">Refund Policy</Link>
+                  </li>
+                </ul>
               </div>
             </motion.div>
           </div>

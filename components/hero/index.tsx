@@ -6,6 +6,7 @@ import Link from "next/link";
 import { TestimonialMarquee } from "../shared/testimonials-marquee";
 import { LogoMarquee } from "../shared/logo-marquee";
 import { TrustLine } from "../shared/trust-line";
+import { SHOW_TESTIMONIALS } from "@/lib/feature-flags";
 import {
   Calendar,
   CalendarClock,
@@ -161,7 +162,7 @@ export default function Hero() {
               type: "spring",
               bounce: 0.3,
             }}
-            className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-5xl leading-tight md:leading-snug"
+            className="text-base sm:text-lg md:text-2xl text-main font-medium mx-auto max-w-6xl leading-tight md:leading-snug md:px-6"
           >
             <span className="block sm:hidden">
               Fully managed AI Agent for local service businesses that answers
@@ -187,7 +188,24 @@ export default function Hero() {
             }}
             className="w-full flex flex-col items-center justify-center"
           >
-            <TrustLine className="py-7" />
+            {/* Conditional: TrustLine (real customers) vs Founding Offer pill */}
+            {SHOW_TESTIMONIALS ? (
+              <TrustLine className="py-7" />
+            ) : (
+              <div className="py-4 md:pb-6 md:pt-4.25 flex items-center justify-center">
+                <div className="inline-flex items-center gap-2 sm:gap-2.5 px-4 sm:px-5 py-2 sm:py-2.5 rounded-full bg-accent/5 border border-accent/20">
+                  <span className="relative flex h-2.5 w-2.5 shrink-0">
+                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent/60" />
+                    <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-accent" />
+                  </span>
+                  <p className="text-sm sm:text-base font-semibold text-main flex items-center gap-1.5">
+                    <span>$0 Setup Fee for Founding Customers</span>
+                    <span>•</span>
+                    <span>Limited spots</span>
+                  </p>
+                </div>
+              </div>
+            )}
 
             {/* Hero Pill CTA */}
             <div className="flex flex-col sm:flex-row items-center justify-center gap-2.5 md:gap-3.5 md:max-w-xl px-4">
@@ -195,7 +213,7 @@ export default function Hero() {
                 href="/book-a-call"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brand text-white font-semibold text-base sm:text-lg md:text-xl px-5 py-2.25 sm:px-6 sm:py-2.75 rounded-xl border-2 border-brand transition-all duration-300 shadow-md hover:shadow-lg hover:border-accent hover:bg-accent hover:-translate-y-0.5 group cursor-pointer text-center"
               >
-                <span className="mt-px">Book a Free Audit</span>
+                <span className="mt-px">Talk to the Founder</span>
                 <CalendarClock
                   size={18}
                   className="sm:w-5 sm:h-5"
@@ -212,13 +230,13 @@ export default function Hero() {
                   className="sm:w-5 sm:h-5"
                   strokeWidth={2.5}
                 />
-                <span className="mt-px">Talk to Our AI</span>
+                <span className="mt-px">Try Our AI</span>
               </Link>
             </div>
             <div className="hidden md:flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-md text-main font-sans mt-2.5">
               <span className="flex items-center gap-1 font-medium text-muted">
                 <ShieldCheck className="w-3.5 h-3.5 text-brand shrink-0" />
-                Picks up every call in &lt;10s
+                Responds to every lead in &lt;60s
               </span>
               <span className="hidden sm:inline text-black/50">•</span>
               <span className="flex items-center gap-1 font-medium text-muted">
@@ -233,7 +251,10 @@ export default function Hero() {
         <LogoMarquee className="pt-8 md:pt-10 relative z-10" />
       </div>
 
-      <TestimonialMarquee className="pb-8 md:pb-2 bg-surface relative z-10" />
+      {/* Conditional: Testimonial Marquee (real) vs Founding Customer Strip */}
+      {SHOW_TESTIMONIALS ? (
+        <TestimonialMarquee className="pb-8 md:pb-2 bg-surface relative z-10" />
+      ) : null}
     </section>
   );
 }

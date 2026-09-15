@@ -188,12 +188,19 @@ export default function Navbar() {
       href: "#",
       icon: <BookOpen className="w-4 h-4 shrink-0" strokeWidth={2.5} />,
       dropdown: [
-        {
-          name: "Case Studies",
-          href: "/case-studies",
-          icon: <FolderKanban className="w-5 h-5 shrink-0" />,
-          subtitle: "Real business results",
-        },
+        ...(() => {
+          const SHOW_CASE_STUDIES_LINK = false;
+          return SHOW_CASE_STUDIES_LINK
+            ? [
+                {
+                  name: "Case Studies",
+                  href: "/case-studies",
+                  icon: <FolderKanban className="w-5 h-5 shrink-0" />,
+                  subtitle: "Real business results",
+                },
+              ]
+            : [];
+        })(),
         {
           name: "Integrations",
           href: "/integrations",
