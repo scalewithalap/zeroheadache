@@ -30,7 +30,7 @@ export default function BookACallContent() {
           >
             <div className="h-px w-8 bg-brand/30" />
             <p className="text-sm md:text-base font-sans font-medium uppercase tracking-wider md:tracking-widest text-brand">
-              Free 30-minute intake audit
+              Free 30-minute Discovery Call
             </p>
             <div className="h-px w-8 bg-brand/30" />
           </motion.div>
@@ -61,14 +61,14 @@ export default function BookACallContent() {
           >
             <span className="block sm:hidden">
               We map your lead flow end to end & show you exactly where leads
-              are slipping through. Then we show you what a custom AI agent
-              would capture instead. No pressure & no obligations.
+              are slipping through. Then we show you what a personalised AI
+              front desk would capture instead. No pressure & no obligations.
             </span>
             <span className="hidden sm:inline">
               We map your current lead flow end to end, from your ads and
               website to your phone, your inbox, and your CRM, and show you
               exactly where leads are slipping through. Then we show you what a
-              custom AI agent would capture instead. No pressure & no
+              personalised AI front desk would capture instead. No pressure & no
               obligations.
             </span>
           </motion.p>

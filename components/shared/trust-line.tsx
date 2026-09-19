@@ -2,6 +2,8 @@
 
 import Image from "next/image";
 import { motion } from "motion/react";
+import { FOUNDING_MODE_ACTIVE } from "@/lib/feature-flags";
+import Link from "next/link";
 
 interface TrustLineProps {
   className?: string;
@@ -37,7 +39,10 @@ export function TrustLine({
     },
   ];
 
-  return (
+  {
+    /* Conditional: TrustLine (real customers) vs Founding Offer pill */
+  }
+  return FOUNDING_MODE_ACTIVE ? (
     <motion.div
       initial={{ opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
@@ -76,6 +81,34 @@ export function TrustLine({
           AI Front Desk for Service Businesses.
         </p>
       </div>
+    </motion.div>
+  ) : (
+    <motion.div
+      initial={{ opacity: 0, y: 20 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.5, delay }}
+      className={`flex ${
+        align === "left"
+          ? "items-center justify-start text-left"
+          : "items-center justify-center text-center"
+      } ${className}`}
+    >
+      <Link href={"#founding-offer"} className="max-w-full group">
+        <div className="inline-flex items-center gap-2 mx-3 sm:gap-2.5 px-3.5 sm:px-5 py-1.5 sm:py-2.5 rounded-full bg-accent/5 border border-accent/20 hover:border-accent/40 hover:bg-accent/10 transition-all duration-200 max-w-full">
+          <span className="relative sm:flex h-2 sm:h-2.5 w-2 sm:w-2.5 shrink-0 hidden">
+            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent/60" />
+            <span className="relative inline-flex rounded-full h-2 sm:h-2.5 w-2 sm:w-2.5 bg-accent" />
+          </span>
+          <p className="text-sm sm:text-base font-semibold text-main flex flex-row sm:items-center gap-1.5 text-center leading-tight sm:leading-normal">
+            <span className="inline">
+              50% Off Setup & Monthly Fees for the First 10 Businesses
+              <span className="sm:hidden inline"> • Limited spots</span>
+            </span>
+            <span className="hidden sm:inline">•</span>
+            <span className="hidden sm:inline">Limited spots</span>
+          </p>
+        </div>
+      </Link>
     </motion.div>
   );
 }

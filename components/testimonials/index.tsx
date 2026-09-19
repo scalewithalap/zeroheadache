@@ -2,9 +2,8 @@
 
 import { motion } from "motion/react";
 import { TestimonialMarquee } from "../shared/testimonials-marquee";
-import FoundingOffer from "./founding-offer";
-import { SHOW_TESTIMONIALS } from "@/lib/feature-flags";
-
+import FoundingOffer from "../founding-offer";
+import { FOUNDING_MODE_ACTIVE } from "@/lib/feature-flags";
 
 interface TestimonialsSectionProps {
   className?: string;
@@ -13,7 +12,7 @@ interface TestimonialsSectionProps {
 export default function TestimonialsSection({
   className,
 }: TestimonialsSectionProps) {
-  if (!SHOW_TESTIMONIALS) {
+  if (!FOUNDING_MODE_ACTIVE) {
     return <FoundingOffer className={className} />;
   }
 
@@ -54,9 +53,9 @@ export default function TestimonialsSection({
           transition={{ duration: 0.25, delay: 0.2 }}
           className="text-base md:text-lg leading-tight text-muted md:leading-snug font-medium mx-auto max-w-5xl md:px-6"
         >
-          See how local service operators use our AI agent to answer the leads
-          while you're busy on the job, qualify leads instantly & keep their
-          calendars full.
+          See how local service operators use our AI front desk to answer the
+          leads while you're busy on the job, qualify leads instantly & keep
+          their calendars full.
         </motion.p>
       </div>
 

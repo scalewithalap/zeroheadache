@@ -89,7 +89,7 @@ export default function FounderNote() {
                 className="text-base md:text-lg text-muted font-medium leading-tight md:leading-snug mb-5 sm:mb-8 space-y-2 sm:space-y-3 list-disc pl-5 sm:pl-5.5 marker:text-brand/80 marker:text-lg sm:marker:text-xl"
               >
                 <li>
-                  We build, deploy, and actively manage a custom AI agent for
+                  We build, deploy, and actively manage the AI front desk for
                   your business.
                 </li>
                 <li>

@@ -81,7 +81,7 @@ export default function TermsOfServicePage() {
             <strong>conversations</strong>, plus a set number of{" "}
             <strong>
               locations, connected lead sources, CRM integrations, concurrent
-              call lines, and 75+ languages
+              call lines, and 25+ languages
             </strong>
             , as published at checkout/pricing. Allotments are{" "}
             <strong>account-wide</strong>, shared across all of an account's
@@ -101,16 +101,13 @@ export default function TermsOfServicePage() {
             </li>
             <li>
               <strong>Overages</strong> (billed in arrears, only if you exceed
-              your plan): <strong>$15 per extra booked appointment</strong> and{" "}
-              <strong>$5 per extra conversation.</strong>
+              your plan): <strong>$10 per extra booked appointment</strong> and{" "}
+              <strong>$2.50 per extra conversation.</strong>
             </li>
             <li>
-              <strong>Add-ons:</strong> extra location{" "}
-              <strong>$995 one-time</strong>; extra lead source{" "}
-              <strong>$195 one-time</strong>; extra supported CRM integration{" "}
-              <strong>$495 one-time</strong>; extra concurrent call line{" "}
-              <strong>$15 per line per month.</strong> Add-on quantities are
-              fixed in your order/contract.
+              <strong>Add-ons:</strong> extra supported CRM integration{" "}
+              <strong>$297 one-time.</strong> Custom configurations for accounts over
+              10 locations are arranged via an enterprise agreement.
             </li>
             <li>
               Payments are processed by our payment provider (see Refund &

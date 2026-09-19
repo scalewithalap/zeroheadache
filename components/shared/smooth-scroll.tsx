@@ -20,6 +20,7 @@ export default function SmoothScroll({
     let lenis: Lenis | null = null;
     let animationFrameId: number;
     let handlePointerDown: ((e: PointerEvent) => void) | null = null;
+    let handleAnchorClick: ((e: MouseEvent) => void) | null = null;
 
     const initLenis = () => {
       lenis = new Lenis({
@@ -42,6 +43,11 @@ export default function SmoothScroll({
 
       handlePointerDown = (e: PointerEvent) => {
         const target = e.target as HTMLElement | null;
+        // Do not interrupt smooth scrolling for in-page hash links
+        if (target?.closest("a[href^='#']")) {
+          return;
+        }
+
         const isInteractive = target?.closest(
           "button, a, input, select, textarea, [role='button'], [tabindex], .cursor-pointer",
         );
@@ -51,9 +57,28 @@ export default function SmoothScroll({
         }
       };
 
+      handleAnchorClick = (e: MouseEvent) => {
+        const anchor = (e.target as HTMLElement | null)?.closest("a");
+        if (!anchor) return;
+        const href = anchor.getAttribute("href");
+        if (href && href.startsWith("#") && href.length > 1) {
+          try {
+            const targetEl = document.querySelector(href);
+            if (targetEl && lenis) {
+              e.preventDefault();
+              lenis.scrollTo(targetEl as HTMLElement, { offset: -90 });
+              window.history.pushState(null, "", href);
+            }
+          } catch {
+            // Ignore invalid selector
+          }
+        }
+      };
+
       window.addEventListener("pointerdown", handlePointerDown, {
         capture: true,
       });
+      window.addEventListener("click", handleAnchorClick);
     };
 
     if ("requestIdleCallback" in window) {
@@ -67,6 +92,9 @@ export default function SmoothScroll({
         window.removeEventListener("pointerdown", handlePointerDown, {
           capture: true,
         });
+      }
+      if (handleAnchorClick) {
+        window.removeEventListener("click", handleAnchorClick);
       }
       cancelAnimationFrame(animationFrameId);
       if (lenis) {

@@ -4,14 +4,14 @@ import IntegrationsContent from "./integrations-content";
 export const metadata: Metadata = {
   title: "Integrations — Zero Headache",
   description:
-    "Zero Headache connects to 12 inbound channels and syncs with Salesforce, HubSpot, Zoho, ServiceTitan, Jobber, and 30+ other CRMs. Real-time data sync, no manual entry.",
+    "Zero Headache connects to 10 inbound channels and syncs with Salesforce, HubSpot, Zoho, ServiceTitan, Jobber, and 30+ other CRMs. Real-time data sync, no manual entry.",
   alternates: {
     canonical: "/integrations",
   },
   openGraph: {
     title: "Integrations — Zero Headache",
     description:
-      "Connects to 12 inbound channels and syncs with Salesforce, HubSpot, Zoho, ServiceTitan, Jobber, and 30+ other CRMs.",
+      "Connects to 10 inbound channels and syncs with Salesforce, HubSpot, Zoho, ServiceTitan, Jobber, and 30+ other CRMs.",
     url: "https://zeroheadache.co/integrations",
     siteName: "Zero Headache",
     locale: "en_US",
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Integrations — Zero Headache",
-    description: "12 channels, 35+ CRMs. Real-time sync, no manual entry.",
+    description: "10 channels, 35+ CRMs. Real-time sync, no manual entry.",
   },
 };
 

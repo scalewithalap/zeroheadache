@@ -72,7 +72,7 @@ export default function ComparisonTable() {
 
   const comparisonData: CompareRow[] = [
     {
-      feature: "Fully Managed Setup",
+      feature: "Fully-managed Setup",
       zeroHeadache: "Yes (100% Done-For-You)",
       voicemail: "N/A",
       receptionist: "You hire & train",
@@ -90,11 +90,11 @@ export default function ComparisonTable() {
 
     {
       feature: "Languages Supported",
-      zeroHeadache: "75+ (auto-detected)",
+      zeroHeadache: "25+ (auto-detected)",
       voicemail: "English only",
       receptionist: "1–2 Languages",
       diyBot: "EN only or limited",
-      aiCompetitor: "30–50 (translation layer)",
+      aiCompetitor: "5–10 (translation layer)",
     },
     {
       feature: "Ongoing AI Optimization",
@@ -115,7 +115,7 @@ export default function ComparisonTable() {
     },
     {
       feature: "Instant Omnichannel Response",
-      zeroHeadache: "Yes (Phone, SMS, Email, Forms, Social DMs)",
+      zeroHeadache: "Yes (Phone, SMS, Forms, Social DMs)",
       voicemail: false,
       receptionist: "Phone only",
       diyBot: "Web chat only",
@@ -465,7 +465,7 @@ export default function ComparisonTable() {
         className="-mt-18 md:mt-0"
       >
         <CurvedLoop
-          marqueeText="ZERO MISSED CALLS ✦ FASTER THAN CALL CENTERS ✦ SMARTER THAN AUTORESPONDERS ✦ FULLY MANAGED LEAD CAPTURE WITH AI ✦ "
+          marqueeText="ZERO MISSED CALLS ✦ FASTER THAN CALL CENTERS ✦ SMARTER THAN AUTORESPONDERS ✦ FULLY-MANAGED LEAD CAPTURE WITH AI ✦ "
           speed={1}
           curveAmount={500}
           interactive={true}

@@ -40,7 +40,7 @@ const USE_CASES: UseCase[] = [
     id: "speed-to-lead",
     name: "AI Speed-to-Lead System",
     pitch:
-      "Responds to every text, DM, web chat, and form fill-ups within seconds. It qualifies the leads against your rules, answers the callers' questions, and books the appointments across 12 channels, day and night.",
+      "Responds to every text, DM, web chat, and form fill-ups within seconds. It qualifies the leads against your rules, answers the callers' questions, and books the appointments across 10 channels, day and night.",
     bullets: [
       {
         icon: <Zap className="w-4 h-4" />,
@@ -80,7 +80,7 @@ const USE_CASES: UseCase[] = [
     id: "ai-outbound",
     name: "AI Outbound System",
     pitch:
-      "The leads you have already paid for do not disappear when they go quiet. This system calls, texts & emails leads who stopped responding, and requests reviews after a job is done. It runs on a schedule you approve.",
+      "The leads you have already paid for do not disappear when they go quiet. This system calls & texts leads who stopped responding, and requests reviews after a job is done. It runs on a schedule you approve.",
     bullets: [
       {
         icon: <Send className="w-4 h-4" />,
@@ -115,7 +115,7 @@ export default function UseCases({ className }: UseCasesProps) {
 
   return (
     <section
-      className={`relative overflow-hidden w-full px-2 md:px-0 bg-surface md:pt-18 md:pb-18 ${className || "pt-4 pb-11"}`}
+      className={`relative overflow-hidden w-full px-2 md:px-0 bg-surface pt-10 md:pt-16 pb-12 md:pb-18 ${className || ""}`}
       id="use-cases"
     >
       <div className="mx-auto max-w-7xl w-full relative z-10">
@@ -130,8 +130,8 @@ export default function UseCases({ className }: UseCasesProps) {
           >
             <div className="h-px w-8 bg-brand/30" />
             <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
-              ONE AI AGENT, THREE SYSTEMS
-              <span className="sm:inline hidden"> THAT PAY FOR THEMSELVES</span>
+              AI FRONT DESK
+              <span className="sm:inline hidden"> THAT PAYS FOR ITSELF</span>
             </p>
             <div className="h-px w-8 bg-brand/30" />
           </motion.div>
@@ -154,7 +154,7 @@ export default function UseCases({ className }: UseCasesProps) {
             transition={{ duration: 0.25, delay: 0.2 }}
             className="text-base md:text-lg leading-tight text-muted md:leading-snug font-medium mx-auto max-w-5xl md:px-6"
           >
-            Whether they call, text, DM, or fill out a form, your AI agent
+            Whether they call, text, DM, or fill out a form, your AI front desk
             answers instantly, pre-qualifies, and books directly into your CRM.
             You stay on the job. It keeps the calendar full.
           </motion.p>

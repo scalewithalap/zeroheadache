@@ -97,7 +97,7 @@ export default function AboutContent() {
 
           {/* Contact Cards Grid */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 mb-12 md:mb-16">
-            {/* AI Agent Card */}
+            {/* AI Front Desk Card */}
             <motion.div
               initial={{ opacity: 0, y: 24 }}
               animate={{ opacity: 1, y: 0 }}
@@ -109,10 +109,10 @@ export default function AboutContent() {
               </h2>
               <p className="text-base md:text-lg text-muted font-medium mb-3 md:mb-4 leading-snug sm:leading-relaxed">
                 Zero Headache stops missing leads for local service businesses.
-                We build AI agents that responds to leads, qualify the leads,
-                book the appointments, and sync everything to your CRM. So
-                business owners can focus on the actual work instead of the
-                phone.
+                We build & manage AI front desks that respond to leads, qualify
+                the leads, book the appointments, and sync everything to your
+                CRM. So business owners can focus on the actual work instead of
+                the phone.
               </p>
               <Link
                 href="/pricing"
@@ -153,7 +153,7 @@ export default function AboutContent() {
                   Our Vision
                 </h2>
                 <p className="text-base md:text-lg text-white/85 font-medium mb-3 md:mb-4 leading-snug sm:leading-relaxed">
-                  Consumers expect immediate answers. We provide a fully managed
+                  Consumers expect immediate answers. We provide a fully-managed
                   service so local businesses can answer every lead and schedule
                   every job 24 hours a day. This eliminates the need for human
                   dispatchers and ensures no lead is lost to voicemail.
@@ -252,7 +252,10 @@ export default function AboutContent() {
       <TestimonialsSection className="bg-surface" />
 
       {/* Interactive FAQs Accordion */}
-      <Faq faqs={aboutFaqs} className="bg-surface mt-0" />
+      <Faq
+        faqs={aboutFaqs}
+        className="bg-surface mt-0 border-t border-border"
+      />
     </main>
   );
 }

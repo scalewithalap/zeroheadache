@@ -20,7 +20,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "What exactly does Zero Headache do?",
         answer:
-          "Zero Headache is a fully managed, AI-native service that answers every inbound lead (phone calls, texts, emails, web chat, lead forms, social DMs), qualifies them against your custom business rules, and books confirmed appointments directly onto your calendar. Every booking, transcript, and customer detail then syncs straight into your CRM. We also reach back out to leads who went quiet, recover customers who no-showed, and reactivate clients who haven't been seen in a while. We operate 24/7/365 so you never miss a lead, even at 9 PM on a Sunday.",
+          "Zero Headache is a fully-managed, AI-native service that answers every inbound lead (phone calls, texts, web chat, lead forms, social DMs), qualifies them against your custom business rules, and books confirmed appointments directly onto your calendar. Every booking, transcript, and customer detail then syncs straight into your CRM. We also reach back out to leads who went quiet, recover customers who no-showed, and reactivate clients who haven't been seen in a while. We operate 24/7/365 so you never miss a lead, even at 9 PM on a Sunday.",
       },
       {
         question: "Is Zero Headache a marketing or lead-generation agency?",
@@ -45,12 +45,17 @@ export const faqSections: FaqSection[] = [
       {
         question: "Is this a traditional call center?",
         answer:
-          "Not at all. Traditional call centers are often expensive, slow, and get your business rules wrong. We use custom AI agents that answer every lead instantly, qualify the lead, book the job directly on your calendar, and sync the lead to your CRM.",
+          "Not at all. Traditional call centers are often expensive, slow, and get your business rules wrong. We deploy & manage personalised AI front desks that answer every lead instantly, qualify the lead, book the job directly on your calendar, and sync the lead to your CRM.",
       },
       {
         question: "Will my customers know they are talking to an AI?",
         answer:
           "Our AI sounds natural, but more importantly, it's fast. It answers almost instantly and gets the job scheduled without putting anyone on hold. Most customers are just happy they can book a service in under a minute.",
+      },
+      {
+        question: "Which countries do you serve?",
+        answer:
+          "Zero Headache exclusively serves businesses in 10 countries: the United States, Canada, the United Kingdom, France, Germany, the Netherlands, Austria, Belgium, Ireland, and Australia. We assign dedicated local phone numbers and configure telephony, SMS, and messaging compliance specifically for businesses operating in these jurisdictions.",
       },
     ],
   },
@@ -62,41 +67,55 @@ export const faqSections: FaqSection[] = [
     icon: "CircleDollarSign",
     faqs: [
       {
-        question: "How does the outcome-based pricing model work?",
+        question: "How does the pricing model work?",
         answer:
-          "Zero Headache uses an outcome-based model rather than charging for AI tokens, call minutes, or SMS segments. You pay a flat monthly subscription that includes a set number of conversations and booked appointments. You are billed for qualified engagements; outbound follow-ups count toward your conversation allotment.",
-      },
-      {
-        question: "What are the pricing tiers and what do they include?",
-        answer:
-          "Our tiers start with Launch at $997/mo (plus $1,997 setup), which includes 100 appointments, 300 conversations, 3 locations, and 3 lead sources. Scale is $1,997/mo (plus $3,997 setup) with 225 appointments and 675 conversations. Growth is $2,997/mo (plus $5,997 setup) with 350 appointments and 1,050 conversations. Each plan includes concurrent call lines and native CRM integrations.",
+          "Zero Headache charges a flat monthly rate based on booked jobs on your calendar, not call minutes or AI tokens. You pick a plan based on the number of booked jobs your business needs (50, 100, or 150 per month). All calls and messages are answered 24/7.",
       },
       {
         question:
-          "What happens if I exceed my monthly conversation or appointment limits?",
+          "What are the different pricing plans and what do they include?",
         answer:
-          "Your service continues without interruption. Overage volume is billed at a flat rate of $15 per additional booked appointment, $5 per additional conversation, and $15 per month for each additional concurrent call line. These charges are applied to your next billing cycle.",
+          "Launch is $497/mo with 50 booked appointments and 100 conversations for 1 location. Scale is $797/mo with 100 booked appointments and 200 conversations for up to 5 locations. Growth is $997/mo with 150 booked appointments and 300 conversations for up to 10 locations. Every plan includes 24/7 lead answering on all channels and 1 CRM connection with Google Sheets fallback.",
+      },
+      {
+        question: "Who are founding customers?",
+        answer:
+          "Founding customers are the first 10 customers to sign up for Zero Headache. They get a 50% discount on the setup fee and their monthly rate (locks in for 12 months). In exchange, we ask for honest feedback and 3 referrals once your AI front desk is producing real numbers.",
+      },
+      {
+        question: "What happens if I exceed my monthly plan limits?",
+        answer:
+          "Zero Headache uses an outcome-based model rather than charging for AI tokens, call minutes, or SMS segments. You pay a flat monthly subscription that includes a set number of conversations and booked appointments. You are billed for qualified engagements; outbound follow-ups count toward your conversation allotment. And, your service continues without interruption. Extra booked appointments are billed at $10 each. Extra conversations past your allowance are billed at $2.50 each.",
+      },
+      {
+        question: "What counts as a booked appointment?",
+        answer:
+          "A booked appointment is a job that lands on your calendar with a name, a phone number, and a time slot. Any unqualified caller who asks a question and hangs up without booking does not count against your plan.",
+      },
+      {
+        question: "What does the setup fee cover?",
+        answer:
+          "Assigning a dedicated local number, building your workflows, connecting all your lead sources, setting up your CRM integration, and testing everything against your real call scenarios before it goes live.",
+      },
+      {
+        question: "What happens to my rate after the founding period?",
+        answer:
+          "Your founding rate holds for 12 months. After that, you move to the standard rate for your plan, and we give you 30 days notice via email before anything changes.",
+      },
+      {
+        question: "Do I have to sign a long-term contract?",
+        answer:
+          "There's no long-term contract. It is a month-to-month subscription that you can cancel anytime from your customer portal. Setup fees are non-refundable after going live.",
+      },
+      {
+        question: "Can I change my plan later?",
+        answer:
+          "Yes. You can upgrade or downgrade anytime from your customer portal, and the new rate applies on your next billing cycle.",
       },
       {
         question: "Are there hidden fees, per-minute charges, or token costs?",
         answer:
-          "No. Your subscription covers your dedicated AI phone number, incoming call processing, AI voice synthesis, SMS/email/DM delivery, and platform access. You are never billed for raw AI tokens, per-minute call durations, or SMS segments separately.",
-      },
-      {
-        question: "What does the one-time setup fee cover?",
-        answer:
-          "The setup fee covers the design, training, and deployment of your custom AI agent. Our team builds qualification playbooks, maps CRM integrations, configures telephony trunk lines, constructs webhook routing, and performs testing before launch.",
-      },
-      {
-        question:
-          "Can I add more locations, lead sources, or CRM integrations?",
-        answer:
-          "Yes. Additional locations can be configured for a $995 one-time setup fee each. Extra lead sources are $195 each, and extra native CRM integrations are $495 each. Conversation and appointment allotments are shared across all locations.",
-      },
-      {
-        question: "Can I upgrade, downgrade, or cancel my plan?",
-        answer:
-          "Yes. You can adjust your subscription at the end of any billing cycle. Cancellations require a 7-day written notice sent to legal@zeroheadache.co prior to your next renewal date. Setup fees are non-refundable as they cover custom configurations completed during onboarding.",
+          "No. Your subscription covers your dedicated phone number, incoming call answering, voice synthesis, text messages, and integration with your lead sources & CRM. You are never billed for call minutes or raw AI tokens.",
       },
     ],
   },
@@ -115,12 +134,12 @@ export const faqSections: FaqSection[] = [
       {
         question: "How fast can we go live after signing up?",
         answer:
-          "Most businesses go live within 7 business days of the initial onboarding call. Our team handles the design, construction, and deployment of your custom agent (including CRM sync, qualification rules, and telephony routing) within that timeframe.",
+          "Most businesses go live within 7 business days of the initial onboarding call. Our team handles the design, construction, and deployment of your personalised AI front desk (including CRM sync, qualification rules, and telephony routing) within that timeframe.",
       },
       {
         question: "Do I need to change my phone number or existing software?",
         answer:
-          "No. We assign your AI agent a dedicated local phone number that works alongside your existing business line. If you want to keep your current phone number as the primary point of contact, you simply set up conditional call forwarding through your carrier so unanswered or busy calls forward straight to your AI agent. You can also use your dedicated AI number directly on your website, Google Business Profile, and ads.",
+          "No. We assign your AI front desk a dedicated local phone number that works alongside your existing business line. If you want to keep your current phone number as the primary point of contact, you simply set up conditional call forwarding through your carrier so unanswered or busy calls forward straight to your AI front desk. You can also use your dedicated AI number directly on your website, Google Business Profile, and ads.",
       },
       {
         question: "What do you build during the onboarding process?",
@@ -130,7 +149,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "What if I have multiple locations?",
         answer:
-          "Our plans scale based on location count. If you need more locations than your current plan allows, they can be added for a $995 one-time setup fee per location. All conversation and appointment allotments are shared across your account.",
+          "Our plans scale based on location count: Launch covers 1 location, Scale covers up to 5 locations, and Growth covers up to 10 locations. If you run more than 10 locations, talk to our team about a custom plan.",
       },
       {
         question: "Do I need any technical knowledge to get started?",
@@ -154,7 +173,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "What if I use a CRM that is not on your supported list?",
         answer:
-          "All plans include Google Sheets as a fallback integration. For custom or legacy CRM databases, our team can construct custom webhook integrations starting at a $495 one-time setup fee.",
+          "All plans include Google Sheets as a fallback integration. For custom or legacy CRM databases, our team can construct custom webhook integrations for a $297 one-time setup fee.",
       },
       {
         question: "How does the calendar booking integration work?",
@@ -164,7 +183,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "How many lead sources and CRM integrations are included?",
         answer:
-          "The Launch plan includes 3 lead sources and 1 native CRM integration (plus Google Sheets). Scale includes 6 lead sources and 2 integrations, while Growth includes 12 lead sources and 3 integrations. Additional sources and integrations can be added for one-time fees.",
+          "Every plan answers all leads across all available channels 24/7 (phone calls, texts, web chat, and lead forms) and includes 1 native CRM integration plus a free Google Sheets fallback. Additional CRM connections can be added for $297 each.",
       },
       {
         question: "Does the data sync happen in real time?",
@@ -188,7 +207,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "How many languages does the AI support?",
         answer:
-          "The AI supports over 75 languages. It automatically detects the language used by the caller (phone, text, or DM) and responds in that same language.",
+          "The AI supports over 25 languages. It automatically detects the language used by the caller (phone, text, or DM) and responds in that same language.",
       },
       {
         question:
@@ -214,12 +233,12 @@ export const faqSections: FaqSection[] = [
       {
         question: "How fast does the AI pick up?",
         answer:
-          "The agent answers in under 10 seconds. The speed you experience on this call is the exact speed your customers will experience when they call your business line.",
+          "The AI front desk answers in under 10 seconds. The speed you experience on this call is the exact speed your customers will experience when they call your business line.",
       },
       {
         question: "What information does the AI collect?",
         answer:
-          "On the call, the AI asks for your name, company, industry, location count, and current CRM, along with a few other relevant details. We use these to prepare for our meeting. When we build your custom agent, we map the questions to exactly what your team currently asks callers.",
+          "On the call, the AI asks for your name, company, industry, location count, and current CRM, along with a few other relevant details. We use these to prepare for our meeting. When we build your personalised AI front desk, we map the questions to exactly what your team currently asks callers.",
       },
       {
         question: "Is this the same AI that would answer my business calls?",
@@ -229,7 +248,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "What happens after your call with the AI?",
         answer:
-          "The agent schedules a 30-minute meeting on our calendar and sends you a confirmation by email or SMS. Our team will call you at that scheduled time. We do not use the information you provide to spam you in any way.",
+          "The AI front desk schedules a 30-minute meeting on our calendar and sends you a confirmation by email or SMS. Our team will call you at that scheduled time. We do not use the information you provide to spam you in any way.",
       },
     ],
   },
@@ -284,12 +303,12 @@ export const faqSections: FaqSection[] = [
       {
         question: "Which communication channels does Zero Headache cover?",
         answer:
-          "We cover 12 inbound channels: phone calls, SMS/text messages, email, web chat, website contact forms, Facebook lead forms, Instagram lead forms, WhatsApp DMs, Messenger DMs, Instagram DMs, Google Local Services Ads, and Telegram DMs. Every channel is answered instantly by the same AI agent using the same qualification logic and booking flow.",
+          "We cover 10 inbound channels: phone calls, SMS/text messages, web chat, website contact forms, Facebook lead forms, Instagram lead forms, WhatsApp DMs, Messenger DMs, Instagram DMs, and Google Local Services Ads. Every channel is answered instantly by the same AI front desk using the same qualification logic and booking flow.",
       },
       {
         question: "Does the service operate after business hours?",
         answer:
-          "Yes, 24 hours a day, 7 days a week, 365 days a year. The AI agent handles inquiries outside of standard business hours with the same speed and quality as it does at noon on a Tuesday.",
+          "Yes, 24 hours a day, 7 days a week, 365 days a year. The AI front desk handles inquiries outside of standard business hours with the same speed and quality as it does at noon on a Tuesday.",
       },
       {
         question: "How do concurrent call lines work?",
@@ -300,18 +319,18 @@ export const faqSections: FaqSection[] = [
         question:
           "Can the AI handle leads from web forms and social media DMs?",
         answer:
-          "Yes. Contact form submissions, lead form submissions, Messenger messages, Instagram DMs, and WhatsApp messages are all captured and processed by the same AI agent. The lead is qualified using your custom rules and booked onto your calendar. It works the same way a phone call would, just across a different channel.",
+          "Yes. Contact form submissions, lead form submissions, Messenger messages, Instagram DMs, and WhatsApp messages are all captured and processed by the same AI front desk. The lead is qualified using your custom rules and booked onto your calendar. It works the same way a phone call would, just across a different channel.",
       },
       {
         question:
           "What if a lead contacts us on multiple channels simultaneously?",
         answer:
-          "The AI agent tracks conversations contextually. If the same lead reaches out via text and then calls, the system recognizes the continuity and avoids redundant qualification steps. All interactions are logged under a single lead record that syncs to your CRM, giving your team a complete picture of every touchpoint.",
+          "The AI front desk tracks conversations contextually. If the same lead reaches out via text and then calls, the system recognizes the continuity and avoids redundant qualification steps. All interactions are logged under a single lead record that syncs to your CRM, giving your team a complete picture of every touchpoint.",
       },
       {
         question: "Does Zero Headache also reach out to leads proactively?",
         answer:
-          "Yes. On top of answering every inbound lead, the agent follows up with leads who went quiet, recovers customers who no-showed, sends appointment reminders, runs nurture sequences for qualified-but-unbooked leads, requests reviews after a job is completed, and reactivates customers who haven't been seen in a while. Every outbound touch is consent-based and respects quiet hours.",
+          "Yes. On top of answering every inbound lead, the AI front desk follows up with leads who went quiet, recovers customers who no-showed, sends appointment reminders, runs nurture sequences for qualified-but-unbooked leads, requests reviews after a job is completed, and reactivates customers who haven't been seen in a while. Every outbound touch is consent-based and respects quiet hours.",
       },
       {
         question: "How many phone calls can Zero Headache handle at once?",
@@ -332,15 +351,20 @@ export const homeFaqs: FaqItem[] = [
   faqSections[3].faqs[0], // Which CRMs do you integrate with?
   faqSections[1].faqs[0], // How does outcome-based pricing work?
   faqSections[2].faqs[0], // How do I sign up?
+  faqSections[0].faqs[7], // Which countries do you serve?
 ];
 
-/** Top 5 pricing-specific FAQs for the /pricing page. */
+/** Top pricing-specific FAQs for the /pricing page. */
 export const pricingFaqs: FaqItem[] = [
-  faqSections[1].faqs[0], // Outcome-based pricing
-  faqSections[1].faqs[4], // What the setup fee covers
-  faqSections[1].faqs[2], // Overage billing
-  faqSections[1].faqs[3], // Hidden fees
-  faqSections[1].faqs[6], // Upgrade/cancel
+  faqSections[1].faqs[2], // Who are founding customers?
+  faqSections[1].faqs[1], // Plan tiers and what they include
+  faqSections[1].faqs[4], // What counts as a booked appointment
+  faqSections[1].faqs[3], // Overage billing and limits
+  faqSections[1].faqs[5], // What the setup fee covers
+  faqSections[1].faqs[6], // Rate after the founding period
+  faqSections[1].faqs[7], // Contract and cancellation
+  faqSections[1].faqs[8], // Change plans later
+  faqSections[0].faqs[7], // Which countries do you serve?
 ];
 
 /** Company & operations FAQs for the /about page. */

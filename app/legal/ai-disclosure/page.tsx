@@ -27,7 +27,7 @@ export default function AiDisclosurePage() {
 
         <p>
           At the start of any call, chat, or message handled by our AI, the
-          person is informed that they are interacting with an AI agent, not a
+          person is informed that they are interacting with an AI front desk, not a
           human. This disclosure is delivered in the same channel and language
           as the interaction. In jurisdictions that require it (including under
           the EU AI Act, and state laws in Utah, California, Colorado, and
@@ -45,7 +45,7 @@ export default function AiDisclosurePage() {
             than a human representative.
           </li>
           <li>
-            The AI agent handles{" "}
+            The AI front desk handles{" "}
             <strong>
               scheduling, answers questions, and qualifies requests
             </strong>
@@ -72,7 +72,7 @@ export default function AiDisclosurePage() {
         </ul>
 
         <p className="border-t border-border pt-6 mt-6">
-          If you have questions about how our AI agents process your requests,
+          If you have questions about how our AI front desks process your requests,
           contact us at{" "}
           <Link href="mailto:legal@zeroheadache.co">
             <code className="text-brand font-semibold">

@@ -40,7 +40,7 @@ export default function HowItWorks({
     {
       num: "01",
       title: "Connect Your Stack & Go Live in Days",
-      desc: "We assign your AI agent a dedicated local phone number, connect your digital channels (SMS, Web Chat, Lead forms, WhatsApp, Messenger, Instagram, etc.), and sync directly with your CRM. There is nothing to rip out or migrate. Your AI agent's qualification rules are custom-built around your actual business operations and service areas, not a generic template.",
+      desc: "We assign your AI front desk a dedicated local phone number, connect your digital channels (SMS, Web Chat, Lead forms, WhatsApp, Messenger, Instagram, etc.), and sync directly with your CRM. There is nothing to rip out or migrate. Your AI front desk's qualification rules are custom-built around your actual business operations and service areas, not a generic template.",
       bullets: [
         "Keep your existing phone numbers & software",
         "Integrates natively with JobNimbus, HubSpot & more",
@@ -55,7 +55,7 @@ export default function HowItWorks({
     {
       num: "02",
       title: "Answer Every Lead & Qualify It",
-      desc: "Every inbound call is answered in under 10 seconds, 24/7. Texts, DMs, and form submissions get a response right away. Our AI agent speaks in a natural, conversational voice trained on your playbook to triage emergencies, qualify job types, and capture the lead. Anything outside its scope is escalated to your team.",
+      desc: "Every inbound call is answered in under 10 seconds, 24/7. Texts, DMs, and form submissions get a response right away. Our AI front desk speaks in a natural, conversational voice trained on your playbook to triage emergencies, qualify job types, and capture the lead. Anything outside its scope is escalated to your team.",
       bullets: [
         "Zero missed calls while you are on the job",
         "Natural voice AI trained on your specific services",
@@ -70,7 +70,7 @@ export default function HowItWorks({
     {
       num: "03",
       title: "Book Jobs & Sync Instantly",
-      desc: "Once a lead is qualified, the AI agent instantly offers open slots straight from your live calendar. No more back-and-forth scheduling or double-booking. The confirmed appointment, full chat transcript, and customer details sync directly into your CRM so your dispatch team is ready.",
+      desc: "Once a lead is qualified, the AI front desk instantly offers open slots straight from your live calendar. No more back-and-forth scheduling or double-booking. The confirmed appointment, full chat transcript, and customer details sync directly into your CRM so your dispatch team is ready.",
       bullets: [
         "Direct integration with your live calendar",
         "Eliminates back-and-forth scheduling friction",
@@ -162,10 +162,10 @@ export default function HowItWorks({
             transition={{ duration: 0.25, delay: 0.2 }}
             className="text-base md:text-lg leading-tight text-muted md:leading-snug font-medium mx-auto max-w-5xl"
           >
-            We do the whole build for you. Your AI agent gets a dedicated local
-            phone line, connection with your lead sources, and seamless calendar
-            & CRM sync. Nothing to learn, nothing for you to setup. Most
-            businesses go live within 7 days.
+            We do the whole build for you. Your AI front desk gets a dedicated
+            local phone number, connection with your lead sources, and seamless
+            calendar & CRM sync. Nothing to learn, nothing for you to setup.
+            Most businesses go live within 7 days.
           </motion.p>
         </div>
 

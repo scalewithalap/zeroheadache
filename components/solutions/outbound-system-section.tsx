@@ -3,16 +3,16 @@
 import { motion } from "motion/react";
 import Link from "next/link";
 import Image from "next/image";
-import { CalendarClock, Star, Mail } from "lucide-react";
+import { CalendarClock, RotateCcw, MessageSquare } from "lucide-react";
 import { OutboundMock } from "@/components/use-cases/use-case-visuals";
 
 export function OutboundSystem() {
   return (
     <div
       id="outbound"
-      className="mx-auto py-12 md:py-18 relative bg-bg border-t border-border px-2 md:px-0"
+      className="mx-auto py-12 md:py-18 relative bg-surface border-t border-border px-2 md:px-0"
     >
-      <div className="relative mx-auto max-w-7xl bg-bg">
+      <div className="relative mx-auto max-w-7xl bg-surface">
         <div className="mx-auto text-center mb-6">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -42,7 +42,7 @@ export function OutboundSystem() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-md md:text-lg leading-tight text-muted md:leading-snug font-medium mx-auto max-w-6xl md:px-4"
+            className="text-md md:text-lg leading-tight text-muted md:leading-snug font-medium mx-auto max-w-4xl md:px-4"
           >
             Answering leads is half of it. The other half is the revenue sitting
             in leads that went quiet, customers who no-showed, and past clients
@@ -57,7 +57,7 @@ export function OutboundSystem() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.5 }}
-              className="h-full md:col-span-2 bg-bg border p-5 sm:p-7 md:p-8 rounded-2xl sm:rounded-3xl relative overflow-hidden flex flex-col justify-between group border-brand/30 hover:border-brand/50 shadow-md transition-all duration-300"
+              className="h-full md:col-span-2 bg-surface border p-5 sm:p-7 md:p-8 rounded-2xl sm:rounded-3xl relative overflow-hidden flex flex-col justify-between group border-brand/30 hover:border-brand/50 shadow-md transition-all duration-300"
             >
               <div className="absolute inset-0 bg-linear-to-b to-brand/5 from-transparent pointer-events-none" />
 
@@ -71,9 +71,9 @@ export function OutboundSystem() {
                   <p className="text-main text-base md:text-lg font-medium leading-tight md:leading-relaxed">
                     Answering leads is only half the battle. The real money is
                     sitting in quotes that went quiet and customers who
-                    no-showed. This system runs personalized multi-touch text,
-                    email, and call sequences to recover them. The moment a
-                    customer replies, it hands the conversation back to you.
+                    no-showed. This system runs personalized multi-touch text
+                    and call sequences to recover them. The moment a customer
+                    replies, it hands the conversation back to you.
                   </p>
                 </div>
 
@@ -81,7 +81,7 @@ export function OutboundSystem() {
                 <div className="flex flex-col gap-2.5 sm:gap-3.5 md:gap-4 text-left mt-4 md:mt-auto">
                   {[
                     "Follows up with cold leads and unbooked quotes on a smart, automated cadence.",
-                    "Sends texts, emails, and calls to no-shows until they rebook or opt out.",
+                    "Sends texts and calls to no-shows until they rebook or opt out.",
                     "Automatically collects positive reviews immediately after a job is completed.",
                     "Reactivates dormant past clients by pitching seasonal or routine maintenance.",
                   ].map((item, idx) => (
@@ -107,7 +107,7 @@ export function OutboundSystem() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.5, delay: 0.1 }}
-              className="md:min-h-121.25 flex flex-col justify-center md:col-span-1 bg-bg border border-brand/30 hover:border-brand/50 rounded-2xl sm:rounded-3xl relative overflow-hidden group shadow-md transition-all duration-300 h-full"
+              className="md:min-h-121.25 flex flex-col justify-center md:col-span-1 bg-surface border border-brand/30 hover:border-brand/50 rounded-2xl sm:rounded-3xl relative overflow-hidden group shadow-md transition-all duration-300 h-full"
             >
               <div className="absolute inset-0 bg-linear-to-b from-brand/5 to-transparent pointer-events-none" />
               <OutboundMock />
@@ -124,34 +124,58 @@ export function OutboundSystem() {
               <div className="absolute -right-10 -bottom-10 w-36 h-36 bg-accent/5 rounded-full blur-2xl pointer-events-none" />
 
               <div>
-                <div className="flex items-center justify-between">
+                <div className="flex items-center gap-2.5">
+                  <RotateCcw className="w-4 h-4 sm:w-5 sm:h-5 text-accent" />
                   <span className="text-sm md:text-base font-sans font-bold uppercase tracking-wider text-main leading-none">
-                    315+ Leads Recovered
+                    Why It Matters
                   </span>
-                  <div className="flex gap-0.5 text-accent">
-                    {[...Array(5)].map((_, i) => (
-                      <Star
-                        key={i}
-                        className="w-3.5 h-3.5 md:w-4 md:h-4 fill-accent"
-                      />
-                    ))}
-                  </div>
                 </div>
-                <div className="mt-5 sm:mt-8">
-                  <h3 className="text-5xl md:text-7xl font-serif text-accent font-extrabold tracking-tight">
-                    US$112,000+
-                  </h3>
-                  <p className="text-main/90 font-semibold text-md md:text-lg mt-2 sm:mt-2.5 leading-snug">
-                    An HVAC & plumbing contractor in Ohio re-engaged 315 overdue
-                    service agreements and billed $112,000 in repairs over 120 days.
-                  </p>
+                <div className="mt-4 sm:mt-6">
+                  <div className="flex flex-row items-center gap-3.5">
+                    <h3 className="text-5xl md:text-7xl font-serif text-accent font-extrabold tracking-tight">
+                      ~20x
+                    </h3>
+                    <p className="text-main/90 font-semibold text-md md:text-lg leading-tight">
+                      cheaper to re-engage existing leads than acquire new ones.
+                      <span className="text-xs text-muted/80 italic">
+                        <br /> — Sales Industry Benchmark
+                      </span>
+                    </p>
+                  </div>
+                  <ul className="mt-4 space-y-2 text-sm text-main leading-tight">
+                    <li className="flex items-start gap-1">
+                      <span className="font-bold text-accent shrink-0">
+                        80%
+                      </span>
+                      <span>
+                        of sales need 3+ follow-ups, yet 40% of reps stop after
+                        one.
+                      </span>
+                    </li>
+                    <li className="flex items-start gap-1">
+                      <span className="font-bold text-accent shrink-0">
+                        4.4%
+                      </span>
+                      <span>
+                        average conversion to booked calls from dormant leads.
+                      </span>
+                    </li>
+                    <li className="flex items-start gap-1">
+                      <span className="font-bold text-accent shrink-0">
+                        50%
+                      </span>
+                      <span>
+                        of leads are qualified but not yet ready to buy.
+                      </span>
+                    </li>
+                  </ul>
                 </div>
                 <div className="mt-4">
                   <Link
                     href="/book-a-call"
                     className="inline-flex items-center gap-2 bg-accent hover:bg-brand text-white font-bold text-md md:text-lg px-5 py-2.5 md:px-6 md:py-3 rounded-xl transition-all duration-200 shadow-md cursor-pointer"
                   >
-                    Book an Audit
+                    Talk to the Founder
                     <CalendarClock className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
                   </Link>
                 </div>
@@ -164,7 +188,7 @@ export function OutboundSystem() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.5, delay: 0.3 }}
-              className="hidden md:flex h-full md:col-span-2 bg-bg border p-6 sm:p-8 md:p-12 rounded-2xl sm:rounded-3xl flex-col items-center justify-center text-center relative overflow-hidden group border-brand/30 hover:border-brand/50 shadow-md transition-all duration-300 min-h-60 sm:min-h-87.5"
+              className="hidden md:flex h-full md:col-span-2 bg-surface border p-6 sm:p-8 md:p-12 rounded-2xl sm:rounded-3xl flex-col items-center justify-center text-center relative overflow-hidden group border-brand/30 hover:border-brand/50 shadow-md transition-all duration-300 min-h-60 sm:min-h-87.5"
             >
               <div className="absolute inset-0 bg-linear-to-b from-brand/5 to-transparent pointer-events-none" />
 
@@ -197,9 +221,9 @@ export function OutboundSystem() {
                   ease: "easeInOut",
                   delay: 0.3,
                 }}
-                className="flex absolute top-[41%] -translate-y-1/2 left-1 md:left-10 p-2 md:p-3.5 bg-surface border border-border/60 shadow-xs rounded-full items-center justify-center group-hover:opacity-100 hover:scale-110 hover:border-brand/40 transition-all duration-300 pointer-events-auto cursor-pointer text-red-500"
+                className="flex absolute top-[41%] -translate-y-1/2 left-1 md:left-10 p-2 md:p-3.5 bg-surface border border-border/60 shadow-xs rounded-full items-center justify-center group-hover:opacity-100 hover:scale-110 hover:border-brand/40 transition-all duration-300 pointer-events-auto cursor-pointer text-brand"
               >
-                <Mail className="w-3.5 h-3.5 md:w-5.5 md:h-5.5" />
+                <MessageSquare className="w-3.5 h-3.5 md:w-5.5 md:h-5.5" />
               </motion.div>
 
               <motion.div
@@ -330,7 +354,7 @@ export function OutboundSystem() {
                 <p className="text-xs sm:text-base md:text-lg text-muted font-medium leading-tight md:leading-relaxed">
                   The AI manages the entire follow-up cadence based on your CRM
                   statuses. It tracks who didn't reply, waits the optimal number
-                  of days, and follows up seamlessly across SMS and email. It
+                  of days, and follows up seamlessly across SMS and calls. It
                   does the heavy lifting so your sales team only talks to warm
                   leads.
                 </p>

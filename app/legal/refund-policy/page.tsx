@@ -35,14 +35,12 @@ export default function RefundPolicyPage() {
             </li>
             <li>
               <strong>Overages:</strong> Billed monthly in arrears at our
-              standard published rates ($15 per booked appointment, $5 per
+              standard published rates ($10 per booked appointment, $2.50 per
               conversation exceeding your plan cap).
             </li>
             <li>
-              <strong>Add-ons:</strong> Location expansion ($995 setup),
-              additional CRM integration ($495), extra lead source ($195), and
-              extra concurrent call lines ($15/line/month) are billed upon
-              ordering.
+              <strong>Add-ons:</strong> Additional CRM integration ($297 setup)
+              is billed upon ordering.
             </li>
           </ul>
         </div>

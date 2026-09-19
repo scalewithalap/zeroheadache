@@ -5,10 +5,9 @@ import Link from "next/link";
 import Image from "next/image";
 import {
   CalendarClock,
-  Star,
+  TrendingUp,
   PhoneIncoming,
   MessageCircle,
-  Mail,
   BotMessageSquare,
 } from "lucide-react";
 import { SpeedToLeadMock } from "@/components/use-cases/use-case-visuals";
@@ -17,9 +16,9 @@ export function SpeedToLeadSystem() {
   return (
     <div
       id="speed-to-lead"
-      className="mx-auto py-12 md:py-18 relative bg-bg border-t border-border px-2 md:px-0"
+      className="mx-auto py-12 md:py-18 relative bg-surface border-t border-border px-2 md:px-0"
     >
-      <div className="relative mx-auto max-w-7xl bg-bg">
+      <div className="relative mx-auto max-w-7xl bg-surface">
         <div className="mx-auto text-center mb-6">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -53,9 +52,9 @@ export function SpeedToLeadSystem() {
             transition={{ duration: 0.25, delay: 0.2 }}
             className="text-md md:text-lg leading-tight text-muted md:leading-snug font-medium mx-auto max-w-6xl md:px-4"
           >
-            An AI agent that responds to your chats, SMS, emails, and DMs in
-            seconds. It asks the right questions, books jobs straight onto your
-            calendar and pushes the details to your CRM, 24/7.
+            AI front desk that responds to your chats, SMS, and DMs in seconds.
+            It asks the right questions, books jobs straight onto your calendar
+            and pushes the details to your CRM, 24/7.
           </motion.p>
         </div>
         <div className="relative z-10">
@@ -66,7 +65,7 @@ export function SpeedToLeadSystem() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.5 }}
-              className="h-full md:col-span-2 bg-bg border p-5 sm:p-7 md:p-8 rounded-2xl sm:rounded-3xl relative overflow-hidden flex flex-col justify-between group border-brand/30 hover:border-brand/50 shadow-md transition-all duration-300"
+              className="h-full md:col-span-2 bg-surface border p-5 sm:p-7 md:p-8 rounded-2xl sm:rounded-3xl relative overflow-hidden flex flex-col justify-between group border-brand/30 hover:border-brand/50 shadow-md transition-all duration-300"
             >
               <div className="absolute inset-0 bg-linear-to-b to-brand/5 from-transparent pointer-events-none" />
 
@@ -74,8 +73,8 @@ export function SpeedToLeadSystem() {
                 {/* Top: Narrative Copy */}
                 <div className="space-y-2.5 md:space-y-4 text-left">
                   <h3 className="text-3xl md:text-5xl font-bold tracking-[-0.5] italic leading-tight sm:leading-[1.1] text-brand">
-                    Every text, chat, email & DM answered right away, even while
-                    you sleep.
+                    Every text, chat, & DM answered right away, even while you
+                    sleep.
                   </h3>
                   <p className="text-main text-base md:text-lg font-medium leading-tight md:leading-relaxed">
                     When a customer messages you after hours, they expect a
@@ -89,7 +88,7 @@ export function SpeedToLeadSystem() {
                 {/* Bottom: Simple list */}
                 <div className="flex flex-col gap-2.5 sm:gap-3.5 md:gap-4 text-left mt-4 md:mt-auto">
                   {[
-                    "Responds to text messages, web chats, emails, and DMs in seconds.",
+                    "Responds to text messages, web chats, and DMs in seconds.",
                     "Instantly texts new website form-fills while they still have their phone in hand.",
                     "Asks your exact qualifying questions before allowing them to book a meeting.",
                     "Automatically handles after-hours inquiries without requiring staff overtime.",
@@ -116,7 +115,7 @@ export function SpeedToLeadSystem() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.5, delay: 0.1 }}
-              className="md:min-h-121.25 flex flex-col justify-center md:col-span-1 bg-bg border border-brand/30 hover:border-brand/50 rounded-2xl sm:rounded-3xl relative overflow-hidden group shadow-md transition-all duration-300 h-full"
+              className="md:min-h-121.25 flex flex-col justify-center md:col-span-1 bg-surface border border-brand/30 hover:border-brand/50 rounded-2xl sm:rounded-3xl relative overflow-hidden group shadow-md transition-all duration-300 h-full"
             >
               <div className="absolute inset-0 bg-linear-to-b from-brand/5 to-transparent pointer-events-none" />
               <SpeedToLeadMock />
@@ -133,35 +132,55 @@ export function SpeedToLeadSystem() {
               <div className="absolute -right-10 -bottom-10 w-36 h-36 bg-accent/5 rounded-full blur-2xl pointer-events-none" />
 
               <div>
-                <div className="flex items-center justify-between">
+                <div className="flex items-center gap-2.5">
+                  <TrendingUp className="w-4 h-4 sm:w-5 sm:h-5 text-accent" />
                   <span className="text-sm md:text-base font-sans font-bold uppercase tracking-wider text-main leading-none">
-                    102+ Jobs Booked
+                    Why It Matters
                   </span>
-                  <div className="flex gap-0.5 text-accent">
-                    {[...Array(5)].map((_, i) => (
-                      <Star
-                        key={i}
-                        className="w-3.5 h-3.5 sm:w-4 sm:h-4 fill-accent"
-                      />
-                    ))}
-                  </div>
                 </div>
-                <div className="mt-5 sm:mt-8">
-                  <h3 className="text-5xl md:text-7xl font-serif text-accent font-extrabold tracking-tight">
-                    US$92,000+
-                  </h3>
-                  <p className="text-main/90 font-semibold text-md md:text-lg mt-2 sm:mt-2.5 leading-snug">
-                    Dave, the manager of an auto body shop, booked 102+ weekend
-                    tow-in estimates and generated $92,000+ in his first 90
-                    days.
-                  </p>
+                <div className="mt-4 sm:mt-6">
+                  <div className="flex flex-row items-center gap-3.5">
+                    <h3 className="text-5xl md:text-7xl font-serif text-accent font-extrabold tracking-tight">
+                      78%
+                    </h3>
+                    <p className="text-main/90 font-semibold text-md md:text-lg leading-tight">
+                      of customers buy from the first company to respond.
+                      <span className="text-xs text-muted/80 italic">
+                        <br /> — Harvard Business Review
+                      </span>
+                    </p>
+                  </div>
+                  <ul className="mt-4 space-y-2 text-sm text-main leading-tight">
+                    <li className="flex items-start gap-1">
+                      <span className="font-bold text-accent shrink-0">
+                        21×
+                      </span>
+                      <span>
+                        more likely to qualify a lead within 5 minutes.
+                      </span>
+                    </li>
+                    <li className="flex items-start gap-1">
+                      <span className="font-bold text-accent shrink-0">
+                        391%
+                      </span>
+                      <span>higher conversion with sub-minute response.</span>
+                    </li>
+                    <li className="flex items-start gap-1">
+                      <span className="font-bold text-accent shrink-0">
+                        42 hrs
+                      </span>
+                      <span>
+                        is the average business response time. Yours is instant.
+                      </span>
+                    </li>
+                  </ul>
                 </div>
                 <div className="mt-4">
                   <Link
                     href="/book-a-call"
                     className="inline-flex items-center gap-2 bg-accent hover:bg-brand text-white font-bold text-md md:text-lg px-5 py-2.5 md:px-6 md:py-3 rounded-xl transition-all duration-200 shadow-md cursor-pointer"
                   >
-                    Book an Audit
+                    Book a Discovery Call
                     <CalendarClock className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
                   </Link>
                 </div>
@@ -174,7 +193,7 @@ export function SpeedToLeadSystem() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.5, delay: 0.3 }}
-              className="hidden md:flex h-full md:col-span-2 bg-bg border p-6 sm:p-8 md:p-12 rounded-2xl sm:rounded-3xl flex-col items-center justify-center text-center relative overflow-hidden group border-brand/30 hover:border-brand/50 shadow-md transition-all duration-300 min-h-60 sm:min-h-87.5"
+              className="hidden md:flex h-full md:col-span-2 bg-surface border p-6 sm:p-8 md:p-12 rounded-2xl sm:rounded-3xl flex-col items-center justify-center text-center relative overflow-hidden group border-brand/30 hover:border-brand/50 shadow-md transition-all duration-300 min-h-60 sm:min-h-87.5"
             >
               <div className="absolute inset-0 bg-linear-to-b from-brand/5 to-transparent pointer-events-none" />
 
@@ -215,9 +234,15 @@ export function SpeedToLeadSystem() {
                   ease: "easeInOut",
                   delay: 0.5,
                 }}
-                className="flex absolute top-[59%] -translate-y-1/2 left-1 md:left-10 p-2 md:p-3.5 bg-surface border border-border/60 shadow-xs rounded-full items-center justify-center group-hover:opacity-100 hover:scale-110 hover:border-brand/40 transition-all duration-300 pointer-events-auto cursor-pointer text-red-500"
+                className="flex absolute top-[59%] -translate-y-1/2 left-1 md:left-10 p-2 md:p-3.5 bg-surface border border-border/60 shadow-xs rounded-full items-center justify-center group-hover:opacity-100 hover:scale-110 hover:border-brand/40 transition-all duration-300 pointer-events-auto cursor-pointer"
               >
-                <Mail className="w-3.5 h-3.5 md:w-5.5 md:h-5.5" />
+                <Image
+                  src="/logos/instagram.svg"
+                  alt="Instagram"
+                  width={22}
+                  height={22}
+                  className="w-3.5 h-3.5 md:w-5.5 md:h-5.5"
+                />
               </motion.div>
 
               <motion.div
@@ -320,8 +345,8 @@ export function SpeedToLeadSystem() {
                   No new software to learn.
                 </h3>
                 <p className="text-xs sm:text-base md:text-lg text-muted font-medium leading-tight md:leading-relaxed">
-                  The AI agent connects to multiple channels to answer your SMS,
-                  web chats, emails, and DMs. It reads your live calendar for
+                  The AI front desk connects to multiple channels to answer your
+                  SMS, web chats, and DMs. It reads your live calendar for
                   availability and pushes full conversation transcripts straight
                   into your CRM. Everything runs 24/7.
                 </p>

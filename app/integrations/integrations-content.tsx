@@ -79,13 +79,13 @@ export default function IntegrationsContent() {
               className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-3xl leading-tight md:leading-snug md:px-4"
             >
               <span className="block sm:hidden">
-                Zero Headache assigns a dedicated phone number to your AI agent
-                that works alongside your existing number. It answers calls,
-                qualifies leads across channels, and books jobs into your
+                Zero Headache assigns a dedicated phone number to your AI front
+                desk that works alongside your existing number. It answers
+                calls, qualifies leads across channels, and books jobs into your
                 calendar & CRM in real time.
               </span>
               <span className="hidden sm:inline">
-                Zero Headache provides your AI agent with a dedicated local
+                Zero Headache provides your AI front desk with a dedicated local
                 phone number that works alongside your existing business line
                 via simple call forwarding. It answers calls, qualifies leads
                 across all your channels, and books appointments straight into
@@ -93,7 +93,7 @@ export default function IntegrationsContent() {
               </span>
             </motion.p>
 
-            <TrustLine className="py-6 md:py-8 pointer-events-none" />
+            <TrustLine className="py-6 md:py-8" />
 
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -149,7 +149,7 @@ export default function IntegrationsContent() {
                 className="absolute -top-21 -right-21 z-10 scale-80 hidden md:block pointer-events-none"
               >
                 <CircularText
-                  text="CONNECT 12 CHANNELS • INSTANT CRM SYNC • "
+                  text="CONNECT 10 CHANNELS • INSTANT CRM SYNC • "
                   onHover="speedUp"
                   spinDuration={20}
                   className="text-accent"
@@ -172,8 +172,8 @@ export default function IntegrationsContent() {
                   </h2>
                   <p className="text-base md:text-lg text-white/90 mb-4 sm:mb-6 max-w-md leading-snug sm:leading-relaxed">
                     We connect to multiple channels like voice calls, SMS,
-                    email, website chatbots & forms, Facebook & Instagram lead
-                    forms & DMs, WhatsApp etc.
+                    website chatbots & forms, Facebook & Instagram lead forms &
+                    DMs, WhatsApp etc.
                   </p>
                 </div>
                 <Link
@@ -181,7 +181,7 @@ export default function IntegrationsContent() {
                   onClick={(e) => scrollToSection(e, "channels")}
                   className="inline-block px-5 sm:px-6 py-2.5 sm:py-3 rounded-xl border border-accent-2/50 bg-transparent text-accent-2 hover:text-main font-sans text-sm sm:text-base font-semibold hover:bg-accent-2 transition-colors relative z-10 cursor-pointer"
                 >
-                  Connects with 12 Channels
+                  Connects with 10 Channels
                 </Link>
               </motion.div>
             </div>
@@ -194,7 +194,7 @@ export default function IntegrationsContent() {
         <CrmPartnersSection />
       </div>
 
-      {/* 12 Channels Coverage and Integrations Grid */}
+      {/* 10 Channels Coverage and Integrations Grid */}
       <div id="channels" className="w-full">
         <ChannelsGrid />
       </div>

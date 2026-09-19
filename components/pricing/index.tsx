@@ -3,9 +3,13 @@
 import {
   ArrowRight,
   ShieldCheck,
-  Sparkles,
-  CheckCircle,
   LayersPlus,
+  HelpCircle,
+  PhoneCall,
+  Calendar,
+  Database,
+  MapPin,
+  CircleCheckBig,
   ExternalLink,
 } from "lucide-react";
 import Link from "next/link";
@@ -13,14 +17,14 @@ import { motion } from "motion/react";
 
 interface Plan {
   name: string;
-  price: string;
-  setup: string;
-  bookings: string;
-  convos: string;
+  tagline: string;
+  foundingPrice: string;
+  regularPrice: string;
+  foundingSetup: string;
+  regularSetup: string;
+  bookings: number;
+  convos: number;
   locations: string;
-  sources: string;
-  crms: string;
-  calls: string;
   popular: boolean;
 }
 
@@ -28,45 +32,45 @@ export default function Pricing() {
   const plans: Plan[] = [
     {
       name: "Launch",
-      price: "$997",
-      setup: "$1,997",
-      bookings: "100",
-      convos: "300",
-      locations: "3",
-      sources: "3",
-      crms: "1",
-      calls: "10",
+      tagline: "Best for a single-location local business.",
+      foundingPrice: "$247",
+      regularPrice: "$497",
+      foundingSetup: "$598",
+      regularSetup: "$1,198",
+      bookings: 50,
+      convos: 100,
+      locations: "Single location",
       popular: false,
     },
     {
       name: "Scale",
-      price: "$1,997",
-      setup: "$3,997",
-      bookings: "225",
-      convos: "675",
-      locations: "6",
-      sources: "6",
-      crms: "2",
-      calls: "20",
+      tagline: "Best for local businesses running 2 to 5 locations.",
+      foundingPrice: "$397",
+      regularPrice: "$797",
+      foundingSetup: "$798",
+      regularSetup: "$1,598",
+      bookings: 100,
+      convos: 200,
+      locations: "Up to 5 locations",
       popular: true,
     },
     {
       name: "Growth",
-      price: "$2,997",
-      setup: "$5,997",
-      bookings: "350",
-      convos: "1,050",
-      locations: "10",
-      sources: "12",
-      crms: "3",
-      calls: "30",
+      tagline: "Best for local businesses running 6 to 10 locations.",
+      foundingPrice: "$497",
+      regularPrice: "$997",
+      foundingSetup: "$998",
+      regularSetup: "$1,998",
+      bookings: 150,
+      convos: 300,
+      locations: "Up to 10 locations",
       popular: false,
     },
   ];
 
   return (
     <section
-      className="pt-8 md:pt-18 overflow-x-clip relative w-full"
+      className="pt-8 md:pt-16 overflow-x-clip relative w-full"
       id="pricing"
     >
       <div className="mx-auto max-w-7xl w-full z-10">
@@ -79,386 +83,333 @@ export default function Pricing() {
               viewport={{ once: true }}
               transition={{
                 duration: 0.5,
-                delay: index * 0.25,
+                delay: index * 0.2,
                 ease: "easeOut",
               }}
               key={plan.name}
-              className={`rounded-3xl p-5 sm:p-7 md:p-8 flex flex-col justify-between relative transition-all duration-300 ${
+              className={`rounded-3xl p-6 sm:p-7 md:p-8 flex flex-col justify-between relative transition-all duration-300 ${
                 plan.popular
-                  ? "bg-bg/70 scale-99 md:scale-100 shadow-xl ring-1 ring-success-dark md:-mt-4 md:mb-4"
-                  : "bg-surface border border-border shadow-lg"
+                  ? "bg-bg/80 scale-99 md:scale-100 shadow-lg ring-2 ring-brand md:-mt-3 md:mb-3"
+                  : "bg-surface border border-border shadow-md"
               }`}
             >
               {/* Popular flag */}
               {plan.popular && (
-                <div className="group absolute -top-3.5 left-1/2 -translate-x-1/2 z-30 cursor-pointer">
-                  <span className="mt-px bg-success-dark text-white text-[11px] sm:text-xs font-sans font-bold tracking-wider uppercase px-3.5 sm:px-4 py-1 rounded-full shadow-sm flex items-center gap-1 transition-all">
+                <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 z-30">
+                  <span className="bg-brand text-white text-[11px] sm:text-xs font-sans font-bold tracking-wider uppercase px-4 py-1 rounded-full shadow-md flex items-center gap-1">
                     ★ Most popular
                   </span>
-
-                  {/* Fancy Tooltip */}
-                  <div className="absolute bottom-full left-1/2 -translate-x-1/2 mb-3 w-[90vw] max-w-md md:w-xl p-3.5 sm:p-4 rounded-2xl bg-muted backdrop-blur-md border border-muted/60 text-white shadow-2xl opacity-0 scale-95 pointer-events-none group-hover:opacity-100 group-hover:scale-100 group-hover:pointer-events-auto transition-all duration-200 ease-out z-50 text-left">
-                    <p className="text-xs sm:text-sm md:text-base text-white font-normal leading-snug tracking-normal normal-case">
-                      Scale is chosen by 3 to 6 location operators who want
-                      headroom for growth without jumping to Growth-tier
-                      pricing. The 225 booked appointments cover most busy
-                      single-trade businesses.
-                    </p>
-                    {/* Tooltip Arrow */}
-                    <div className="absolute -bottom-1.5 left-1/2 -translate-x-1/2 w-3 h-3 bg-muted border-r border-b border-muted/60 rotate-45" />
-                  </div>
                 </div>
               )}
 
               <div>
                 {/* Plan Header */}
-                <div className="text-left mb-4 sm:mb-6">
-                  <h3 className="text-2xl sm:text-3xl md:text-4xl font-serif font-bold mb-1 sm:mb-2 text-main">
-                    {plan.name}
-                  </h3>
-                  <div className="flex items-baseline gap-1 mt-2 sm:mt-3">
-                    <span className="text-3xl sm:text-4xl md:text-5xl font-serif font-bold text-main">
-                      US{plan.price}
-                    </span>
-                    <span className="text-xs sm:text-sm text-muted">
-                      / month
-                    </span>
-                  </div>
-                  <div className="mt-4 sm:mt-6 pt-4 sm:pt-6 border-t border-border text-left">
-                    <div className="flex justify-between mb-1 sm:mb-1.5">
-                      <p className="inline-flex items-center gap-1.25 text-base sm:text-lg font-semibold text-main">
-                        <Sparkles className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-brand shrink-0" />
-                        One-time setup for US{plan.setup}.
-                      </p>
-                    </div>
-                    <p
-                      className={`text-xs sm:text-sm ${plan.popular ? "text-main" : "text-muted"} leading-relaxed`}
+                <div className="text-left mb-5">
+                  <div className="flex items-center justify-start gap-2">
+                    <h3 className="text-2xl sm:text-3xl font-serif font-bold text-main">
+                      {plan.name}
+                    </h3>
+                    <Link
+                      href="#founding-offer"
+                      className="text-xs font-semibold px-2.5 py-1 rounded-full bg-success/10 border border-success/30 text-success-dark"
                     >
-                      Covers the full custom build: your channels, your
-                      calendar, your CRM, and a qualification playbook written
-                      around your actual services and locations. We test it live
-                      with you before it ever answers a real customer.
+                      Founding Offer
+                    </Link>
+                  </div>
+                  <p className="text-xs sm:text-sm text-muted mt-1">
+                    {plan.tagline}
+                  </p>
+
+                  {/* Pricing Display */}
+                  <div className="mt-4 pt-4 border-t border-border">
+                    <div className="flex items-baseline gap-2">
+                      <span className="text-4xl sm:text-5xl font-serif font-bold text-main">
+                        {plan.foundingPrice}
+                      </span>
+                      <span className="text-md md:text-lg text-muted line-through">
+                        {plan.regularPrice}
+                      </span>
+                      <span className="text-md md:text-lg text-muted">
+                        / month
+                      </span>
+                    </div>
+                    <p className="text-xs md:text-sm text-brand font-medium mt-1">
+                      Founding monthly fees locked-in for 12 months
                     </p>
+                  </div>
+
+                  {/* Setup Fee */}
+                  <div className="mt-3 py-2 px-3 rounded-xl bg-surface-2/20 border border-border text-sm sm:text-base text-main">
+                    <span className="text-main font-semibold">
+                      One-time setup fee:{" "}
+                    </span>
+                    <span className="line-through text-muted mr-1 font-semibold">
+                      {plan.regularSetup}
+                    </span>
+                    <b className="text-red-500 font-bold">
+                      {plan.foundingSetup}
+                    </b>
+                    <span className="text-main/85 text-xs md:text-sm block mt-0.5 leading-snug">
+                      Covers a dedicated local number, integration with all lead
+                      sources & your CRM, AI-powered workflows, and testing
+                      before going live.
+                    </span>
                   </div>
                 </div>
 
-                {/* Features Specifications */}
-                <div className="space-y-2.5 sm:space-y-3.5 my-3 sm:my-4 border-t border-border py-4 sm:py-6 text-xs sm:text-sm text-main">
-                  <div className="flex justify-between items-center">
-                    <span className="text-muted">
-                      Booked appointments* / mo
-                    </span>
-                    <span className="font-sans font-bold text-brand bg-brand/5 px-2 py-0.5 rounded">
-                      Max. {plan.bookings}
-                    </span>
+                {/* Plain-English Features Checklist */}
+                <div className="space-y-3 my-4 border-t border-border pt-5 pb-2 text-xs sm:text-sm text-main">
+                  {/* Primary Focus: Booked Jobs */}
+                  <div className="flex items-start gap-2.5 py-1.5 px-3.5 rounded-xl bg-success-dark/5 border border-success-dark/15">
+                    <Calendar className="w-4 h-4 text-success-dark shrink-0 mt-1.25" />
+                    <div>
+                      <span className="font-bold text-main text-sm sm:text-base">
+                        Up to {plan.bookings} booked jobs / month
+                      </span>
+                      <span className="text-xs text-muted block">
+                        Scheduled directly onto your calendar & CRM
+                      </span>
+                    </div>
                   </div>
-                  <div className="flex justify-between items-center">
-                    <span className="text-muted">Conversations* / mo</span>
-                    <span className="font-sans font-semibold">
-                      Max. {plan.convos}
-                    </span>
+
+                  {/* Secondary: Customer Conversations */}
+                  <div className="flex items-start gap-2.5">
+                    <CircleCheckBig className="w-4 h-4 text-success-dark shrink-0 mt-0.5" />
+                    <div>
+                      <span className="font-semibold text-main">
+                        Up to {plan.convos} conversations / month
+                      </span>
+                      <span className="text-xs text-muted block">
+                        Distributed across calls, texts, DMs, and chat
+                      </span>
+                    </div>
                   </div>
-                  <div className="flex justify-between items-center">
-                    <span className="text-muted">Locations included</span>
-                    <span className="font-sans font-semibold">
-                      Up to {plan.locations}
-                    </span>
+
+                  {/* 24/7 Answering */}
+                  <div className="flex items-start gap-2.5">
+                    <PhoneCall className="w-4 h-4 text-success-dark shrink-0 mt-0.75" />
+                    <div>
+                      <span className="font-semibold text-main">
+                        24/7 answering on all lead sources
+                      </span>
+                      <span className="text-xs text-muted block">
+                        Calls, texts, website chat, DMs, and web forms
+                      </span>
+                    </div>
                   </div>
-                  <div className="flex justify-between items-center">
-                    <span className="text-muted">Lead sources</span>
-                    <span className="font-sans font-semibold">
-                      Up to {plan.sources}
-                    </span>
+
+                  {/* CRM Integration */}
+                  <div className="flex items-start gap-2.5">
+                    <Database className="w-4 h-4 text-success-dark shrink-0 mt-0.5" />
+                    <div>
+                      <span className="font-semibold text-main">
+                        1 CRM connection + free Google Sheet
+                      </span>
+                      <span className="text-xs text-muted block">
+                        Jobber, ServiceTitan, HubSpot, and 35+ others
+                      </span>
+                    </div>
                   </div>
-                  <div className="flex justify-between items-center">
-                    <span className="text-muted">
-                      CRM integrations<sup>#</sup>
-                    </span>
-                    <span className="font-sans font-semibold">
-                      Up to {plan.crms} + GS
-                    </span>
+
+                  {/* Locations */}
+                  <div className="flex items-start gap-2.5">
+                    <MapPin className="w-4 h-4 text-success-dark shrink-0 mt-0.5" />
+                    <div>
+                      <span className="font-semibold text-main">
+                        {plan.locations}
+                      </span>
+
+                      {plan.convos > 100 ? (
+                        <span className="text-xs text-muted block">
+                          Servicing multiple locations or job sites
+                        </span>
+                      ) : (
+                        <span className="text-xs text-muted block">
+                          Servicing single location or job site
+                        </span>
+                      )}
+                    </div>
                   </div>
-                  <div className="flex justify-between items-center">
-                    <span className="text-muted">Concurrent call lines</span>
-                    <span className="font-sans font-semibold">
-                      Max. {plan.calls}
-                    </span>
-                  </div>
-                  <div className="flex justify-between items-center">
-                    <span className="text-muted">Languages supported</span>
-                    <span className="font-sans font-semibold">75+</span>
+
+                  {/* Clear Overage Terms */}
+                  <div className="pt-3 border-t border-border text-xs md:text-sm text-muted space-y-1">
+                    <div className="flex justify-between">
+                      <span>Extra booked job</span>
+                      <b className="text-main font-semibold">$10/job</b>
+                    </div>
+                    <div className="flex justify-between">
+                      <span>Extra conversation (past {plan.convos})</span>
+                      <b className="text-main font-semibold">$2.50/convo</b>
+                    </div>
                   </div>
                 </div>
               </div>
 
               {/* Action Buttons */}
-              <div className="space-y-2 pt-2">
+              <div className="space-y-2">
                 <Link
                   href="/book-a-call"
-                  className={`w-full flex items-center justify-center gap-2 font-semibold text-base sm:text-lg px-4 sm:px-6 py-2.5 sm:py-3 rounded-xl transition-all duration-200 text-center cursor-pointer ${
+                  className={`w-full flex items-center justify-center gap-2 font-semibold text-base px-4 py-3 rounded-xl transition-all duration-200 text-center cursor-pointer ${
                     plan.popular
                       ? "bg-brand hover:bg-transparent text-white hover:text-brand border border-brand shadow-lg"
                       : "bg-transparent border border-muted/50 text-main hover:text-white hover:bg-brand"
                   }`}
                 >
-                  Get Started with {plan.name}
+                  Get started with {plan.name}
                   <ArrowRight className="w-4 h-4" />
                 </Link>
                 <Link
                   href="/pricing#roi-calculator"
-                  className="w-full inline-flex items-center font-semibold justify-center text-sm md:text-[15px] underline underline-offset-2 hover:text-brand text-main transition-colors py-1.5 sm:py-2 text-center cursor-pointer"
+                  className="w-full inline-flex items-center font-semibold justify-center text-xs md:text-sm underline underline-offset-2 hover:text-brand text-muted transition-colors py-1 text-center cursor-pointer"
                 >
-                  Calculate Your ROI First
+                  Calculate your approximate return
                 </Link>
               </div>
             </motion.div>
           ))}
         </div>
 
-        {/* Public Guarantee */}
+        {/* 30-Day Performance Guarantee */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5, ease: "easeOut" }}
-          className="p-4 sm:p-6 bg-brand/5 border border-brand/20 rounded-2xl text-left"
+          className="p-5 sm:p-6 bg-brand/5 border border-brand/20 rounded-2xl text-left mb-8"
         >
-          <p className="text-base md:text-lg text-main font-medium leading-relaxed">
-            <span className="font-bold text-brand">
-              First 30-day Performance Guarantee.
-              <sup className="text-xs">##</sup>
-            </span>
-            <br /> We agree on an appointment target during onboarding, based on
-            your actual lead volume. If we do not hit it in your first 30 days
-            live, <b>your second month is free</b>. We keep tuning the agent in
-            the meantime until we do.
-          </p>
-        </motion.div>
-
-        {/* Add-ons & Special Request Box */}
-        <div className="gap-6 md:gap-12 border border-border bg-surface p-5 sm:p-7 md:p-8 rounded-3xl flex flex-col mt-5 sm:mt-6 md:mt-10">
-          {/* Add-ons List */}
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-50px" }}
-            transition={{ duration: 0.5, ease: "easeOut" }}
-          >
-            <h3 className="text-xl sm:text-3xl md:text-4xl font-serif text-brand font-bold mb-3 sm:mb-4 flex items-center gap-1.5">
-              <LayersPlus className="w-5 h-5 sm:w-7 sm:h-7 text-brand shrink-0" />
-              Overages & Add-ons (Set at signing)
-            </h3>
-            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 sm:gap-4 text-xs sm:text-sm">
-              <div className="p-3.5 sm:p-4 bg-bg/70 border border-border/60 rounded-xl">
-                <div className="font-semibold text-main text-sm sm:text-base">
-                  Extra Booked Appointments*
-                </div>
-                <div className="text-brand font-sans font-bold mt-1">
-                  $15{" "}
-                  <span className="text-xs sm:text-sm text-muted opacity-85">
-                    per appointment
-                  </span>
-                </div>
-              </div>
-              <div className="p-3.5 sm:p-4 bg-bg/70 border border-border/60 rounded-xl">
-                <div className="font-semibold text-main text-sm sm:text-base">
-                  Extra Conversations*
-                </div>
-                <div className="text-brand font-sans font-bold mt-1">
-                  $5{" "}
-                  <span className="text-xs sm:text-sm text-muted opacity-85">
-                    per conversation
-                  </span>
-                </div>
-              </div>
-              <div className="p-3.5 sm:p-4 bg-bg/70 border border-border/60 rounded-xl">
-                <div className="font-semibold text-main text-sm sm:text-base">
-                  Extra Location
-                </div>
-                <div className="text-brand font-sans font-bold mt-1">
-                  $995{" "}
-                  <span className="text-xs sm:text-sm text-muted opacity-85">
-                    per location (one-time)
-                  </span>
-                </div>
-              </div>
-              <div className="p-3.5 sm:p-4 bg-bg/70 border border-border/60 rounded-xl">
-                <div className="font-semibold text-main text-sm sm:text-base">
-                  Extra Lead Source
-                </div>
-                <div className="text-brand font-sans font-bold mt-1">
-                  $195{" "}
-                  <span className="text-xs sm:text-sm text-muted opacity-85">
-                    per source (one-time)
-                  </span>
-                </div>
-              </div>
-              <div className="p-3.5 sm:p-4 bg-bg/70 border border-border/60 rounded-xl">
-                <div className="font-semibold text-main text-sm sm:text-base">
-                  Extra CRM Integration
-                </div>
-                <div className="text-brand font-sans font-bold mt-1">
-                  $495{" "}
-                  <span className="text-xs sm:text-sm text-muted opacity-85">
-                    per CRM (one-time)
-                  </span>
-                </div>
-              </div>
-              <div className="p-3.5 sm:p-4 bg-bg/70 border border-border/60 rounded-xl">
-                <div className="font-semibold text-main text-sm sm:text-base">
-                  Concurrent Call Line
-                </div>
-                <div className="text-brand font-sans font-bold mt-1">
-                  $15{" "}
-                  <span className="text-xs sm:text-sm text-muted opacity-85">
-                    / line / mo
-                  </span>
-                </div>
-              </div>
-            </div>
-          </motion.div>
-
-          {/* Special Requirements */}
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-50px" }}
-            transition={{ duration: 0.5, delay: 0.15, ease: "easeOut" }}
-          >
-            <div className="mb-6 md:mb-12 w-full mx-auto">
-              <h3 className="text-xl sm:text-3xl md:text-4xl font-serif text-brand font-bold mb-3 sm:mb-4 flex items-center gap-1.5">
-                <ShieldCheck className="w-5 h-5 sm:w-7 sm:h-7 text-brand shrink-0" />
-                <span>Enterprise or Multi-Location Franchise?</span>
-              </h3>
-              <p className="text-base md:text-lg text-main leading-snug font-medium mb-6 sm:mb-8">
-                Running more than 10 locations, or a multi-crew operation? We
-                configure zero-data-retention for high-security environments,
-                pin data to your required region, and manage custom telephony
-                routing. Multi-location billing and per-location analytics are
-                included. Per-location access controls and a unified franchise
-                dashboard are on our roadmap.
+          <div className="flex items-start gap-3">
+            <ShieldCheck className="w-6 h-6 text-brand shrink-0 mt-1" />
+            <div>
+              <p className="text-lg sm:text-2xl font-serif font-bold text-brand mb-2">
+                First 30-day performance guarantee
               </p>
+              <p className="text-base sm:text-lg text-main font-medium leading-tight mt-1">
+                We agree on a monthly appointments target at the time of
+                onboarding, based on your current incoming calls or leads
+                volume. If we don't hit it in your first 30 days after going
+                live,{" "}
+                <b>
+                  <u>your next month is free</u>
+                </b>
+                . Meanwhile we'll keep tuning & optimizing your AI front desk.{" "}
+                <Link
+                  href="/legal/sla-terms"
+                  target="_blank"
+                  className="underline text-main hover:text-brand inline-flex items-center gap-1 ml-0.5"
+                >
+                  Learn more{" "}
+                  <ExternalLink className="h-4 w-4 mt-px" strokeWidth={2.25} />
+                </Link>
+              </p>
+            </div>
+          </div>
+        </motion.div>
 
-              <ul className="grid grid-cols-1 md:grid-cols-2 gap-x-3 gap-y-2.5 sm:gap-y-3 text-xs sm:text-base md:text-[17px] text-main mb-4 font-medium">
-                <li className="flex items-center gap-2">
-                  <CheckCircle
-                    className="w-4 h-4 text-success-dark shrink-0"
-                    strokeWidth={2.5}
-                  />
-                  <span>
-                    Priority model capacity & dedicated provider access.
-                  </span>
-                </li>
-                <li className="flex items-center gap-2">
-                  <CheckCircle
-                    className="w-4 h-4 text-success-dark shrink-0"
-                    strokeWidth={2.5}
-                  />
-                  <span>
-                    Zero-data-retention: audio & transcripts purged after CRM
-                    sync.
-                  </span>
-                </li>
-                <li className="flex items-center gap-2">
-                  <CheckCircle
-                    className="w-4 h-4 text-success-dark shrink-0"
-                    strokeWidth={2.5}
-                  />
-                  <span>
-                    Get region-pinned hosting for US or EU data residency.
-                  </span>
-                </li>
-                <li className="flex items-center gap-2">
-                  <CheckCircle
-                    className="w-4 h-4 text-success-dark shrink-0"
-                    strokeWidth={2.5}
-                  />
-                  <span>
-                    Multi-location billing: one invoice, shared quotas across
-                    all locations.
-                  </span>
-                </li>
-                <li className="flex items-center gap-2 opacity-85">
-                  <Sparkles
-                    className="w-4 h-4 text-accent shrink-0"
-                    strokeWidth={2.25}
-                  />
-                  <span>
-                    [Coming soon] Per-location access controls for branch
-                    managers.
-                  </span>
-                </li>
-                <li className="flex items-center gap-2 opacity-85">
-                  <Sparkles
-                    className="w-4 h-4 text-accent shrink-0"
-                    strokeWidth={2.25}
-                  />
-                  <span>
-                    [Coming soon] Unified franchise dashboard across multiple
-                    brands.
-                  </span>
-                </li>
-              </ul>
+        {/* Overages, Add-ons & Definitions Box */}
+        <div className="border border-border bg-surface p-6 sm:p-8 rounded-3xl flex flex-col gap-6">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.4 }}
+          >
+            <h3 className="text-xl sm:text-2xl md:text-3xl font-serif text-brand font-bold mb-2 flex items-center gap-2">
+              <LayersPlus className="w-6 h-6 text-brand shrink-0" />
+              Simple overages and extras
+            </h3>
+            <p className="text-sm sm:text-base text-muted font-medium mb-6">
+              Only two extra fees exist. No per-minute phone charges and no
+              hidden fees.
+            </p>
+
+            {/* 3 Clean Rate Cards */}
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-left">
+              <div className="p-4 bg-bg/70 border border-border/80 rounded-2xl">
+                <div className="text-xs sm:text-sm text-muted font-medium">
+                  Extra booked jobs
+                </div>
+                <div className="text-2xl font-serif font-bold text-main mt-1">
+                  $10
+                </div>
+                <p className="text-xs text-muted mt-1">
+                  Per appointment scheduled past your plan allowance
+                </p>
+              </div>
+
+              <div className="p-4 bg-bg/70 border border-border/80 rounded-2xl">
+                <div className="text-xs sm:text-sm text-muted font-medium">
+                  Extra conversations
+                </div>
+                <div className="text-2xl font-serif font-bold text-main mt-1">
+                  $2.50
+                </div>
+                <p className="text-xs text-muted mt-1">
+                  Per conversation past your usage limit
+                </p>
+              </div>
+
+              <div className="p-4 bg-bg/70 border border-border/80 rounded-2xl">
+                <div className="text-xs sm:text-sm text-muted font-medium">
+                  Extra CRM connection
+                </div>
+                <div className="text-2xl font-serif font-bold text-main mt-1">
+                  $297
+                </div>
+                <p className="text-xs text-muted mt-1">
+                  One-time setup per additional CRM system
+                </p>
+              </div>
+            </div>
+          </motion.div>
+
+          {/* Plain Definitions for Business Owners */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-4 border-t border-border/70 text-left">
+            <div className="p-4 rounded-xl bg-surface-2/40 border border-border/60">
+              <div className="flex items-center gap-1.5 font-bold text-main text-sm sm:text-base mb-1">
+                <HelpCircle className="w-4 h-4 text-brand shrink-0" />
+                What counts as a booked job?
+              </div>
+              <p className="text-xs sm:text-sm text-muted leading-relaxed">
+                A booked appointment is a confirmed job on your calendar with a
+                customer name, phone number, and scheduled time. Someone who
+                calls to ask questions and hangs up without scheduling does not
+                count against your plan.
+              </p>
             </div>
 
-            <Link
-              href="/book-a-call"
-              className="md:mb-2 flex w-fit mx-auto bg-brand hover:bg-accent text-white items-center justify-center gap-2 font-semibold text-base sm:text-lg px-4 sm:px-6 py-2.5 sm:py-3 rounded-xl transition-all duration-200 text-center"
-            >
-              Book a Call for Custom Pricing
-              <ExternalLink className="h-4 w-4 sm:h-4.5 sm:w-4.5" />
-            </Link>
-          </motion.div>
-        </div>
+            <div className="p-4 rounded-xl bg-surface-2/40 border border-border/60">
+              <div className="flex items-center gap-1.5 font-bold text-main text-sm sm:text-base mb-1">
+                <HelpCircle className="w-4 h-4 text-brand shrink-0" />
+                What counts as a conversation?
+              </div>
+              <p className="text-xs sm:text-sm text-muted leading-relaxed">
+                One complete back-and-forth interaction from initial contact to
+                resolution (a phone call of any length, or an SMS/chat thread
+                within 24 hours), regardless of how many individual messages are
+                exchanged.
+              </p>
+            </div>
+          </div>
 
-        {/* Footnote explanations */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-50px" }}
-          transition={{ duration: 0.5, ease: "easeOut" }}
-          id="footnote"
-          className="text-xs sm:text-sm md:text-base text-muted text-left leading-relaxed font-medium mt-5 sm:mt-6 md:mt-10 p-3.5 sm:p-4 md:p-5 bg-surface border border-border rounded-2xl flex flex-col gap-2"
-        >
-          <p>
-            * A{" "}
-            <span className="font-semibold text-main underline">
-              conversation
-            </span>{" "}
-            is defined as one full multi-message interaction with a lead, and a{" "}
-            <span className="font-semibold text-main underline">
-              booked appointment
-            </span>{" "}
-            is when that lead schedules on your calendar. All allotments are
-            account-wide and shared dynamically across all locations. Over the
-            above stated monthly volume extra booked appointments and
-            conversations are charged at{" "}
-            <span className="font-semibold text-main">
-              $15 per booked appointment
-            </span>{" "}
-            and{" "}
-            <span className="font-semibold text-main">$5 per conversation</span>
-            .
-          </p>
-          <p className="border-t border-border/85 pt-2.5">
-            <sup>#</sup> Every plan includes{" "}
-            <span className="font-semibold text-main underline">
-              Google Sheets
-            </span>{" "}
-            as a fallback CRM integration for free, along with the mentioned
-            quota of native CRM integrations. We support 35+ CRMs including
-            Zoho, Jobber, HubSpot, Salesforce, GoHighLevel, JobNimbus, and
-            ServiceTitan.
-          </p>
-          <p className="border-t border-border/85 pt-2.5">
-            <sup>##</sup> Every call is answered in under 10 seconds while a
-            call line is available. If all of your contracted lines are busy at
-            once, new callers are queued or captured by callback. Concurrency is
-            fixed per your plan — add lines anytime at $15 per line per month.
-            The first 30-day performance guarantee is separate and applies to
-            your first deployment only.
-          </p>
-        </motion.div>
+          {/* Multi-Location / Franchise Box */}
+          <div className="p-5 rounded-2xl bg-bg/70 border border-border/80 text-left flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+            <div>
+              <p className="flex items-center gap-1.5 font-bold text-main text-sm sm:text-base mb-1">
+                <MapPin className="w-4 h-4 text-brand shrink-0" />
+                Exclusively serving 10 countries.
+              </p>
+              <p className="text-xs sm:text-sm text-muted mt-1">
+                Available for local service businesses located in the{" "}
+                <b className="text-main">
+                  United States, Canada, United Kingdom, France, Germany,
+                  Netherlands, Austria, Belgium, Ireland, and Australia
+                </b>
+                . Dedicated local phone numbers and carrier compliance are
+                tailored to each country.
+              </p>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   );

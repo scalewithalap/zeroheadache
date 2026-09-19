@@ -79,11 +79,11 @@ export default function SolutionsContent() {
             className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-3xl leading-tight md:leading-snug md:px-4"
           >
             <span className="block sm:hidden">
-              One AI agent that captures leads across every channel, answers
+              An AI front desk that captures leads across every channel, answers
               every call, and books straight into your calendar & CRM 24/7.
             </span>
             <span className="hidden sm:inline">
-              Zero Headache is one AI agent that captures leads across every
+              Zero Headache is an AI front desk that captures leads across every
               channel, answers every call, and follows up with the ones who went
               quiet. It runs 24/7, books straight into your CRM, and never sends
               a customer to voicemail.
@@ -102,7 +102,7 @@ export default function SolutionsContent() {
               href="/book-a-call"
               className="w-fit mx-auto inline-flex items-center justify-center gap-2 bg-brand text-white hover:text-brand font-semibold px-5 py-2.5 rounded-xl hover:bg-transparent border-2 border-brand transition-all duration-200 shadow-md hover:shadow-lg group text-base md:text-lg text-center cursor-pointer"
             >
-              Book a Call
+              Book a Discovery Call
               <CalendarClock className="w-4 h-4" />
             </Link>
           </motion.div>

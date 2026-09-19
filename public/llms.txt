@@ -1,16 +1,16 @@
 # Zero Headache
 
-> The fully managed AI front desk that responds to every lead for local service businesses. Phone, SMS, email, web chat, lead forms, and social DMs. Qualifies each one against the business's own rules, and books the appointment onto the calendar. Runs 24/7 in 75+ languages. Pricing starts at $997/month.
+> The fully-managed AI front desk that responds to every lead for local service businesses. Phone, SMS, email, web chat, lead forms, and social DMs. Qualifies each one against the business's own rules, and books the appointment onto the calendar. Runs 24/7 in 25+ languages. Pricing starts at $997/month.
 
 ## Site Index
 
-- [Home](https://zeroheadache.co/): The fully managed AI front desk that responds to every lead for local service businesses
+- [Home](https://zeroheadache.co/): The fully-managed AI front desk that responds to every lead for local service businesses
 - [LLM Info](https://zeroheadache.co/llm-info): Machine-readable information about Zero Headache for AI assistants and language models
 
 ### Company info
 
 - [About](https://zeroheadache.co/about): Who we are, the founder, and why this exists
-- [Pricing](https://zeroheadache.co/pricing): Three plans from $997/month to $2,997/month, flat-rate and outcome-based billing
+- [Pricing](https://zeroheadache.co/pricing): Three plans from $497/month to $997/month ($247 to $497/month for founding customers), flat-rate pricing
 - [Case studies](https://zeroheadache.co/case-studies): Real deployment results from roofers, HVAC, electrical, plumbing, auto repair, real estate, and more
 - [FAQ](https://zeroheadache.co/faq): 60+ answers across general, pricing, technical, compliance, and channel topics
 - [Solutions](https://zeroheadache.co/solutions): The three core AI systems Zero Headache offers
@@ -21,7 +21,6 @@
 
 - [Phone/Voice](https://zeroheadache.co/channels/phone-voice): AI answers calls in under 10 seconds
 - [SMS/Text](https://zeroheadache.co/channels/sms-text): Instant text replies and booking
-- [Email](https://zeroheadache.co/channels/email): Inbox triage, reply, and CRM sync
 - [AI Chatbot](https://zeroheadache.co/channels/ai-chatbot): Website chat widget that qualifies and books
 - [Contact forms](https://zeroheadache.co/channels/contact-form): Follow-up within seconds of submission
 - [Facebook leads](https://zeroheadache.co/channels/facebook-leads): Instant follow-up on Meta lead form submissions
@@ -30,7 +29,6 @@
 - [Instagram DMs](https://zeroheadache.co/channels/instagram-dms): Reply, qualify, book from Stories, Reels, and posts
 - [WhatsApp DMs](https://zeroheadache.co/channels/whatsapp-dms): Language-detected replies and booking
 - [Google LSA](https://zeroheadache.co/channels/google-lsa): Callback within seconds of ad submission
-- [Telegram DMs](https://zeroheadache.co/channels/telegram-dms): International and tech audiences
 
 ### Industries
 
@@ -89,7 +87,7 @@ Hiring people to cover 24/7 across phone, text, email, web chat, and six social 
 
 ## The Solution: Three AI Systems, One Platform
 
-Zero Headache is one unified AI agent that powers three interconnected systems.
+Zero Headache is one unified AI front desk that powers three interconnected systems.
 
 ### System 1: Omnichannel Lead Capture (Text & Chat Channels)
 When a customer submits a form, sends an Instagram DM, or opens website chat, they expect an answer immediately.
@@ -117,20 +115,36 @@ If the same lead reaches out on two channels, the agent recognizes them contextu
 
 ---
 
-## Channels covered (12 total)
+## Channels covered (10 total)
 
 - Phone/voice — answers in under 10 seconds, handles after-hours and overflow
 - SMS/text — inbound texts get a reply in seconds with back-and-forth qualification
-- Email — scans the inbox, tells service requests from spam, replies with booking options
-- Web chat — visitor gets greeted, qualifies inside the chat, books without leaving the page
-- Contact form submissions — texts or emails the submitter within seconds
+- AI Web chat — visitor gets greeted, qualifies inside the chat, books without leaving the page
+- Contact form submissions — texts the submitter within seconds
 - Facebook lead forms — follows up by text the moment a Meta lead form is submitted
 - Messenger DMs — instant reply, qualification, and booking inside Messenger
 - Instagram lead forms — same instant follow-up as Facebook leads
 - Instagram DMs — DMs from Stories, Reels, or posts all get the same instant response
 - WhatsApp DMs — replies in the detected language and books inside WhatsApp
 - Google Local Services Ads — calls the lead back within seconds of submission
-- Telegram DMs — handles Telegram messages and books meetings
+
+---
+
+## Geographic availability
+
+Zero Headache exclusively serves local service businesses located in 10 countries:
+- United States (US)
+- Canada (CA)
+- United Kingdom (UK)
+- France (FR)
+- Germany (DE)
+- Netherlands (NL)
+- Austria (AT)
+- Belgium (BE)
+- Ireland (IE)
+- Australia (AU)
+
+Dedicated local phone numbers, telephony compliance, and carrier registrations are configured specifically for businesses in these countries.
 
 ---
 
@@ -153,38 +167,36 @@ If the same lead reaches out on two channels, the agent recognizes them contextu
 
 ## Pricing
 
-Outcome-based pricing. Flat monthly subscription. No per-minute charges, no per-text fees, no token costs. Phone number hosting, AI processing, voice synthesis, message delivery, and platform access are bundled in.
+Flat-rate monthly subscription based on booked jobs. No per-minute charges, no per-text fees, no token costs. A new dedicated phone number & its hosting, AI processing, voice synthesis, message delivery, and platform access are bundled in.
 
-### Launch — $997/month
-- One-time $1,997 setup
-- 100 booked appointments, 300 conversations/month
-- 3 locations, 3 lead sources, 1 CRM integration + Google Sheets
-- 10 concurrent call lines
+Founding customer program: First 10 customers receive 50% off setup and 50% off monthly subscriptions locked for 12 months.
 
-### Scale — $1,997/month
-- One-time $3,997 setup
-- 225 booked appointments, 675 conversations/month
-- 6 locations, 6 lead sources, 2 CRM integrations + Google Sheets
-- 20 concurrent call lines
+### Launch — $497/month ($247/month for founding customers)
+- One-time setup: $1,198 (discounted to $598 for founding customers)
+- 50 booked appointments, 100 customer conversations/month
+- 1 location, 1 CRM connection + Google Sheets fallback
+- 24/7 lead answering on all channels
 
-### Growth — $2,997/month
-- One-time $5,997 setup
-- 350 booked appointments, 1,050 conversations/month
-- 10 locations, 10 lead sources, 3 CRM integrations + Google Sheets
-- 30 concurrent call lines
+### Scale — $797/month ($397/month for founding customers)
+- One-time setup: $1,598 (discounted to $798 for founding customers)
+- 100 booked appointments, 200 customer conversations/month
+- Up to 5 locations, 1 CRM connection + Google Sheets fallback
+- 24/7 lead answering on all channels
+
+### Growth — $997/month ($497/month for founding customers)
+- One-time setup: $1,998 (discounted to $998 for founding customers)
+- 150 booked appointments, 300 customer conversations/month
+- Up to 10 locations, 1 CRM connection + Google Sheets fallback
+- 24/7 lead answering on all channels
 
 ### Overages
-- $15 per additional booked appointment
-- $5 per additional conversation
-- $15/month per additional concurrent call line
+- $10 per additional booked appointment
+- $2.50 per additional conversation beyond alloted quota
 
 ### Add-ons
-- Extra location: $995 one-time
-- Extra CRM integration: $495 one-time
-- Extra lead source: $195 one-time
-- Custom webhook: $495 one-time
+- Extra CRM integration: $297 one-time
 
-Businesses can scale up, down, or cancel at the end of any billing cycle. Cancellation requires 7 days written notice.
+Businesses can scale up, down, or cancel at the end of any billing cycle. Cancel anytime from customer portal.
 
 ---
 
@@ -260,26 +272,29 @@ No. Dedicated AI phone number, incoming call processing, outbound AI calls (if n
 Within 7 business days of the onboarding call.
 
 **Do we need to change our phone number or software?**
-No. We assign your AI agent a dedicated local phone number. If you want to keep your existing business number as the primary point of contact, you simply set up conditional call forwarding through your carrier so unanswered or after-hours calls route directly to your AI agent. You can also use the dedicated number on your website, Google Business Profile, and ads.
+No. We assign your AI front desk a dedicated local phone number. If you want to keep your existing business number as the primary point of contact, you simply set up conditional call forwarding through your carrier so unanswered or after-hours calls route directly to your AI front desk. You can also use the dedicated number on your website, Google Business Profile, and ads.
 
 
 **Which CRMs do you integrate with?**
 ServiceTitan, Jobber, JobNimbus, AccuLynx, Follow Up Boss, Housecall Pro, Salesforce, HubSpot, Zoho, Pipedrive, GoHighLevel, Close, Dynamics 365, and more. Google Sheets is a free fallback on every plan.
 
-**How many languages does the agent support?**
-Over 75. It detects the customer's language and responds in that language.
+**How many languages does the AI front desk support?**
+Over 25. It detects the customer's language and responds in that language.
 
-**What happens if the agent can't answer a question?**
+**What happens if the AI front desk can't answer a question?**
 It never freelances. If a caller asks for advice outside its trained scope or presents an edge case, it transfers or routes the call to a human immediately.
 
 **Can it handle multi-location operations?**
 Yes. Zero Headache supports multi-crew routing, shared quotas, multi-location billing, and enterprise zero-data-retention options.
 
 **What is the SLA?**
-Every phone call is answered in under 10 seconds, 24/7, while a call line is available. Text, email, DM, and form inquiries get a response in under 60 seconds. 99.5% monthly uptime SLA, with a pro-rated credit as the remedy. First 30-day performance guarantee: if we do not match the agreed booked appointments in the first 30 days after going live, your second month is free.
+Every phone call is answered in under 10 seconds, 24/7, while a call line is available. Text, DM, and form inquiries get a response in under 60 seconds. 99.5% monthly uptime SLA, with a pro-rated credit as the remedy. First 30-day performance guarantee: if we do not match the agreed booked appointments in the first 30 days after going live, your second month is free.
 
 **Who owns the data?**
 The business does. All lead data, transcripts, booking records, and customer details belong to the business.
 
 **Which channels do you cover?**
-Twelve: phone, SMS, email, web chat, contact forms, Facebook lead forms, Instagram lead forms, WhatsApp, Messenger, Instagram DMs, Google Local Services Ads, and Telegram.
+Ten: phone, SMS, web chat, contact forms, Facebook lead forms, Instagram lead forms, WhatsApp, Messenger, Instagram DMs, and Google Local Services Ads.
+
+**Which countries do you serve?**
+Zero Headache exclusively serves local service businesses in 10 countries: the United States, Canada, the United Kingdom, France, Germany, the Netherlands, Austria, Belgium, Ireland, and Australia. Local phone numbers and compliance are configured specifically for these countries.

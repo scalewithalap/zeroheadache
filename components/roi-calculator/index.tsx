@@ -11,7 +11,6 @@ import {
   CircleCheckBig,
 } from "lucide-react";
 import Link from "next/link";
-import { SHOW_TESTIMONIALS } from "@/lib/feature-flags";
 
 export default function RoiCalculator({ className }: { className?: string }) {
   // Tooltip state for mobile touch & desktop hover
@@ -22,7 +21,7 @@ export default function RoiCalculator({ className }: { className?: string }) {
   };
 
   // Slider inputs
-  const [avgValue, setAvgValue] = useState(1000); // $100 to $9,500, default $1000
+  const [avgValue, setAvgValue] = useState(500); // $100 to $9,500, default $500
   const [leadsPerMonth, setLeadsPerMonth] = useState(150); // 10 to 500, default 150 leads
   const [missedPercent, setMissedPercent] = useState(30); // 5% to 80%, default 30%
   const [bookingRate, setBookingRate] = useState(50); // 10% to 90%, default 50%
@@ -34,7 +33,8 @@ export default function RoiCalculator({ className }: { className?: string }) {
   const [recoveredRevenue, setRecoveredRevenue] = useState(0);
   const [recommendedPlan, setRecommendedPlan] = useState({
     name: "Launch",
-    price: 997,
+    price: 497,
+    foundingPrice: 247,
   });
   const [roiMultiple, setRoiMultiple] = useState(0);
 
@@ -55,17 +55,16 @@ export default function RoiCalculator({ className }: { className?: string }) {
     const recRev = Math.round(bookings * avgValue);
     setRecoveredRevenue(recRev);
 
-    // 5. Select recommended plan based on monthly leads capacity (estimating 2 conversations per lead)
-    const estimatedConversations = leadsPerMonth * 2.0;
-    let plan = { name: "Launch", price: 997 };
-    if (estimatedConversations > 300 && estimatedConversations <= 675) {
-      plan = { name: "Scale", price: 1997 };
-    } else if (estimatedConversations > 675) {
-      plan = { name: "Growth", price: 2997 };
+    // 5. Select recommended plan based on recovered monthly booked jobs
+    let plan = { name: "Launch", price: 497, foundingPrice: 247 };
+    if (bookings > 50 && bookings <= 100) {
+      plan = { name: "Scale", price: 797, foundingPrice: 397 };
+    } else if (bookings > 100) {
+      plan = { name: "Growth", price: 997, foundingPrice: 497 };
     }
     setRecommendedPlan(plan);
 
-    // 6. Calculate Z-return multiple
+    // 6. Calculate return multiple
     const roi = parseFloat((recRev / plan.price).toFixed(1));
     setRoiMultiple(isNaN(roi) ? 0 : roi);
   }, [avgValue, leadsPerMonth, missedPercent, bookingRate]);
@@ -611,72 +610,29 @@ export default function RoiCalculator({ className }: { className?: string }) {
           </motion.div>
         </div>
 
-        {/* Bottom Callout: Guarantee Callout (when SHOW_TESTIMONIALS is true) vs Founding Customer Program (when false) */}
-        {SHOW_TESTIMONIALS ? (
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: 0.3 }}
-            className="mt-6 md:mt-8 w-full"
-          >
-            <div className="shadow-sm bg-surface border border-border rounded-2xl md:rounded-3xl p-5 md:p-6 flex flex-col md:flex-row md:items-center gap-4 text-start">
-              <div className="shrink-0 w-11 h-11 md:w-12 md:h-12 rounded-full bg-success-dark/5 border border-success-dark/20 flex items-center justify-center text-success-dark">
-                <TrendingUp className="w-5.5 h-5.5 md:w-6 md:h-6" />
-              </div>
-              <p className="text-base md:text-lg text-main font-medium leading-tight md:leading-snug">
-                <span className="font-semibold text-brand">
-                  AI agents have recovered an average of $42,000+ in lost annual
-                  revenue for businesses like yours.
-                </span>{" "}
-                <br className="inline md:hidden" />
-                They achieve this by answering after-hours calls, following up
-                with leads instantly, and scheduling appointments automatically.
-              </p>
+        {/* Bottom Callout: Guarantee Callout (when FOUNDING_MODE_ACTIVE is true) vs Founding Customer Program (when false) */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5, delay: 0.3 }}
+          className="mt-6 md:mt-8 w-full"
+        >
+          <div className="shadow-sm bg-surface border border-border rounded-2xl md:rounded-3xl p-5 md:p-6 flex flex-col md:flex-row md:items-center gap-4 text-start">
+            <div className="shrink-0 w-11 h-11 md:w-12 md:h-12 rounded-full bg-success-dark/5 border border-success-dark/20 flex items-center justify-center text-success-dark">
+              <TrendingUp className="w-5.5 h-5.5 md:w-6 md:h-6" />
             </div>
-          </motion.div>
-        ) : (
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: 0.3 }}
-            className="mt-6 md:mt-8 w-full"
-          >
-            <div className="shadow-sm bg-surface border border-border rounded-2xl md:rounded-3xl p-5 md:p-6 flex flex-col md:flex-row md:items-center justify-between gap-5 md:gap-6 text-start">
-              <div className="flex items-start md:items-center gap-4">
-                <div className="shrink-0 w-11 h-11 md:w-12 md:h-12 rounded-full bg-brand/10 border border-brand/20 flex items-center justify-center text-brand">
-                  <Sparkles className="w-5.5 h-5.5 md:w-6 md:h-6" />
-                </div>
-                <div>
-                  <p className="text-lg sm:text-xl md:text-3xl font-serif italic font-bold text-main leading-tight mb-1">
-                    Hurry! Zero-dollar setup fee for our first 10 customers.
-                  </p>
-                  <p className="text-sm sm:text-base text-muted font-medium leading-tight md:leading-snug md:pr-8">
-                    We set up your AI front desk, assign your dedicated local
-                    phone number, configure call forwarding, and launch
-                    everything with zero upfront fees. In return, we just ask
-                    for your honest feedback, a quick testimonial, and a handful
-                    of references once the bookings start coming in.
-                  </p>
-                </div>
-              </div>
-
-              <div className="flex flex-col gap-1 items-center shrink-0 w-full md:w-auto">
-                <Link
-                  href="/pricing"
-                  className="w-full md:w-auto inline-flex items-center justify-center gap-2 bg-brand text-white hover:text-brand font-semibold px-5 py-2.5 sm:px-6 sm:py-2.75 rounded-xl hover:bg-transparent border-2 border-brand transition-all duration-200 shadow-sm hover:shadow-md text-base cursor-pointer group whitespace-nowrap"
-                >
-                  <span>Explore Pricing</span>
-                  <ArrowRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5" />
-                </Link>
-                <span className="text-xs sm:text-sm text-muted font-medium">
-                  Limited spots left
-                </span>
-              </div>
-            </div>
-          </motion.div>
-        )}
+            <p className="text-base md:text-lg text-main font-medium leading-tight md:leading-snug">
+              <span className="font-semibold text-brand">
+                Industry studies show AI receptionists have recovered an average
+                of $42,000+ in lost annual revenue for businesses like yours.
+              </span>{" "}
+              <br className="inline md:hidden" />
+              They achieve this by answering after-hours calls, following up
+              with leads instantly, and scheduling appointments automatically.
+            </p>
+          </div>
+        </motion.div>
       </div>
     </section>
   );

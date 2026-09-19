@@ -2,13 +2,7 @@
 
 import React from "react";
 import { motion } from "motion/react";
-import {
-  Phone,
-  MessageCircle,
-  Mail,
-  Form,
-  BotMessageSquare,
-} from "lucide-react";
+import { Phone, MessageCircle, Form, BotMessageSquare } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -37,8 +31,8 @@ export default function ChannelsGrid() {
       bgImage:
         "https://images.pexels.com/photos/23496956/pexels-photo-23496956.jpeg",
       gradient: "from-teal-900/95 via-teal-900/60 to-teal-500/20",
-      colSpan: "md:col-span-2 md:col-span-2",
-      rowSpan: "md:row-span-1 md:row-span-1",
+      colSpan: "md:col-span-2",
+      rowSpan: "md:row-span-1",
     },
     {
       slug: "sms-text",
@@ -50,34 +44,8 @@ export default function ChannelsGrid() {
       bgImage:
         "https://images.pexels.com/photos/7968334/pexels-photo-7968334.jpeg",
       gradient: "from-indigo-900/95 via-indigo-900/60 to-indigo-500/20",
-      colSpan: "md:col-span-1 md:col-span-1",
-      rowSpan: "md:row-span-2 md:row-span-2",
-    },
-    {
-      slug: "email",
-      name: "Email",
-      eyebrow: "EMAIL",
-      icon: <Mail className="w-5 h-5 text-white" />,
-      description:
-        "Scan incoming emails and respond with appointment links immediately.",
-      bgImage:
-        "https://images.pexels.com/photos/8284724/pexels-photo-8284724.jpeg",
-      gradient: "from-purple-900/95 via-purple-900/60 to-purple-500/20",
-      colSpan: "md:col-span-1 md:col-span-1",
-      rowSpan: "md:row-span-1 md:row-span-1",
-    },
-    {
-      slug: "ai-chatbot",
-      name: "AI Chatbot on Website",
-      eyebrow: "CHATBOT",
-      icon: <BotMessageSquare className="w-5 h-5 text-white" />,
-      description:
-        "Engage website visitors immediately before they bounce to competitors.",
-      bgImage:
-        "https://cdn.dribbble.com/userupload/47520800/file/efab2740fcce00496bcc843c685fdb4a.png?resize=1504x1128&vertical=center",
-      gradient: "from-sky-900/95 via-sky-900/60 to-sky-500/20",
-      colSpan: "md:col-span-2 md:col-span-2",
-      rowSpan: "md:row-span-1 md:row-span-1",
+      colSpan: "md:col-span-1",
+      rowSpan: "md:row-span-2",
     },
     {
       slug: "messenger-dms",
@@ -99,21 +67,34 @@ export default function ChannelsGrid() {
       bgImage:
         "https://images.pexels.com/photos/5426409/pexels-photo-5426409.jpeg",
       gradient: "from-cyan-900/95 via-cyan-900/60 to-cyan-500/20",
-      colSpan: "md:col-span-1 md:col-span-1",
-      rowSpan: "md:row-span-1 md:row-span-1",
+      colSpan: "md:col-span-1",
+      rowSpan: "md:row-span-1",
+    },
+    {
+      slug: "ai-chatbot",
+      name: "AI Chatbot",
+      eyebrow: "CHATBOT",
+      icon: <BotMessageSquare className="w-5 h-5 text-white" />,
+      description:
+        "Engage website visitors immediately before they bounce to competitors.",
+      bgImage:
+        "https://cdn.dribbble.com/userupload/47520800/file/efab2740fcce00496bcc843c685fdb4a.png?resize=1504x1128&vertical=center",
+      gradient: "from-sky-900/95 via-sky-900/60 to-sky-500/20",
+      colSpan: "md:col-span-1",
+      rowSpan: "md:row-span-1",
     },
     {
       slug: "contact-form",
-      name: "Contact Form on Website",
-      eyebrow: "FORM",
+      name: "Contact Form",
+      eyebrow: "WEB FORM",
       icon: <Form className="w-5 h-5 text-white" />,
       description:
-        "Auto-follow up via text/email within seconds of submission.",
+        "Auto-follow up via call or text message within seconds of submission.",
       bgImage:
         "https://images.unsplash.com/photo-1423666639041-f56000c27a9a?q=80&w=1174&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       gradient: "from-purple-900/95 via-purple-900/60 to-purple-500/20",
-      colSpan: "md:col-span-2 md:col-span-2",
-      rowSpan: "md:row-span-1 md:row-span-1",
+      colSpan: "md:col-span-1",
+      rowSpan: "md:row-span-1",
     },
     {
       slug: "facebook-leads",
@@ -135,99 +116,8 @@ export default function ChannelsGrid() {
       bgImage:
         "https://images.pexels.com/photos/3850254/pexels-photo-3850254.jpeg",
       gradient: "from-blue-900/95 via-blue-900/60 to-blue-500/20",
-      colSpan: "md:col-span-1 md:col-span-1",
-      rowSpan: "md:row-span-2 md:row-span-2",
-    },
-    {
-      slug: "instagram-dms",
-      name: "Instagram DMs",
-      eyebrow: "SOCIAL",
-      icon: (
-        <div className="relative w-5 h-5 flex items-center justify-center">
-          <Image
-            src="/logos/instagram.svg"
-            alt="Instagram"
-            fill
-            sizes="20px"
-            className="object-contain brightness-0 invert"
-          />
-        </div>
-      ),
-      description:
-        "Turn social media DMs and comments into booked calendar entries.",
-      bgImage:
-        "https://images.pexels.com/photos/15189496/pexels-photo-15189496.jpeg",
-      gradient: "from-pink-900/95 via-pink-900/60 to-pink-500/20",
-      colSpan: "md:col-span-1 md:col-span-1",
-      rowSpan: "md:row-span-1 md:row-span-1",
-    },
-    {
-      slug: "google-lsa",
-      name: "Google LSA",
-      eyebrow: "ADS",
-      icon: (
-        <div className="relative w-5 h-5 flex items-center justify-center">
-          <Image
-            src="/logos/google.svg"
-            alt="Google LSA"
-            fill
-            sizes="23px"
-            className="object-contain brightness-0 invert"
-          />
-        </div>
-      ),
-      description:
-        "Qualify and book Local Services Ads leads with immediate AI phone calls.",
-      bgImage:
-        "https://images.pexels.com/photos/4050291/pexels-photo-4050291.jpeg",
-      gradient: "from-amber-900/95 via-amber-900/60 to-amber-500/20",
-      colSpan: "md:col-span-2 md:col-span-2",
-      rowSpan: "md:row-span-1 md:row-span-1",
-    },
-    {
-      slug: "telegram-dms",
-      name: "Telegram DMs",
-      eyebrow: "CHAT",
-      icon: (
-        <div className="relative w-5 h-5 flex items-center justify-center">
-          <Image
-            src="/logos/telegram.svg"
-            alt="Telegram"
-            fill
-            sizes="20px"
-            className="object-contain brightness-0 invert"
-          />
-        </div>
-      ),
-      description: "Answer and book Telegram DMs the moment they come in.",
-      bgImage:
-        "https://images.pexels.com/photos/16841808/pexels-photo-16841808.jpeg",
-      gradient: "from-sky-900/95 via-sky-900/60 to-sky-500/20",
-      colSpan: "md:col-span-1 md:col-span-1",
-      rowSpan: "md:row-span-1 md:row-span-1",
-    },
-    {
-      slug: "instagram-leads",
-      name: "Instagram Leads Form",
-      eyebrow: "SOCIAL",
-      icon: (
-        <div className="relative w-5 h-5 flex items-center justify-center">
-          <Image
-            src="/logos/instagram.svg"
-            alt="Instagram"
-            fill
-            sizes="20px"
-            className="object-contain brightness-0 invert"
-          />
-        </div>
-      ),
-      description:
-        "Instagram ad leads get a reply within seconds, qualified and booked before they scroll away.",
-      bgImage:
-        "https://images.pexels.com/photos/27552013/pexels-photo-27552013.jpeg",
-      gradient: "from-fuchsia-900/95 via-fuchsia-900/60 to-fuchsia-500/20",
-      colSpan: "md:col-span-2 md:col-span-2",
-      rowSpan: "md:row-span-1 md:row-span-1",
+      colSpan: "md:col-span-1",
+      rowSpan: "md:row-span-2",
     },
     {
       slug: "whatsapp-dms",
@@ -249,8 +139,77 @@ export default function ChannelsGrid() {
       bgImage:
         "https://images.pexels.com/photos/267392/pexels-photo-267392.jpeg",
       gradient: "from-emerald-900/95 via-emerald-900/60 to-emerald-500/20",
-      colSpan: "md:col-span-2 md:col-span-2",
-      rowSpan: "md:row-span-1 md:row-span-1",
+      colSpan: "md:col-span-2",
+      rowSpan: "md:row-span-1",
+    },
+    {
+      slug: "instagram-dms",
+      name: "Instagram DMs",
+      eyebrow: "SOCIAL",
+      icon: (
+        <div className="relative w-5 h-5 flex items-center justify-center">
+          <Image
+            src="/logos/instagram.svg"
+            alt="Instagram"
+            fill
+            sizes="20px"
+            className="object-contain brightness-0 invert"
+          />
+        </div>
+      ),
+      description:
+        "Turn social media DMs and comments into booked calendar entries.",
+      bgImage:
+        "https://images.pexels.com/photos/15189496/pexels-photo-15189496.jpeg",
+      gradient: "from-pink-900/95 via-pink-900/60 to-pink-500/20",
+      colSpan: "md:col-span-1",
+      rowSpan: "md:row-span-1",
+    },
+    {
+      slug: "google-lsa",
+      name: "Google LSA",
+      eyebrow: "ADS",
+      icon: (
+        <div className="relative w-5 h-5 flex items-center justify-center">
+          <Image
+            src="/logos/google.svg"
+            alt="Google LSA"
+            fill
+            sizes="23px"
+            className="object-contain brightness-0 invert"
+          />
+        </div>
+      ),
+      description:
+        "Qualify and book Local Services Ads leads with immediate AI phone calls.",
+      bgImage:
+        "https://images.pexels.com/photos/4050291/pexels-photo-4050291.jpeg",
+      gradient: "from-amber-900/95 via-amber-900/60 to-amber-500/20",
+      colSpan: "md:col-span-2",
+      rowSpan: "md:row-span-1",
+    },
+    {
+      slug: "instagram-leads",
+      name: "Instagram Leads Form",
+      eyebrow: "SOCIAL",
+      icon: (
+        <div className="relative w-5 h-5 flex items-center justify-center">
+          <Image
+            src="/logos/instagram.svg"
+            alt="Instagram"
+            fill
+            sizes="20px"
+            className="object-contain brightness-0 invert"
+          />
+        </div>
+      ),
+      description:
+        "Instagram ad leads get a reply within seconds, qualified and booked before they scroll away.",
+      bgImage:
+        "https://images.pexels.com/photos/27552013/pexels-photo-27552013.jpeg",
+      gradient: "from-fuchsia-900/95 via-fuchsia-900/60 to-fuchsia-500/20",
+      colSpan: "md:col-span-2",
+      rowSpan: "md:row-span-1",
     },
   ];
 
@@ -271,7 +230,7 @@ export default function ChannelsGrid() {
           >
             <div className="h-px w-8 bg-brand/30" />
             <p className="text-xs md:text-sm font-sans font-medium uppercase tracking-widest text-brand">
-              Twelve channels, one AI
+              Ten channels, one AI
             </p>
             <div className="h-px w-8 bg-brand/30" />
           </motion.div>
@@ -294,14 +253,14 @@ export default function ChannelsGrid() {
             transition={{ duration: 0.25, delay: 0.2 }}
             className="text-base md:text-lg leading-tight text-muted md:leading-snug font-medium mx-auto max-w-5xl md:px-6"
           >
-            Your customers do not just call anymore. They text, DM, email, and
-            fill out forms, and they expect an answer now. We cover 12 inbound
-            channels with the same AI, the same qualification, the same instant
-            booking. If a lead reaches out, we answer.
+            Your customers do not just call anymore. They text, DM, and fill out
+            forms, and they expect an answer now. We cover 10 inbound channels
+            with the same AI, the same qualification, the same instant booking.
+            If a lead reaches out, we answer.
           </motion.p>
         </div>
 
-        {/* 12 Channels Bento Grid */}
+        {/* 10 Channels Bento Grid */}
         <div className="grid grid-flow-row-dense grid-cols-1 md:grid-cols-4 auto-rows-75 sm:auto-rows-70 gap-4 md:gap-6">
           {channels.map((channel, idx) => (
             <motion.div
@@ -379,8 +338,6 @@ function getHoverClass(slug: string) {
       return "hover:bg-teal-600 hover:text-white hover:border-teal-600";
     case "sms-text":
       return "hover:bg-indigo-600 hover:text-white hover:border-indigo-600";
-    case "email":
-      return "hover:bg-purple-600 hover:text-white hover:border-purple-600";
     case "ai-chatbot":
       return "hover:bg-sky-600 hover:text-white hover:border-sky-600";
     case "contact-form":
@@ -397,8 +354,6 @@ function getHoverClass(slug: string) {
       return "hover:bg-emerald-600 hover:text-white hover:border-emerald-600";
     case "google-lsa":
       return "hover:bg-amber-600 hover:text-white hover:border-amber-600";
-    case "telegram-dms":
-      return "hover:bg-sky-500 hover:text-white hover:border-sky-500";
     default:
       return "hover:bg-zinc-100 hover:text-zinc-900";
   }

@@ -74,8 +74,8 @@ export function ConnectAndGoLiveVisual() {
       radius: 180,
     },
     {
-      src: "/logos/telegram.svg",
-      name: "Telegram",
+      src: "/logos/facebook.svg",
+      name: "Facebook",
       angle: 315,
       type: "channel",
       radius: 180,
@@ -203,7 +203,7 @@ export function ConnectAndGoLiveVisual() {
           );
         })}
 
-        {/* Central AI Agent Hub */}
+        {/* Central AI Front Desk Hub */}
         <motion.div className="absolute z-20 flex flex-col items-center">
           <div className="flex flex-col items-center relative">
             <div className="relative size-24 rounded-full bg-linear-to-br from-brand to-brand/80 flex items-center justify-center  z-10">
@@ -511,7 +511,7 @@ export function AnswerAndQualifyVisual() {
                   <div className="flex items-center gap-1 mb-0.5 sm:mb-1 text-white/90">
                     <BotMessageSquare className="h-3 w-3 sm:h-3.5 sm:w-3.5" />
                     <span className="text-[9px] sm:text-[10px] font-bold uppercase tracking-wider">
-                      AI Agent
+                      AI Front Desk
                     </span>
                   </div>
                   <p className="text-[11px] sm:text-xs font-medium leading-snug min-h-fit relative wrap-break-word">

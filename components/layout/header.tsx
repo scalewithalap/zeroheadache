@@ -208,6 +208,12 @@ export default function Navbar() {
           subtitle: "CRMs & Channels",
         },
         {
+          name: "Talk to Our AI",
+          href: "/try-our-ai",
+          icon: <BotMessageSquare className="w-5 h-5 shrink-0" />,
+          subtitle: "Experience Zeha AI",
+        },
+        {
           name: "Contact Us",
           href: "/contact",
           icon: <Mail className="w-5 h-5 shrink-0" />,

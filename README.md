@@ -1,6 +1,6 @@
 # Zero Headache — Marketing & Conversion Platform
 
-A modern, high-conversion web platform for **Zero Headache** — the fully managed AI front desk that answers, qualifies, and books every inbound lead for local service businesses 24/7 across 12 channels and integrates natively with 35+ CRMs.
+A modern, high-conversion web platform for **Zero Headache** — the fully-managed AI front desk that answers, qualifies, and books every inbound lead for local service businesses 24/7 across 10 channels and integrates natively with 35+ CRMs.
 
 ---
 
@@ -8,13 +8,13 @@ A modern, high-conversion web platform for **Zero Headache** — the fully manag
 
 The application is engineered to achieve **perfect 100/100 scores** across all Lighthouse categories on both mobile and desktop viewports:
 
-| Category | Mobile | Desktop | Audit Highlights |
-| :--- | :---: | :---: | :--- |
-| **Performance (LCP)** | **100** | **100** | **320 ms LCP**, **0.00 CLS**, **9 ms TTFB**, AVIF/WebP optimization |
-| **Accessibility** | **100** | **100** | WCAG 2.2 AA compliant, labeled form controls, ≥28px touch targets |
-| **Best Practices** | **100** | **100** | Zero console errors, HSTS preload, XFO, COOP, nosniff security headers |
-| **SEO** | **100** | **100** | Descriptive anchor text, valid heading hierarchy, JSON-LD schemas |
-| **Agentic Browsing** | **100** | **100** | Full WebMCP & AI agent accessibility compliance |
+| Category              | Mobile  | Desktop | Audit Highlights                                                       |
+| :-------------------- | :-----: | :-----: | :--------------------------------------------------------------------- |
+| **Performance (LCP)** | **100** | **100** | **320 ms LCP**, **0.00 CLS**, **9 ms TTFB**, AVIF/WebP optimization    |
+| **Accessibility**     | **100** | **100** | WCAG 2.2 AA compliant, labeled form controls, ≥28px touch targets      |
+| **Best Practices**    | **100** | **100** | Zero console errors, HSTS preload, XFO, COOP, nosniff security headers |
+| **SEO**               | **100** | **100** | Descriptive anchor text, valid heading hierarchy, JSON-LD schemas      |
+| **Agentic Browsing**  | **100** | **100** | Full WebMCP & AI agent accessibility compliance                        |
 
 ---
 
@@ -32,7 +32,7 @@ The application is engineered to achieve **perfect 100/100 scores** across all L
 
 ## 🚀 Key Architectural Features
 
-- **12 Inbound Channels Bento Grid**: Real-time coverage across Phone Voice, SMS, Email, Web Chat, Messenger, Instagram DMs, WhatsApp, Lead Forms, Google Business Messages, Thumbtack, Angi, and Yelp.
+- **10 Inbound Channels Bento Grid**: Real-time coverage across Phone Voice, SMS, AI Web Chat, Contact Form, WhatsApp, Google Local Services Ads, Facebook Lead Forms, Instagram Lead Forms, Messenger DMs, and Instagram DMs.
 - **35+ CRM Integration Engine**: Native lead dispatch with HubSpot, JobNimbus, GoHighLevel, ServiceTitan, Housecall Pro, Salesforce, Pipedrive, and Google Sheets fallback.
 - **Interactive ROI Calculator**: Real-time projection model with connected ARIA accessibility controls and dynamic plan recommendations.
 - **Sequential Semantic Hierarchy**: Strict `<h1>` → `<h2>` → `<h3>` descending heading order across all landing page sections.
@@ -45,6 +45,7 @@ The application is engineered to achieve **perfect 100/100 scores** across all L
 ## 🛠️ Getting Started
 
 ### Prerequisites
+
 - Node.js 20.x or higher
 - npm 10.x or higher
 

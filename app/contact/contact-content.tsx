@@ -78,7 +78,7 @@ export default function ContactContent() {
 
           {/* Contact Cards Grid */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-8 mb-10 md:mb-16">
-            {/* AI Agent Card */}
+            {/* AI Front Desk Card */}
             <motion.div
               initial={{ opacity: 0, y: 24 }}
               animate={{ opacity: 1, y: 0 }}
@@ -86,7 +86,7 @@ export default function ContactContent() {
               className="flex flex-col items-center text-center p-6 sm:p-10 md:p-14 lg:p-16 rounded-3xl md:rounded-4xl border border-border bg-surface shadow-sm"
             >
               <h2 className="text-3xl md:text-5xl tracking-tight mb-3 sm:mb-4 text-brand font-semibold">
-                Zeha (AI Receptionist)
+                Zeha (AI Front Desk)
               </h2>
               <p className="text-base md:text-lg text-muted font-medium mb-5 sm:mb-6 max-w-md leading-snug">
                 Ask for a callback or call our AI receptionist directly from
@@ -170,7 +170,7 @@ export default function ContactContent() {
               </h3>
               <p className="text-base md:text-lg leading-tight text-muted md:leading-snug font-medium">
                 We spend 30 minutes reviewing your workflow for free. We show
-                you exactly how the AI agent handles any lead, books
+                you exactly how the AI front desk handles any lead, books
                 appointments, and syncs with a CRM. We answer every question you
                 have about pricing, setup & what to expect.
               </p>
@@ -187,10 +187,11 @@ export default function ContactContent() {
                 What happens next?
               </h3>
               <p className="text-base md:text-lg leading-tight text-muted md:leading-snug font-medium">
-                If we're a fit, we'll provide a fully managed service. We'll
-                build & deploy your agent, craft the rules & scripts, and
-                connect your calendar & CRM. Your AI agent will start booking
-                jobs in days, and we'll monitor, manage & improve it regularly.
+                If we're a fit, we'll provide a fully-managed service. We'll
+                build & deploy your AI front desk, craft the rules & scripts,
+                and connect your calendar & CRM. Your AI front desk will start
+                booking jobs in days, and we'll monitor, manage & improve it
+                regularly.
               </p>
             </motion.div>
           </div>

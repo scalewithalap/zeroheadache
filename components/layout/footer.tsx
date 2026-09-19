@@ -54,7 +54,7 @@ export default function Footer() {
           >
             <span className="inline-flex items-center gap-1.5 bg-brand/5 px-3 sm:px-3.5 py-1 rounded-full text-xs md:text-sm font-sans font-medium uppercase tracking-wider md:tracking-widest text-brand mb-4 sm:mb-6 text-center">
               <Zap className="w-3.5 h-3.5 fill-brand/20 shrink-0" />
-              Fully managed: we build it, we tune it.
+              Fully-managed: we build it, we tune it.
               <span className="hidden md:inline"> You do not touch it.</span>
             </span>
           </motion.div>
@@ -92,9 +92,9 @@ export default function Footer() {
             className="text-sm sm:text-lg md:text-xl font-medium max-w-full md:max-w-3xl mx-auto mb-4 md:mb-6 text-muted leading-tight md:leading-snug"
           >
             Local service businesses lose an average of 40% inbound leads to
-            missed calls and slow replies. We deploy a custom AI agent that
-            responds to every lead, qualifies it, and books the appointment
-            straight onto your calendar & CRM, 24/7.
+            missed calls and slow replies. We deploy a personalised AI front
+            desk for your business that responds to every lead, qualifies it,
+            and books the appointment straight onto your calendar & CRM, 24/7.
           </motion.p>
 
           <motion.div
@@ -165,7 +165,7 @@ export default function Footer() {
       </section>
 
       {/* FOOTER */}
-      <footer className="bg-[#0b0b12] pt-12 pb-7.5 md:pt-16 md:pb-8 relative z-10 px-4 md:px-6">
+      <footer className="bg-[#0b0b12] pt-12 pb-3 sm:pb-4 md:pt-16 md:pb-5 relative z-10 px-4 md:px-6 overflow-hidden">
         <motion.div
           initial="hidden"
           whileInView="visible"
@@ -179,7 +179,7 @@ export default function Footer() {
           }}
           className="mx-auto max-w-7xl"
         >
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-12 gap-8 md:gap-12 items-start mb-8 md:mb-12">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-12 gap-8 md:gap-12 items-start mb-7 md:mb-9">
             {/* Column 1: Brand Wordmark */}
             <motion.div
               variants={{
@@ -190,7 +190,7 @@ export default function Footer() {
                   transition: { type: "spring", stiffness: 300, damping: 25 },
                 },
               }}
-              className="sm:col-span-2 md:col-span-4 space-y-3 md:items-start items-center flex flex-col"
+              className="sm:col-span-2 md:col-span-6 space-y-3 md:items-start items-center flex flex-col"
             >
               <Link href="/" className="flex items-center">
                 <Image
@@ -201,17 +201,20 @@ export default function Footer() {
                   className="h-10 md:h-12 w-auto object-contain"
                 />
               </Link>
-              <p className="text-sm sm:text-base text-white/85 leading-snug md:leading-normal font-medium md:text-start md:max-w-sm text-center max-w-full">
-                A fully managed AI that answers every inbound lead in &lt;10
-                seconds, qualifies it & books the appointment into your
-                calendar, 24/7.
+              <p className="text-sm sm:text-base text-white/80 leading-tight font-medium md:text-start text-center md:pr-8 max-w-full">
+                Fully-managed AI front desk that answers every inbound lead in
+                &lt;10 seconds, qualifies them & books appointments 24/7 into
+                your calendar. Exclusively serving businesses in the US,
+                Australia, UK, Canada, Germany, France, Netherlands, Austria,
+                Belgium & Ireland.
               </p>
+
               <div className="flex flex-wrap items-center gap-2.5 sm:gap-3 mt-0.5 md:mt-1">
                 <Link
                   href="https://x.com/zeroheadacheAI"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-9 h-9 sm:w-10 sm:h-10 rounded-full flex items-center justify-center bg-white/5 border border-zinc-700 hover:bg-white/10 transition-all duration-200 text-white/70 hover:text-accent"
+                  className="w-9 h-9 sm:w-10 sm:h-10 rounded-full flex items-center justify-center bg-white/5 border border-zinc-700 hover:bg-white/10 transition-all duration-200 text-white/80 hover:text-accent"
                   aria-label="X (formerly Twitter)"
                 >
                   <span
@@ -232,7 +235,7 @@ export default function Footer() {
                   href="https://www.linkedin.com/company/zeroheadahceai"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-9 h-9 sm:w-10 sm:h-10 rounded-full flex items-center justify-center bg-white/5 border border-zinc-700 hover:bg-white/10 transition-all duration-200 text-white/70 hover:text-accent"
+                  className="w-9 h-9 sm:w-10 sm:h-10 rounded-full flex items-center justify-center bg-white/5 border border-zinc-700 hover:bg-white/10 transition-all duration-200 text-white/80 hover:text-accent"
                   aria-label="LinkedIn"
                 >
                   <svg
@@ -248,7 +251,7 @@ export default function Footer() {
                   href="https://www.instagram.com/zeroheadacheai/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-9 h-9 sm:w-10 sm:h-10 rounded-full flex items-center justify-center bg-white/5 border border-zinc-700 hover:bg-white/10 transition-all duration-200 text-white/70 hover:text-accent"
+                  className="w-9 h-9 sm:w-10 sm:h-10 rounded-full flex items-center justify-center bg-white/5 border border-zinc-700 hover:bg-white/10 transition-all duration-200 text-white/80 hover:text-accent"
                   aria-label="Instagram"
                 >
                   <span
@@ -270,7 +273,7 @@ export default function Footer() {
                   href="https://www.facebook.com/zeroheadacheAI/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-9 h-9 sm:w-10 sm:h-10 rounded-full flex items-center justify-center bg-white/5 border border-zinc-700 hover:bg-white/10 transition-all duration-200 text-white/70 hover:text-accent"
+                  className="w-9 h-9 sm:w-10 sm:h-10 rounded-full flex items-center justify-center bg-white/5 border border-zinc-700 hover:bg-white/10 transition-all duration-200 text-white/80 hover:text-accent"
                   aria-label="Facebook"
                 >
                   <span
@@ -292,7 +295,7 @@ export default function Footer() {
                   href="https://www.threads.com/@zeroheadacheai"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-9 h-9 sm:w-10 sm:h-10 rounded-full flex items-center justify-center bg-white/5 border border-zinc-700 hover:bg-white/10 transition-all duration-200 text-white/70 hover:text-accent"
+                  className="w-9 h-9 sm:w-10 sm:h-10 rounded-full flex items-center justify-center bg-white/5 border border-zinc-700 hover:bg-white/10 transition-all duration-200 text-white/80 hover:text-accent"
                   aria-label="Threads"
                 >
                   <span
@@ -323,14 +326,14 @@ export default function Footer() {
                   transition: { type: "spring", stiffness: 300, damping: 25 },
                 },
               }}
-              className="sm:col-span-2 md:col-span-8 grid grid-cols-2 sm:grid-cols-4 gap-6 sm:gap-8 lg:gap-10 w-full"
+              className="sm:col-span-2 md:col-span-6 grid grid-cols-2 sm:grid-cols-4 gap-6 sm:gap-8 lg:gap-10 w-full"
             >
               {/* Column 1: Product */}
               <div>
                 <div className="underline underline-offset-2 text-sm sm:text-md font-sans uppercase tracking-wider text-white/90 mb-3 sm:mb-4">
                   Product
                 </div>
-                <ul className="space-y-2 text-sm sm:text-md font-medium text-white/70">
+                <ul className="space-y-2 text-sm sm:text-md font-medium text-white/80">
                   <li>
                     <Link
                       href="/pricing"
@@ -387,7 +390,7 @@ export default function Footer() {
                 <div className="underline underline-offset-2 text-sm sm:text-md font-sans uppercase tracking-wider text-white/90 mb-3 sm:mb-4">
                   Company
                 </div>
-                <ul className="space-y-2 text-sm sm:text-md font-medium text-white/70">
+                <ul className="space-y-2 text-sm sm:text-md font-medium text-white/80">
                   <li>
                     <Link
                       href="/faq"
@@ -428,7 +431,7 @@ export default function Footer() {
                 <div className="underline underline-offset-2 text-sm sm:text-md font-sans uppercase tracking-wider text-white/90 mb-3 sm:mb-4">
                   Industries
                 </div>
-                <ul className="space-y-2 text-sm sm:text-md font-medium text-white/70">
+                <ul className="space-y-2 text-sm sm:text-md font-medium text-white/80">
                   <li>
                     <Link
                       href="/industries/hvac"
@@ -470,7 +473,7 @@ export default function Footer() {
                 <div className="underline underline-offset-2 text-sm sm:text-md font-sans uppercase tracking-wider text-white/90 mb-3 sm:mb-4">
                   Legal
                 </div>
-                <ul className="space-y-2 text-sm sm:text-md font-medium text-white/70">
+                <ul className="space-y-2 text-sm sm:text-md font-medium text-white/80">
                   <li className="hover:text-accent transition-colors">
                     <Link href="/legal/terms-of-service">Terms of Service</Link>
                   </li>
@@ -488,6 +491,48 @@ export default function Footer() {
             </motion.div>
           </div>
 
+          {/* Large Brand Wordmark Display at the Very Bottom (Reference Image Style) */}
+          <motion.div
+            variants={{
+              hidden: { opacity: 0, y: 30 },
+              visible: {
+                opacity: 1,
+                y: 0,
+                transition: {
+                  type: "spring",
+                  stiffness: 260,
+                  damping: 25,
+                  delay: 0.15,
+                },
+              },
+            }}
+            className="w-full overflow-hidden select-none pointer-events-none pb-5.5 md:pb-4"
+          >
+            <svg
+              viewBox="0 0 1210 145"
+              className="w-full h-auto block"
+              fill="currentColor"
+              aria-label="Zero Headache"
+            >
+              <text
+                x="50%"
+                y="122"
+                textAnchor="middle"
+                textLength="1200"
+                lengthAdjust="spacing"
+                className="fill-accent font-extrabold"
+                style={{
+                  fontFamily: "var(--font-bricolage-grotesque), sans-serif",
+                  fontSize: "170px",
+                  fontWeight: 800,
+                  letterSpacing: "-0.05em",
+                }}
+              >
+                Zero Headache
+              </text>
+            </svg>
+          </motion.div>
+
           {/* Bottom copyright */}
           <motion.div
             variants={{
@@ -498,11 +543,12 @@ export default function Footer() {
                 transition: { type: "spring", stiffness: 300, damping: 25 },
               },
             }}
-            className="border-t flex flex-col sm:flex-row justify-center sm:justify-between items-center gap-3 sm:gap-4 border-zinc-700 pt-7 sm:pt-8 text-center sm:text-left text-md sm:text-lg text-white/70 font-medium"
+            className="border-t pb-3.75 md:pb-2.75 flex flex-col sm:flex-row justify-center sm:justify-between items-center gap-3 sm:gap-4 border-zinc-700/80 pt-7 sm:pt-8 text-center sm:text-left text-md sm:text-lg text-white/80 font-medium"
           >
             <p className="leading-tight md:leading-snug">
-              Copyright © {new Date().getFullYear()} Zero Headache. All rights
-              reserved.
+              Copyright © {new Date().getFullYear()} Zero Headache.{" "}
+              <br className="md:hidden" />
+              All rights reserved.
             </p>
             <div className="hidden md:flex items-center gap-1.5 hover:text-accent transition-colors cursor-pointer">
               <Mail className="w-4 h-4" />

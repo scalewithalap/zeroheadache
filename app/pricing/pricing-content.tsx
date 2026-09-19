@@ -7,11 +7,13 @@ import Link from "next/link";
 import { TrustLine } from "@/components/shared/trust-line";
 import { pricingFaqs } from "@/lib/faqs";
 import TestimonialsSection from "@/components/testimonials";
+import { FOUNDING_MODE_ACTIVE } from "@/lib/feature-flags";
 import Faq from "@/components/faq";
 import FounderNote from "@/components/founder";
 import RoiCalculator from "@/components/roi-calculator";
 import { LogoMarquee } from "@/components/shared/logo-marquee";
 import CurvedLoop from "@/components/shared/curved-text-marquee";
+import FoundingOffer from "@/components/founding-offer";
 
 export default function PricingContent() {
   return (
@@ -35,7 +37,7 @@ export default function PricingContent() {
             >
               <div className="h-px w-8 bg-brand/30" />
               <p className="text-sm md:text-base font-sans font-medium uppercase tracking-wider md:tracking-widest text-brand">
-                Simple, flat-rate pricing
+                One flat rate. Simple pricing.
               </p>
               <div className="h-px w-8 bg-brand/30" />
             </motion.div>
@@ -95,7 +97,7 @@ export default function PricingContent() {
                 href="/book-a-call"
                 className="w-fit mx-auto inline-flex items-center justify-center gap-2 bg-brand text-white hover:text-brand font-semibold px-5 py-2.5 rounded-xl hover:bg-transparent border-2 border-brand transition-all duration-200 shadow-md hover:shadow-lg group text-base md:text-lg text-center cursor-pointer"
               >
-                Talk to an AI Expert
+                Talk to the Founder
                 <CalendarClock className="w-4 h-4" />
               </Link>
             </motion.div>
@@ -113,20 +115,31 @@ export default function PricingContent() {
         </div>
       </section>
 
-      {/* Interactive ROI Calculator */}
-      <RoiCalculator className="py-12 md:py-18 bg-surface md:-mb-8" />
+      {!FOUNDING_MODE_ACTIVE ? (
+        <>
+          {/* Founding Offer */}
+          <FoundingOffer />
 
-      <CurvedLoop
-        marqueeText="STOP LOSING REVENUE TO COMPETITORS ✦ NEVER MISS ANOTHER LEAD ✦ BOOK APPOINTMENTS 24/7 WITH AI ✦ TURN MISSED CALLS INTO REVENUE ✦ "
-        speed={1}
-        curveAmount={500}
-        interactive={false}
-        className="text-brand font-sans tracking-tight"
-        containerClassName="bg-surface"
-      />
+          {/* Interactive ROI Calculator */}
+          <RoiCalculator className="py-12 md:py-18 bg-surface" />
+        </>
+      ) : (
+        <>
+          {/* Interactive ROI Calculator */}
+          <RoiCalculator className="py-12 md:py-18 bg-surface md:-mb-8" />
+          <CurvedLoop
+            marqueeText="STOP LOSING REVENUE TO COMPETITORS ✦ NEVER MISS ANOTHER LEAD ✦ BOOK APPOINTMENTS 24/7 WITH AI ✦ TURN MISSED CALLS INTO REVENUE ✦ "
+            speed={1}
+            curveAmount={500}
+            interactive={false}
+            className="text-brand font-sans tracking-tight"
+            containerClassName="bg-surface"
+          />
 
-      {/* ─── Testimonials Section ─── */}
-      <TestimonialsSection className="bg-surface -mt-13 md:-mt-54" />
+          {/* ─── Testimonials Section ─── */}
+          <TestimonialsSection className="bg-surface -mt-13 md:-mt-54" />
+        </>
+      )}
 
       {/* ─── Founder Note Section ─── */}
       <FounderNote />

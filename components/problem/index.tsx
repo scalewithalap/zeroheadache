@@ -304,9 +304,9 @@ function ProblemInteractive() {
                     The Solution
                   </div>
                   <p className="text-sm md:text-base font-medium leading-snug md:leading-relaxed text-white/85">
-                    We deploy a fully managed AI agent that answers every lead
-                    in seconds, qualifies them against your rules, and books
-                    them directly into your calendar & CRM - 24/7.
+                    We deploy a fully-managed AI front desk that answers every
+                    lead in seconds, qualifies them against your rules, and
+                    books them directly into your calendar & CRM - 24/7.
                   </p>
                 </div>
               </div>

@@ -9,6 +9,7 @@ import IndustryCarousel from "../components/industries";
 import ComparisonTable from "../components/comparison";
 import Faq from "../components/faq";
 import CrmPartnersSection from "@/components/crms";
+import FoundingOffer from "@/components/founding-offer";
 
 const serviceSchema = {
   "@context": "https://schema.org",
@@ -25,14 +26,14 @@ const serviceSchema = {
         logo: "https://zeroheadache.co/logo.webp",
       },
       description:
-        "AI-native managed service that answers, qualifies, and books every inbound lead across 12 channels 24/7, then syncs each booking to your CRM.",
+        "AI-native managed service that answers, qualifies, and books every inbound lead across 10 channels 24/7, then syncs each booking to your CRM.",
       offers: {
         "@type": "AggregateOffer",
         priceCurrency: "USD",
-        lowPrice: "997",
-        highPrice: "2997",
+        lowPrice: "497",
+        highPrice: "997",
       },
-      areaServed: ["US", "GB", "EU", "AU", "NZ", "AE", "IN", "JP", "SG"],
+      areaServed: ["US", "CA", "GB", "FR", "DE", "NL", "AT", "BE", "IE", "AU"],
       hasOfferCatalog: {
         "@type": "OfferCatalog",
         name: "Service Plans",
@@ -43,7 +44,7 @@ const serviceSchema = {
               "@type": "Service",
               name: "Launch Plan",
             },
-            price: "997.00",
+            price: "497.00",
             priceCurrency: "USD",
           },
           {
@@ -52,7 +53,7 @@ const serviceSchema = {
               "@type": "Service",
               name: "Scale Plan",
             },
-            price: "1997.00",
+            price: "797.00",
             priceCurrency: "USD",
           },
           {
@@ -61,7 +62,7 @@ const serviceSchema = {
               "@type": "Service",
               name: "Growth Plan",
             },
-            price: "2997.00",
+            price: "997.00",
             priceCurrency: "USD",
           },
         ],
@@ -96,7 +97,10 @@ export default function Home() {
       {/* Interactive ROI Calculator */}
       <RoiCalculator />
 
-      {/* 12 Channels Coverage and Integrations Grid */}
+      {/* Founding Customer Offer */}
+      <FoundingOffer />
+
+      {/* 10 Channels Coverage and Integrations Grid */}
       <ChannelsGrid />
 
       {/* CRM Partners Section */}

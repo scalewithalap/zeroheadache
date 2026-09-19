@@ -34,7 +34,7 @@ export const industries: IndustryItem[] = [
     problem:
       "Buyers texting after open houses and sellers submitting inquiries at night go unanswered until the next morning. By then, they've already scheduled showings with another agent.",
     solution:
-      "We deploy the AI agent to respond to inbound calls, SMS, lead forms, and website chat. The agent qualifies buyer intent, timeline, and financing status, then books appointments into the calendar and syncs with the CRM.",
+      "We deploy the AI front desk to respond to inbound calls, SMS, lead forms, and website chat. The AI front desk qualifies buyer intent, timeline, and financing status, then books appointments into the calendar and syncs with the CRM.",
   },
   {
     id: "auto-repair",
@@ -57,7 +57,7 @@ export const industries: IndustryItem[] = [
     problem:
       "Service advisors spend their day answering phone calls about basic estimate questions instead of working on the vehicles in front of them. Callers put on hold for 60 seconds hang up and dial the next shop.",
     solution:
-      "We configure the AI agent to answer every inbound call, gather vehicle make, model, and symptoms, and reserve drop-off slots directly on the bay schedule. Advisors stay on the shop floor.",
+      "We configure the AI front desk to answer every inbound call, gather vehicle make, model, and symptoms, and reserve drop-off slots directly on the bay schedule. Advisors stay on the shop floor.",
   },
   {
     id: "commercial-cleaning",

@@ -5,7 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import {
   CalendarClock,
-  Star,
+  PhoneOff,
   PhoneIncoming,
   PhoneOutgoing,
 } from "lucide-react";
@@ -15,9 +15,9 @@ export function ReceptionistSystem() {
   return (
     <div
       id="receptionist"
-      className="mx-auto py-12 md:py-18 relative bg-surface border-t border-border px-2 md:px-0"
+      className="mx-auto py-12 md:py-18 relative bg-bg border-t border-border px-2 md:px-0"
     >
-      <div className="relative mx-auto max-w-7xl bg-surface">
+      <div className="relative mx-auto max-w-7xl bg-bg">
         <div className="mx-auto text-center mb-6">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -47,7 +47,7 @@ export function ReceptionistSystem() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-md md:text-lg leading-tight text-muted md:leading-snug font-medium mx-auto max-w-6xl md:px-4"
+            className="text-md md:text-lg leading-tight text-muted md:leading-snug font-medium mx-auto max-w-4xl md:px-4"
           >
             Your team should be on the job, not triaging calls. A traditional
             answering service means hold times, wrong messages, and high fees
@@ -62,7 +62,7 @@ export function ReceptionistSystem() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.5, delay: 0.1 }}
-              className="order-2 md:order-1 md:min-h-121.25 flex flex-col justify-center md:col-span-1 bg-surface border border-accent/30 hover:border-accent/50 rounded-2xl sm:rounded-3xl relative overflow-hidden group shadow-md transition-all duration-300 h-full"
+              className="order-2 md:order-1 md:min-h-121.25 flex flex-col justify-center md:col-span-1 bg-bg border border-accent/30 hover:border-accent/50 rounded-2xl sm:rounded-3xl relative overflow-hidden group shadow-md transition-all duration-300 h-full"
             >
               <div className="absolute inset-0 bg-linear-to-b from-accent/5 to-transparent pointer-events-none" />
               <ReceptionistMock />
@@ -74,7 +74,7 @@ export function ReceptionistSystem() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.5 }}
-              className="order-1 md:order-2 h-full md:col-span-2 bg-surface border p-5 sm:p-7 md:p-8 rounded-2xl sm:rounded-3xl relative overflow-hidden flex flex-col justify-between group border-accent/30 hover:border-accent/50 shadow-md transition-all duration-300"
+              className="order-1 md:order-2 h-full md:col-span-2 bg-bg border p-5 sm:p-7 md:p-8 rounded-2xl sm:rounded-3xl relative overflow-hidden flex flex-col justify-between group border-accent/30 hover:border-accent/50 shadow-md transition-all duration-300"
             >
               <div className="absolute inset-0 bg-linear-to-b to-accent/5 from-transparent pointer-events-none" />
 
@@ -130,34 +130,57 @@ export function ReceptionistSystem() {
               <div className="absolute -right-10 -bottom-10 w-36 h-36 bg-brand/10 rounded-full blur-2xl pointer-events-none" />
 
               <div>
-                <div className="flex items-center justify-between">
+                <div className="flex items-center gap-2.5">
+                  <PhoneOff className="w-4 h-4 sm:w-5 sm:h-5 text-brand" />
                   <span className="text-sm md:text-base font-sans font-bold uppercase tracking-wider text-main leading-none">
-                    182+ Estimates Booked
+                    Why It Matters
                   </span>
-                  <div className="flex gap-0.5 text-brand">
-                    {[...Array(5)].map((_, i) => (
-                      <Star
-                        key={i}
-                        className="w-3.5 h-3.5 sm:w-4 sm:h-4 fill-brand"
-                      />
-                    ))}
-                  </div>
                 </div>
-                <div className="mt-5 sm:mt-8">
-                  <h3 className="text-5xl md:text-7xl font-serif text-brand font-extrabold tracking-tight">
-                    US$92,000+
-                  </h3>
-                  <p className="text-main/90 font-semibold text-md md:text-lg mt-2 sm:mt-2.5 leading-snug">
-                    Dave, the manager of an auto body shop, booked 182 weekend
-                    tow-in estimates and generated $92,000 in his first 90 days.
-                  </p>
+                <div className="mt-4 sm:mt-6">
+                  <div className="flex flex-row items-center gap-3.5">
+                    <h3 className="text-5xl md:text-7xl font-serif text-brand font-extrabold tracking-tight">
+                      62%
+                    </h3>
+                    <p className="text-main/90 font-semibold text-md md:text-lg leading-tight">
+                      of business calls go completely unanswered.
+                      <span className="text-xs text-muted/80 italic">
+                        <br /> — Industry Research
+                      </span>
+                    </p>
+                  </div>
+                  <ul className="mt-4 space-y-2 text-sm text-main leading-tight">
+                    <li className="flex items-start gap-1">
+                      <span className="font-bold text-brand shrink-0">
+                        85%
+                      </span>
+                      <span>
+                        of callers who reach voicemail never call back.
+                      </span>
+                    </li>
+                    <li className="flex items-start gap-1">
+                      <span className="font-bold text-brand shrink-0">
+                        $126K
+                      </span>
+                      <span>
+                        average annual revenue lost per business to missed calls.
+                      </span>
+                    </li>
+                    <li className="flex items-start gap-1">
+                      <span className="font-bold text-brand shrink-0">
+                        80%
+                      </span>
+                      <span>
+                        of callers hang up without leaving a voicemail.
+                      </span>
+                    </li>
+                  </ul>
                 </div>
                 <div className="mt-4">
                   <Link
-                    href="/book-a-call"
+                    href="/try-our-ai"
                     className="inline-flex items-center gap-2 bg-brand hover:bg-accent text-white font-bold text-md md:text-lg px-5 py-2.5 md:px-6 md:py-3 rounded-xl transition-all duration-200 shadow-md cursor-pointer"
                   >
-                    Talk to an Expert
+                    Try Our AI Receptionist
                     <PhoneOutgoing className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
                   </Link>
                 </div>
@@ -170,7 +193,7 @@ export function ReceptionistSystem() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.5, delay: 0.3 }}
-              className="order-4 md:order-3 hidden md:flex h-full md:col-span-2 bg-surface border p-6 sm:p-8 md:p-12 rounded-2xl sm:rounded-3xl flex-col items-center justify-center text-center relative overflow-hidden group border-accent/30 hover:border-accent/50 shadow-md transition-all duration-300 min-h-60 sm:min-h-87.5"
+              className="order-4 md:order-3 hidden md:flex h-full md:col-span-2 bg-bg border p-6 sm:p-8 md:p-12 rounded-2xl sm:rounded-3xl flex-col items-center justify-center text-center relative overflow-hidden group border-accent/30 hover:border-accent/50 shadow-md transition-all duration-300 min-h-60 sm:min-h-87.5"
             >
               <div className="absolute inset-0 bg-linear-to-b from-accent/5 to-transparent pointer-events-none" />
 
@@ -184,7 +207,7 @@ export function ReceptionistSystem() {
                   repeatType: "reverse",
                   ease: "easeInOut",
                 }}
-                className="flex absolute top-[22%] -translate-y-1/2 left-2 md:left-14 p-2 md:p-3.5 bg-surface border border-border/60 shadow-xs rounded-full items-center justify-center group-hover:opacity-100 hover:scale-110 hover:border-accent/40 transition-all duration-300 pointer-events-auto cursor-pointer text-accent"
+                className="flex absolute top-[22%] -translate-y-1/2 left-2 md:left-14 p-2 md:p-3.5 bg-bg border border-border/60 shadow-xs rounded-full items-center justify-center group-hover:opacity-100 hover:scale-110 hover:border-accent/40 transition-all duration-300 pointer-events-auto cursor-pointer text-accent"
               >
                 <PhoneIncoming className="w-3.5 h-3.5 md:w-5.5 md:h-5.5" />
               </motion.div>
@@ -199,7 +222,7 @@ export function ReceptionistSystem() {
                   ease: "easeInOut",
                   delay: 0.3,
                 }}
-                className="flex absolute top-[41%] -translate-y-1/2 left-1 md:left-10 p-2 md:p-3.5 bg-surface border border-border/60 shadow-xs rounded-full items-center justify-center group-hover:opacity-100 hover:scale-110 hover:border-accent/40 transition-all duration-300 pointer-events-auto cursor-pointer"
+                className="flex absolute top-[41%] -translate-y-1/2 left-1 md:left-10 p-2 md:p-3.5 bg-bg border border-border/60 shadow-xs rounded-full items-center justify-center group-hover:opacity-100 hover:scale-110 hover:border-accent/40 transition-all duration-300 pointer-events-auto cursor-pointer"
               >
                 <Image
                   src="/logos/google.svg"
@@ -220,7 +243,7 @@ export function ReceptionistSystem() {
                   ease: "easeInOut",
                   delay: 0.5,
                 }}
-                className="flex absolute top-[59%] -translate-y-1/2 left-1 md:left-10 p-2 md:p-3.5 bg-surface border border-border/60 shadow-xs rounded-full items-center justify-center group-hover:opacity-100 hover:scale-110 hover:border-accent/40 transition-all duration-300 pointer-events-auto cursor-pointer"
+                className="flex absolute top-[59%] -translate-y-1/2 left-1 md:left-10 p-2 md:p-3.5 bg-bg border border-border/60 shadow-xs rounded-full items-center justify-center group-hover:opacity-100 hover:scale-110 hover:border-accent/40 transition-all duration-300 pointer-events-auto cursor-pointer"
               >
                 <Image
                   src="/logos/outlook.svg"
@@ -241,7 +264,7 @@ export function ReceptionistSystem() {
                   ease: "easeInOut",
                   delay: 0.8,
                 }}
-                className="flex absolute top-[78%] -translate-y-1/2 left-2 md:left-14 p-2 md:p-3.5 bg-surface border border-border/60 shadow-xs rounded-full items-center justify-center group-hover:opacity-100 hover:scale-110 hover:border-accent/40 transition-all duration-300 pointer-events-auto cursor-pointer"
+                className="flex absolute top-[78%] -translate-y-1/2 left-2 md:left-14 p-2 md:p-3.5 bg-bg border border-border/60 shadow-xs rounded-full items-center justify-center group-hover:opacity-100 hover:scale-110 hover:border-accent/40 transition-all duration-300 pointer-events-auto cursor-pointer"
               >
                 <Image
                   src="/logos/googlesheets.svg"
@@ -262,7 +285,7 @@ export function ReceptionistSystem() {
                   ease: "easeInOut",
                   delay: 0.2,
                 }}
-                className="flex absolute top-[22%] -translate-y-1/2 right-2 md:right-14 p-2 md:p-3.5 bg-surface border border-border/60 shadow-xs rounded-full items-center justify-center group-hover:opacity-100 hover:scale-110 hover:border-accent/40 transition-all duration-300 pointer-events-auto cursor-pointer"
+                className="flex absolute top-[22%] -translate-y-1/2 right-2 md:right-14 p-2 md:p-3.5 bg-bg border border-border/60 shadow-xs rounded-full items-center justify-center group-hover:opacity-100 hover:scale-110 hover:border-accent/40 transition-all duration-300 pointer-events-auto cursor-pointer"
               >
                 <Image
                   src="/logos/hubspot.svg"
@@ -283,7 +306,7 @@ export function ReceptionistSystem() {
                   ease: "easeInOut",
                   delay: 0.4,
                 }}
-                className="flex absolute top-[41%] -translate-y-1/2 right-1 md:right-10 p-2 md:p-3.5 bg-surface border border-border/60 shadow-xs rounded-full items-center justify-center group-hover:opacity-100 hover:scale-110 hover:border-accent/40 transition-all duration-300 pointer-events-auto cursor-pointer"
+                className="flex absolute top-[41%] -translate-y-1/2 right-1 md:right-10 p-2 md:p-3.5 bg-bg border border-border/60 shadow-xs rounded-full items-center justify-center group-hover:opacity-100 hover:scale-110 hover:border-accent/40 transition-all duration-300 pointer-events-auto cursor-pointer"
               >
                 <Image
                   src="/logos/servicetitan.webp"
@@ -304,7 +327,7 @@ export function ReceptionistSystem() {
                   ease: "easeInOut",
                   delay: 1.2,
                 }}
-                className="flex absolute top-[59%] -translate-y-1/2 right-1 md:right-10 p-2 md:p-3.5 bg-surface border border-border/60 shadow-xs rounded-full items-center justify-center group-hover:opacity-100 hover:scale-110 hover:border-accent/40 transition-all duration-300 pointer-events-auto cursor-pointer"
+                className="flex absolute top-[59%] -translate-y-1/2 right-1 md:right-10 p-2 md:p-3.5 bg-bg border border-border/60 shadow-xs rounded-full items-center justify-center group-hover:opacity-100 hover:scale-110 hover:border-accent/40 transition-all duration-300 pointer-events-auto cursor-pointer"
               >
                 <Image
                   src="/logos/jobnimbus.svg"
@@ -325,7 +348,7 @@ export function ReceptionistSystem() {
                   ease: "easeInOut",
                   delay: 0.6,
                 }}
-                className="flex absolute top-[78%] -translate-y-1/2 right-2 md:right-14 p-2 md:p-3.5 bg-surface border border-border/60 shadow-xs rounded-full items-center justify-center group-hover:opacity-100 hover:scale-110 hover:border-accent/40 transition-all duration-300 pointer-events-auto cursor-pointer text-accent"
+                className="flex absolute top-[78%] -translate-y-1/2 right-2 md:right-14 p-2 md:p-3.5 bg-bg border border-border/60 shadow-xs rounded-full items-center justify-center group-hover:opacity-100 hover:scale-110 hover:border-accent/40 transition-all duration-300 pointer-events-auto cursor-pointer text-accent"
               >
                 <CalendarClock className="w-3.5 h-3.5 md:w-5.5 md:h-5.5" />
               </motion.div>
@@ -336,11 +359,12 @@ export function ReceptionistSystem() {
                   Works with your existing number.
                 </h3>
                 <p className="text-xs sm:text-base md:text-lg text-muted font-medium leading-tight md:leading-relaxed">
-                  We assign your AI agent a dedicated local phone number that
-                  works alongside your business line. Keep your current number
-                  as the primary contact with simple conditional call forwarding
-                  when lines are busy or after hours, or use your dedicated AI
-                  line directly on your website, Google profile, and ads.
+                  We assign your AI front desk a dedicated local phone number
+                  that works alongside your business line. Keep your current
+                  number as the primary contact with simple conditional call
+                  forwarding when lines are busy or after hours, or use your
+                  dedicated AI line directly on your website, Google profile,
+                  and ads.
                 </p>
               </div>
             </motion.div>

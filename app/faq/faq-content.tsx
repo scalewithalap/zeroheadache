@@ -272,12 +272,20 @@ export default function FaqContent() {
 
           <TrustLine className="pt-6.5 md:pt-7 mb-2" />
 
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.25, delay: 0.35 }}
+          >
+            <LogoMarquee className="pt-6 md:pt-10 pb-0 bg-transparent relative z-10" />
+          </motion.div>
+
           {/* Search bar */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.3 }}
-            className="relative max-w-xl mx-auto mt-5 md:mt-8"
+            className="relative max-w-xl mx-auto mt-6 md:mt-12"
           >
             <div className="absolute inset-y-0 left-5 flex items-center pointer-events-none text-muted">
               <Search className="w-4 h-4 md:w-4.5 md:h-4.5" />
@@ -289,14 +297,6 @@ export default function FaqContent() {
               onChange={(e) => setSearchQuery(e.target.value)}
               className="w-full pl-11 md:pl-12 pr-6 py-3 md:py-4 bg-surface/80 border border-border rounded-full text-sm md:text-base text-main placeholder-muted focus:outline-hidden focus:border-brand shadow-xs hover:border-border/80 focus:shadow-md transition-all duration-200"
             />
-          </motion.div>
-
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.25, delay: 0.35 }}
-          >
-            <LogoMarquee className="pt-8 md:pt-14 pb-0 bg-transparent relative z-10" />
           </motion.div>
         </div>
 

@@ -34,7 +34,7 @@ export default function WhatsappPage() {
             A business may only message a person on WhatsApp if that person has
             opted in to receive messages from the business. The opt-in must be
             obtained through a clear action by the person, and the business must
-            keep a record of it. The AI agent does not initiate WhatsApp contact
+            keep a record of it. The AI front desk does not initiate WhatsApp contact
             with a person who has not opted in.
           </p>
         </div>

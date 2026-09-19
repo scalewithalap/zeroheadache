@@ -511,7 +511,7 @@ export function ReceptionistMock() {
                     </span>
                   </div>
                   <div className="text-xs text-main font-medium leading-snug">
-                    <span className="font-bold text-brand">AI Agent:</span>{" "}
+                    <span className="font-bold text-brand">AI Front Desk:</span>{" "}
                     <span className="italic">
                       "I have an opening with Dr. Patel at 10:00 AM on Tuesday.
                       Should I book that?"
@@ -741,7 +741,7 @@ export function OutboundMock() {
                 </div>
                 <div>
                   <div className="text-xs font-bold uppercase tracking-wider text-success-dark">
-                    AI Agent
+                    AI Front Desk
                   </div>
                   <div className="text-xs text-muted font-medium">
                     SMS Recovery Sequence

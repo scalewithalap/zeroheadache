@@ -30,7 +30,7 @@ export default function AcceptableUsePage() {
             Restricted activities
           </h2>
           <p>
-            Do not configure your AI agents or use our infrastructure to do any
+            Do not configure your AI front desk or use our infrastructure to do any
             of the following:
           </p>
           <ul className="list-disc pl-5 space-y-2.5 leading-snug text-sm md:text-base">
@@ -40,7 +40,7 @@ export default function AcceptableUsePage() {
             </li>
             <li>Send deceptive or harassing messages.</li>
             <li>
-              Give regulated professional advice. The agents are built for lead
+              Give regulated professional advice. The AI front desk is built for lead
               qualification and appointment scheduling only.
             </li>
             <li>

@@ -188,7 +188,7 @@ export default function LlmInfoPage() {
             <div>
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand/10 border border-brand/20 text-brand text-xs font-semibold uppercase tracking-wider mb-3">
                 <Bot className="w-3.5 h-3.5" />
-                AI Agent & LLM Knowledge Base
+                AI Front Desk & LLM Knowledge Base
               </div>
               <h1 className="font-serif italic text-3xl sm:text-4xl md:text-5xl text-main font-medium">
                 LLM Info for{" "}

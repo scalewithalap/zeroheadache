@@ -71,7 +71,7 @@ export default function PrivacyPolicyPage() {
               caller/messager name and contact details, message and call
               content, call audio and transcripts, appointment details, and lead
               source — collected across connected channels (phone, SMS, web,
-              WhatsApp, Messenger DMs, Instagram DMs, email, third-party
+              WhatsApp, Messenger DMs, Instagram DMs, and other third-party
               platforms).
             </li>
             <li>
