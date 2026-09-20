@@ -610,7 +610,7 @@ export default function RoiCalculator({ className }: { className?: string }) {
           </motion.div>
         </div>
 
-        {/* Bottom Callout: Guarantee Callout (when FOUNDING_MODE_ACTIVE is true) vs Founding Customer Program (when false) */}
+        {/* Bottom Callout: Industry Revenue Stats */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}

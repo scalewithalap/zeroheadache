@@ -160,8 +160,8 @@ export default function Pricing() {
                 {/* Plain-English Features Checklist */}
                 <div className="space-y-3 my-4 border-t border-border pt-5 pb-2 text-xs sm:text-sm text-main">
                   {/* Primary Focus: Booked Jobs */}
-                  <div className="flex items-start gap-2.5 py-1.5 px-3.5 rounded-xl bg-success-dark/5 border border-success-dark/15">
-                    <Calendar className="w-4 h-4 text-success-dark shrink-0 mt-1.25" />
+                  <div className="flex items-start gap-2.5 py-1.5 px-3.5 rounded-xl bg-brand/5 border border-brand/15">
+                    <Calendar className="w-4 h-4 text-brand shrink-0 mt-1.25" />
                     <div>
                       <span className="font-bold text-main text-sm sm:text-base">
                         Up to {plan.bookings} booked jobs / month
@@ -174,7 +174,7 @@ export default function Pricing() {
 
                   {/* Secondary: Customer Conversations */}
                   <div className="flex items-start gap-2.5">
-                    <CircleCheckBig className="w-4 h-4 text-success-dark shrink-0 mt-0.5" />
+                    <CircleCheckBig className="w-4 h-4 text-brand shrink-0 mt-0.5" />
                     <div>
                       <span className="font-semibold text-main">
                         Up to {plan.convos} conversations / month
@@ -187,7 +187,7 @@ export default function Pricing() {
 
                   {/* 24/7 Answering */}
                   <div className="flex items-start gap-2.5">
-                    <PhoneCall className="w-4 h-4 text-success-dark shrink-0 mt-0.75" />
+                    <PhoneCall className="w-4 h-4 text-brand shrink-0 mt-0.75" />
                     <div>
                       <span className="font-semibold text-main">
                         24/7 answering on all lead sources
@@ -200,7 +200,7 @@ export default function Pricing() {
 
                   {/* CRM Integration */}
                   <div className="flex items-start gap-2.5">
-                    <Database className="w-4 h-4 text-success-dark shrink-0 mt-0.5" />
+                    <Database className="w-4 h-4 text-brand shrink-0 mt-0.5" />
                     <div>
                       <span className="font-semibold text-main">
                         1 CRM connection + free Google Sheet
@@ -213,7 +213,7 @@ export default function Pricing() {
 
                   {/* Locations */}
                   <div className="flex items-start gap-2.5">
-                    <MapPin className="w-4 h-4 text-success-dark shrink-0 mt-0.5" />
+                    <MapPin className="w-4 h-4 text-brand shrink-0 mt-0.5" />
                     <div>
                       <span className="font-semibold text-main">
                         {plan.locations}
@@ -269,7 +269,7 @@ export default function Pricing() {
           ))}
         </div>
 
-        {/* 30-Day Performance Guarantee */}
+        {/* Zero Risk Commitment */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -281,19 +281,14 @@ export default function Pricing() {
             <ShieldCheck className="w-6 h-6 text-brand shrink-0 mt-1" />
             <div>
               <p className="text-lg sm:text-2xl font-serif font-bold text-brand mb-2">
-                First 30-day performance guarantee
+                Zero Risk Commitment
               </p>
               <p className="text-base sm:text-lg text-main font-medium leading-tight mt-1">
-                We agree on a monthly appointments target at the time of
-                onboarding, based on your current incoming calls or leads
-                volume. If we don't hit it in your first 30 days after going
-                live,{" "}
-                <b>
-                  <u>your next month is free</u>
-                </b>
-                . Meanwhile we'll keep tuning & optimizing your AI front desk.{" "}
+                Every plan includes 99% uptime, weekly performance reports,
+                dedicated support, and month-to-month billing. If you're ever
+                unsatisfied, you can cancel anytime with zero penalties.{" "}
                 <Link
-                  href="/legal/sla-terms"
+                  href="/legal/terms-of-service#service-levels"
                   target="_blank"
                   className="underline text-main hover:text-brand inline-flex items-center gap-1 ml-0.5"
                 >

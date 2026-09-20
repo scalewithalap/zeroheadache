@@ -265,16 +265,16 @@ export default function TryOurAiContent() {
                   <BotMessageSquare className="w-4.5 h-4.5 sm:w-5 sm:h-5 text-brand" />
                 </div>
                 <h3 className="text-2xl md:text-3xl italic font-serif font-bold text-brand">
-                  What the AI does on the call
+                  What the AI does on the call?
                 </h3>
               </div>
               <ul className="space-y-2.5 md:space-y-3.5">
                 {[
-                  "Picks up and greets you by your business name.",
-                  "Asks your name, company, industry, and location count.",
-                  "Asks which CRM, lead source, etc. you currently use.",
-                  "Pulls open slots from our calendar and reads them to you.",
-                  "Books a 30-minute meeting and sends you a confirmation.",
+                  "Picks up & greets you as our AI front desk - Zeha.",
+                  "Asks for your name, company name & your business type.",
+                  "Asks for your operated locations & sources of your leads.",
+                  "Asks what CRM or scheduling tool you currently use.",
+                  "Checks the calendar & books a 30-minute call with us.",
                 ].map((item) => (
                   <li key={item} className="flex items-center gap-2.5 sm:gap-3">
                     <CircleCheckBig className="w-4 h-4 text-brand shrink-0" />
@@ -299,16 +299,16 @@ export default function TryOurAiContent() {
                   <Ear className="w-4.5 h-4.5 sm:w-5 sm:h-5 text-accent" />
                 </div>
                 <h3 className="text-2xl md:text-3xl italic font-serif font-bold text-accent">
-                  What to pay attention to
+                  What to pay attention to?
                 </h3>
               </div>
               <ul className="space-y-2.5 sm:space-y-3.5">
                 {[
-                  "How fast it picks up. Should be under 10 seconds.",
-                  "Whether the voice sounds like a person or a recording.",
+                  "Pickup speed. It should answer in under 10 seconds.",
+                  "Whether the voice sounds natural or like a recording.",
                   "How it handles pauses, interruptions, noise, and questions.",
-                  "Whether it sounds conversational or reading a checklist.",
-                  "If you'd trust this voice to answer your business line.",
+                  "Whether it matches your pace or plows through a script.",
+                  "If you'd let this voice answer your business line tomorrow.",
                 ].map((item) => (
                   <li key={item} className="flex items-center gap-2.5 sm:gap-3">
                     <CircleCheckBig className="w-4 h-4 text-accent shrink-0" />

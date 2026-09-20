@@ -151,7 +151,7 @@ export default function Faq({ className, faqs = homeFaqs }: FaqProps) {
             className="text-base md:text-lg leading-tight text-muted md:leading-snug font-medium mx-auto max-w-4xl md:px-10"
           >
             Setup, pricing, what the AI can and cannot say, who owns your data,
-            and how the guarantee actually works. If something here does not
+            and how our service commitment works. If something here does not
             answer your question, ask us directly. We will tell you the truth,
             including when we are not the right fit.
           </motion.p>

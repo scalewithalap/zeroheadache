@@ -1,6 +1,5 @@
 import type { MetadataRoute } from "next";
 import { industries } from "@/lib/industries";
-import { SHOW_ALL_LEGAL_PAGES } from "@/lib/feature-flags";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://zeroheadache.co";
@@ -13,7 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
 
-  const coreLegalRoutes = [
+  const legalRoutes = [
     {
       url: "/legal/privacy-policy",
       priority: 0.3,
@@ -34,47 +33,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.3,
       changeFrequency: "yearly" as const,
     },
-  ];
-
-  const extendedLegalRoutes = [
     {
-      url: "/legal/security",
-      priority: 0.3,
-      changeFrequency: "yearly" as const,
-    },
-    {
-      url: "/legal/whatsapp",
-      priority: 0.3,
-      changeFrequency: "yearly" as const,
-    },
-    {
-      url: "/legal/dpdp",
-      priority: 0.3,
-      changeFrequency: "yearly" as const,
-    },
-    {
-      url: "/legal/ccpa",
-      priority: 0.3,
-      changeFrequency: "yearly" as const,
-    },
-    {
-      url: "/legal/gdpr",
-      priority: 0.3,
-      changeFrequency: "yearly" as const,
-    },
-    {
-      url: "/legal/accessibility",
-      priority: 0.3,
-      changeFrequency: "yearly" as const,
-    },
-    { url: "/legal/dpa", priority: 0.3, changeFrequency: "yearly" as const },
-    {
-      url: "/legal/subprocessors",
-      priority: 0.3,
-      changeFrequency: "monthly" as const,
-    },
-    {
-      url: "/legal/acceptable-use",
+      url: "/legal/dpa",
       priority: 0.3,
       changeFrequency: "yearly" as const,
     },
@@ -83,26 +43,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.3,
       changeFrequency: "yearly" as const,
     },
-    {
-      url: "/legal/sms-terms",
-      priority: 0.3,
-      changeFrequency: "yearly" as const,
-    },
-    {
-      url: "/legal/call-recording",
-      priority: 0.3,
-      changeFrequency: "yearly" as const,
-    },
-    {
-      url: "/legal/sla-terms",
-      priority: 0.3,
-      changeFrequency: "yearly" as const,
-    },
   ];
-
-  const legalRoutes = SHOW_ALL_LEGAL_PAGES
-    ? [...coreLegalRoutes, ...extendedLegalRoutes]
-    : coreLegalRoutes;
 
   const routes = [
     ...industryRoutes,

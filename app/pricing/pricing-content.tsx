@@ -7,7 +7,7 @@ import Link from "next/link";
 import { TrustLine } from "@/components/shared/trust-line";
 import { pricingFaqs } from "@/lib/faqs";
 import TestimonialsSection from "@/components/testimonials";
-import { FOUNDING_MODE_ACTIVE } from "@/lib/feature-flags";
+import { FOUNDING_MODE_DEACTIVE } from "@/lib/feature-flags";
 import Faq from "@/components/faq";
 import FounderNote from "@/components/founder";
 import RoiCalculator from "@/components/roi-calculator";
@@ -115,7 +115,7 @@ export default function PricingContent() {
         </div>
       </section>
 
-      {!FOUNDING_MODE_ACTIVE ? (
+      {!FOUNDING_MODE_DEACTIVE ? (
         <>
           {/* Founding Offer */}
           <FoundingOffer />

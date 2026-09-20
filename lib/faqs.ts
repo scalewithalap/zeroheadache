@@ -271,9 +271,9 @@ export const faqSections: FaqSection[] = [
           "Yes. The system complies with TCPA, FCC guidelines, state two-party consent recording regulations, and CTIA messaging standards. Call recording announcements and opt-out workflows are configured during onboarding.",
       },
       {
-        question: "What is your SLA guarantee?",
+        question: "What is your SLA commitment?",
         answer:
-          "Every call is answered in under 10 seconds, provided a call line is available. We offer a 30-day performance guarantee: if we do not meet the agreed number of booked appointments in your first 30 days, your second month is free.",
+          "Every call is answered within seconds when a contracted line is available. We back our service with a Zero Risk Commitment: 99% uptime, dedicated support, weekly performance reports, and month-to-month billing with no contracts. If you are ever unsatisfied, you can cancel anytime with zero penalties.",
       },
       {
         question: "Who owns the data captured during conversations?",
@@ -313,7 +313,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "How do concurrent call lines work?",
         answer:
-          "Concurrency is the number of active phone calls Zero Headache can process at the exact same second. The Launch plan includes 10 concurrent lines, Scale includes 20, and Growth includes 30. If all your contracted lines are busy simultaneously, additional callers are queued or captured via voicemail/callback. You can add more lines anytime for $15 per line per month.",
+          "Concurrency is the number of active phone calls Zero Headache can handle at the exact same second. Every plan includes 10 concurrent lines (fixed). If all 10 lines are in use at the same moment, additional callers are queued or routed to voicemail/callback so no lead is missed. If your business needs more than 10 lines, we can discuss custom capacity during your discovery call.",
       },
       {
         question:
@@ -335,7 +335,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "How many phone calls can Zero Headache handle at once?",
         answer:
-          "It depends on your plan. Our Launch plan handles up to 10 calls at the exact same second, Scale handles up to 20, and Growth handles up to 30. If you receive more calls than your plan allows at the exact same time, we queue the extra callers or take a message so you still capture the lead. You can also purchase extra lines for $15 per line per month.",
+          "Every plan includes 10 concurrent call lines fixed. That means the AI front desk can answer up to 10 incoming calls at the exact same second without busy signals. If your business experiences higher call spikes, we can arrange extra lines—just mention it during your discovery call.",
       },
     ],
   },
@@ -398,7 +398,7 @@ export const caseStudiesFaqs: FaqItem[] = [
   faqSections[0].faqs[0], // What exactly does ZH do?
   faqSections[4].faqs[3], // How is the AI trained for my specific business?
   faqSections[3].faqs[2], // How does the calendar booking integration work?
-  faqSections[5].faqs[2], // What is your SLA guarantee?
+  faqSections[5].faqs[2], // What is your SLA commitment?
   faqSections[0].faqs[6], // Will my customers know they are talking to an AI?
 ];
 

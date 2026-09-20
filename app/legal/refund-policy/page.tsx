@@ -15,13 +15,15 @@ export default function RefundPolicyPage() {
       </h1>
       <div className="mb-5">
         <p className="text-sm text-muted font-semibold">
-          Last updated: July 20, 2026 — Version 1.0
+          Last updated: September 20, 2026
         </p>
       </div>
 
       <div className="space-y-6 leading-relaxed font-medium text-muted text-base">
         <div className="space-y-3">
-          <h2 className="text-2xl font-bold text-main">1. Billing structure</h2>
+          <h2 className="text-2xl font-bold text-main underline decoration-1 underline-offset-2">
+            1. Billing structure
+          </h2>
           <p>Zero Headache operates on a structured pricing model:</p>
           <ul className="list-disc pl-5 space-y-2.5 leading-snug text-sm md:text-base">
             <li>
@@ -46,7 +48,9 @@ export default function RefundPolicyPage() {
         </div>
 
         <div className="space-y-3 border-t border-border pt-5">
-          <h2 className="text-2xl font-bold text-main">2. Payments & taxes</h2>
+          <h2 className="text-2xl font-bold text-main underline decoration-1 underline-offset-2">
+            2. Payments & taxes
+          </h2>
           <p>
             All financial transactions are processed securely through{" "}
             <strong>Dodo Payments</strong>, our authorized merchant of record.
@@ -56,7 +60,7 @@ export default function RefundPolicyPage() {
         </div>
 
         <div className="space-y-3 border-t border-border pt-5">
-          <h2 className="text-2xl font-bold text-main">
+          <h2 className="text-2xl font-bold text-main underline decoration-1 underline-offset-2">
             3. Cancellation policy
           </h2>
           <p>
@@ -75,7 +79,7 @@ export default function RefundPolicyPage() {
         </div>
 
         <div className="space-y-4 border-t border-border pt-6">
-          <h2 className="text-2xl font-bold text-main">
+          <h2 className="text-2xl font-bold text-main underline decoration-1 underline-offset-2">
             4. Refund eligibility
           </h2>
           <ul className="list-disc pl-5 space-y-2.5 leading-snug text-sm md:text-base">
@@ -85,8 +89,14 @@ export default function RefundPolicyPage() {
             </li>
             <li>
               <strong>Subscription fees:</strong> Non-refundable except as
-              explicitly required by law or as provided under our Service Level
-              Agreement (SLA) credits.
+              explicitly required by law or as provided under our{" "}
+              <Link
+                href="/legal/terms-of-service#service-levels"
+                className="text-brand hover:underline font-semibold"
+              >
+                Service Level commitments in the Terms of Service
+              </Link>
+              .
             </li>
             <li>
               <strong>Overage fees:</strong> Non-refundable. You can track your
@@ -96,7 +106,9 @@ export default function RefundPolicyPage() {
         </div>
 
         <div className="space-y-4 pt-4">
-          <h2 className="text-2xl font-bold text-main">5. Billing disputes</h2>
+          <h2 className="text-2xl font-bold text-main underline decoration-1 underline-offset-2">
+            5. Billing disputes
+          </h2>
           <p>
             If you have a billing concern or want to dispute a charge, contact
             our support team at{" "}

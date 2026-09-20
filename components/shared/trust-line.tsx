@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { motion } from "motion/react";
-import { FOUNDING_MODE_ACTIVE } from "@/lib/feature-flags";
+import { FOUNDING_MODE_DEACTIVE } from "@/lib/feature-flags";
 import Link from "next/link";
 
 interface TrustLineProps {
@@ -42,7 +42,7 @@ export function TrustLine({
   {
     /* Conditional: TrustLine (real customers) vs Founding Offer pill */
   }
-  return FOUNDING_MODE_ACTIVE ? (
+  return FOUNDING_MODE_DEACTIVE ? (
     <motion.div
       initial={{ opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
@@ -75,7 +75,9 @@ export function TrustLine({
       >
         <p className="text-sm md:text-lg font-sans font-semibold text-main leading-tight">
           Trusted by{" "}
-          <span className="text-brand underline">120+ Operators</span>
+          <span className="text-brand underline decoration-1 underline-offset-2">
+            120+ Operators
+          </span>
         </p>
         <p className="text-sm md:text-base font-sans font-medium text-main/85 leading-tight">
           AI Front Desk for Service Businesses.

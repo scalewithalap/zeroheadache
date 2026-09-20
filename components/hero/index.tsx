@@ -6,7 +6,7 @@ import Link from "next/link";
 import { TestimonialMarquee } from "../shared/testimonials-marquee";
 import { LogoMarquee } from "../shared/logo-marquee";
 import { TrustLine } from "../shared/trust-line";
-import { FOUNDING_MODE_ACTIVE } from "@/lib/feature-flags";
+import { FOUNDING_MODE_DEACTIVE } from "@/lib/feature-flags";
 import {
   Calendar,
   CalendarClock,
@@ -235,7 +235,7 @@ export default function Hero() {
       </div>
 
       {/* Conditional: Testimonial Marquee (real) vs Founding Customer Strip */}
-      {FOUNDING_MODE_ACTIVE ? (
+      {FOUNDING_MODE_DEACTIVE ? (
         <TestimonialMarquee className="pb-8 md:pb-2 bg-surface relative z-10" />
       ) : null}
     </section>

@@ -29,7 +29,7 @@ export default function CookiesPage() {
       </h1>
       <div className="mb-5">
         <p className="text-sm text-muted font-semibold">
-          Last updated: July 20, 2026 — Version 1.0
+          Last updated: September 20, 2026
         </p>
       </div>
 

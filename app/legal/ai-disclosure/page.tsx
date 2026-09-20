@@ -15,7 +15,7 @@ export default function AiDisclosurePage() {
       </h1>
       <div className="mb-5">
         <p className="text-sm text-muted font-semibold">
-          Last updated: July 20, 2026 — Version 1.0
+          Last updated: September 20, 2026
         </p>
       </div>
 
@@ -27,15 +27,15 @@ export default function AiDisclosurePage() {
 
         <p>
           At the start of any call, chat, or message handled by our AI, the
-          person is informed that they are interacting with an AI front desk, not a
-          human. This disclosure is delivered in the same channel and language
-          as the interaction. In jurisdictions that require it (including under
-          the EU AI Act, and state laws in Utah, California, Colorado, and
-          others), the disclosure is given before any qualification or booking
-          conversation begins. This satisfies the transparency obligation in
-          Article 50 of the EU AI Act, which requires that individuals be
-          informed at the latest at the time of their first interaction with an
-          AI system.
+          person is informed that they are interacting with an AI front desk,
+          not a human. This disclosure is delivered in the same channel and
+          language as the interaction. In jurisdictions that require it
+          (including under the EU AI Act, and state laws in Utah, California,
+          Colorado, and others), the disclosure is given before any
+          qualification or booking conversation begins. This satisfies the
+          transparency obligation in Article 50 of the EU AI Act, which requires
+          that individuals be informed at the latest at the time of their first
+          interaction with an AI system.
         </p>
 
         <ul className="list-disc pl-5 space-y-3.5 text-md">
@@ -60,20 +60,20 @@ export default function AiDisclosurePage() {
           <li>
             All interactions may be <strong>recorded and transcribed</strong> to
             facilitate accurate booking, keep records for our clients, and
-            improve the reliability of the Service (see the{" "}
-            <a
-              href="/legal/call-recording"
-              className="text-brand font-bold underline"
+            improve the reliability of the Service. For more information, see{" "}
+            <Link
+              href="/legal/terms-of-service#recordings"
+              className="text-brand font-bold underline decoration-1 underline-offset-2"
             >
-              Call Recording Policy
-            </a>
-            ).
+              Terms of Service (Section 9: Recordings & consent)
+            </Link>
+            .
           </li>
         </ul>
 
         <p className="border-t border-border pt-6 mt-6">
-          If you have questions about how our AI front desks process your requests,
-          contact us at{" "}
+          If you have questions about how our AI front desks process your
+          requests, contact us at{" "}
           <Link href="mailto:legal@zeroheadache.co">
             <code className="text-brand font-semibold">
               legal@zeroheadache.co

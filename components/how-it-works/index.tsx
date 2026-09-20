@@ -85,9 +85,9 @@ export default function HowItWorks({
     {
       num: "04",
       title: "Prove ROI & Protect Revenue",
-      desc: "Stop guessing your ROI. You get a transparent, live dashboard showing every call answered, lead qualified, and high-value job booked. We back our performance with a 30-day guarantee. We agree on an appointment target in onboarding. If we don't hit it in the first 30 days, your next month is free.",
+      desc: "Stop guessing your ROI. You get weekly reports showing every call answered, lead qualified, and job booked. Backed by our Zero Risk Commitment: 99% uptime, dedicated support, and the freedom to cancel anytime.",
       bullets: [
-        "Real-time dashboard of every captured lead",
+        "Weekly reports showing every job booked",
         "Track exact ROI and revenue recovered",
         "Full visibility into AI conversation logs",
       ],

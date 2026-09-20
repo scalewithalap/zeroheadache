@@ -244,19 +244,32 @@ export default function UseCases({ className }: UseCasesProps) {
                     </div>
 
                     {/* CTA */}
-                    <div className="pt-6 md:pt-8 flex items-center gap-4 w-full mx-auto justify-center md:justify-start">
+                    <div className="pt-6 md:pt-8 hidden md:flex items-center gap-4 w-full mx-auto justify-center md:justify-start">
                       <Link
                         href="/book-a-call"
                         aria-label="Book a call to discuss our AI systems"
                         className="inline-flex items-center justify-center gap-1.5 bg-brand text-white font-semibold text-base md:text-lg px-4 py-1.5 md:px-6 md:py-1.75 rounded-xl hover:bg-transparent hover:text-brand border-2 border-brand transition-color duration-200 shadow-md cursor-pointer"
                       >
-                        Book a Call
+                        Book a Discovery Call
                         <CalendarPlus className="w-3.5 h-3.5 md:w-4 md:h-4" />
                       </Link>
                       <Link
                         href="/solutions"
                         aria-label="Explore all AI front-desk and phone solutions"
                         className="inline-flex items-center justify-center gap-1.5 hover:bg-brand hover:text-white font-semibold text-base md:text-lg px-4 py-1.5 md:px-6 md:py-1.75 rounded-xl bg-transparent text-brand border-2 border-brand transition-colors duration-200 shadow-md cursor-pointer"
+                      >
+                        Explore Solutions
+                        <ExternalLink
+                          className="w-3.5 h-3.5 md:w-4 md:h-4"
+                          strokeWidth={2.25}
+                        />
+                      </Link>
+                    </div>
+                    <div className="pt-6 md:pt-8 flex md:hidden items-center gap-4 w-full mx-auto justify-center md:justify-start">
+                      <Link
+                        href="/solutions"
+                        aria-label="Book a call to discuss our AI systems"
+                        className="inline-flex items-center justify-center gap-1.5 bg-brand text-white font-semibold text-base md:text-lg px-4 py-1.5 md:px-6 md:py-1.75 rounded-xl hover:bg-transparent hover:text-brand border-2 border-brand transition-color duration-200 shadow-md cursor-pointer"
                       >
                         Explore Solutions
                         <ExternalLink
@@ -325,7 +338,7 @@ export default function UseCases({ className }: UseCasesProps) {
           </div>
         </div>
 
-        {/* Guarantee Callout */}
+        {/* Zero Risk Commitment Callout */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -339,17 +352,16 @@ export default function UseCases({ className }: UseCasesProps) {
             </div>
             <p className="text-base md:text-lg text-main font-medium leading-tight md:leading-snug">
               <span className="font-bold text-accent">
-                30-Day Performance Guarantee
+                Zero Risk Commitment
               </span>{" "}
-              — We mutually agree on an appointments target during onboarding.
-              If we don't meet that target in the first 30 days after going
-              live, your next month is free.{" "}
+              — 99% uptime, weekly performance reports, dedicated support, and
+              month-to-month billing with the freedom to cancel anytime.{" "}
               <Link
-                href="/legal/sla-terms"
-                aria-label="View 30-day performance guarantee and SLA terms"
+                href="/legal/terms-of-service#service-levels"
+                aria-label="View Zero Risk Commitment terms"
                 className="inline-flex items-center text-brand font-medium underline gap-1.25 cursor-pointer"
               >
-                View SLA Terms
+                View Terms
                 <ExternalLink
                   className="w-3.5 h-3.5 mt-px"
                   strokeWidth={2.25}

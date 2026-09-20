@@ -4,7 +4,7 @@ import React from "react";
 export const metadata = {
   title: "Privacy Policy — Zero Headache",
   description:
-    "Learn how Zero Headache collects, uses, and safeguards personal data.",
+    "How Zero Headache collects, uses, and protects personal data for businesses in the US, Australia, UK, Canada, and Europe.",
 };
 
 export default function PrivacyPolicyPage() {
@@ -15,249 +15,412 @@ export default function PrivacyPolicyPage() {
       </h1>
       <div className="mb-5">
         <p className="text-sm text-muted font-semibold">
-          Last updated: July 20, 2026 — Version 1.0
+          Last updated: September 20, 2026
         </p>
       </div>
 
       <div className="space-y-6 leading-relaxed font-medium text-muted text-base">
         <p>
-          Zero Headache is an AI Start-up operated by Alap Putatunda, from
-          India. Zero Headache ("<strong>Zero Headache</strong>," "
-          <strong>we</strong>
-          ," "<strong>us</strong>") operates the website{" "}
-          <code>zeroheadache.co</code> and provides an AI-native, managed
-          lead-capture, qualification, and booking service (the "
-          <strong>Service</strong>"). This Privacy Policy explains how we handle
+          Zero Headache ("<strong>Zero Headache</strong>," "<strong>we</strong>
+          ," "<strong>us</strong>") operates <code>zeroheadache.co</code> and
+          provides an AI front desk, inbound lead qualification, and appointment
+          booking service (the "<strong>Service</strong>"). We serve businesses
+          located in the United States, Australia, the United Kingdom, Canada,
+          Germany, France, the Netherlands, Austria, Belgium, and Ireland. This
+          Privacy Policy explains how we collect, use, disclose, and safeguard
           personal information.
         </p>
 
-        <div className="p-4 bg-brand/5 border border-brand/20 rounded-2xl">
-          <h3 className="font-bold text-brand mb-1 text-xl">
-            Two roles — please read.
+        <div className="p-5 bg-brand/5 border border-brand/20 rounded-2xl">
+          <h3 className="font-bold text-brand mb-1 text-xl underline decoration-1 underline-offset-2">
+            Two roles: controller and processor
           </h3>
           <p className="text-sm">
-            We handle personal information in two distinct capacities:
+            We handle personal information in two distinct legal capacities:
           </p>
           <ol className="list-decimal pl-5 mt-2 space-y-1.5 text-sm">
             <li>
-              <strong>As a controller</strong> — for information about our{" "}
+              <strong>As a controller:</strong> For information about our{" "}
               <em>clients</em> and <em>website visitors</em> (the businesses and
-              people who buy from or contact us).
+              individuals who purchase subscriptions, create accounts, or
+              contact us directly).
             </li>
             <li>
-              <strong>As a processor (service provider)</strong> — for
-              information about our clients' <em>end customers</em> (the leads
-              who call, text, or message our clients). For that data, our client
-              is the controller and we act on their documented instructions
-              under our Data Processing Agreement. If you are an end customer
-              and want your data accessed or deleted, contact the business you
-              were trying to reach; we will assist them.
+              <strong>As a processor (service provider):</strong> For
+              information about our clients' <em>end customers</em> (callers and
+              leads who contact our clients via phone, SMS, web chat, WhatsApp,
+              or social channels). For this data, our client is the data
+              controller and we act solely on their documented instructions
+              under our{" "}
+              <Link
+                href="/legal/dpa"
+                className="text-brand hover:underline font-semibold"
+              >
+                Data Processing Agreement
+              </Link>
+              . If you contacted a business using Zero Headache and wish to
+              access, correct, or delete your data, please contact that business
+              directly. We assist clients in fulfilling verified consumer
+              requests.
             </li>
           </ol>
         </div>
 
         <div className="space-y-3">
-          <h2 className="text-2xl font-bold text-main">
+          <h2 className="text-2xl font-bold text-main underline decoration-1 underline-offset-2">
             1. Information we collect
           </h2>
-          <ul className="list-disc pl-5 space-y-1">
+          <p>
+            We collect personal information in three ways: information you
+            provide directly, communications processed on behalf of clients, and
+            information gathered automatically.
+          </p>
+          <ul className="list-disc pl-5 space-y-2 text-sm md:text-base">
             <li>
-              <strong>You provide:</strong> name, business name, email, phone,
-              billing details, and anything you submit via forms, checkout, or
-              calls with us.
+              <strong>Client account and billing data:</strong> Name, business
+              name, email address, phone number, physical address, CRM
+              credentials, calendar links, and billing details processed by our
+              merchant of record (see Section 4).
             </li>
             <li>
-              <strong>End-customer data we process for clients:</strong>{" "}
-              caller/messager name and contact details, message and call
-              content, call audio and transcripts, appointment details, and lead
-              source — collected across connected channels (phone, SMS, web,
-              WhatsApp, Messenger DMs, Instagram DMs, and other third-party
-              platforms).
+              <strong>End-customer communications (on client behalf):</strong>{" "}
+              Caller name, phone number, email, address, booking preferences,
+              call audio, voicemail recordings, automated speech transcripts,
+              and text messages exchanged over SMS, WhatsApp, web chat, or
+              social media channels.
             </li>
             <li>
-              <strong>Automatically:</strong> device/browser data, IP, and usage
-              analytics via cookies (see Cookie Policy).
+              <strong>Technical and usage data:</strong> IP address, device
+              type, browser type, operating system, approximate geographic
+              location, referring URLs, and interaction logs collected through
+              essential session cookies (see our{" "}
+              <Link
+                href="/legal/cookie-policy"
+                className="text-brand hover:underline font-semibold"
+              >
+                Cookie Policy
+              </Link>
+              ).
             </li>
           </ul>
         </div>
 
         <div className="space-y-3 border-t border-border pt-5">
-          <h2 className="text-2xl font-bold text-main">
+          <h2 className="text-2xl font-bold text-main underline decoration-1 underline-offset-2">
             2. How we use information
           </h2>
           <p>
-            We use information to operate the Service, process leads on our
-            clients' instructions, process payments, and meet legal obligations.
-            We <strong>do not sell</strong> personal information.
+            We process personal information only for legitimate business
+            purposes:
           </p>
-          <ul className="list-disc pl-5 space-y-1 text-sm mt-3">
+          <ul className="list-disc pl-5 space-y-2 text-sm md:text-base">
             <li>
-              <strong>Legal basis (GDPR):</strong> We process client data on the
-              basis of contract (Art 6(1)(b)) and legitimate interests (Art
-              6(1)(f)); we process end-customer data on the basis of the
-              client's instructions and, where applicable, the end-customer's
-              consent.
+              Operating, maintaining, and delivering our AI front desk and
+              appointment booking infrastructure.
             </li>
             <li>
-              <strong>Automated decision-making:</strong> The Service uses
-              automated processing to qualify leads and book appointments. This
-              does not produce legal or similarly significant effects on you.
-              You may contact the business you reached for human review.
+              Qualifying inbound inquiries and synchronizing appointment details
+              directly with client calendars and CRM platforms.
+            </li>
+            <li>
+              Processing payments, invoicing, and tax collection via our payment
+              partners.
+            </li>
+            <li>
+              Preventing fraudulent use, security incidents, and unauthorized
+              system access.
+            </li>
+            <li>
+              Complying with statutory, regulatory, and tax obligations across
+              our operating jurisdictions.
             </li>
           </ul>
+          <p className="mt-2 text-sm">
+            <strong>No model training on customer data:</strong> We do not use
+            client communications, call audio, transcripts, or end-customer
+            records to train, retrain, or improve generalized public AI models,
+            ours or any third party's, without explicit written consent.
+          </p>
         </div>
 
         <div className="space-y-3 border-t border-border pt-5">
-          <h2 className="text-2xl font-bold text-main">
-            3. Calls and messages
+          <h2 className="text-2xl font-bold text-main underline decoration-1 underline-offset-2">
+            3. Calls, messaging, and consent disclosures
           </h2>
           <p>
-            The Service places and receives calls and messages and may{" "}
-            <strong>record and transcribe</strong> them. Where required by law,
-            callers are notified at the start of the interaction. See the Call
-            Recording & Consent Policy and AI Disclosure Statement.
+            The Service places, receives, and processes live phone calls, SMS,
+            and messaging conversations. Where applicable by law, callers are
+            informed at the start of the interaction that the conversation is
+            handled by an automated AI front desk and may be recorded and
+            transcribed.
           </p>
-        </div>
-
-        <div className="space-y-3 border-t border-border pt-5">
-          <h2 className="text-2xl font-bold text-main">4. Sharing</h2>
-          <p>
-            We share information with our sub-processors (telephony, speech, AI,
-            scheduling, hosting, payments, integrations), with our clients (for
-            their own leads), and where required by law or to protect rights.
-            Each sub-processor is bound by data-protection terms.
-          </p>
-        </div>
-
-        <div className="space-y-3 border-t border-border pt-5">
-          <h2 className="text-2xl font-bold text-main">5. Retention</h2>
-          <p>
-            We keep personal information only as long as needed. Default
-            retention for call recordings and transcripts is 6 months unless the
-            client instructs otherwise (see{" "}
+          <p className="text-sm">
+            Detailed rules governing recording consent, call concurrency,
+            all-party consent states, TCPA compliance, and carrier messaging
+            standards are set out in{" "}
             <Link
-              href="/legal/security"
+              href="/legal/terms-of-service"
               className="text-brand hover:underline font-semibold"
             >
-              Security and Data Protection
+              Section 9 and Section 10 of our Terms of Service
+            </Link>{" "}
+            and our{" "}
+            <Link
+              href="/legal/ai-disclosure"
+              className="text-brand hover:underline font-semibold"
+            >
+              AI Disclosure Statement
             </Link>
-            ). Lead and appointment records are retained for the term of the
-            service plus 3 months. Usage logs are retained for at least one year
-            as required by the DPDP Rules. Billing records are retained for 7
-            years. Clients control retention of their end-customer data and may
-            request deletion at any time.
+            .
           </p>
         </div>
 
         <div className="space-y-3 border-t border-border pt-5">
-          <h2 className="text-2xl font-bold text-main">
-            6. Security & Breaches
+          <h2 className="text-2xl font-bold text-main underline decoration-1 underline-offset-2">
+            4. Information sharing and sub-processors
           </h2>
           <p>
-            We use encryption in transit and at rest, access controls, and
-            region-appropriate hosting. No method is 100% secure. A Data
-            Protection Impact Assessment has been conducted and is available to
-            clients on reasonable request.
+            We share personal data only with vetted third-party vendors who
+            perform services on our behalf, including telephony carriers, speech
+            synthesis providers, cloud hosting, calendar integrations, and
+            payment processors.
           </p>
-          <p>
-            In the event of a personal data breach, we notify affected clients
-            without undue delay (and in any event within 72 hours of becoming
-            aware, consistent with GDPR Article 33), and we notify the relevant
-            supervisory authority or Data Protection Board where required. Where
-            the breach is likely to result in a high risk to individuals, we
-            also notify affected individuals.
+          <p className="text-sm">
+            Every vendor is contractually bound to confidentiality and data
+            protection obligations under our Data Processing Agreement. The
+            complete list of approved sub-processors is maintained in{" "}
+            <Link
+              href="/legal/dpa#subprocessors"
+              className="text-brand hover:underline font-semibold"
+            >
+              Annex 1 of our Data Processing Agreement
+            </Link>
+            .
+          </p>
+          <p className="text-sm font-semibold">
+            We do not sell personal information, and we do not share personal
+            information for cross-context behavioral advertising.
           </p>
         </div>
 
         <div className="space-y-3 border-t border-border pt-5">
-          <h2 className="text-2xl font-bold text-main">
-            7. International transfers
+          <h2 className="text-2xl font-bold text-main underline decoration-1 underline-offset-2">
+            5. Data retention
           </h2>
           <p>
-            We may process data in the United States and European Union. Where
-            data crosses borders, we rely on appropriate safeguards (e.g.,
-            Standard Contractual Clauses).
+            We retain personal information only as long as necessary to fulfill
+            the purposes outlined in this policy or as instructed by the client:
           </p>
-        </div>
-
-        <div className="space-y-3 border-t border-border pt-5">
-          <h2 className="text-2xl font-bold text-main">8. Your rights</h2>
-          <p>
-            Depending on your location, you have specific rights regarding your
-            data:
-          </p>
-          <ul className="list-disc pl-5 space-y-2 text-sm mt-2">
+          <ul className="list-disc pl-5 space-y-1.5 text-sm md:text-base">
             <li>
-              <strong>GDPR/UK GDPR:</strong> You have the right to access,
-              correct, delete, port, or restrict your data, and to opt out of
-              certain processing. You may complain to your local authority.
+              <strong>Call audio and transcripts:</strong> Retained for a
+              default period of 6 months, unless the client specifies a shorter
+              or longer period, or selects our zero-data-retention configuration
+              which purges call content immediately after CRM synchronization.
             </li>
             <li>
-              <strong>India DPDP Act 2023:</strong> You have the right to
-              access, correct, or erase your personal data, and to seek
-              grievance redressal. Our Grievance Officer is Alap Putatunda,
-              contactable at <code>legal@zeroheadache.co</code>.
+              <strong>Client account data:</strong> Retained for the active
+              duration of the subscription plus 90 days following account
+              closure.
             </li>
             <li>
-              <strong>California CCPA/CPRA:</strong> You have the right to know
-              the categories of personal information collected, sources,
-              business purposes, and third-party disclosures (as detailed in
-              Sections 1-4). You have the right to limit the use of sensitive
-              personal information and opt out of automated decision-making. We
-              do not sell or share personal information for cross-context
-              behavioral advertising. We respond to verified requests within 45
-              days.
+              <strong>Financial and billing records:</strong> Retained for 7
+              years to satisfy standard statutory tax and accounting
+              regulations.
             </li>
           </ul>
-          <p className="mt-4">
-            Exercise your rights at <code>legal@zeroheadache.co</code>. We honor
-            browser opt-out signals where required.
-          </p>
         </div>
 
         <div className="space-y-3 border-t border-border pt-5">
-          <h2 className="text-2xl font-bold text-main">9. Children</h2>
-          <p>
-            The Service is not directed to children. We do not knowingly collect
-            data from children under 16 (or under 13 in the United States under
-            COPPA). Because the Service handles inbound messages on social
-            platforms where age is not verified, we may inadvertently process
-            information from a minor. If you believe we have processed data
-            belonging to a child under this age, contact us and we will delete
-            it. Clients are responsible for handling any age-related
-            requirements in their end-customer relationships.
-          </p>
-        </div>
-
-        <div className="space-y-3 border-t border-border pt-5">
-          <h2 className="text-2xl font-bold text-main">
-            10. Government and law enforcement
+          <h2 className="text-2xl font-bold text-main underline decoration-1 underline-offset-2">
+            6. Security measures and breach response
           </h2>
           <p>
-            We disclose personal data to government or law-enforcement agencies
-            only where required by valid legal process. We notify affected
-            clients unless we are legally prohibited from doing so. We publish a
-            transparency report on request.
+            We employ industry-standard administrative, physical, and technical
+            safeguards to protect personal data against unauthorized access,
+            loss, or alteration. All data is encrypted in transit using TLS 1.2
+            or higher and at rest using AES-256. Details on our technical and
+            organizational measures are available in{" "}
+            <Link
+              href="/legal/dpa#security"
+              className="text-brand hover:underline font-semibold"
+            >
+              Annex 2 of our DPA
+            </Link>
+            .
+          </p>
+          <p className="text-sm">
+            In the event of a confirmed personal data breach affecting client
+            records, we notify affected clients without undue delay and within
+            72 hours of becoming aware, in alignment with GDPR Article 33.
           </p>
         </div>
 
         <div className="space-y-3 border-t border-border pt-5">
-          <h2 className="text-2xl font-bold text-main">
-            11. Changes & contact
+          <h2 className="text-2xl font-bold text-main underline decoration-1 underline-offset-2">
+            7. International data transfers
           </h2>
           <p>
-            We may update this policy; material changes will be posted with a
-            new effective date.
+            Our infrastructure is hosted in secure data centers located in the
+            United States and the European Union. For clients located in the
+            EEA, United Kingdom, Canada, or Australia, transfers of personal
+            data outside their jurisdiction are governed by approved transfer
+            mechanisms, including the European Commission's Standard Contractual
+            Clauses (SCCs) and the UK International Data Transfer Addendum.
           </p>
         </div>
 
-        <div>
-          Questions? Contact us at{" "}
-          <Link href="mailto:legal@zeroheadache.co">
-            <code className="text-brand font-semibold">
-              legal@zeroheadache.co
-            </code>
-          </Link>
+        <div className="space-y-3 border-t border-border pt-5">
+          <h2 className="text-2xl font-bold text-main underline decoration-1 underline-offset-2">
+            8. California privacy rights (CCPA / CPRA)
+          </h2>
+          <p>
+            This section applies solely to California residents under the
+            California Consumer Privacy Act, as amended by the California
+            Privacy Rights Act.
+          </p>
+          <ul className="list-disc pl-5 space-y-1.5 text-sm md:text-base">
+            <li>
+              <strong>Categories collected:</strong> Identifiers (name, email,
+              phone number, IP address), commercial transaction records,
+              communications audio and transcripts, and internet activity
+              records.
+            </li>
+            <li>
+              <strong>No sale or sharing:</strong> Zero Headache does not sell
+              personal information and does not share personal information for
+              cross-context behavioral advertising. We have not sold or shared
+              personal information in the preceding 12 months.
+            </li>
+            <li>
+              <strong>Right to know and access:</strong> You have the right to
+              request disclosure of the categories and specific pieces of
+              personal information we have collected about you.
+            </li>
+            <li>
+              <strong>Right to delete:</strong> You have the right to request
+              the deletion of personal information we have collected from you,
+              subject to legal exceptions.
+            </li>
+            <li>
+              <strong>Right to correct:</strong> You have the right to request
+              the correction of inaccurate personal information.
+            </li>
+            <li>
+              <strong>Right to non-discrimination:</strong> We will not
+              discriminate against you in price, service level, or quality for
+              exercising your statutory privacy rights.
+            </li>
+          </ul>
+          <p className="text-sm mt-2">
+            To submit a California privacy request, contact us at{" "}
+            <code>legal@zeroheadache.co</code>. We respond to verifiable
+            consumer requests within 45 days.
+          </p>
+        </div>
+
+        <div className="space-y-3 border-t border-border pt-5">
+          <h2 className="text-2xl font-bold text-main underline decoration-1 underline-offset-2">
+            9. European Economic Area and UK privacy rights (GDPR / UK GDPR)
+          </h2>
+          <p>
+            If you reside in the EEA (including Germany, France, the
+            Netherlands, Austria, Belgium, and Ireland) or the United Kingdom,
+            you hold specific data protection rights under Regulation (EU)
+            2016/679 (GDPR) and the UK Data Protection Act 2018:
+          </p>
+          <ul className="list-disc pl-5 space-y-1.5 text-sm md:text-base">
+            <li>
+              <strong>Right of access:</strong> Obtain confirmation whether your
+              data is being processed and receive a copy of your personal data.
+            </li>
+            <li>
+              <strong>Right to rectification:</strong> Request correction of
+              inaccurate or incomplete records.
+            </li>
+            <li>
+              <strong>Right to erasure ("right to be forgotten"):</strong>{" "}
+              Request erasure of your personal data where retention is no longer
+              legally justified.
+            </li>
+            <li>
+              <strong>Right to restriction:</strong> Request restriction of
+              processing under certain statutory conditions.
+            </li>
+            <li>
+              <strong>Right to data portability:</strong> Receive your data in a
+              structured, commonly used, and machine-readable format.
+            </li>
+            <li>
+              <strong>Right to object:</strong> Object to processing based on
+              legitimate interests or for direct marketing.
+            </li>
+            <li>
+              <strong>Right to lodge a complaint:</strong> Lodge a complaint
+              with your local supervisory authority or the UK Information
+              Commissioner's Office (ICO).
+            </li>
+          </ul>
+          <p className="text-sm mt-2">
+            EEA and UK residents may submit inquiries or exercise rights by
+            emailing <code>legal@zeroheadache.co</code>.
+          </p>
+        </div>
+
+        <div className="space-y-3 border-t border-border pt-5">
+          <h2 className="text-2xl font-bold text-main underline decoration-1 underline-offset-2">
+            10. Canada and Australia privacy notices
+          </h2>
+          <p className="text-sm md:text-base">
+            <strong>Canada:</strong> We process personal data in compliance with
+            the Personal Information Protection and Electronic Documents Act
+            (PIPEDA) and applicable provincial legislation. You have the right
+            to access and challenge the accuracy of your personal data held by
+            us.
+          </p>
+          <p className="text-sm md:text-base mt-2">
+            <strong>Australia:</strong> We manage personal information in
+            accordance with the Australian Privacy Principles (APPs) established
+            under the Privacy Act 1988 (Cth). Australian individuals may request
+            access to their personal information or lodge a complaint by
+            contacting our privacy contact.
+          </p>
+        </div>
+
+        <div className="space-y-3 border-t border-border pt-5">
+          <h2 className="text-2xl font-bold text-main underline decoration-1 underline-offset-2">
+            11. Children's privacy
+          </h2>
+          <p>
+            The Service is strictly intended for commercial business use and is
+            not directed toward children. We do not knowingly collect personal
+            data from individuals under 16 years of age (or under 13 in the
+            United States under COPPA). If we learn that we have inadvertently
+            received personal information from a minor, we will promptly delete
+            such records.
+          </p>
+        </div>
+
+        <div className="space-y-3 border-t border-border pt-5">
+          <h2 className="text-2xl font-bold text-main underline decoration-1 underline-offset-2">
+            12. Policy updates and contact
+          </h2>
+          <p>
+            We may revise this Privacy Policy periodically to reflect
+            operational, legal, or regulatory updates. When changes are made,
+            the revised date at the top of this page will be updated.
+          </p>
+          <p>
+            For privacy inquiries, rights requests, or data protection
+            questions, contact us at:
+          </p>
+          <p>
+            <Link href="mailto:legal@zeroheadache.co">
+              <code className="text-brand font-semibold">
+                legal@zeroheadache.co
+              </code>
+            </Link>
+          </p>
         </div>
       </div>
     </div>

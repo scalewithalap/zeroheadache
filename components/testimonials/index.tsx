@@ -3,7 +3,7 @@
 import { motion } from "motion/react";
 import { TestimonialMarquee } from "../shared/testimonials-marquee";
 import FoundingOffer from "../founding-offer";
-import { FOUNDING_MODE_ACTIVE } from "@/lib/feature-flags";
+import { FOUNDING_MODE_DEACTIVE } from "@/lib/feature-flags";
 
 interface TestimonialsSectionProps {
   className?: string;
@@ -12,7 +12,7 @@ interface TestimonialsSectionProps {
 export default function TestimonialsSection({
   className,
 }: TestimonialsSectionProps) {
-  if (!FOUNDING_MODE_ACTIVE) {
+  if (!FOUNDING_MODE_DEACTIVE) {
     return <FoundingOffer className={className} />;
   }
 

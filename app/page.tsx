@@ -100,6 +100,8 @@ export default function Home() {
       {/* Founding Customer Offer */}
       <FoundingOffer />
 
+      <div className="w-full border-t border-border" />
+
       {/* 10 Channels Coverage and Integrations Grid */}
       <ChannelsGrid />
 
