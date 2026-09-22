@@ -35,9 +35,9 @@ export default function CookiesPage() {
 
       <div className="space-y-6 leading-relaxed font-medium text-muted text-base">
         <p>
-          We use only strictly necessary cookies to operate our website. We do
-          not use tracking, marketing, or analytics cookies that require
-          consent, which is why you will not see a cookie banner on our site.
+          We use necessary cookies to operate our website, and optional cookies
+          to enhance your experience as described in our cookie preferences
+          banner. You can update your choices at any time via the banner.
         </p>
         <ul className="list-disc pl-5 space-y-1.5 text-sm">
           <li>

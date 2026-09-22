@@ -81,7 +81,7 @@ export default function ComparisonTable() {
     },
     {
       feature: "Pay for Outcomes",
-      zeroHeadache: "Yes (Booked meetings, never minutes)",
+      zeroHeadache: "Yes (Booked jobs, never minutes)",
       voicemail: "Free (but loses jobs)",
       receptionist: "No (Hourly salary + overhead)",
       diyBot: "No (Fixed fee + API costs)",

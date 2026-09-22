@@ -1,6 +1,6 @@
 # Zero Headache
 
-> The fully-managed AI front desk that responds to every lead for local service businesses. Phone, SMS, email, web chat, lead forms, and social DMs. Qualifies each one against the business's own rules, and books the appointment onto the calendar. Runs 24/7 in 25+ languages. Pricing starts at $997/month.
+> The fully-managed AI front desk that responds to every lead for local service businesses. Phone, SMS, email, web chat, lead forms, and social DMs. Qualifies each one against the business's own rules, and books the appointment onto the calendar. Runs 24/7 in 25+ languages. Flat-rate monthly pricing.
 
 ## Site Index
 
@@ -16,19 +16,20 @@
 - [Solutions](https://zeroheadache.co/solutions): The three core AI systems Zero Headache offers
 - [Contact](https://zeroheadache.co/contact): Reach the team at hello@zeroheadache.co
 - [Book a call](https://zeroheadache.co/book-a-call): Schedule a discovery call
+- [Try our AI](https://zeroheadache.co/try-our-ai): Interactive voice, SMS, and chat simulator
 
 ### Channels covered
 
-- [Phone/Voice](https://zeroheadache.co/channels/phone-voice): AI answers calls in under 10 seconds
-- [SMS/Text](https://zeroheadache.co/channels/sms-text): Instant text replies and booking
-- [AI Chatbot](https://zeroheadache.co/channels/ai-chatbot): Website chat widget that qualifies and books
-- [Contact forms](https://zeroheadache.co/channels/contact-form): Follow-up within seconds of submission
-- [Facebook leads](https://zeroheadache.co/channels/facebook-leads): Instant follow-up on Meta lead form submissions
-- [Messenger DMs](https://zeroheadache.co/channels/messenger-dms): Qualify and book inside Messenger
-- [Instagram leads](https://zeroheadache.co/channels/instagram-leads): Same instant follow-up as Facebook
-- [Instagram DMs](https://zeroheadache.co/channels/instagram-dms): Reply, qualify, book from Stories, Reels, and posts
-- [WhatsApp DMs](https://zeroheadache.co/channels/whatsapp-dms): Language-detected replies and booking
-- [Google LSA](https://zeroheadache.co/channels/google-lsa): Callback within seconds of ad submission
+- [Phone/Voice](https://zeroheadache.co/faq#channels-coverage): AI answers calls in under 10 seconds
+- [SMS/Text](https://zeroheadache.co/faq#channels-coverage): Instant text replies and booking
+- [AI Chatbot](https://zeroheadache.co/faq#channels-coverage): Website chat widget that qualifies and books
+- [Contact forms](https://zeroheadache.co/faq#channels-coverage): Follow-up within seconds of submission
+- [Facebook leads](https://zeroheadache.co/faq#channels-coverage): Instant follow-up on Meta lead form submissions
+- [Messenger DMs](https://zeroheadache.co/faq#channels-coverage): Qualify and book inside Messenger
+- [Instagram leads](https://zeroheadache.co/faq#channels-coverage): Same instant follow-up as Facebook
+- [Instagram DMs](https://zeroheadache.co/faq#channels-coverage): Reply, qualify, book from Stories, Reels, and posts
+- [WhatsApp DMs](https://zeroheadache.co/faq#channels-coverage): Language-detected replies and booking
+- [Google LSA](https://zeroheadache.co/faq#channels-coverage): Callback within seconds of ad submission
 
 ### Industries
 
@@ -51,23 +52,12 @@
 
 ### Legal
 
-- [Privacy policy](https://zeroheadache.co/legal/privacy-policy)
-- [Terms of service](https://zeroheadache.co/legal/terms-of-service)
-- [SLA terms / Guarantee](https://zeroheadache.co/legal/sla-terms)
+- [Privacy policy (GDPR & CCPA)](https://zeroheadache.co/legal/privacy-policy)
+- [Terms of service & SLAs](https://zeroheadache.co/legal/terms-of-service)
 - [Refund & billing policy](https://zeroheadache.co/legal/refund-policy)
-- [Data Processing Agreement (DPA)](https://zeroheadache.co/legal/dpa)
-- [Subprocessor list](https://zeroheadache.co/legal/subprocessors)
+- [Data Processing Agreement (DPA) & Subprocessors](https://zeroheadache.co/legal/dpa)
 - [Cookie policy](https://zeroheadache.co/legal/cookie-policy)
-- [Acceptable use policy](https://zeroheadache.co/legal/acceptable-use)
 - [AI disclosure statement](https://zeroheadache.co/legal/ai-disclosure)
-- [Call recording & consent](https://zeroheadache.co/legal/call-recording)
-- [SMS / messaging terms](https://zeroheadache.co/legal/sms-terms)
-- [DPDP Act compliance](https://zeroheadache.co/legal/dpdp)
-- [Accessibility statement](https://zeroheadache.co/legal/accessibility)
-- [Security & data protection](https://zeroheadache.co/legal/security)
-- [GDPR data subject rights](https://zeroheadache.co/legal/gdpr)
-- [California privacy notice (CCPA)](https://zeroheadache.co/legal/ccpa)
-- [WhatsApp messaging compliance](https://zeroheadache.co/legal/whatsapp)
 
 ---
 
@@ -130,9 +120,9 @@ If the same lead reaches out on two channels, the agent recognizes them contextu
 
 ---
 
-## Geographic availability
+## Geographic availability and eligibility
 
-Zero Headache exclusively serves local service businesses located in 10 countries:
+Zero Headache exclusively serves local service businesses with 10 or fewer service areas and 25 or fewer employees or technicians, located in 10 countries:
 - United States (US)
 - Canada (CA)
 - United Kingdom (UK)
@@ -173,19 +163,19 @@ Founding customer program: First 10 customers receive 50% off setup and 50% off 
 
 ### Launch — $497/month ($247/month for founding customers)
 - One-time setup: $1,198 (discounted to $598 for founding customers)
-- 50 booked appointments, 100 customer conversations/month
+- 50 booked appointments, 200 conversations/month
 - 1 location, 1 CRM connection + Google Sheets fallback
 - 24/7 lead answering on all channels
 
 ### Scale — $797/month ($397/month for founding customers)
 - One-time setup: $1,598 (discounted to $798 for founding customers)
-- 100 booked appointments, 200 customer conversations/month
+- 100 booked appointments, 400 conversations/month
 - Up to 5 locations, 1 CRM connection + Google Sheets fallback
 - 24/7 lead answering on all channels
 
 ### Growth — $997/month ($497/month for founding customers)
 - One-time setup: $1,998 (discounted to $998 for founding customers)
-- 150 booked appointments, 300 customer conversations/month
+- 150 booked appointments, 700 conversations/month
 - Up to 10 locations, 1 CRM connection + Google Sheets fallback
 - 24/7 lead answering on all channels
 
@@ -208,7 +198,7 @@ Every phone call is answered in under 10 seconds, 24/7, while a call line is ava
 
 ## CRM integrations
 
-Natively supports: ServiceTitan, Jobber, JobNimbus, AccuLynx, Follow Up Boss, Housecall Pro, Salesforce, HubSpot, Zoho CRM, Pipedrive, GoHighLevel, Close, Dynamics 365, and more. Google Sheets is free on every plan. Custom webhook integrations are $495 one-time.
+Natively supports: ServiceTitan, Jobber, JobNimbus, AccuLynx, Follow Up Boss, Housecall Pro, Salesforce, HubSpot, Zoho CRM, Pipedrive, GoHighLevel, Close, Dynamics 365, and more. Google Sheets is free on every plan. Custom webhook integrations are $297 one-time.
 
 Data syncs in real time, not in batches. The moment a lead books, the booking, transcript, and customer details push to the CRM instantly.
 
@@ -288,7 +278,7 @@ It never freelances. If a caller asks for advice outside its trained scope or pr
 Yes. Zero Headache supports multi-crew routing, shared quotas, multi-location billing, and enterprise zero-data-retention options.
 
 **What is the SLA?**
-Every phone call is answered in under 10 seconds, 24/7, while a call line is available. Text, DM, and form inquiries get a response in under 60 seconds. 99.5% monthly uptime SLA, with a pro-rated credit as the remedy. First 30-day performance guarantee: if we do not match the agreed booked appointments in the first 30 days after going live, your second month is free.
+Every phone call is answered in under 10 seconds, 24/7, while a call line is available. Text, DM, and form inquiries get a response in under 60 seconds. 99% monthly uptime SLA, with a pro-rated credit as the remedy. First 30-day performance guarantee: if we do not match the agreed booked appointments in the first 30 days after going live, your second month is free.
 
 **Who owns the data?**
 The business does. All lead data, transcripts, booking records, and customer details belong to the business.
@@ -296,5 +286,5 @@ The business does. All lead data, transcripts, booking records, and customer det
 **Which channels do you cover?**
 Ten: phone, SMS, web chat, contact forms, Facebook lead forms, Instagram lead forms, WhatsApp, Messenger, Instagram DMs, and Google Local Services Ads.
 
-**Which countries do you serve?**
-Zero Headache exclusively serves local service businesses in 10 countries: the United States, Canada, the United Kingdom, France, Germany, the Netherlands, Austria, Belgium, Ireland, and Australia. Local phone numbers and compliance are configured specifically for these countries.
+**Which countries do you serve, and who is eligible?**
+Zero Headache exclusively serves local service businesses with 10 or fewer service areas and 25 or fewer employees or technicians, across 10 countries: the United States, Canada, the United Kingdom, France, Germany, the Netherlands, Austria, Belgium, Ireland, and Australia. Local phone numbers and compliance are configured specifically for these countries.

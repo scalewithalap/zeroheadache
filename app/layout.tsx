@@ -90,7 +90,7 @@ const organizationSchema = {
         "https://www.facebook.com/zeroheadacheAI/",
         "https://www.threads.com/@zeroheadacheai",
       ],
-      areaServed: ["US", "GB", "EU", "AU", "NZ", "AE", "IN", "JP", "SG"],
+      areaServed: ["US", "CA", "GB", "FR", "DE", "NL", "AT", "BE", "IE", "AU"],
     },
     {
       "@type": "WebSite",
