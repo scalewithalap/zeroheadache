@@ -103,7 +103,7 @@ export function TrustLine({
           </span>
           <p className="text-sm sm:text-base font-semibold text-main flex flex-row sm:items-center gap-1.5 text-center leading-tight sm:leading-normal">
             <span className="inline">
-              50% Off Setup & Monthly Fees for the First 10 Businesses
+              50% Off Setup Fees & Monthly Rates for the First 10 Businesses
               <span className="sm:hidden inline"> • Limited spots</span>
             </span>
             <span className="hidden sm:inline">•</span>

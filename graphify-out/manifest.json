@@ -138,10 +138,10 @@
     "semantic_hash": "7391ad947e660a430111f60fdea82ff7"
   },
   "C:\\Users\\alapp\\Desktop\\zeroheadache-website\\app\\legal\\terms-of-service\\page.tsx": {
-    "mtime": 1789942002.6974154,
-    "seen": 1789942167.1721804,
-    "ast_hash": "aebbb297ed5c90c3a7107271e52c4115",
-    "semantic_hash": "aebbb297ed5c90c3a7107271e52c4115"
+    "mtime": 1790034517.9481657,
+    "seen": 1790035284.045236,
+    "ast_hash": "aba2d6d17534c7e14e3897dce4694e86",
+    "semantic_hash": "aba2d6d17534c7e14e3897dce4694e86"
   },
   "C:\\Users\\alapp\\Desktop\\zeroheadache-website\\app\\llm-info\\copy-button.tsx": {
     "mtime": 1787960111.2070744,
@@ -246,10 +246,10 @@
     "semantic_hash": "6bed46612072394973874970770a4e29"
   },
   "C:\\Users\\alapp\\Desktop\\zeroheadache-website\\components\\founding-offer\\index.tsx": {
-    "mtime": 1789938290.1400144,
-    "seen": 1789939623.19254,
-    "ast_hash": "c74ff781273af66376e311587b10cf6a",
-    "semantic_hash": "c74ff781273af66376e311587b10cf6a"
+    "mtime": 1790034832.869424,
+    "seen": 1790035284.0452654,
+    "ast_hash": "7c461b1e0b8474b3f28839c67a8fac67",
+    "semantic_hash": "7c461b1e0b8474b3f28839c67a8fac67"
   },
   "C:\\Users\\alapp\\Desktop\\zeroheadache-website\\components\\hero\\index.tsx": {
     "mtime": 1789939364.0295558,
@@ -270,10 +270,10 @@
     "semantic_hash": "0f1d15d8a0973c9636fc43d424b20994"
   },
   "C:\\Users\\alapp\\Desktop\\zeroheadache-website\\components\\industries\\details-page.tsx": {
-    "mtime": 1789939407.6099763,
-    "seen": 1789939623.1925464,
-    "ast_hash": "d4ecda288431d1819856a19118b70e58",
-    "semantic_hash": "d4ecda288431d1819856a19118b70e58"
+    "mtime": 1790033058.30039,
+    "seen": 1790035284.0452719,
+    "ast_hash": "21ee07f67dbc5ec01f15590bff567933",
+    "semantic_hash": "21ee07f67dbc5ec01f15590bff567933"
   },
   "C:\\Users\\alapp\\Desktop\\zeroheadache-website\\components\\industries\\index.tsx": {
     "mtime": 1787953028.8069925,
@@ -294,10 +294,10 @@
     "semantic_hash": "58c11d7bfa7f07d37c4825bbb8586a46"
   },
   "C:\\Users\\alapp\\Desktop\\zeroheadache-website\\components\\pricing\\index.tsx": {
-    "mtime": 1789939286.8703508,
-    "seen": 1789939623.1925516,
-    "ast_hash": "97ce1e04532319a22adacac8d73f0355",
-    "semantic_hash": "97ce1e04532319a22adacac8d73f0355"
+    "mtime": 1790035143.67782,
+    "seen": 1790035284.0452783,
+    "ast_hash": "79b924c337aa0469026ea498d1e9683e",
+    "semantic_hash": "79b924c337aa0469026ea498d1e9683e"
   },
   "C:\\Users\\alapp\\Desktop\\zeroheadache-website\\components\\problem\\index.tsx": {
     "mtime": 1789641288.5888245,
@@ -360,10 +360,10 @@
     "semantic_hash": "a175450fae1d29ace50a9fdbf1765f78"
   },
   "C:\\Users\\alapp\\Desktop\\zeroheadache-website\\components\\shared\\trust-line.tsx": {
-    "mtime": 1789942002.7281554,
-    "seen": 1789942167.1722546,
-    "ast_hash": "83dc62ebb1b1de8634308b7284fbb65d",
-    "semantic_hash": "83dc62ebb1b1de8634308b7284fbb65d"
+    "mtime": 1790034365.4417677,
+    "seen": 1790035284.0452955,
+    "ast_hash": "6dab28b41ee4baa5278858029920602e",
+    "semantic_hash": "6dab28b41ee4baa5278858029920602e"
   },
   "C:\\Users\\alapp\\Desktop\\zeroheadache-website\\components\\shared\\ui-logo-marquee.tsx": {
     "mtime": 1787233254.0156343,
@@ -426,10 +426,10 @@
     "semantic_hash": "ca089f9c2f95f403481e415a485486dd"
   },
   "C:\\Users\\alapp\\Desktop\\zeroheadache-website\\lib\\faqs.ts": {
-    "mtime": 1789941357.0288477,
-    "seen": 1789942167.1722782,
-    "ast_hash": "34f1b50b5f75bfbff6ec5d49c3d4a62d",
-    "semantic_hash": "34f1b50b5f75bfbff6ec5d49c3d4a62d"
+    "mtime": 1790034819.3509197,
+    "seen": 1790035284.0453124,
+    "ast_hash": "6360cf0f9eb9631e79e680ca5d02faea",
+    "semantic_hash": "6360cf0f9eb9631e79e680ca5d02faea"
   },
   "C:\\Users\\alapp\\Desktop\\zeroheadache-website\\lib\\feature-flags.ts": {
     "mtime": 1789939363.8064666,

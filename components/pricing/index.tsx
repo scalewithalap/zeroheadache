@@ -9,7 +9,6 @@ import {
   Calendar,
   Database,
   MapPin,
-  CircleCheckBig,
   ExternalLink,
 } from "lucide-react";
 import Link from "next/link";
@@ -38,7 +37,7 @@ export default function Pricing() {
       foundingSetup: "$598",
       regularSetup: "$1,198",
       bookings: 50,
-      convos: 100,
+      convos: 200,
       locations: "Single location",
       popular: false,
     },
@@ -50,7 +49,7 @@ export default function Pricing() {
       foundingSetup: "$798",
       regularSetup: "$1,598",
       bookings: 100,
-      convos: 200,
+      convos: 400,
       locations: "Up to 5 locations",
       popular: true,
     },
@@ -62,7 +61,7 @@ export default function Pricing() {
       foundingSetup: "$998",
       regularSetup: "$1,998",
       bookings: 150,
-      convos: 300,
+      convos: 700,
       locations: "Up to 10 locations",
       popular: false,
     },
@@ -134,7 +133,7 @@ export default function Pricing() {
                       </span>
                     </div>
                     <p className="text-xs md:text-sm text-brand font-medium mt-1">
-                      Founding monthly fees locked-in for 12 months
+                      Founding monthly rate locked-in for 12 months.
                     </p>
                   </div>
 
@@ -167,20 +166,11 @@ export default function Pricing() {
                         Up to {plan.bookings} booked jobs / month
                       </span>
                       <span className="text-xs text-muted block">
-                        Scheduled directly onto your calendar & CRM
-                      </span>
-                    </div>
-                  </div>
-
-                  {/* Secondary: Customer Conversations */}
-                  <div className="flex items-start gap-2.5">
-                    <CircleCheckBig className="w-4 h-4 text-brand shrink-0 mt-0.5" />
-                    <div>
-                      <span className="font-semibold text-main">
-                        Up to {plan.convos} conversations / month
+                        Scheduled directly onto your calendar & CRM.
                       </span>
                       <span className="text-xs text-muted block">
-                        Distributed across calls, texts, DMs, and chat
+                        Includes up to {plan.convos} conversations across calls,
+                        texts, DMs, and chat.
                       </span>
                     </div>
                   </div>
@@ -193,7 +183,7 @@ export default function Pricing() {
                         24/7 answering on all lead sources
                       </span>
                       <span className="text-xs text-muted block">
-                        Calls, texts, website chat, DMs, and web forms
+                        Calls, texts, website chat, DMs, and web forms.
                       </span>
                     </div>
                   </div>
@@ -203,10 +193,10 @@ export default function Pricing() {
                     <Database className="w-4 h-4 text-brand shrink-0 mt-0.5" />
                     <div>
                       <span className="font-semibold text-main">
-                        1 CRM connection + free Google Sheet
+                        1 CRM connection + free Google Sheets
                       </span>
                       <span className="text-xs text-muted block">
-                        Jobber, ServiceTitan, HubSpot, and 35+ others
+                        Jobber, ServiceTitan, HubSpot, and 35+ others.
                       </span>
                     </div>
                   </div>
@@ -219,13 +209,13 @@ export default function Pricing() {
                         {plan.locations}
                       </span>
 
-                      {plan.convos > 100 ? (
+                      {plan.convos > 200 ? (
                         <span className="text-xs text-muted block">
-                          Servicing multiple locations or job sites
+                          Servicing multiple locations or job sites.
                         </span>
                       ) : (
                         <span className="text-xs text-muted block">
-                          Servicing single location or job site
+                          Servicing single location or job site.
                         </span>
                       )}
                     </div>
@@ -365,7 +355,7 @@ export default function Pricing() {
                 What counts as a booked job?
               </div>
               <p className="text-xs sm:text-sm text-muted leading-relaxed">
-                A booked appointment is a confirmed job on your calendar with a
+                A booked job is a confirmed appointment on your calendar with a
                 customer name, phone number, and scheduled time. Someone who
                 calls to ask questions and hangs up without scheduling does not
                 count against your plan.
@@ -378,29 +368,42 @@ export default function Pricing() {
                 What counts as a conversation?
               </div>
               <p className="text-xs sm:text-sm text-muted leading-relaxed">
-                One complete back-and-forth interaction from initial contact to
-                resolution (a phone call of any length, or an SMS/chat thread
-                within 24 hours), regardless of how many individual messages are
-                exchanged.
+                Each unique customer contact counts as one conversation —
+                whether it's a phone call, a text thread, a chat, or a DM. If
+                the same person reaches out again on a different day, that's a
+                new conversation. Outbound follow-ups (like no-show recovery or
+                lead reactivation texts) also count.
               </p>
             </div>
           </div>
 
-          {/* Multi-Location / Franchise Box */}
-          <div className="p-5 rounded-2xl bg-bg/70 border border-border/80 text-left flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          {/* Eligibility & Coverage Box */}
+          <div className="p-5 rounded-2xl bg-bg/70 border border-border/80 text-left flex flex-col gap-3">
             <div>
               <p className="flex items-center gap-1.5 font-bold text-main text-sm sm:text-base mb-1">
                 <MapPin className="w-4 h-4 text-brand shrink-0" />
-                Exclusively serving 10 countries.
+                Built for local service businesses.
               </p>
               <p className="text-xs sm:text-sm text-muted mt-1">
-                Available for local service businesses located in the{" "}
+                Zero Headache is built for local service businesses with{" "}
+                <b className="text-main">10 or fewer service areas</b> and{" "}
+                <b className="text-main">
+                  25 or fewer employees or technicians
+                </b>
+                . We exclusively service businesses located in the{" "}
                 <b className="text-main">
                   United States, Canada, United Kingdom, France, Germany,
                   Netherlands, Austria, Belgium, Ireland, and Australia
                 </b>
-                . Dedicated local phone numbers and carrier compliance are
-                tailored to each country.
+                . To know more{" "}
+                <Link
+                  href="/book-a-call"
+                  target="_blank"
+                  className="underline font-semibold hover:text-brand inline-flex items-center gap-1"
+                >
+                  book a discovery call
+                </Link>
+                .
               </p>
             </div>
           </div>

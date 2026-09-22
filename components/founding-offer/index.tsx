@@ -20,12 +20,12 @@ interface FoundingOfferProps {
 export default function FoundingOffer({ className }: FoundingOfferProps) {
   const benefits = [
     {
-      label: "50% Off Setup Fees.",
+      label: "Half-price Setup Fees.",
       detail:
         "We build & manage everything: new local number, workflows, lead sources & CRM, and test everything before going live.",
     },
     {
-      label: "Half-price Monthly Fees.",
+      label: "50% Off Monthly Rates.",
       detail:
         "Your founding rate locks in for a full year from sign-up. No mid-contract price bumps.",
     },
@@ -42,12 +42,12 @@ export default function FoundingOffer({ className }: FoundingOfferProps) {
       desc: "Tell us what's working and what isn't during your first month. Feedback, bug reports, complaints — all fair game.",
     },
     {
-      title: "Quick testimonial.",
+      title: "Quick video testimonial.",
       desc: "Record a 60-second video once your AI front desk starts booking real jobs. We handle the rest of production.",
     },
     {
-      title: "Three introductions.",
-      desc: "Connect us with three business owners you know, only after we've already proven the results.",
+      title: "3 referrals.",
+      desc: "Connect us with 3 business owners you know, only after we've already proven the results.",
     },
   ];
 
@@ -99,7 +99,8 @@ export default function FoundingOffer({ className }: FoundingOfferProps) {
             className="text-base md:text-lg leading-tight text-muted md:leading-snug font-medium mx-auto max-w-2xl"
           >
             We need 10 businesses to help us build case studies. You get half
-            off setup and half off your monthly fee, locked in for a full year.
+            off setup fees and half off your monthly rate, locked in for a full
+            year.
           </motion.p>
         </div>
 

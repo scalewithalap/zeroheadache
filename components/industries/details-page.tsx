@@ -95,7 +95,6 @@ export default function IndustryPageContent({
         <div className="absolute bottom-[-10%] left-[10%] w-[50%] h-[50%] rounded-full bg-accent-3/15 filter blur-[150px] animate-glow-3" />
       </div>
 
-      {/* TODO: Add the demo voice recordings for all the industries. */}
       {/* Split hero: text left, image right */}
       <section className="relative z-10 w-full max-w-7xl mx-auto mb-8.5 md:mb-18 px-2 md:px-0">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 md:gap-12 items-center">

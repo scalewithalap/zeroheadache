@@ -40,7 +40,9 @@ export default function TermsOfServicePage() {
             Zero Headache provides a managed AI service that processes inbound
             leads on your behalf, configured to rules you approve. The Service
             is provided as described on <code>zeroheadache.co</code> and your
-            selected plan.
+            selected plan. The Service is available to local service businesses
+            with <strong>10 or fewer service areas</strong> and{" "}
+            <strong>25 or fewer employees or technicians</strong>.
           </p>
         </div>
 
@@ -91,10 +93,13 @@ export default function TermsOfServicePage() {
           </p>
           <ul className="list-disc pl-5 space-y-1 mt-2 text-sm">
             <li>
-              <strong>"Conversation"</strong> means one complete inbound
-              interaction with a potential lead on any channel (not each
-              message). <strong>"Booked appointment"</strong> means a lead
-              booking an appointment or meeting.
+              <strong>Conversation</strong> means one unique customer contact on
+              any channel (phone call, text thread, chat, or DM). If the same
+              person contacts again on a different calendar day, that is a
+              separate conversation. Outbound follow-ups (such as no-show
+              recovery or lead reactivation) also count.{" "}
+              <strong>Booked job</strong> means a lead booking an appointment or
+              meeting.
             </li>
             <li>
               <strong>Setup</strong> is a one-time fee;{" "}

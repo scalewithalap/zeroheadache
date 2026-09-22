@@ -30,7 +30,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "Who is this service designed for?",
         answer:
-          "Zero Headache is built for service businesses that depend on inbound leads: plumbers, HVAC contractors, electricians, roofers, pest control operators, solar installers, garage door repair shops, junk haulers, commercial cleaners, auto mechanics, realtors, and home renovation contractors. If your revenue depends on answering calls and booking appointments, this service is built for you.",
+          "Zero Headache is built for local service businesses with 10 or fewer service areas and 25 or fewer employees or technicians. Think plumbers, HVAC contractors, electricians, roofers, pest control operators, solar installers, garage door repair shops, junk haulers, commercial cleaners, auto mechanics, realtors, and home renovation contractors. If your revenue depends on answering calls and booking appointments, this service is built for you.",
       },
       {
         question: "Will this replace my receptionist or existing office staff?",
@@ -75,22 +75,22 @@ export const faqSections: FaqSection[] = [
         question:
           "What are the different pricing plans and what do they include?",
         answer:
-          "Launch is $497/mo with 50 booked appointments and 100 conversations for 1 location. Scale is $797/mo with 100 booked appointments and 200 conversations for up to 5 locations. Growth is $997/mo with 150 booked appointments and 300 conversations for up to 10 locations. Every plan includes 24/7 lead answering on all channels and 1 CRM connection with Google Sheets fallback.",
+          "Launch is $497/mo with 50 booked jobs and 200 conversations for 1 location. Scale is $797/mo with 100 booked jobs and 400 conversations for up to 5 locations. Growth is $997/mo with 150 booked jobs and 700 conversations for up to 10 locations. Every plan includes 24/7 lead answering on all channels and 1 CRM connection with Google Sheets fallback.",
       },
       {
         question: "Who are founding customers?",
         answer:
-          "Founding customers are the first 10 customers to sign up for Zero Headache. They get a 50% discount on the setup fee and their monthly rate (locks in for 12 months). In exchange, we ask for honest feedback and 3 referrals once your AI front desk is producing real numbers.",
+          "Founding customers are the first 10 customers to sign up for Zero Headache. They get a 50% discount on the setup fee and their monthly rate (locks in for 12 months). In exchange, we ask for honest feedback, a quick video testimonial, and 3 referrals once your AI front desk is producing real numbers.",
       },
       {
         question: "What happens if I exceed my monthly plan limits?",
         answer:
-          "Zero Headache uses an outcome-based model rather than charging for AI tokens, call minutes, or SMS segments. You pay a flat monthly subscription that includes a set number of conversations and booked appointments. You are billed for qualified engagements; outbound follow-ups count toward your conversation allotment. And, your service continues without interruption. Extra booked appointments are billed at $10 each. Extra conversations past your allowance are billed at $2.50 each.",
+          "Zero Headache uses an outcome-based model rather than charging for AI tokens, call minutes, or SMS segments. You pay a flat monthly subscription that includes a set number of conversations and booked jobs. Each unique customer contact (call, text thread, chat, or DM) counts as one conversation. If the same person reaches out again on a different day, that's a new conversation. Outbound follow-ups like no-show recovery and lead reactivation also count toward your allotment. Your service continues without interruption if you go over. Extra booked jobs are billed at $10 each. Extra conversations past your allowance are billed at $2.50 each.",
       },
       {
-        question: "What counts as a booked appointment?",
+        question: "What counts as a booked job?",
         answer:
-          "A booked appointment is a job that lands on your calendar with a name, a phone number, and a time slot. Any unqualified caller who asks a question and hangs up without booking does not count against your plan.",
+          "A booked job is a confirmed appointment on your calendar with a name, a phone number, and a time slot. Any unqualified caller who asks a question and hangs up without booking does not count against your plan.",
       },
       {
         question: "What does the setup fee cover?",
