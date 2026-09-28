@@ -81,8 +81,8 @@ export default function ComparisonTable() {
     },
     {
       feature: "Pay for Outcomes",
-      zeroHeadache: "Yes (Booked jobs, never minutes)",
-      voicemail: "Free (but loses jobs)",
+      zeroHeadache: "Yes (Bookings, never minutes)",
+      voicemail: "Free (but loses bookings)",
       receptionist: "No (Hourly salary + overhead)",
       diyBot: "No (Fixed fee + API costs)",
       aiCompetitor: "No (Per-minute or per-seat billing)",
@@ -115,7 +115,7 @@ export default function ComparisonTable() {
     },
     {
       feature: "Instant Omnichannel Response",
-      zeroHeadache: "Yes (Phone, SMS, Forms, Social DMs)",
+      zeroHeadache: "Yes (Phone, SMS, Forms, WhatsApp)",
       voicemail: false,
       receptionist: "Phone only",
       diyBot: "Web chat only",

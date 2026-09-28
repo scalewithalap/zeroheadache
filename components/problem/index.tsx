@@ -17,28 +17,28 @@ interface TradeOption {
 
 const TRADES: TradeOption[] = [
   {
-    label: "realtor",
+    label: "contractor",
     image:
-      "https://images.pexels.com/photos/36729675/pexels-photo-36729675.jpeg?auto=compress&cs=tinysrgb&w=1000",
-    activity: "Handing over keys",
-    leadType: "House Rental Inquiry.",
-    value: "$3,500",
+      "https://images.pexels.com/photos/2219024/pexels-photo-2219024.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    activity: "repairing a foundation",
+    leadType: "Foundation Repair Estimate.",
+    value: "$10,800",
   },
   {
-    label: "roofer",
+    label: "tree service",
     image:
-      "https://images.pexels.com/photos/15964928/pexels-photo-15964928.jpeg?auto=compress&cs=tinysrgb&w=1000",
-    activity: "On a roof",
-    leadType: "Storm Damage Roof Repair.",
-    value: "$6,200",
+      "https://images.pexels.com/photos/7812853/pexels-photo-7812853.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    activity: "cutting a big tree",
+    leadType: "Tree Trimming & Removal.",
+    value: "$5,300",
   },
   {
-    label: "plumber",
+    label: "mover",
     image:
-      "https://images.pexels.com/photos/6419128/pexels-photo-6419128.jpeg?auto=compress&cs=tinysrgb&w=1000",
-    activity: "Under a sink",
-    leadType: "Main Line Clog (Emergency).",
-    value: "$1,050",
+      "https://images.pexels.com/photos/4246120/pexels-photo-4246120.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    activity: "packing boxes at a client's house",
+    leadType: "3-Bedroom Local Move.",
+    value: "$2,400",
   },
 ];
 
@@ -292,9 +292,10 @@ function ProblemInteractive() {
                     The Reality
                   </div>
                   <p className="text-sm md:text-base font-medium leading-snug md:leading-relaxed text-white/85">
-                    You already pay to generate leads. But if your team is on a
-                    roof, under a sink, or off the clock, those leads leak to
-                    your competitors.
+                    You already pay to generate leads. But if your team is down
+                    in a crawl space, up in a bucket truck, or wrapping
+                    furniture at a client's house, those leads leak to your
+                    competitors.
                   </p>
                 </div>
                 {/* The Solution */}
@@ -305,8 +306,8 @@ function ProblemInteractive() {
                   </div>
                   <p className="text-sm md:text-base font-medium leading-snug md:leading-relaxed text-white/85">
                     We deploy a fully-managed AI front desk that answers every
-                    lead in seconds, qualifies them against your rules, and
-                    books them directly into your calendar & CRM - 24/7.
+                    lead 24/7, qualifies them against your rules, and books them
+                    directly into your calendar and CRM.
                   </p>
                 </div>
               </div>
@@ -364,10 +365,10 @@ export default function ProblemTimeline() {
             transition={{ duration: 0.25, delay: 0.2 }}
             className="text-base md:text-lg leading-tight text-muted md:leading-snug font-medium mx-auto max-w-6xl md:px-8"
           >
-            Handing over keys. On a roof. Under a sink. That is when the phone
-            rings, and it goes to voicemail. When a caller hits voicemail, they
-            hang up and dial the next name on Google. Eight out of ten of them
-            book with whoever picks up first.
+            Down in a crawl space. Up in a bucket truck. Wrapping furniture at a
+            client's house. That is when the phone rings, and it goes to
+            voicemail. When a caller hits voicemail, they hang up and dial the
+            next name on Google. Whoever answers first gets the appointment.
           </motion.p>
         </div>
 
@@ -394,9 +395,9 @@ export default function ProblemTimeline() {
             </div>
             <p className="text-sm md:text-base font-medium text-muted leading-tight md:leading-snug max-w-[99%]">
               Keep your ads, website, and SEO exactly as they are. We plug into
-              Google LSA, Facebook and Instagram lead ads, your website forms,
-              and your web chat. The leads you are already paying for get
-              captured instead of bouncing to competitors.
+              Google LSA, Facebook lead ads, website forms, and incoming calls
+              or texts. The leads you are already paying for get captured
+              instead of bouncing to competitors.
             </p>
           </motion.div>
 

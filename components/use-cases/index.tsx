@@ -40,19 +40,19 @@ const USE_CASES: UseCase[] = [
     id: "speed-to-lead",
     name: "AI Speed-to-Lead System",
     pitch:
-      "Responds to every text, DM, web chat, and form fill-ups within seconds. It qualifies the leads against your rules, answers the callers' questions, and books the appointments across 10 channels, day and night.",
+      "Responds to SMS and WhatsApp messages in seconds, and calls new web form and Facebook Leads Form submissions instantly. It qualifies leads against your rules and books appointments directly into your calendar & CRM.",
     bullets: [
       {
         icon: <Zap className="w-4 h-4" />,
-        text: "Replies to every text, DM & chat — 24/7",
+        text: "Replies to SMS & WhatsApp messages in seconds, 24/7",
       },
       {
         icon: <Target className="w-4 h-4" />,
-        text: "Auto-qualifies & books into your calendar",
+        text: "Calls web form & Facebook Leads Form submissions instantly",
       },
       {
         icon: <RefreshCw className="w-4 h-4" />,
-        text: "Feeds qualified leads directly into your CRM",
+        text: "Qualifies leads & syncs bookings to your calendar and CRM",
       },
     ],
   },
@@ -60,19 +60,19 @@ const USE_CASES: UseCase[] = [
     id: "ai-receptionist",
     name: "AI Receptionist System",
     pitch:
-      "Answers every inbound call in a natural voice trained on your services. It books, reschedules, and confirms appointments, handles common questions, and live-transfers emergencies to your on-call person.",
+      "Answers every call in under 10 seconds with a natural, conversational voice. It qualifies callers against your business rules, books jobs directly on your live calendar, syncs details to your CRM, and routes emergencies to your on-call team.",
     bullets: [
       {
         icon: <Phone className="w-4 h-4" />,
-        text: "Picks up every call under 10s — 24/7",
-      },
-      {
-        icon: <Link2 className="w-4 h-4" />,
-        text: "Live-transfers hot leads to your on-call team",
+        text: "Picks up every call in under 10 seconds, 24/7",
       },
       {
         icon: <CalendarCheck className="w-4 h-4" />,
-        text: "Books, reschedules, and confirms appointments",
+        text: "Qualifies callers & books jobs on your live calendar",
+      },
+      {
+        icon: <Link2 className="w-4 h-4" />,
+        text: "Escalates emergencies & complex issues to your team",
       },
     ],
   },
@@ -80,19 +80,19 @@ const USE_CASES: UseCase[] = [
     id: "ai-outbound",
     name: "AI Outbound System",
     pitch:
-      "The leads you have already paid for do not disappear when they go quiet. This system calls & texts leads who stopped responding, and requests reviews after a job is done. It runs on a schedule you approve.",
+      "Our AI front desk follows up with leads who went quiet, recovers customers who no-showed, sends appointment reminders, runs nurture sequences for qualified-but-unbooked leads, and requests reviews after a job is completed. Every outbound touch is consent-based and respects quiet hours.",
     bullets: [
       {
         icon: <Send className="w-4 h-4" />,
-        text: "Reaches out to unresponsive leads automatically",
+        text: "Follows up with quiet leads and recovers no-show customers",
       },
       {
         icon: <RotateCcw className="w-4 h-4" />,
-        text: "Reschedules no-shows and cancellations",
+        text: "Sends appointment reminders and unbooked lead nurture sequences",
       },
       {
         icon: <Star className="w-4 h-4" />,
-        text: "Requests reviews after a job is finished",
+        text: "Requests Google reviews automatically after each completed job",
       },
     ],
   },
@@ -213,7 +213,7 @@ export default function UseCases({ className }: UseCasesProps) {
                     <div>
                       <span className="inline-block text-xs font-sans font-bold uppercase tracking-wider text-brand bg-brand/5 px-2.5 py-1 rounded-md border border-brand/20 mb-2.5 md:mb-4">
                         {activeIdx === 0
-                          ? "Text & Chat Channels"
+                          ? "SMS, WhatsApp & Forms"
                           : activeIdx === 1
                             ? "Voice & Phone Calls"
                             : "Outbound Follow-Up"}

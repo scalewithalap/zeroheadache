@@ -33,7 +33,7 @@ const serviceSchema = {
         lowPrice: "497",
         highPrice: "997",
       },
-      areaServed: ["US", "CA", "GB", "FR", "DE", "NL", "AT", "BE", "IE", "AU"],
+      areaServed: ["US", "CA", "GB", "AU", "IE", "ZA"],
       hasOfferCatalog: {
         "@type": "OfferCatalog",
         name: "Service Plans",

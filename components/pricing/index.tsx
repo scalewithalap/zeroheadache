@@ -10,9 +10,66 @@ import {
   Database,
   MapPin,
   ExternalLink,
+  BookOpen,
+  Star,
+  PhoneForwarded,
+  Wrench,
+  BarChart3,
+  Headphones,
+  Sparkles,
 } from "lucide-react";
 import Link from "next/link";
 import { motion } from "motion/react";
+import { FOUNDING_MODE_DEACTIVE } from "@/lib/feature-flags";
+
+const includedFeatures = [
+  {
+    name: "24/7 answering on all lead sources",
+    description: "Calls, texts, WhatsApp, web forms, and lead forms.",
+    icon: PhoneCall,
+  },
+  {
+    name: "1 CRM connection + free Google Sheets",
+    description: "Jobber, ServiceTitan, HubSpot, and 35+ others.",
+    icon: Database,
+  },
+  {
+    name: "Knowledge Base Setup",
+    description: "Trained on your pricing, services, and FAQs.",
+    icon: BookOpen,
+  },
+  {
+    name: "Post-job Review Requests",
+    description: "Automated SMS to collect Google reviews.",
+    icon: Star,
+  },
+  {
+    name: "Outbound Follow-ups",
+    description: "Calls and texts for missed leads & no-shows.",
+    icon: PhoneForwarded,
+  },
+  {
+    name: "Weekly Automated Reports",
+    description: "Booked revenue, answer rates, and call stats.",
+    icon: BarChart3,
+  },
+  {
+    name: "Onboarding & Setup",
+    description: "New local number, call flows, and CRM sync.",
+    icon: Wrench,
+  },
+  {
+    name: "Fully Managed Service",
+    description: "Done-for-you ongoing updates & monitoring.",
+    icon: Sparkles,
+  },
+
+  {
+    name: "Priority Support",
+    description: "Dedicated email & WhatsApp support.",
+    icon: Headphones,
+  },
+];
 
 interface Plan {
   name: string;
@@ -23,7 +80,8 @@ interface Plan {
   regularSetup: string;
   bookings: number;
   convos: number;
-  locations: string;
+  extraBookingPrice: string;
+  extraConvoPrice: string;
   popular: boolean;
 }
 
@@ -31,38 +89,41 @@ export default function Pricing() {
   const plans: Plan[] = [
     {
       name: "Launch",
-      tagline: "Best for a single-location local business.",
-      foundingPrice: "$247",
-      regularPrice: "$497",
+      tagline: "For small local service businesses to get started.",
+      foundingPrice: "$297",
+      regularPrice: "$597",
       foundingSetup: "$598",
       regularSetup: "$1,198",
       bookings: 50,
-      convos: 200,
-      locations: "Single location",
+      convos: 250,
+      extraBookingPrice: "$15",
+      extraConvoPrice: "$3",
       popular: false,
     },
     {
       name: "Scale",
-      tagline: "Best for local businesses running 2 to 5 locations.",
-      foundingPrice: "$397",
-      regularPrice: "$797",
+      tagline: "For growing businesses to capture more leads.",
+      foundingPrice: "$447",
+      regularPrice: "$897",
       foundingSetup: "$798",
       regularSetup: "$1,598",
       bookings: 100,
-      convos: 400,
-      locations: "Up to 5 locations",
+      convos: 500,
+      extraBookingPrice: "$12.50",
+      extraConvoPrice: "$2.50",
       popular: true,
     },
     {
       name: "Growth",
-      tagline: "Best for local businesses running 6 to 10 locations.",
-      foundingPrice: "$497",
-      regularPrice: "$997",
+      tagline: "For high-volume businesses to never miss a lead.",
+      foundingPrice: "$597",
+      regularPrice: "$1,197",
       foundingSetup: "$998",
       regularSetup: "$1,998",
-      bookings: 150,
-      convos: 700,
-      locations: "Up to 10 locations",
+      bookings: 200,
+      convos: 1000,
+      extraBookingPrice: "$10",
+      extraConvoPrice: "$2",
       popular: false,
     },
   ];
@@ -149,87 +210,67 @@ export default function Pricing() {
                       {plan.foundingSetup}
                     </b>
                     <span className="text-main/85 text-xs md:text-sm block mt-0.5 leading-snug">
-                      Covers a dedicated local number, integration with all lead
-                      sources & your CRM, AI-powered workflows, and testing
-                      before going live.
+                      Covers a new dedicated local number, business knowledge
+                      setup, integration with all your lead sources & CRM, AI
+                      training, configuration of call flows & personalized
+                      workflows. Includes up to <b>50 test conversations</b> to
+                      review the AI front desk before going live.
                     </span>
                   </div>
                 </div>
 
                 {/* Plain-English Features Checklist */}
-                <div className="space-y-3 my-4 border-t border-border pt-5 pb-2 text-xs sm:text-sm text-main">
-                  {/* Primary Focus: Booked Jobs */}
-                  <div className="flex items-start gap-2.5 py-1.5 px-3.5 rounded-xl bg-brand/5 border border-brand/15">
-                    <Calendar className="w-4 h-4 text-brand shrink-0 mt-1.25" />
-                    <div>
-                      <span className="font-bold text-main text-sm sm:text-base">
-                        Up to {plan.bookings} booked jobs / month
-                      </span>
-                      <span className="text-xs text-muted block">
-                        Scheduled directly onto your calendar & CRM.
-                      </span>
-                      <span className="text-xs text-muted block">
-                        Includes up to {plan.convos} conversations across calls,
-                        texts, DMs, and chat.
-                      </span>
-                    </div>
-                  </div>
-
-                  {/* 24/7 Answering */}
-                  <div className="flex items-start gap-2.5">
-                    <PhoneCall className="w-4 h-4 text-brand shrink-0 mt-0.75" />
-                    <div>
-                      <span className="font-semibold text-main">
-                        24/7 answering on all lead sources
-                      </span>
-                      <span className="text-xs text-muted block">
-                        Calls, texts, website chat, DMs, and web forms.
-                      </span>
-                    </div>
-                  </div>
-
-                  {/* CRM Integration */}
-                  <div className="flex items-start gap-2.5">
-                    <Database className="w-4 h-4 text-brand shrink-0 mt-0.5" />
-                    <div>
-                      <span className="font-semibold text-main">
-                        1 CRM connection + free Google Sheets
-                      </span>
-                      <span className="text-xs text-muted block">
-                        Jobber, ServiceTitan, HubSpot, and 35+ others.
-                      </span>
-                    </div>
-                  </div>
-
-                  {/* Locations */}
-                  <div className="flex items-start gap-2.5">
-                    <MapPin className="w-4 h-4 text-brand shrink-0 mt-0.5" />
-                    <div>
-                      <span className="font-semibold text-main">
-                        {plan.locations}
-                      </span>
-
-                      {plan.convos > 200 ? (
-                        <span className="text-xs text-muted block">
-                          Servicing multiple locations or job sites.
-                        </span>
-                      ) : (
-                        <span className="text-xs text-muted block">
-                          Servicing single location or job site.
-                        </span>
-                      )}
-                    </div>
-                  </div>
+                <div className="space-y-4.5 my-4 border-t border-border pt-4 pb-2 text-xs sm:text-sm text-main">
+                  {/* Standard Included Options */}
+                  {includedFeatures.map((feature) => {
+                    const Icon = feature.icon;
+                    return (
+                      <div
+                        key={feature.name}
+                        className="flex items-start gap-2.5"
+                      >
+                        <Icon className="w-4 h-4 text-brand shrink-0 mt-0.5" />
+                        <div>
+                          <span className="font-semibold text-main">
+                            {feature.name}
+                          </span>
+                          <span className="text-xs text-muted block">
+                            {feature.description}
+                          </span>
+                        </div>
+                      </div>
+                    );
+                  })}
 
                   {/* Clear Overage Terms */}
-                  <div className="pt-3 border-t border-border text-xs md:text-sm text-muted space-y-1">
+                  <div className="pt-4.5 border-t border-border text-xs md:text-sm text-main/90 space-y-1">
+                    {/* Primary Focus: Bookings */}
+                    <div className="flex items-start gap-2.5 px-3.5 py-1.5 rounded-xl bg-brand/5 border border-brand/15 mb-3">
+                      <Calendar className="w-4 h-4 text-brand shrink-0 mt-1.25" />
+                      <div>
+                        <span className="font-bold text-main text-sm sm:text-base">
+                          Up to {plan.bookings} bookings / month
+                        </span>
+                        <span className="text-xs text-muted block">
+                          Scheduled directly onto your calendar & CRM.
+                        </span>
+                        <span className="text-xs text-muted block">
+                          Includes up to <b>{plan.convos} conversations</b>{" "}
+                          across calls, texts, and messaging.
+                        </span>
+                      </div>
+                    </div>
                     <div className="flex justify-between">
-                      <span>Extra booked job</span>
-                      <b className="text-main font-semibold">$10/job</b>
+                      <span>Extra booking</span>
+                      <b className="text-main font-semibold">
+                        {plan.extraBookingPrice}/booking
+                      </b>
                     </div>
                     <div className="flex justify-between">
                       <span>Extra conversation (past {plan.convos})</span>
-                      <b className="text-main font-semibold">$2.50/convo</b>
+                      <b className="text-main font-semibold">
+                        {plan.extraConvoPrice}/unit
+                      </b>
                     </div>
                   </div>
                 </div>
@@ -245,7 +286,11 @@ export default function Pricing() {
                       : "bg-transparent border border-muted/50 text-main hover:text-white hover:bg-brand"
                   }`}
                 >
-                  Get started with {plan.name}
+                  Get started with {plan.name} (
+                  {FOUNDING_MODE_DEACTIVE
+                    ? plan.regularPrice
+                    : plan.foundingPrice}
+                  /mo)
                   <ArrowRight className="w-4 h-4" />
                 </Link>
                 <Link
@@ -311,13 +356,13 @@ export default function Pricing() {
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-left">
               <div className="p-4 bg-bg/70 border border-border/80 rounded-2xl">
                 <div className="text-xs sm:text-sm text-muted font-medium">
-                  Extra booked jobs
+                  Extra bookings
                 </div>
                 <div className="text-2xl font-serif font-bold text-main mt-1">
-                  $10
+                  $10 – $15
                 </div>
                 <p className="text-xs text-muted mt-1">
-                  Per appointment scheduled past your plan allowance
+                  $15 on Launch, $12.50 on Scale, $10 on Growth
                 </p>
               </div>
 
@@ -326,10 +371,10 @@ export default function Pricing() {
                   Extra conversations
                 </div>
                 <div className="text-2xl font-serif font-bold text-main mt-1">
-                  $2.50
+                  $2 – $3
                 </div>
                 <p className="text-xs text-muted mt-1">
-                  Per conversation past your usage limit
+                  $3 on Launch, $2.50 on Scale, $2 on Growth
                 </p>
               </div>
 
@@ -348,14 +393,14 @@ export default function Pricing() {
           </motion.div>
 
           {/* Plain Definitions for Business Owners */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-4 border-t border-border/70 text-left">
+          <div className="flex flex-col gap-4 pt-4 border-t border-border/70 text-left">
             <div className="p-4 rounded-xl bg-surface-2/40 border border-border/60">
               <div className="flex items-center gap-1.5 font-bold text-main text-sm sm:text-base mb-1">
                 <HelpCircle className="w-4 h-4 text-brand shrink-0" />
-                What counts as a booked job?
+                What counts as a booking?
               </div>
               <p className="text-xs sm:text-sm text-muted leading-relaxed">
-                A booked job is a confirmed appointment on your calendar with a
+                A booking is a confirmed appointment on your calendar with a
                 customer name, phone number, and scheduled time. Someone who
                 calls to ask questions and hangs up without scheduling does not
                 count against your plan.
@@ -363,17 +408,42 @@ export default function Pricing() {
             </div>
 
             <div className="p-4 rounded-xl bg-surface-2/40 border border-border/60">
-              <div className="flex items-center gap-1.5 font-bold text-main text-sm sm:text-base mb-1">
+              <div className="flex items-center gap-1.5 font-bold text-main text-sm sm:text-base mb-1.5">
                 <HelpCircle className="w-4 h-4 text-brand shrink-0" />
                 What counts as a conversation?
               </div>
-              <p className="text-xs sm:text-sm text-muted leading-relaxed">
-                Each unique customer contact counts as one conversation —
-                whether it's a phone call, a text thread, a chat, or a DM. If
-                the same person reaches out again on a different day, that's a
-                new conversation. Outbound follow-ups (like no-show recovery or
-                lead reactivation texts) also count.
+              <p className="text-xs sm:text-sm text-muted leading-relaxed mb-3">
+                A conversation is simply one complete interaction between the AI
+                and an actual human customer, whether inbound (they reach out to
+                you) or outbound (the AI reaches out to them).
               </p>
+              <div className="space-y-2 text-xs sm:text-sm text-muted">
+                <p>
+                  <strong className="text-main font-semibold">
+                    A Phone Call:
+                  </strong>{" "}
+                  A customer calls your business to ask about prices. The AI
+                  picks up, answers their questions, and schedules a time for an
+                  estimate. When they hang up, that counts as 1 conversation.
+                </p>
+                <p>
+                  <strong className="text-main font-semibold">
+                    A Text or WhatsApp Chat:
+                  </strong>{" "}
+                  A homeowner texts your business asking if you are available
+                  this weekend. The AI texts back and forth a few times to get
+                  their address and book the job. That entire back-and-forth
+                  session counts as 1 conversation.
+                </p>
+                <p>
+                  <strong className="text-main font-semibold">
+                    A Fast Follow-Up:
+                  </strong>{" "}
+                  A potential client submits a contact form on your website.
+                  Within seconds, the AI calls or texts them to qualify the
+                  lead. That outreach is 1 conversation.
+                </p>
+              </div>
             </div>
           </div>
 
@@ -386,14 +456,13 @@ export default function Pricing() {
               </p>
               <p className="text-xs sm:text-sm text-muted mt-1">
                 Zero Headache is built for local service businesses with{" "}
-                <b className="text-main">10 or fewer service areas</b> and{" "}
                 <b className="text-main">
                   25 or fewer employees or technicians
                 </b>
                 . We exclusively service businesses located in the{" "}
                 <b className="text-main">
-                  United States, Canada, United Kingdom, France, Germany,
-                  Netherlands, Austria, Belgium, Ireland, and Australia
+                  United States, Canada, United Kingdom, Australia, Ireland, and
+                  South Africa
                 </b>
                 . To know more{" "}
                 <Link

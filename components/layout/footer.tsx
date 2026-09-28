@@ -204,9 +204,9 @@ export default function Footer() {
               <p className="text-sm sm:text-base text-white/80 leading-tight font-medium md:text-start text-center md:pr-8 max-w-full">
                 Fully-managed AI front desk that answers every inbound lead in
                 &lt;10 seconds, qualifies them & books appointments 24/7 into
-                your calendar. Exclusively serving businesses in the US,
-                Australia, UK, Canada, Germany, France, Netherlands, Austria,
-                Belgium & Ireland.
+                your calendar. Exclusively serving businesses in the US, Canada,
+                UK, Australia, Ireland & South Africa. All prices mentioned on
+                this website are in USD.
               </p>
 
               <div className="flex flex-wrap items-center gap-2.5 sm:gap-3 mt-0.5 md:mt-1">
@@ -434,35 +434,50 @@ export default function Footer() {
                 <ul className="space-y-2 text-sm sm:text-md font-medium text-white/80">
                   <li>
                     <Link
-                      href="/industries/hvac"
+                      href="/industries/foundation-repair"
                       className="hover:text-accent transition-colors"
                     >
-                      HVAC
+                      Foundation Repair
                     </Link>
                   </li>
                   <li>
                     <Link
-                      href="/industries/realtors"
+                      href="/industries/basement-waterproofing"
                       className="hover:text-accent transition-colors"
                     >
-                      Realtors
+                      Waterproofing
                     </Link>
                   </li>
                   <li>
                     <Link
-                      href="/industries/plumbing"
+                      href="/industries/packers-movers"
                       className="hover:text-accent transition-colors"
                     >
-                      Plumbers
+                      Packers & Movers
                     </Link>
                   </li>
-
                   <li>
                     <Link
-                      href="/industries/electrical"
+                      href="/industries/tree-services"
                       className="hover:text-accent transition-colors"
                     >
-                      Electricians
+                      Tree Services
+                    </Link>
+                  </li>
+                  <li>
+                    <Link
+                      href="/industries/garage-door-repair"
+                      className="hover:text-accent transition-colors"
+                    >
+                      Garage Door Repair
+                    </Link>
+                  </li>
+                  <li>
+                    <Link
+                      href="/industries/pool-services"
+                      className="hover:text-accent transition-colors"
+                    >
+                      Pool Services
                     </Link>
                   </li>
                 </ul>
@@ -522,7 +537,7 @@ export default function Footer() {
                 lengthAdjust="spacing"
                 className="fill-accent font-extrabold"
                 style={{
-                  fontFamily: "var(--font-bricolage-grotesque), sans-serif",
+                  fontFamily: "var(--font-bricolage-grotesque)",
                   fontSize: "170px",
                   fontWeight: 800,
                   letterSpacing: "-0.05em",

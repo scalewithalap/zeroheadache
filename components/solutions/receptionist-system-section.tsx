@@ -50,8 +50,8 @@ export function ReceptionistSystem() {
             className="text-md md:text-lg leading-tight text-muted md:leading-snug font-medium mx-auto max-w-4xl md:px-4"
           >
             Your team should be on the job, not triaging calls. A traditional
-            answering service means hold times, wrong messages, and high fees
-            for every minute someone waits.
+            answering service means hold times, wrong messages, and per-minute
+            fees. The AI front desk answers every call in under 10 seconds.
           </motion.p>
         </div>
         <div className="relative z-10">
@@ -78,7 +78,7 @@ export function ReceptionistSystem() {
             >
               <div className="absolute inset-0 bg-linear-to-b to-accent/5 from-transparent pointer-events-none" />
 
-              <div className="relative z-10 flex flex-col justify-between h-full">
+              <div className="relative z-10 flex flex-col justify-start h-full">
                 {/* Top: Narrative Copy */}
                 <div className="space-y-2.5 md:space-y-4 text-left">
                   <h3 className="text-3xl md:text-5xl font-bold tracking-[-0.5] italic leading-tight sm:leading-[1.1] text-accent">
@@ -88,20 +88,20 @@ export function ReceptionistSystem() {
                   <p className="text-main text-base md:text-lg font-medium leading-tight md:leading-relaxed">
                     When a customer calls with an emergency, they hang up if
                     they hit a voicemail or an answering service hold queue. The
-                    AI voice agent picks up instantly, sounds completely
-                    natural, and handles the call exactly how you would—booking
-                    the job and routing emergencies directly to your on-call
-                    techs.
+                    AI front desk picks up instantly, sounds completely natural,
+                    and handles the call exactly how you would. It books the job
+                    and routes emergencies directly to the specialized
+                    department or person who can help.
                   </p>
                 </div>
 
                 {/* Bottom: Simple list */}
-                <div className="flex flex-col gap-2.5 sm:gap-3.5 md:gap-4 text-left mt-4 md:mt-auto">
+                <div className="flex flex-col gap-2.5 sm:gap-3.5 md:gap-4 text-left mt-4 md:mt-6">
                   {[
-                    "Picks up every call in <10 seconds, completely eliminating hold times.",
-                    "Securely reads your live service calendar to automatically book new jobs.",
-                    "Instantly live-transfers critical emergencies directly to your on-call team.",
-                    "Provides 24/7 coverage for after-hours, weekends, and high-volume overflow.",
+                    "Picks up every call in under 10 seconds with a natural, conversational voice.",
+                    "Qualifies callers using your business rules, service areas, and job types.",
+                    "Books the job directly on your live calendar and syncs details to your CRM.",
+                    "Escalates emergencies and complex issues to your team instantly.",
                   ].map((item, idx) => (
                     <div
                       key={idx}
@@ -149,29 +149,24 @@ export function ReceptionistSystem() {
                     </p>
                   </div>
                   <ul className="mt-4 space-y-2 text-sm text-main leading-tight">
-                    <li className="flex items-start gap-1">
-                      <span className="font-bold text-brand shrink-0">
-                        85%
-                      </span>
-                      <span>
-                        of callers who reach voicemail never call back.
-                      </span>
+                    <li>
+                      <p>
+                        <span className="font-bold text-brand">85%</span> of
+                        callers who reach voicemail never call back.
+                      </p>
                     </li>
-                    <li className="flex items-start gap-1">
-                      <span className="font-bold text-brand shrink-0">
-                        $126K
-                      </span>
-                      <span>
-                        average annual revenue lost per business to missed calls.
-                      </span>
+                    <li>
+                      <p>
+                        <span className="font-bold text-brand">$126K</span>{" "}
+                        average annual revenue lost per business to missed
+                        calls.
+                      </p>
                     </li>
-                    <li className="flex items-start gap-1">
-                      <span className="font-bold text-brand shrink-0">
-                        80%
-                      </span>
-                      <span>
-                        of callers hang up without leaving a voicemail.
-                      </span>
+                    <li>
+                      <p>
+                        <span className="font-bold text-brand">80%</span> of
+                        callers hang up without leaving a voicemail.
+                      </p>
                     </li>
                   </ul>
                 </div>
@@ -356,15 +351,14 @@ export function ReceptionistSystem() {
               {/* CENTER COPY */}
               <div className="relative z-10 max-w-xl mx-auto">
                 <h3 className="text-3xl md:text-5xl font-bold tracking-[-0.5] italic leading-tight sm:leading-[1.15] text-accent mb-2">
-                  Works with your existing number.
+                  You get a dedicated local number.
                 </h3>
                 <p className="text-xs sm:text-base md:text-lg text-muted font-medium leading-tight md:leading-relaxed">
-                  We assign your AI front desk a dedicated local phone number
-                  that works alongside your business line. Keep your current
-                  number as the primary contact with simple conditional call
-                  forwarding when lines are busy or after hours, or use your
-                  dedicated AI line directly on your website, Google profile,
-                  and ads.
+                  Your AI front desk gets its own local number that runs
+                  alongside your existing line. Forward calls when you're busy
+                  or closed, or put the new number on your website, Google
+                  Business Profile, and ads. Your existing number and software
+                  stay the same.
                 </p>
               </div>
             </motion.div>

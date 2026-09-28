@@ -79,14 +79,15 @@ export default function SolutionsContent() {
             className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-3xl leading-tight md:leading-snug md:px-4"
           >
             <span className="block sm:hidden">
-              An AI front desk that captures leads across every channel, answers
-              every call, and books straight into your calendar & CRM 24/7.
+              An AI front desk that answers calls, texts, and messages 24/7,
+              books jobs into your calendar & CRM, and follows up with leads who
+              went quiet.
             </span>
             <span className="hidden sm:inline">
-              Zero Headache is an AI front desk that captures leads across every
-              channel, answers every call, and follows up with the ones who went
-              quiet. It runs 24/7, books straight into your CRM, and never sends
-              a customer to voicemail.
+              Zero Headache is an AI front desk that answers calls, texts, and
+              messages 24/7. It qualifies leads, books jobs into your calendar &
+              CRM, follows up with leads who went quiet, recovers no-shows,
+              sends reminders, and requests reviews.
             </span>
           </motion.p>
 

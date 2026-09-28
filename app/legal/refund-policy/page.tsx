@@ -37,8 +37,10 @@ export default function RefundPolicyPage() {
             </li>
             <li>
               <strong>Overages:</strong> Billed monthly in arrears at our
-              standard published rates ($10 per booked appointment, $2.50 per
-              conversation exceeding your plan cap).
+              standard published rates: Launch ($15 per extra booking, $3 per
+              extra conversation); Scale ($12.50 per extra booking, $2.50 per
+              extra conversation); Growth ($10 per extra booking, $2 per extra
+              conversation).
             </li>
             <li>
               <strong>Add-ons:</strong> Additional CRM integration ($297 setup)

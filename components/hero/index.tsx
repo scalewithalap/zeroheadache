@@ -196,7 +196,7 @@ export default function Hero() {
                 href="/book-a-call"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brand text-white font-semibold text-base sm:text-lg md:text-xl px-5 py-2.25 sm:px-6 sm:py-2.75 rounded-xl border-2 border-brand transition-all duration-300 shadow-md hover:shadow-lg hover:border-accent hover:bg-accent hover:-translate-y-0.5 group cursor-pointer text-center"
               >
-                <span className="mt-px">Talk to the Founder</span>
+                <span className="mt-px">Book a Discovery Call</span>
                 <CalendarClock
                   size={18}
                   className="sm:w-5 sm:h-5"
@@ -213,7 +213,7 @@ export default function Hero() {
                   className="sm:w-5 sm:h-5"
                   strokeWidth={2.5}
                 />
-                <span className="mt-px">Talk to Zeha AI</span>
+                <span className="mt-px">Talk to Our AI</span>
               </Link>
             </div>
             <div className="hidden md:flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-md text-main font-sans mt-2.5">

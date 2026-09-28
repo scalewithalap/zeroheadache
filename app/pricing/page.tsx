@@ -4,14 +4,14 @@ import PricingContent from "./pricing-content";
 export const metadata: Metadata = {
   title: "Pricing — Zero Headache",
   description:
-    "Three flat-rate plans from $497 to $997/month (or $247 to $497/month for founding customers). No per-minute charges, no per-text fees, no token costs. Includes 24/7 lead answering on all channels, calendar booking, and CRM sync.",
+    "Three flat-rate plans from $597 to $1,197/month (or $297 to $597/month for founding customers). No per-minute charges, no per-text fees, no token costs. Includes 24/7 lead answering on all channels, calendar booking, and CRM sync.",
   alternates: {
     canonical: "/pricing",
   },
   openGraph: {
     title: "Pricing — Zero Headache",
     description:
-      "Three flat-rate plans from $497 to $997/month (or $247 to $497/month for founding customers). No per-minute charges, no per-text fees, no token costs. Includes 24/7 lead answering on all channels, calendar booking, and CRM sync.",
+      "Three flat-rate plans from $597 to $1,197/month (or $297 to $597/month for founding customers). No per-minute charges, no per-text fees, no token costs. Includes 24/7 lead answering on all channels, calendar booking, and CRM sync.",
     url: "https://zeroheadache.co/pricing",
     siteName: "Zero Headache",
     locale: "en_US",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Pricing — Zero Headache",
     description:
-      "Flat-rate AI lead answering from $497/month ($247/month for founding customers). No per-minute charges, no hidden fees.",
+      "Flat-rate AI lead answering from $597/month ($297/month for founding customers). No per-minute charges, no hidden fees.",
   },
 };
 

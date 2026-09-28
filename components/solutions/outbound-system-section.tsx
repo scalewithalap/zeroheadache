@@ -42,11 +42,13 @@ export function OutboundSystem() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-md md:text-lg leading-tight text-muted md:leading-snug font-medium mx-auto max-w-4xl md:px-4"
+            className="text-md md:text-lg leading-tight text-muted md:leading-snug font-medium mx-auto max-w-4xl"
           >
-            Answering leads is half of it. The other half is the revenue sitting
-            in leads that went quiet, customers who no-showed, and past clients
-            due for routine work that no one is calling.
+            Our AI front desk follows up with leads who went quiet, recovers
+            customers who no-showed, sends appointment reminders, runs nurture
+            sequences for qualified-but-unbooked leads, and requests reviews
+            after a job is completed. Every outbound touch is consent-based and
+            respects quiet hours.
           </motion.p>
         </div>
         <div className="relative z-10">
@@ -61,29 +63,30 @@ export function OutboundSystem() {
             >
               <div className="absolute inset-0 bg-linear-to-b to-brand/5 from-transparent pointer-events-none" />
 
-              <div className="relative z-10 flex flex-col justify-between h-full">
+              <div className="relative z-10 flex flex-col justify-start h-full">
                 {/* Top: Narrative Copy */}
                 <div className="space-y-2.5 md:space-y-4 text-left">
                   <h3 className="text-3xl md:text-5xl font-bold tracking-[-0.5] italic leading-tight sm:leading-[1.1] text-brand">
-                    Stop wasting your team's time manually chasing down cold
-                    leads & no-shows.
+                    Follow up with quiet leads, recover no-shows, and collect
+                    reviews.
                   </h3>
                   <p className="text-main text-base md:text-lg font-medium leading-tight md:leading-relaxed">
-                    Answering leads is only half the battle. The real money is
-                    sitting in quotes that went quiet and customers who
-                    no-showed. This system runs personalized multi-touch text
-                    and call sequences to recover them. The moment a customer
-                    replies, it hands the conversation back to you.
+                    The real money is in quotes that went quiet and customers
+                    who no-showed. Our AI front desk follows up to recover them,
+                    sends appointment reminders, nurtures unbooked leads, and
+                    requests reviews after completed jobs. Every outbound touch
+                    is consent-based and respects quiet hours.
                   </p>
                 </div>
 
                 {/* Bottom: Simple list */}
-                <div className="flex flex-col gap-2.5 sm:gap-3.5 md:gap-4 text-left mt-4 md:mt-auto">
+                <div className="flex flex-col gap-2.5 sm:gap-3.5 md:gap-4 text-left mt-4 md:mt-6">
                   {[
-                    "Follows up with cold leads and unbooked quotes on a smart, automated cadence.",
-                    "Sends texts and calls to no-shows until they rebook or opt out.",
-                    "Automatically collects positive reviews immediately after a job is completed.",
-                    "Reactivates dormant past clients by pitching seasonal or routine maintenance.",
+                    "Follows up with leads who went quiet and recovers customers who no-showed.",
+                    "Sends appointment reminders to reduce cancellations.",
+                    "Runs nurture sequences for qualified-but-unbooked leads.",
+                    "Requests reviews automatically after each completed job.",
+                    "Every outbound touch is consent-based and respects quiet hours.",
                   ].map((item, idx) => (
                     <div
                       key={idx}
@@ -143,30 +146,24 @@ export function OutboundSystem() {
                     </p>
                   </div>
                   <ul className="mt-4 space-y-2 text-sm text-main leading-tight">
-                    <li className="flex items-start gap-1">
-                      <span className="font-bold text-accent shrink-0">
-                        80%
-                      </span>
-                      <span>
-                        of sales need 3+ follow-ups, yet 40% of reps stop after
+                    <li>
+                      <p>
+                        <span className="font-bold text-accent">80%</span> of
+                        sales need 3+ follow-ups, yet 40% of reps stop after
                         one.
-                      </span>
+                      </p>
                     </li>
-                    <li className="flex items-start gap-1">
-                      <span className="font-bold text-accent shrink-0">
-                        4.4%
-                      </span>
-                      <span>
+                    <li>
+                      <p>
+                        <span className="font-bold text-accent">4.4%</span>{" "}
                         average conversion to booked calls from dormant leads.
-                      </span>
+                      </p>
                     </li>
-                    <li className="flex items-start gap-1">
-                      <span className="font-bold text-accent shrink-0">
-                        50%
-                      </span>
-                      <span>
-                        of leads are qualified but not yet ready to buy.
-                      </span>
+                    <li>
+                      <p>
+                        <span className="font-bold text-accent">50%</span> of
+                        leads are qualified but not yet ready to buy.
+                      </p>
                     </li>
                   </ul>
                 </div>
@@ -175,7 +172,7 @@ export function OutboundSystem() {
                     href="/book-a-call"
                     className="inline-flex items-center gap-2 bg-accent hover:bg-brand text-white font-bold text-md md:text-lg px-5 py-2.5 md:px-6 md:py-3 rounded-xl transition-all duration-200 shadow-md cursor-pointer"
                   >
-                    Talk to the Founder
+                    Talk to an Expert
                     <CalendarClock className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
                   </Link>
                 </div>
@@ -352,11 +349,11 @@ export function OutboundSystem() {
                   Zero manual follow-ups.
                 </h3>
                 <p className="text-xs sm:text-base md:text-lg text-muted font-medium leading-tight md:leading-relaxed">
-                  The AI manages the entire follow-up cadence based on your CRM
-                  statuses. It tracks who didn't reply, waits the optimal number
-                  of days, and follows up seamlessly across SMS and calls. It
-                  does the heavy lifting so your sales team only talks to warm
-                  leads.
+                  Our AI front desk follows up with leads who went quiet,
+                  recovers customers who no-showed, sends appointment reminders,
+                  runs nurture sequences for qualified-but-unbooked leads, and
+                  requests reviews after a job is completed. Every outbound touch
+                  is consent-based and respects quiet hours.
                 </p>
               </div>
             </motion.div>

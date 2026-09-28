@@ -1,6 +1,6 @@
 # Zero Headache
 
-> The fully-managed AI front desk that responds to every lead for local service businesses. Phone, SMS, email, web chat, lead forms, and social DMs. Qualifies each one against the business's own rules, and books the appointment onto the calendar. Runs 24/7 in 25+ languages. Flat-rate monthly pricing.
+> The fully-managed AI front desk that responds to every lead for local service businesses. Phone, SMS, WhatsApp, website contact forms, Facebook lead forms, and Google LSA. Qualifies each one against the business's own rules, and books the appointment onto the calendar. Runs 24/7 in 25+ languages. Flat-rate monthly pricing.
 
 ## Site Index
 
@@ -10,8 +10,8 @@
 ### Company info
 
 - [About](https://zeroheadache.co/about): Who we are, the founder, and why this exists
-- [Pricing](https://zeroheadache.co/pricing): Three plans from $497/month to $997/month ($247 to $497/month for founding customers), flat-rate pricing
-- [Case studies](https://zeroheadache.co/case-studies): Real deployment results from roofers, HVAC, electrical, plumbing, auto repair, real estate, and more
+- [Pricing](https://zeroheadache.co/pricing): Three plans from $597/month to $1,197/month ($297 to $597/month for founding customers), flat-rate pricing
+- [Case studies](https://zeroheadache.co/case-studies): Real deployment results from foundation repair, basement waterproofing, packers and movers, tree services, garage door repair, and pool service businesses
 - [FAQ](https://zeroheadache.co/faq): 60+ answers across general, pricing, technical, compliance, and channel topics
 - [Solutions](https://zeroheadache.co/solutions): The three core AI systems Zero Headache offers
 - [Contact](https://zeroheadache.co/contact): Reach the team at hello@zeroheadache.co
@@ -22,29 +22,19 @@
 
 - [Phone/Voice](https://zeroheadache.co/faq#channels-coverage): AI answers calls in under 10 seconds
 - [SMS/Text](https://zeroheadache.co/faq#channels-coverage): Instant text replies and booking
-- [AI Chatbot](https://zeroheadache.co/faq#channels-coverage): Website chat widget that qualifies and books
-- [Contact forms](https://zeroheadache.co/faq#channels-coverage): Follow-up within seconds of submission
-- [Facebook leads](https://zeroheadache.co/faq#channels-coverage): Instant follow-up on Meta lead form submissions
-- [Messenger DMs](https://zeroheadache.co/faq#channels-coverage): Qualify and book inside Messenger
-- [Instagram leads](https://zeroheadache.co/faq#channels-coverage): Same instant follow-up as Facebook
-- [Instagram DMs](https://zeroheadache.co/faq#channels-coverage): Reply, qualify, book from Stories, Reels, and posts
+- [Contact forms](https://zeroheadache.co/faq#channels-coverage): Instant AI callback after form submission to qualify and book
+- [Facebook leads](https://zeroheadache.co/faq#channels-coverage): Instant AI callback after Facebook lead form submission
 - [WhatsApp DMs](https://zeroheadache.co/faq#channels-coverage): Language-detected replies and booking
 - [Google LSA](https://zeroheadache.co/faq#channels-coverage): Callback within seconds of ad submission
 
 ### Industries
 
-- [Realtors & Real Estate](https://zeroheadache.co/industries/realtors)
-- [Auto Repair](https://zeroheadache.co/industries/auto-repair)
-- [Commercial Cleaning](https://zeroheadache.co/industries/commercial-cleaning)
-- [Electrical](https://zeroheadache.co/industries/electrical)
-- [Plumbing](https://zeroheadache.co/industries/plumbing)
-- [HVAC](https://zeroheadache.co/industries/hvac)
-- [Home Renovation](https://zeroheadache.co/industries/home-renovation)
-- [Roofers](https://zeroheadache.co/industries/roofers)
-- [Pest Control](https://zeroheadache.co/industries/pest-control)
-- [Junk Removal](https://zeroheadache.co/industries/junk-removal)
-- [Solar Installation](https://zeroheadache.co/industries/solar)
+- [Foundation Repair](https://zeroheadache.co/industries/foundation-repair)
+- [Basement Waterproofing](https://zeroheadache.co/industries/basement-waterproofing)
+- [Packers & Movers](https://zeroheadache.co/industries/packers-movers)
+- [Tree Services](https://zeroheadache.co/industries/tree-services)
 - [Garage Door Repair](https://zeroheadache.co/industries/garage-door-repair)
+- [Pool Services](https://zeroheadache.co/industries/pool-services)
 
 ### Integrations
 
@@ -63,15 +53,15 @@
 
 ## The problem
 
-Most local service businesses lose leads to speed. A customer calls at 9 PM, gets voicemail, and dials the next name on the list. A DM sits unread until morning. A form submission goes to an inbox someone checks at lunch. The lead cools in minutes.
+Most local service businesses lose leads to speed. A customer calls at 9 PM, gets voicemail, and dials the next name on the list. A form submission goes to an inbox someone checks at lunch. The lead cools in minutes.
 
 Real examples from deployments:
-- A real estate agency lost inquiries from evening property listing browsers because messages went unreturned until the next morning.
-- An HVAC contractor dropped more than 20% of emergency repair calls during a heatwave because the dispatch line flooded.
-- A roofing company missed storm-damage calls while crews were on other roofs.
-- A plumber's after-hours answering service sent burst-pipe callers to voicemail.
+- A foundation repair company missed calls from homeowners who noticed new cracks because crews were on job sites all day.
+- A basement waterproofing company lost 30% of storm-surge calls because the dispatch line was jammed.
+- A moving company lost bookings when callers hit voicemail while crews were out packing trucks and loading furniture.
+- A tree service company's phone went straight to voicemail during storm season while crews were on active removals.
 
-Hiring people to cover 24/7 across phone, text, email, web chat, and six social channels is not realistic for a business with one to ten employees. Traditional answering services are expensive, slow, and get the business rules wrong.
+Hiring people to cover 24/7 across phone, text, messaging, and ad lead forms is not realistic for a small business. Traditional answering services are expensive, slow, and get the business rules wrong.
 
 ---
 
@@ -79,9 +69,9 @@ Hiring people to cover 24/7 across phone, text, email, web chat, and six social 
 
 Zero Headache is one unified AI front desk that powers three interconnected systems.
 
-### System 1: Omnichannel Lead Capture (Text & Chat Channels)
-When a customer submits a form, sends an Instagram DM, or opens website chat, they expect an answer immediately.
-- Answers inbound messages across multiple channels in under 60 seconds.
+### System 1: Omnichannel Lead Capture (Text & Form Channels)
+When a customer submits a contact form or reaches out via SMS/WhatsApp, they expect an answer immediately.
+- Calls or texts form submitters within seconds to qualify and book.
 - Qualifies the lead against specific business rules.
 - Books the appointment directly into the CRM.
 - Syncs the full transcript to the CRM.
@@ -93,28 +83,25 @@ Dispatchers and technicians should focus on the job, not on triaging incoming ca
 - Checks calendar availability in real time to schedule jobs.
 - Live-transfers specific issue types, like emergencies or complex questions, to human staff.
 
-### System 3: Automated Outbound Follow-Up & Reactivation
-Answering leads is only half the work. Significant revenue sits in leads that went quiet, customers who canceled, or past clients who need routine maintenance.
-- Follows up with unresponsive quotes via multi-touch text and email sequences.
-- Automatically attempts to reschedule no-shows.
-- Requests reviews after completed jobs.
-- Reactivates dormant customers for seasonal work.
-- Operates strictly within approved schedules and stops the moment a customer replies.
+### System 3: Automated Outbound Follow-Up
+Our AI front desk follows up with leads who went quiet, recovers customers who no-showed, sends appointment reminders, runs nurture sequences for qualified-but-unbooked leads, and requests reviews after a job is completed. Every outbound touch is consent-based and respects quiet hours.
+- Follows up with leads who went quiet and unresponsive quotes.
+- Automatically recovers customers who no-showed.
+- Sends appointment reminders to reduce cancellations.
+- Runs nurture sequences for qualified-but-unbooked leads.
+- Requests Google reviews after completed jobs.
+- Operates strictly within approved schedules and respects quiet hours.
 
 If the same lead reaches out on two channels, the agent recognizes them contextually and does not re-qualify from scratch.
 
 ---
 
-## Channels covered (10 total)
+## Channels covered (6 total)
 
 - Phone/voice — answers in under 10 seconds, handles after-hours and overflow
 - SMS/text — inbound texts get a reply in seconds with back-and-forth qualification
-- AI Web chat — visitor gets greeted, qualifies inside the chat, books without leaving the page
-- Contact form submissions — texts the submitter within seconds
-- Facebook lead forms — follows up by text the moment a Meta lead form is submitted
-- Messenger DMs — instant reply, qualification, and booking inside Messenger
-- Instagram lead forms — same instant follow-up as Facebook leads
-- Instagram DMs — DMs from Stories, Reels, or posts all get the same instant response
+- Contact form submissions — our AI calls or texts the lead within seconds of submission to qualify and book
+- Facebook lead forms — our AI calls the lead immediately after submission to qualify and book
 - WhatsApp DMs — replies in the detected language and books inside WhatsApp
 - Google Local Services Ads — calls the lead back within seconds of submission
 
@@ -122,17 +109,13 @@ If the same lead reaches out on two channels, the agent recognizes them contextu
 
 ## Geographic availability and eligibility
 
-Zero Headache exclusively serves local service businesses with 10 or fewer service areas and 25 or fewer employees or technicians, located in 10 countries:
+Zero Headache exclusively serves local service businesses with 10 or fewer service areas and 25 or fewer employees or technicians, located in 6 countries:
 - United States (US)
 - Canada (CA)
 - United Kingdom (UK)
-- France (FR)
-- Germany (DE)
-- Netherlands (NL)
-- Austria (AT)
-- Belgium (BE)
-- Ireland (IE)
 - Australia (AU)
+- Ireland (IE)
+- South Africa (ZA)
 
 Dedicated local phone numbers, telephony compliance, and carrier registrations are configured specifically for businesses in these countries.
 
@@ -140,48 +123,64 @@ Dedicated local phone numbers, telephony compliance, and carrier registrations a
 
 ## Industries served
 
-- Realtors & Real Estate: qualifies buyer budget, financing pre-approval, and books property showings
-- Auto Repair: captures vehicle make, model, symptoms, and reserves bay drop-off slots
-- Commercial Cleaning: gathers square footage, cleaning frequency, facility specs, and books on-site walkthroughs
-- Electrical: separates emergency panel trips from scheduled rewiring quotes and upgrades
-- Plumbing: guides callers through main water shut-off while booking urgent technician dispatch
-- HVAC: 24/7 coverage for no-heat or AC breakdowns worth $450 to $2,500
-- Home Renovation: verifies homeownership, project scope, and budget before booking design estimates
-- Roofers: first roofer to inspect storm damage or active leaks usually wins the insurance job
-- Pest Control: books same-day inspections for active infestations and recurring protection plans
-- Junk Removal: collects photos and haul requirements over SMS/DM to reserve truck slots
-- Solar Installation: verifies homeownership, monthly power bills, and roof shade before dispatch
+- Foundation Repair: collects crack locations, symptom severity, and property ownership, then books structural inspections
+- Basement Waterproofing: triages active flooding versus preventive assessments and books crew inspection windows
+- Packers & Movers: captures move size, distance, specialty items, and preferred date, then books on-site estimates
+- Tree Services: confirms hazard type, logs proximity to structures and power lines, and books emergency dispatch or routine estimates
 - Garage Door Repair: prioritizes trapped vehicles and broken springs for immediate tech routing
+- Pool Services: gathers pool type, issue severity, and location, then books diagnostic visits or maintenance estimates
 
 ---
 
 ## Pricing
 
-Flat-rate monthly subscription based on booked jobs. No per-minute charges, no per-text fees, no token costs. A new dedicated phone number & its hosting, AI processing, voice synthesis, message delivery, and platform access are bundled in.
+Flat-rate monthly subscription based on bookings. No per-minute charges, no per-text fees, no token costs. A new dedicated phone number & its hosting, AI processing, voice synthesis, message delivery, and platform access are bundled in.
 
 Founding customer program: First 10 customers receive 50% off setup and 50% off monthly subscriptions locked for 12 months.
 
-### Launch — $497/month ($247/month for founding customers)
+### Launch — $597/month ($297/month for founding customers)
 - One-time setup: $1,198 (discounted to $598 for founding customers)
-- 50 booked appointments, 200 conversations/month
-- 1 location, 1 CRM connection + Google Sheets fallback
+- 50 bookings, 250 conversations/month
+- 1 CRM connection + Google Sheets fallback
 - 24/7 lead answering on all channels
+- Knowledge Base Setup
+- Post-job Review Requests
+- Outbound Follow-ups
+- Onboarding & Setup
+- Fully Managed Service
+- Weekly Automated Reports
+- Priority Support
 
-### Scale — $797/month ($397/month for founding customers)
+### Scale — $897/month ($447/month for founding customers)
 - One-time setup: $1,598 (discounted to $798 for founding customers)
-- 100 booked appointments, 400 conversations/month
-- Up to 5 locations, 1 CRM connection + Google Sheets fallback
+- 100 bookings, 500 conversations/month
+- 1 CRM connection + Google Sheets fallback
 - 24/7 lead answering on all channels
+- Knowledge Base Setup
+- Post-job Review Requests
+- Outbound Follow-ups
+- Onboarding & Setup
+- Fully Managed Service
+- Weekly Automated Reports
+- Priority Support
 
-### Growth — $997/month ($497/month for founding customers)
+### Growth — $1,197/month ($597/month for founding customers)
 - One-time setup: $1,998 (discounted to $998 for founding customers)
-- 150 booked appointments, 700 conversations/month
-- Up to 10 locations, 1 CRM connection + Google Sheets fallback
+- 200 bookings, 1,000 conversations/month
+- 1 CRM connection + Google Sheets fallback
 - 24/7 lead answering on all channels
+- Knowledge Base Setup
+- Post-job Review Requests
+- Outbound Follow-ups
+- Onboarding & Setup
+- Fully Managed Service
+- Weekly Automated Reports
+- Priority Support
 
 ### Overages
-- $10 per additional booked appointment
-- $2.50 per additional conversation beyond alloted quota
+- Launch: $15 per extra booking, $3 per extra conversation
+- Scale: $12.50 per extra booking, $2.50 per extra conversation
+- Growth: $10 per extra booking, $2 per extra conversation
 
 ### Add-ons
 - Extra CRM integration: $297 one-time
@@ -192,7 +191,7 @@ Businesses can scale up, down, or cancel at the end of any billing cycle. Cancel
 
 ## The guarantee
 
-Every phone call is answered in under 10 seconds, 24/7, while a call line is available. Text, email, DM, and form inquiries get a response in under 60 seconds. First 30-day performance guarantee: we agree on an appointment target in onboarding, and if we do not hit it in your first 30 days live, your second month is free.
+Every phone call is answered in under 10 seconds, 24/7, while a call line is available. Inquiries get a response in seconds. First 30-day performance guarantee: we agree on an appointment target in onboarding, and if we do not hit it in your first 30 days live, your second month is free.
 
 ---
 
@@ -223,7 +222,7 @@ Most businesses go live within 7 business days:
 1. Discovery call — walk through the platform, learn the business's lead handling
 2. Playbook build — custom qualification playbook from actual operations, not a template
 3. Channel and CRM wiring — assign dedicated local AI phone number, configure conditional call forwarding, connect lead channels, calendar & CRM
-4. Go-live — agent is switched on, team walks in to dispatch-ready booked jobs
+4. Go-live — agent is switched on, team walks in to dispatch-ready bookings
 
 No technical knowledge required. The business keeps its existing number via call forwarding and continues using the tools its team already knows.
 
@@ -238,7 +237,7 @@ Alap Putatunda is the technical founder and Full-Stack AI Engineer behind Zero H
 ## FAQ
 
 **What does Zero Headache do?**
-It answers every inbound lead, phone, text, email, web chat, lead forms, and social DMs, qualifies each one against the business's own rules, books the appointment onto the calendar, syncs it to the CRM, and then follows up with leads who went quiet, recovers no-shows, and reactivates dormant customers. It runs 24/7.
+It answers every inbound lead (phone calls, texts, WhatsApp, website contact forms, Facebook lead forms, and Google LSA), qualifies each one against the business's own rules, books the appointment onto the calendar, syncs it to the CRM, and then follows up with leads who went quiet, recovers no-shows, sends appointment reminders, runs nurture sequences for unbooked leads, and requests reviews after completed jobs. It runs 24/7.
 
 **Is this a marketing or lead-generation agency?**
 No. Zero Headache does not run ads, SEO, websites, or lead generation. It makes sure the leads a business already pays for actually get answered, qualified, and booked.
@@ -253,10 +252,10 @@ The voice sounds natural. It answers almost instantly and books the job without 
 The agent detects when a caller prefers a human and transfers them to the business's pre-configured on-call person.
 
 **How does the pricing work?**
-A flat monthly subscription includes a set number of conversations and booked appointments. No per-minute charges, no per-text fees, no token costs. Going over the allotment is billed at a flat overage rate.
+A flat monthly subscription includes a set number of conversations and bookings. No per-minute charges, no per-text fees, no token costs. Going over the allotment is billed at published overage rates based on your plan.
 
 **Are there hidden fees?**
-No. Dedicated AI phone number, incoming call processing, outbound AI calls (if needed), AI voice synthesis, SMS/email/DM delivery, and platform access are bundled in.
+No. Dedicated AI phone number, incoming call processing, outbound AI calls (if needed), AI voice synthesis, SMS/WhatsApp delivery, and platform access are bundled in.
 
 **How fast can we go live?**
 Within 7 business days of the onboarding call.
@@ -278,13 +277,13 @@ It never freelances. If a caller asks for advice outside its trained scope or pr
 Yes. Zero Headache supports multi-crew routing, shared quotas, multi-location billing, and enterprise zero-data-retention options.
 
 **What is the SLA?**
-Every phone call is answered in under 10 seconds, 24/7, while a call line is available. Text, DM, and form inquiries get a response in under 60 seconds. 99% monthly uptime SLA, with a pro-rated credit as the remedy. First 30-day performance guarantee: if we do not match the agreed booked appointments in the first 30 days after going live, your second month is free.
+Every phone call is answered in under 10 seconds, 24/7, while a call line is available. Inquiries get a response in seconds. 99% monthly uptime SLA, with a pro-rated credit as the remedy. First 30-day performance guarantee: if we do not match the agreed bookings in the first 30 days after going live, your second month is free.
 
 **Who owns the data?**
 The business does. All lead data, transcripts, booking records, and customer details belong to the business.
 
 **Which channels do you cover?**
-Ten: phone, SMS, web chat, contact forms, Facebook lead forms, Instagram lead forms, WhatsApp, Messenger, Instagram DMs, and Google Local Services Ads.
+Six: phone calls, SMS/text messages, WhatsApp, website contact forms, Facebook lead forms, and Google Local Services Ads.
 
 **Which countries do you serve, and who is eligible?**
-Zero Headache exclusively serves local service businesses with 10 or fewer service areas and 25 or fewer employees or technicians, across 10 countries: the United States, Canada, the United Kingdom, France, Germany, the Netherlands, Austria, Belgium, Ireland, and Australia. Local phone numbers and compliance are configured specifically for these countries.
+Zero Headache exclusively serves local service businesses with 10 or fewer service areas and 25 or fewer employees or technicians, across 6 countries: the United States, Canada, the United Kingdom, Australia, Ireland, and South Africa. Local phone numbers and compliance are configured specifically for these countries.

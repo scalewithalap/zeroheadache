@@ -9,20 +9,14 @@ import {
   CalendarClock,
   ChevronRight,
   CircleCheckBig,
-  Sparkles,
-  Wind,
-  Zap,
-  Bug,
-  Sun,
-  ShieldCheck,
+  Waves,
   Droplets,
   ArrowUpLeft,
   Headset,
-  Building2,
   Warehouse,
-  Trash2,
-  Wrench,
-  Hammer,
+  HardHat,
+  Truck,
+  TreePine,
 } from "lucide-react";
 import { IndustryItem, industries } from "@/lib/industries";
 import { caseStudies } from "@/lib/case-studies";
@@ -34,23 +28,21 @@ import Faq from "../faq";
 // Pull the first matching case study for an industry by vertical name.
 function caseStudyFor(industry: IndustryItem) {
   return caseStudies.find(
-    (c) => c.vertical.toLowerCase().replaceAll(" ", "-") === industry.id,
+    (c) =>
+      c.vertical
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, "-")
+        .replace(/^-|-$/g, "") === industry.id,
   );
 }
 
 const industryIcons: Record<string, React.ReactNode> = {
-  realtors: <Building2 className="w-4 h-4 shrink-0" />,
-  "auto-repair": <Wrench className="w-4 h-4 shrink-0" />,
-  "commercial-cleaning": <Sparkles className="w-4 h-4 shrink-0" />,
-  electrical: <Zap className="w-4 h-4 shrink-0" />,
-  plumbing: <Droplets className="w-4 h-4 shrink-0" />,
-  hvac: <Wind className="w-4 h-4 shrink-0" />,
-  "home-renovation": <Hammer className="w-4 h-4 shrink-0" />,
-  roofers: <ShieldCheck className="w-4 h-4 shrink-0" />,
-  "pest-control": <Bug className="w-4 h-4 shrink-0" />,
-  "junk-removal": <Trash2 className="w-4 h-4 shrink-0" />,
-  solar: <Sun className="w-4 h-4 shrink-0" />,
+  "foundation-repair": <HardHat className="w-4 h-4 shrink-0" />,
+  "basement-waterproofing": <Droplets className="w-4 h-4 shrink-0" />,
+  "packers-movers": <Truck className="w-4 h-4 shrink-0" />,
+  "tree-services": <TreePine className="w-4 h-4 shrink-0" />,
   "garage-door-repair": <Warehouse className="w-4 h-4 shrink-0" />,
+  "pool-services": <Waves className="w-4 h-4 shrink-0" />,
 };
 
 function AnimatedSection({

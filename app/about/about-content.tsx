@@ -9,13 +9,13 @@ import { aboutFaqs } from "@/lib/faqs";
 import TestimonialsSection from "@/components/testimonials";
 import Link from "next/link";
 import CircularText from "@/components/shared/circular-text";
-import TeamSection from "@/components/team";
+import FounderNote from "@/components/founder";
 
 const ABOUT_IMAGES = [
-  "https://images.pexels.com/photos/6196238/pexels-photo-6196238.jpeg?auto=compress&cs=tinysrgb&w=800",
-  "https://images.pexels.com/photos/4176305/pexels-photo-4176305.jpeg?auto=compress&cs=tinysrgb&w=800",
-  "https://images.pexels.com/photos/34938441/pexels-photo-34938441.jpeg?auto=compress&cs=tinysrgb&w=800",
-  "https://images.pexels.com/photos/5463587/pexels-photo-5463587.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "https://images.pexels.com/photos/12932359/pexels-photo-12932359.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "https://images.pexels.com/photos/7812853/pexels-photo-7812853.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "https://images.pexels.com/photos/5025669/pexels-photo-5025669.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "https://images.pexels.com/photos/8986038/pexels-photo-8986038.jpeg?auto=compress&cs=tinysrgb&w=800",
 ];
 
 export default function AboutContent() {
@@ -81,13 +81,14 @@ export default function AboutContent() {
               className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-3xl leading-tight md:leading-snug md:px-4"
             >
               <span className="block sm:hidden">
-                We kept watching local service businesses lose booked jobs from
-                missed calls. Zero Headache answers instantly & books the job.
+                We kept watching local service businesses lose bookings from
+                missed calls. Zero Headache answers instantly & secures the
+                booking.
               </span>
               <span className="hidden sm:inline">
-                We kept watching local service businesses lose booked jobs for
-                one reason, they could not get to the phone. Zero Headache
-                answers the second it rings, qualifies the lead and puts the job
+                We kept watching local service businesses lose bookings for one
+                reason: they could not get to the phone. Zero Headache answers
+                the second it rings, qualifies the lead, and puts the booking
                 straight on your calendar & CRM.
               </span>
             </motion.p>
@@ -236,8 +237,8 @@ export default function AboutContent() {
                   Customers prioritize immediate communication when hiring local
                   services. The first business to answer the phone and schedule
                   the job wins it 80% of the time. Speed beats price. Speed
-                  beats brand. Speed beats everything except being already on
-                  the roof.
+                  beats brand. Speed beats everything except already standing in
+                  their driveway.
                 </p>
               </div>
             </div>
@@ -245,11 +246,11 @@ export default function AboutContent() {
         </div>
       </section>
 
-      {/* ─── Two-Person Team Section ─── */}
-      <TeamSection className="bg-bg py-12 md:py-18" />
+      {/* ─── Founder Note Section ─── */}
+      <FounderNote className="bg-surface" />
 
       {/* ─── Testimonials Section ─── */}
-      <TestimonialsSection className="bg-surface" />
+      <TestimonialsSection className="bg-bg" />
 
       {/* Interactive FAQs Accordion */}
       <Faq

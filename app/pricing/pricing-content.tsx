@@ -78,9 +78,8 @@ export default function PricingContent() {
               </span>
               <span className="hidden sm:inline">
                 No per-minute charges. No per-text fees. No software seats. One
-                flat monthly price that includes a set number of booked jobs or
-                appointments and conversations.{" "}
-                <br className="hidden md:inline" />
+                flat monthly price that includes a set number of bookings and
+                conversations. <br className="hidden md:inline" />
                 You pay for results. You do not pay for the phone ringing.
               </span>
             </motion.p>
@@ -97,7 +96,7 @@ export default function PricingContent() {
                 href="/book-a-call"
                 className="w-fit mx-auto inline-flex items-center justify-center gap-2 bg-brand text-white hover:text-brand font-semibold px-5 py-2.5 rounded-xl hover:bg-transparent border-2 border-brand transition-all duration-200 shadow-md hover:shadow-lg group text-base md:text-lg text-center cursor-pointer"
               >
-                Talk to the Founder
+                Talk to an Expert
                 <CalendarClock className="w-4 h-4" />
               </Link>
             </motion.div>
@@ -118,7 +117,7 @@ export default function PricingContent() {
       {!FOUNDING_MODE_DEACTIVE ? (
         <>
           {/* Founding Offer */}
-          <FoundingOffer />
+          <FoundingOffer className="bg-bg" />
 
           {/* Interactive ROI Calculator */}
           <RoiCalculator className="py-12 md:py-18 bg-surface" />

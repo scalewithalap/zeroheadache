@@ -11,6 +11,7 @@ import {
   CircleCheckBig,
 } from "lucide-react";
 import Link from "next/link";
+import { FOUNDING_MODE_DEACTIVE } from "@/lib/feature-flags";
 
 export default function RoiCalculator({ className }: { className?: string }) {
   // Tooltip state for mobile touch & desktop hover
@@ -23,8 +24,8 @@ export default function RoiCalculator({ className }: { className?: string }) {
   // Slider inputs
   const [avgValue, setAvgValue] = useState(500); // $100 to $9,500, default $500
   const [leadsPerMonth, setLeadsPerMonth] = useState(150); // 10 to 500, default 150 leads
-  const [missedPercent, setMissedPercent] = useState(30); // 5% to 80%, default 30%
-  const [bookingRate, setBookingRate] = useState(50); // 10% to 90%, default 50%
+  const [missedPercent, setMissedPercent] = useState(35); // 5% to 80%, default 35%
+  const [bookingRate, setBookingRate] = useState(40); // 10% to 90%, default 40%
 
   // Calculated values
   const [missedLeads, setMissedLeads] = useState(0);
@@ -33,8 +34,9 @@ export default function RoiCalculator({ className }: { className?: string }) {
   const [recoveredRevenue, setRecoveredRevenue] = useState(0);
   const [recommendedPlan, setRecommendedPlan] = useState({
     name: "Launch",
-    price: 497,
-    foundingPrice: 247,
+    price: FOUNDING_MODE_DEACTIVE ? 597 : 297,
+    regularPrice: 597,
+    foundingPrice: 297,
   });
   const [roiMultiple, setRoiMultiple] = useState(0);
 
@@ -55,12 +57,27 @@ export default function RoiCalculator({ className }: { className?: string }) {
     const recRev = Math.round(bookings * avgValue);
     setRecoveredRevenue(recRev);
 
-    // 5. Select recommended plan based on recovered monthly booked jobs
-    let plan = { name: "Launch", price: 497, foundingPrice: 247 };
+    // 5. Select recommended plan based on recovered monthly bookings
+    let plan = {
+      name: "Launch",
+      price: FOUNDING_MODE_DEACTIVE ? 597 : 297,
+      regularPrice: 597,
+      foundingPrice: 297,
+    };
     if (bookings > 50 && bookings <= 100) {
-      plan = { name: "Scale", price: 797, foundingPrice: 397 };
+      plan = {
+        name: "Scale",
+        price: FOUNDING_MODE_DEACTIVE ? 897 : 447,
+        regularPrice: 897,
+        foundingPrice: 447,
+      };
     } else if (bookings > 100) {
-      plan = { name: "Growth", price: 997, foundingPrice: 497 };
+      plan = {
+        name: "Growth",
+        price: FOUNDING_MODE_DEACTIVE ? 1197 : 597,
+        regularPrice: 1197,
+        foundingPrice: 597,
+      };
     }
     setRecommendedPlan(plan);
 

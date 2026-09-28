@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { industries } from "@/lib/industries";
+import { SHOW_CASE_STUDIES } from "@/lib/feature-flags";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://zeroheadache.co";
@@ -51,7 +52,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: "/about", priority: 0.6, changeFrequency: "monthly" as const },
     { url: "/contact", priority: 0.6, changeFrequency: "monthly" as const },
     { url: "/pricing", priority: 0.9, changeFrequency: "weekly" as const },
-    /* { url: "/case-studies", priority: 0.8, changeFrequency: "weekly" as const }, */
+    ...(SHOW_CASE_STUDIES
+      ? [
+          {
+            url: "/case-studies",
+            priority: 0.8,
+            changeFrequency: "weekly" as const,
+          },
+        ]
+      : []),
     { url: "/faq", priority: 0.7, changeFrequency: "weekly" as const },
     {
       url: "/integrations",

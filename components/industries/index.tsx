@@ -79,9 +79,9 @@ export default function IndustryCarousel() {
           >
             Your business is not generic, and your AI should not be either. We
             train it on your industry's exact questions, emergencies, and
-            booking logic, not a one-size script. If your average job is{" "}
-            <span className="font-semibold text-main">$100 or more</span> , this
-            pays for itself fast.
+            booking logic, not a one-size script. If your average job is more
+            than <span className="font-semibold text-main">$500</span>, this
+            pays for itself with less than 5 bookings.
           </motion.p>
         </div>
 
@@ -91,12 +91,12 @@ export default function IndustryCarousel() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5, delay: 0.1 }}
-          className="relative max-w-7xl mx-auto mb-4 px-7.75 md:px-10"
+          className="relative max-w-7xl mx-auto mb-4 px-7.75 md:px-10 lg:px-0"
         >
           {/* Left Arrow Button */}
           <button
             onClick={() => scroll("left")}
-            className="absolute left-0 top-[3.25px] md:top-[5.5px] z-10 p-1 md:p-1.5 rounded-full border border-border bg-surface hover:bg-surface-2/50 text-main shadow-xs transition-all cursor-pointer flex items-center justify-center size-7 md:size-8"
+            className="flex lg:hidden absolute left-0 top-[3.25px] md:top-[5.5px] z-10 p-1 md:p-1.5 rounded-full border border-border bg-surface hover:bg-surface-2/50 text-main shadow-xs transition-all cursor-pointer items-center justify-center size-7 md:size-8"
             aria-label="Scroll left"
           >
             <ChevronLeft className="w-4 h-4 md:w-4.5 md:h-4.5" />
@@ -105,7 +105,7 @@ export default function IndustryCarousel() {
           {/* Tab Container */}
           <div
             ref={scrollRef}
-            className="flex items-center gap-1.25 md:gap-2 overflow-x-auto cursor-pointer py-1 scrollbar-none snap-x snap-mandatory scroll-smooth w-full"
+            className="flex items-center justify-start lg:justify-center gap-1.25 md:gap-2 overflow-x-auto cursor-pointer py-1 scrollbar-none snap-x snap-mandatory scroll-smooth w-full"
           >
             {industries.map((ind, idx) => (
               <button
@@ -118,7 +118,7 @@ export default function IndustryCarousel() {
                     inline: "center",
                   });
                 }}
-                className={`shrink-0 px-2.5 py-1 md:px-4 md:py-1.75 rounded-full text-xs md:text-sm font-semibold transition-all duration-200 border cursor-pointer snap-start ${
+                className={`shrink-0 px-2.5 py-1 md:px-4 lg:px-3.5 xl:px-5 md:py-1.5 lg:py-1.75 rounded-full text-xs md:text-sm font-semibold transition-all duration-200 border cursor-pointer snap-start ${
                   activeIdx === idx
                     ? "bg-brand text-white border-brand shadow-sm"
                     : "bg-surface border-border text-muted hover:text-main hover:bg-surface-2/50"
@@ -132,7 +132,7 @@ export default function IndustryCarousel() {
           {/* Right Arrow Button */}
           <button
             onClick={() => scroll("right")}
-            className="absolute right-0 top-[3.25px] md:top-[5.5px] z-10 p-1 md:p-1.5 rounded-full border border-border bg-surface hover:bg-surface-2/50 text-main shadow-xs transition-all cursor-pointer flex items-center justify-center size-7 md:size-8"
+            className="flex lg:hidden absolute right-0 top-[3.25px] md:top-[5.5px] z-10 p-1 md:p-1.5 rounded-full border border-border bg-surface hover:bg-surface-2/50 text-main shadow-xs transition-all cursor-pointer items-center justify-center size-7 md:size-8"
             aria-label="Scroll right"
           >
             <ChevronRight className="w-4 h-4 md:w-4.5 md:h-4.5" />
@@ -172,8 +172,8 @@ export default function IndustryCarousel() {
               {/* Details side (md:col-span-6) */}
               <div className="p-4 sm:p-6  flex flex-col justify-between h-full md:col-span-6">
                 <div>
-                  <span className="inline-block text-[10px] sm:text-xs font-sans font-bold uppercase tracking-wider text-brand bg-brand/5 px-2 sm:px-2.5 py-0.5 sm:py-1 rounded-md border border-brand/20 mb-2 sm:mb-3 md:mb-4 animate-fade-in-up">
-                    AI Front Desk for Service Businesses
+                  <span className="inline-block text-[10px] sm:text-xs font-sans font-bold uppercase tracking-wider text-brand bg-brand/5 px-2 sm:px-2.5 py-0.5 sm:py-1 rounded-lg border border-brand/20 mb-2 sm:mb-3 md:mb-4 animate-fade-in-up">
+                    AI Front Desk for Local Service Businesses
                   </span>
                   <h3 className="text-3xl md:text-6xl font-bold text-accent mb-1.5 sm:mb-2 animate-fade-in-up italic">
                     {industries[activeIdx].name}

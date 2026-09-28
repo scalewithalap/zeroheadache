@@ -6,21 +6,27 @@ import Image from "next/image";
 import {
   ShieldCheck,
   TrendingUp,
-  Calendar,
-  Activity,
-  Database,
   CircleCheckBig,
   BotMessageSquare,
   PhoneCall,
   UserRound,
-  Clock,
+  Form,
 } from "lucide-react";
+
+interface VisualNode {
+  src?: string;
+  icon?: React.ComponentType<{ className?: string }>;
+  name: string;
+  angle: number;
+  type: "crm" | "channel";
+  radius: number;
+}
 
 // ---------------------------------------------------------------------------
 // Step 1: Connect & Go Live (Hub-and-Spoke Connection)
 // ---------------------------------------------------------------------------
 export function ConnectAndGoLiveVisual() {
-  const nodes = [
+  const nodes: VisualNode[] = [
     // --- Tier 1 (Inner Ring: 125px) ---
     {
       src: "/logos/hubspot.svg",
@@ -53,8 +59,8 @@ export function ConnectAndGoLiveVisual() {
 
     // --- Tier 2 (Mid Ring: 185px) ---
     {
-      src: "/logos/messenger.svg",
-      name: "Messenger",
+      icon: PhoneCall,
+      name: "Call",
       angle: 45,
       type: "channel",
       radius: 180,
@@ -67,8 +73,8 @@ export function ConnectAndGoLiveVisual() {
       radius: 180,
     },
     {
-      src: "/logos/instagram.svg",
-      name: "Instagram",
+      icon: Form,
+      name: "Forms",
       angle: 225,
       type: "channel",
       radius: 180,
@@ -116,7 +122,6 @@ export function ConnectAndGoLiveVisual() {
     <div className="relative w-full min-h-60 sm:min-h-70 md:absolute md:inset-0 flex items-center justify-center overflow-hidden">
       {/* Base container */}
       <motion.div className="relative flex items-center justify-center w-full h-full scale-[0.6] sm:scale-[0.82] md:scale-100 origin-center">
-        
         {/* Orbiting Nodes, Paths & Flying Particles */}
         {nodes.map((node, idx) => {
           const radius = node.radius;
@@ -186,13 +191,17 @@ export function ConnectAndGoLiveVisual() {
               >
                 <div className="flex flex-col items-center">
                   <div className="size-14 rounded-2xl bg-white/80 backdrop-blur-md border border-white/40 shadow-xl flex items-center justify-center relative group hover:border-brand/50 transition-colors">
-                    <Image
-                      src={node.src}
-                      alt={node.name}
-                      width={26}
-                      height={26}
-                      className="object-contain drop-shadow-sm"
-                    />
+                    {node.icon ? (
+                      <node.icon className="size-6 text-brand" />
+                    ) : (
+                      <Image
+                        src={node.src!}
+                        alt={node.name}
+                        width={26}
+                        height={26}
+                        className="object-contain drop-shadow-sm"
+                      />
+                    )}
                   </div>
                   <span className="text-[10px] font-sans font-bold uppercase tracking-widest text-slate-700 mt-2 bg-white/50 px-2 py-0.5 rounded-md backdrop-blur-sm shadow-sm">
                     {node.name}
@@ -554,272 +563,7 @@ export function AnswerAndQualifyVisual() {
 }
 
 // ---------------------------------------------------------------------------
-// Step 3: Book & Sync (Calendar & CRM)
-// ---------------------------------------------------------------------------
-export function BookAndSyncVisual() {
-  const [bookingState, setBookingState] = useState(0); // 0: select, 1: packet fly, 2: crm update
-  const [currentDate, setCurrentDate] = useState("Jul 01, 2026");
-  const [currentDateShort, setCurrentDateShort] = useState("Jul 01");
-
-  useEffect(() => {
-    const today = new Date();
-    const formattedLong = today.toLocaleDateString("en-US", {
-      month: "short",
-      day: "numeric",
-      year: "numeric",
-    });
-    const formattedShort = today.toLocaleDateString("en-US", {
-      month: "short",
-      day: "numeric",
-    });
-    setCurrentDate(formattedLong);
-    setCurrentDateShort(formattedShort);
-
-    const timer = setInterval(() => {
-      setBookingState((prev) => (prev + 1) % 3);
-    }, 2000); // slightly slower pace for premium feel
-    return () => clearInterval(timer);
-  }, []);
-
-  return (
-    <div className="relative w-full h-auto md:absolute md:inset-0 flex items-center justify-center p-1.75 md:p-2 overflow-hidden">
-      {/* Outer Glassmorphic Browser Mockup */}
-      <div className="w-full h-auto md:h-full bg-white/70 rounded-2xl border border-border shadow-md overflow-hidden flex flex-col md:aspect-video relative z-10">
-        {/* Header bar */}
-        <div className="bg-slate-50/80 px-3 sm:px-4 py-2 sm:py-2.5 border-b border-border flex items-center justify-between">
-          <div className="flex items-center gap-2 sm:gap-2.5">
-            <div className="flex gap-1.5">
-              <div className="size-2 sm:size-2.5 rounded-full bg-red-500" />
-              <div className="size-2 sm:size-2.5 rounded-full bg-amber-500" />
-              <div className="size-2 sm:size-2.5 rounded-full bg-green-500" />
-            </div>
-            <span className="text-xs sm:text-sm font-sans font-bold uppercase tracking-wider text-muted/80">
-              AI Scheduler
-            </span>
-          </div>
-          <div className="flex items-center gap-1 bg-brand/5 border border-brand/20 px-1.5 sm:px-2 py-0.5 sm:py-1 rounded-md text-[10px] sm:text-xs font-bold text-brand shadow-sm">
-            <Database className="size-3 sm:size-3.25" />
-            <span>Instant CRM Sync</span>
-          </div>
-        </div>
-
-        {/* Mockup Workspace */}
-        <div className="flex-1 grid grid-cols-2 p-2 sm:p-3 gap-2 sm:gap-3 overflow-hidden bg-slate-50/50 relative">
-          {/* Left: Live Calendar Card */}
-          <div className="bg-white rounded-xl border border-border shadow-sm p-2.5 sm:p-4 flex flex-col justify-between h-full relative z-10">
-            <div>
-              <div className="flex items-center gap-1.5 sm:gap-2 mb-2 sm:mb-3 border-b border-border pb-1.5 sm:pb-2.5">
-                <div className="p-1 sm:p-1.75 bg-brand/5 rounded-lg text-brand border border-brand/15">
-                  <Calendar className="size-3.5 sm:size-4" />
-                </div>
-                <div>
-                  <div className="text-[11px] sm:text-xs font-bold text-slate-800">
-                    Jobs Calendar
-                  </div>
-                  <div className="text-[9px] sm:text-[10px] font-semibold uppercase tracking-wide text-muted/80">
-                    {currentDate}
-                  </div>
-                </div>
-              </div>
-
-              <div className="grid grid-cols-2 gap-1.5 sm:gap-2">
-                {[
-                  "09:00 AM",
-                  "10:30 AM",
-                  "12:30 PM",
-                  "02:00 PM",
-                  "03:45 PM",
-                ].map((time, idx) => {
-                  const isSelected = idx === 1; // 10:30 AM is the target
-                  const isActive = isSelected && bookingState >= 1;
-                  return (
-                    <motion.div
-                      key={time}
-                      className={`text-[11px] sm:text-sm font-semibold text-center py-1 sm:py-1.5 rounded-lg border relative overflow-hidden transition-all duration-300 ${
-                        isActive
-                          ? "bg-brand text-white border-brand shadow-[0_0_12px_rgba(4,0,225,0.3)] font-bold"
-                          : "bg-slate-50 border-border/70 text-muted/80"
-                      }`}
-                      animate={
-                        isSelected && bookingState === 0
-                          ? { scale: [1, 1.03, 1] }
-                          : {}
-                      }
-                      transition={{ duration: 1.2, repeat: Infinity }}
-                    >
-                      <span className="relative z-10">{time}</span>
-                      {isActive && (
-                        <motion.div
-                          className="absolute inset-0 rounded-lg"
-                          initial={{ scale: 0, opacity: 1 }}
-                          animate={{ scale: 2.2, opacity: 0 }}
-                          transition={{ duration: 1.2, repeat: Infinity }}
-                        />
-                      )}
-                    </motion.div>
-                  );
-                })}
-              </div>
-            </div>
-
-            <div className="text-[10px] sm:text-xs text-muted/80 font-semibold bg-slate-50 border border-border rounded-lg p-1.5 sm:p-2 flex items-center gap-1">
-              <span className="h-1.5 w-1.5 rounded-full bg-success-dark shrink-0 animate-pulse" />
-              <span className="truncate">Checking availability</span>
-            </div>
-          </div>
-
-          {/* Right: CRM Card */}
-          <div className="bg-white rounded-xl border border-border shadow-sm p-2.5 sm:p-3 flex flex-col justify-between h-full relative z-10">
-            <div>
-              <div className="flex items-center gap-1.5 sm:gap-2 mb-2 sm:mb-3 border-b border-border pb-1.5 sm:pb-2.5">
-                <div className="p-1 sm:p-1.75 bg-accent/5 rounded-lg text-accent border border-accent/15">
-                  <Database className="size-3.5 sm:size-4" />
-                </div>
-                <div>
-                  <div className="text-[11px] sm:text-xs font-bold text-slate-800">
-                    JobNimbus CRM
-                  </div>
-                  <div className="text-[9px] sm:text-[10px] font-semibold uppercase tracking-wide text-muted/80">
-                    Leads Database
-                  </div>
-                </div>
-              </div>
-
-              <div className="space-y-1.5 sm:space-y-2">
-                <div className="flex justify-between items-center bg-slate-50 p-2 sm:p-2.5 rounded-lg border border-border">
-                  <div className="flex items-center gap-1.5 sm:gap-2.5">
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img
-                      src="https://i.pravatar.cc/100?img=33"
-                      alt="John Doe"
-                      width={28}
-                      height={28}
-                      className="size-6 sm:size-7 rounded-full object-cover border border-border"
-                    />
-                    <div>
-                      <div className="text-[11px] sm:text-xs font-bold text-muted">
-                        John Doe
-                      </div>
-                      <div className="text-[9px] sm:text-[10px] text-muted/80 font-medium">
-                        Lead • Pending
-                      </div>
-                    </div>
-                  </div>
-                  <CircleCheckBig className="size-3.5 sm:size-4 text-success-dark shrink-0" />
-                </div>
-
-                <motion.div
-                  className={`flex justify-between items-center p-2 sm:p-2.5 rounded-lg border relative overflow-hidden transition-all duration-500 ${
-                    bookingState === 2
-                      ? "bg-brand/5 border-brand/30 shadow-[0_0_10px_rgba(4,0,225,0.05)]"
-                      : "bg-slate-50 border-border"
-                  }`}
-                >
-                  {bookingState === 2 && (
-                    <motion.div
-                      className="absolute inset-0 bg-brand/5"
-                      initial={{ x: "-100%" }}
-                      animate={{ x: "100%" }}
-                      transition={{
-                        duration: 2,
-                        repeat: Infinity,
-                        ease: "easeInOut",
-                      }}
-                    />
-                  )}
-                  <div className="flex items-center gap-1.5 sm:gap-2.5 relative z-10">
-                    <div
-                      className={`p-1 sm:p-1.5 rounded-lg transition-colors duration-300 ${
-                        bookingState === 2
-                          ? "bg-brand text-white"
-                          : "bg-muted/5 text-muted"
-                      }`}
-                    >
-                      <Calendar className="size-3.5 sm:size-4" />
-                    </div>
-                    <div>
-                      <div
-                        className={`text-[11px] sm:text-xs font-bold transition-colors duration-300 ${
-                          bookingState === 2 ? "text-brand" : "text-muted"
-                        }`}
-                      >
-                        {bookingState === 2 ? "Booked" : "Pending"}
-                      </div>
-                      <div className="text-[9px] sm:text-[10px] text-muted/80">
-                        {bookingState === 2
-                          ? `${currentDateShort} • 10:30 AM`
-                          : "Awaiting sync..."}
-                      </div>
-                    </div>
-                  </div>
-                  {bookingState === 2 && (
-                    <motion.div
-                      initial={{ scale: 0 }}
-                      animate={{ scale: 1 }}
-                      className="relative z-10 text-brand shrink-0"
-                    >
-                      <CircleCheckBig className="size-3.5 sm:size-4" />
-                    </motion.div>
-                  )}
-                </motion.div>
-              </div>
-            </div>
-
-            <div className="text-[11px] sm:text-sm text-muted/80 font-semibold bg-slate-50 border border-border rounded-lg py-1.5 sm:py-2 px-2.5 sm:px-3 flex items-center justify-between mt-1">
-              <span>Status:</span>
-              <span
-                className={`font-semibold flex items-center gap-0.5 md:gap-1 ${
-                  bookingState === 2 ? "text-brand" : "text-accent"
-                }`}
-              >
-                {bookingState === 2 ? (
-                  <>
-                    <CircleCheckBig className="size-3" />
-                    <span>Synced</span>
-                  </>
-                ) : (
-                  <>
-                    <Clock className="size-3" />
-                    <span>Waiting...</span>
-                  </>
-                )}
-              </span>
-            </div>
-          </div>
-
-          {/* Curved Flight Packet */}
-          <AnimatePresence>
-            {bookingState === 1 && (
-              <motion.div
-                className="absolute z-30 flex items-center justify-center pointer-events-none"
-                initial={{ x: -110, y: 10, scale: 0.5, opacity: 0 }}
-                animate={{
-                  x: [-110, 0, 110],
-                  y: [10, -50, 0],
-                  scale: [0.7, 1.2, 0.7],
-                  opacity: [0, 1, 0],
-                }}
-                exit={{ opacity: 0 }}
-                transition={{ duration: 1.5, ease: "easeInOut" }}
-                style={{ left: "50%", top: "45%" }}
-              >
-                <div className="bg-brand text-white rounded-lg shadow-lg border border-brand/20 p-1.5 flex items-center gap-1 md:gap-1.5 backdrop-blur-md">
-                  <Activity className="size-3 text-white" />
-                  <span className="text-xs font-bold uppercase tracking-wide">
-                    Syncing
-                  </span>
-                </div>
-              </motion.div>
-            )}
-          </AnimatePresence>
-        </div>
-      </div>
-    </div>
-  );
-}
-
-// ---------------------------------------------------------------------------
-// Step 4: Prove & Protect (Dashboards)
+// Step 3: Prove & Protect (Dashboards)
 // ---------------------------------------------------------------------------
 export function ProveAndProtectVisual() {
   return (

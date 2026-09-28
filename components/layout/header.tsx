@@ -7,33 +7,29 @@ import {
   X,
   Mail,
   HelpCircle,
-  Sparkles,
-  Wind,
   Zap,
-  Bug,
-  Sun,
   Droplets,
   GitFork,
-  ShieldCheck,
   UsersRound,
   BotMessageSquare,
   PhoneIncoming,
   Send,
-  Building2,
   Factory,
   FolderKanban,
   DollarSign,
+  Waves,
   BookOpen,
   Warehouse,
-  Trash2,
-  Wrench,
-  Hammer,
+  HardHat,
+  Truck,
+  TreePine,
 } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import Image from "next/image";
 import { industries } from "@/lib/industries";
+import { SHOW_CASE_STUDIES } from "@/lib/feature-flags";
 
 type DropdownItem = {
   name: string;
@@ -113,18 +109,12 @@ export default function Navbar() {
   }, [pathname]);
 
   const industryIcons: Record<string, React.ReactNode> = {
-    realtors: <Building2 className="w-5 h-5 shrink-0" />,
-    "auto-repair": <Wrench className="w-5 h-5 shrink-0" />,
-    "commercial-cleaning": <Sparkles className="w-5 h-5 shrink-0" />,
-    electrical: <Zap className="w-5 h-5 shrink-0" />,
-    plumbing: <Droplets className="w-5 h-5 shrink-0" />,
-    hvac: <Wind className="w-5 h-5 shrink-0" />,
-    "home-renovation": <Hammer className="w-5 h-5 shrink-0" />,
-    roofers: <ShieldCheck className="w-5 h-5 shrink-0" />,
-    "pest-control": <Bug className="w-5 h-5 shrink-0" />,
-    "junk-removal": <Trash2 className="w-5 h-5 shrink-0" />,
-    solar: <Sun className="w-5 h-5 shrink-0" />,
+    "foundation-repair": <HardHat className="w-5 h-5 shrink-0" />,
+    "basement-waterproofing": <Droplets className="w-5 h-5 shrink-0" />,
+    "packers-movers": <Truck className="w-5 h-5 shrink-0" />,
+    "tree-services": <TreePine className="w-5 h-5 shrink-0" />,
     "garage-door-repair": <Warehouse className="w-5 h-5 shrink-0" />,
+    "pool-services": <Waves className="w-5 h-5 shrink-0" />,
   };
 
   const handleSmoothScroll = (
@@ -188,19 +178,16 @@ export default function Navbar() {
       href: "#",
       icon: <BookOpen className="w-4 h-4 shrink-0" strokeWidth={2.5} />,
       dropdown: [
-        ...(() => {
-          const SHOW_CASE_STUDIES_LINK = false;
-          return SHOW_CASE_STUDIES_LINK
-            ? [
-                {
-                  name: "Case Studies",
-                  href: "/case-studies",
-                  icon: <FolderKanban className="w-5 h-5 shrink-0" />,
-                  subtitle: "Real business results",
-                },
-              ]
-            : [];
-        })(),
+        ...(SHOW_CASE_STUDIES
+          ? [
+              {
+                name: "Case Studies",
+                href: "/case-studies",
+                icon: <FolderKanban className="w-5 h-5 shrink-0" />,
+                subtitle: "Real business results",
+              },
+            ]
+          : []),
         {
           name: "Integrations",
           href: "/integrations",
@@ -291,7 +278,7 @@ export default function Navbar() {
                           ? "w-64 p-2 flex flex-col gap-0.5"
                           : link.name === "Solutions"
                             ? "w-72 p-2 flex flex-col gap-0.5"
-                            : "w-max max-w-[90vw] p-3.5 grid grid-cols-3 gap-x-3 gap-y-0.5"
+                            : "w-max max-w-[90vw] p-3.5 grid grid-cols-2 gap-x-3 gap-y-0.5"
                       }`}
                     >
                       {link.dropdown.map((subLink) => (
@@ -344,7 +331,7 @@ export default function Navbar() {
           <div className="hidden md:flex items-center gap-3">
             <Link
               href="/try-our-ai"
-              className="hidden items-center justify-center gap-1.5 bg-transparent text-brand hover:bg-brand hover:text-white font-semibold text-base px-4 py-1.5 rounded-xl border-2 border-brand transition-all duration-200 shadow-sm cursor-pointer"
+              className="items-center inline-flex justify-center gap-1.5 bg-transparent text-brand hover:bg-brand hover:text-white font-semibold text-base px-4 py-1.5 rounded-xl border-2 border-brand transition-all duration-200 shadow-sm cursor-pointer"
             >
               <PhoneIncoming className="w-4 h-4 mt-0.5" />
               Try Our AI

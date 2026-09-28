@@ -25,8 +25,8 @@ export default function PrivacyPolicyPage() {
           ," "<strong>us</strong>") operates <code>zeroheadache.co</code> and
           provides an AI front desk, inbound lead qualification, and appointment
           booking service (the "<strong>Service</strong>"). We serve businesses
-          located in the United States, Australia, the United Kingdom, Canada,
-          Germany, France, the Netherlands, Austria, Belgium, and Ireland. This
+          located in the United States, Canada, the United Kingdom, Australia,
+          Ireland, and South Africa. This
           Privacy Policy explains how we collect, use, disclose, and safeguard
           personal information.
         </p>
@@ -262,11 +262,11 @@ export default function PrivacyPolicyPage() {
           </h2>
           <p>
             Our infrastructure is hosted in secure data centers located in the
-            United States and the European Union. For clients located in the
-            EEA, United Kingdom, Canada, or Australia, transfers of personal
-            data outside their jurisdiction are governed by approved transfer
-            mechanisms, including the European Commission's Standard Contractual
-            Clauses (SCCs) and the UK International Data Transfer Addendum.
+            United States. For clients located in the United Kingdom, Canada,
+            Australia, Ireland, or South Africa, transfers of personal data
+            outside their jurisdiction are governed by approved transfer
+            mechanisms, including the UK International Data Transfer Addendum
+            and applicable adequacy arrangements.
           </p>
         </div>
 
@@ -321,13 +321,12 @@ export default function PrivacyPolicyPage() {
 
         <div className="space-y-3 border-t border-border pt-5">
           <h2 className="text-2xl font-bold text-main underline decoration-1 underline-offset-2">
-            9. European Economic Area and UK privacy rights (GDPR / UK GDPR)
+            9. United Kingdom and Ireland privacy rights (UK GDPR)
           </h2>
           <p>
-            If you reside in the EEA (including Germany, France, the
-            Netherlands, Austria, Belgium, and Ireland) or the United Kingdom,
-            you hold specific data protection rights under Regulation (EU)
-            2016/679 (GDPR) and the UK Data Protection Act 2018:
+            If you reside in the United Kingdom or Ireland, you hold specific
+            data protection rights under the UK Data Protection Act 2018 and
+            the Data Protection Act 2018 (Ireland):
           </p>
           <ul className="list-disc pl-5 space-y-1.5 text-sm md:text-base">
             <li>
@@ -357,19 +356,19 @@ export default function PrivacyPolicyPage() {
             </li>
             <li>
               <strong>Right to lodge a complaint:</strong> Lodge a complaint
-              with your local supervisory authority or the UK Information
-              Commissioner's Office (ICO).
+              with the UK Information Commissioner&apos;s Office (ICO) or the Irish
+              Data Protection Commission (DPC).
             </li>
           </ul>
           <p className="text-sm mt-2">
-            EEA and UK residents may submit inquiries or exercise rights by
+            UK and Irish residents may submit inquiries or exercise rights by
             emailing <code>legal@zeroheadache.co</code>.
           </p>
         </div>
 
         <div className="space-y-3 border-t border-border pt-5">
           <h2 className="text-2xl font-bold text-main underline decoration-1 underline-offset-2">
-            10. Canada and Australia privacy notices
+            10. Canada, Australia, and South Africa privacy notices
           </h2>
           <p className="text-sm md:text-base">
             <strong>Canada:</strong> We process personal data in compliance with
@@ -384,6 +383,15 @@ export default function PrivacyPolicyPage() {
             under the Privacy Act 1988 (Cth). Australian individuals may request
             access to their personal information or lodge a complaint by
             contacting our privacy contact.
+          </p>
+          <p className="text-sm md:text-base mt-2">
+            <strong>South Africa:</strong> We process personal information in
+            accordance with the Protection of Personal Information Act 4 of 2013
+            (POPIA). South African data subjects have the right to request
+            access to, correction of, or deletion of their personal information.
+            Complaints may be lodged with the Information Regulator of South
+            Africa. Contact <code>legal@zeroheadache.co</code> to exercise your
+            rights.
           </p>
         </div>
 

@@ -20,17 +20,17 @@ export const faqSections: FaqSection[] = [
       {
         question: "What exactly does Zero Headache do?",
         answer:
-          "Zero Headache is a fully-managed, AI-native service that answers every inbound lead (phone calls, texts, web chat, lead forms, social DMs), qualifies them against your custom business rules, and books confirmed appointments directly onto your calendar. Every booking, transcript, and customer detail then syncs straight into your CRM. We also reach back out to leads who went quiet, recover customers who no-showed, and reactivate clients who haven't been seen in a while. We operate 24/7/365 so you never miss a lead, even at 9 PM on a Sunday.",
+          "Zero Headache is a fully-managed, AI Front Desk that answers every inbound lead (phone calls, texts, WhatsApp & forms), qualifies them against your custom business rules, and books confirmed appointments directly onto your calendar. Every booking and customer detail then syncs straight into your CRM. Our AI front desk also follows up with leads who went quiet, recovers customers who no-showed, sends appointment reminders, runs nurture sequences for qualified-but-unbooked leads, and requests reviews after a job is completed. Every outbound touch is consent-based and respects quiet hours. We operate 24/7/365 so you never miss a lead, even at 9 PM on a Sunday.",
       },
       {
         question: "Is Zero Headache a marketing or lead-generation agency?",
         answer:
-          "No. We do not run ads, manage SEO campaigns, build websites, or promise new clicks. We are strictly a managed lead capture, qualification, calendar booking, and follow-up service. Our job is to make sure the leads you already pay to generate actually get answered, qualified, and converted into booked jobs, instead of bouncing to voicemail.",
+          "No. We do not run ads, manage SEO campaigns, build websites, or promise new clicks. We are strictly a managed lead capture, qualification, calendar booking, and follow-up service. Our job is to make sure the leads you already pay to generate actually get answered, qualified, and converted into bookings, instead of bouncing to voicemail.",
       },
       {
         question: "Who is this service designed for?",
         answer:
-          "Zero Headache is built for local service businesses with 10 or fewer service areas and 25 or fewer employees or technicians. Think plumbers, HVAC contractors, electricians, roofers, pest control operators, solar installers, garage door repair shops, junk haulers, commercial cleaners, auto mechanics, realtors, and home renovation contractors. If your revenue depends on answering calls and booking appointments, this service is built for you.",
+          "Zero Headache is built for local service businesses with 10 or fewer service areas and 25 or fewer employees or technicians. Think foundation repair contractors, basement waterproofers, packers and movers, tree service companies, garage door repair shops, and pool service companies. If your revenue depends on answering calls and booking appointments, this service is built for you.",
       },
       {
         question: "Will this replace my receptionist or existing office staff?",
@@ -55,7 +55,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "Which countries do you serve?",
         answer:
-          "Zero Headache exclusively serves businesses in 10 countries: the United States, Canada, the United Kingdom, France, Germany, the Netherlands, Austria, Belgium, Ireland, and Australia. We assign dedicated local phone numbers and configure telephony, SMS, and messaging compliance specifically for businesses operating in these jurisdictions.",
+          "Zero Headache exclusively serves businesses in 6 countries: the United States, Canada, the United Kingdom, Australia, Ireland, and South Africa. We assign dedicated local phone numbers and configure telephony, SMS, and messaging compliance specifically for businesses operating in these jurisdictions.",
       },
     ],
   },
@@ -69,13 +69,13 @@ export const faqSections: FaqSection[] = [
       {
         question: "How does the pricing model work?",
         answer:
-          "Zero Headache charges a flat monthly rate based on booked jobs on your calendar, not call minutes or AI tokens. You pick a plan based on the number of booked jobs your business needs (50, 100, or 150 per month). All calls and messages are answered 24/7.",
+          "Zero Headache charges a flat monthly rate based on bookings on your calendar, not call minutes or AI tokens. You pick a plan based on the number of bookings your business needs (50, 100, or 200 per month). All calls and messages are answered 24/7.",
       },
       {
         question:
           "What are the different pricing plans and what do they include?",
         answer:
-          "Launch is $497/mo with 50 booked jobs and 200 conversations for 1 location. Scale is $797/mo with 100 booked jobs and 400 conversations for up to 5 locations. Growth is $997/mo with 150 booked jobs and 700 conversations for up to 10 locations. Every plan includes 24/7 lead answering on all channels and 1 CRM connection with Google Sheets fallback.",
+          "Launch is $597/mo with 50 bookings and 250 conversations. Scale is $897/mo with 100 bookings and 500 conversations. Growth is $1,197/mo with 200 bookings and 1,000 conversations. Every plan includes 24/7 lead answering on all channels and 1 CRM connection with Google Sheets fallback.",
       },
       {
         question: "Who are founding customers?",
@@ -85,12 +85,12 @@ export const faqSections: FaqSection[] = [
       {
         question: "What happens if I exceed my monthly plan limits?",
         answer:
-          "Zero Headache uses an outcome-based model rather than charging for AI tokens, call minutes, or SMS segments. You pay a flat monthly subscription that includes a set number of conversations and booked jobs. Each unique customer contact (call, text thread, chat, or DM) counts as one conversation. If the same person reaches out again on a different day, that's a new conversation. Outbound follow-ups like no-show recovery and lead reactivation also count toward your allotment. Your service continues without interruption if you go over. Extra booked jobs are billed at $10 each. Extra conversations past your allowance are billed at $2.50 each.",
+          "Zero Headache uses an outcome-based model rather than charging for AI tokens, call minutes, or SMS segments. You pay a flat monthly subscription that includes a set number of conversations and bookings. A conversation is simply one complete interaction between the AI and an actual human customer, whether inbound (they reach out to you) or outbound (the AI reaches out to them). For example, a phone call where the AI answers questions and schedules an estimate counts as 1 conversation; a text or WhatsApp back-and-forth session to get an address and book counts as 1 conversation; and an instant callback when someone submits a web form counts as 1 conversation. Your service continues without interruption if you go over. Overage rates depend on your plan: on Launch, extra bookings are $15 each and extra conversations are $3 each; on Scale, extra bookings are $12.50 each and extra conversations are $2.50 each; on Growth, extra bookings are $10 each and extra conversations are $2 each.",
       },
       {
-        question: "What counts as a booked job?",
+        question: "What counts as a booking?",
         answer:
-          "A booked job is a confirmed appointment on your calendar with a name, a phone number, and a time slot. Any unqualified caller who asks a question and hangs up without booking does not count against your plan.",
+          "A booking is a confirmed appointment on your calendar with a name, a phone number, and a time slot. Any unqualified caller who asks a question and hangs up without booking does not count against your plan.",
       },
       {
         question: "What does the setup fee cover?",
@@ -147,9 +147,10 @@ export const faqSections: FaqSection[] = [
           "We build a custom qualification playbook based on your business operations, including service areas, job types, qualification criteria, scheduling rules, and CRM mappings. We also provision your dedicated local phone number, configure call routing and webhooks, and perform live end-to-end testing before launch.",
       },
       {
-        question: "What if I have multiple locations?",
+        question:
+          "Can I use Zero Headache across multiple locations or service areas?",
         answer:
-          "Our plans scale based on location count: Launch covers 1 location, Scale covers up to 5 locations, and Growth covers up to 10 locations. If you run more than 10 locations, talk to our team about a custom plan.",
+          "Yes. Our plans do not place artificial limits on your service locations. As long as your business operates under a single brand name, any plan can route leads across your service zones. If you run a larger enterprise or franchise network with more than 10 areas, talk to our team about a custom setup.",
       },
       {
         question: "Do I need any technical knowledge to get started?",
@@ -183,7 +184,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "How many lead sources and CRM integrations are included?",
         answer:
-          "Every plan answers all leads across all available channels 24/7 (phone calls, texts, web chat, and lead forms) and includes 1 native CRM integration plus a free Google Sheets fallback. Additional CRM connections can be added for $297 each.",
+          "Every plan answers all leads across all available channels 24/7 (phone calls, texts, WhatsApp, web forms, and Facebook leads) and includes 1 native CRM integration plus a free Google Sheets fallback. Additional CRM connections can be added for $297 each.",
       },
       {
         question: "Does the data sync happen in real time?",
@@ -207,7 +208,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "How many languages does the AI support?",
         answer:
-          "The AI supports over 25 languages. It automatically detects the language used by the caller (phone, text, or DM) and responds in that same language.",
+          "The AI supports over 25 languages. It automatically detects the language used by the caller (phone, text, or WhatsApp) and responds in that same language.",
       },
       {
         question:
@@ -303,7 +304,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "Which communication channels does Zero Headache cover?",
         answer:
-          "We cover 10 inbound channels: phone calls, SMS/text messages, web chat, website contact forms, Facebook lead forms, Instagram lead forms, WhatsApp DMs, Messenger DMs, Instagram DMs, and Google Local Services Ads. Every channel is answered instantly by the same AI front desk using the same qualification logic and booking flow.",
+          "We cover 6 inbound channels: phone calls, SMS/text messages, WhatsApp, website contact forms, Facebook lead forms, and Google Local Services Ads. Every channel is handled instantly by the same AI front desk using the same qualification logic and booking flow.",
       },
       {
         question: "Does the service operate after business hours?",
@@ -316,10 +317,9 @@ export const faqSections: FaqSection[] = [
           "Concurrency is the number of active phone calls Zero Headache can handle at the exact same second. Every plan includes 10 concurrent lines (fixed). If all 10 lines are in use at the same moment, additional callers are queued or routed to voicemail/callback so no lead is missed. If your business needs more than 10 lines, we can discuss custom capacity during your discovery call.",
       },
       {
-        question:
-          "Can the AI handle leads from web forms and social media DMs?",
+        question: "Can the AI handle leads from web forms and messaging apps?",
         answer:
-          "Yes. Contact form submissions, lead form submissions, Messenger messages, Instagram DMs, and WhatsApp messages are all captured and processed by the same AI front desk. The lead is qualified using your custom rules and booked onto your calendar. It works the same way a phone call would, just across a different channel.",
+          "Yes. When someone submits a website contact form or Facebook lead form, our AI calls them back within seconds to qualify the lead and book an appointment while they are still thinking about your service. WhatsApp messages and texts are answered immediately in the same thread. The lead is qualified using your custom rules and scheduled directly onto your calendar.",
       },
       {
         question:
@@ -330,7 +330,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "Does Zero Headache also reach out to leads proactively?",
         answer:
-          "Yes. On top of answering every inbound lead, the AI front desk follows up with leads who went quiet, recovers customers who no-showed, sends appointment reminders, runs nurture sequences for qualified-but-unbooked leads, requests reviews after a job is completed, and reactivates customers who haven't been seen in a while. Every outbound touch is consent-based and respects quiet hours.",
+          "Yes. On top of answering every inbound lead, the AI front desk follows up with leads who went quiet, recovers customers who no-showed, sends appointment reminders, runs nurture sequences for qualified-but-unbooked leads, and requests reviews after a job is completed. Every outbound touch is consent-based and respects quiet hours.",
       },
       {
         question: "How many phone calls can Zero Headache handle at once?",

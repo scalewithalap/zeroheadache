@@ -14,253 +14,99 @@ export interface IndustryItem {
 
 export const industries: IndustryItem[] = [
   {
-    id: "realtors",
-    name: "Realtors & Real Estate",
+    id: "foundation-repair",
+    name: "Foundation Repair",
     image:
-      "https://images.pexels.com/photos/7641860/pexels-photo-7641860.jpeg?auto=compress&cs=tinysrgb&w=1000",
+      "https://images.pexels.com/photos/2219024/pexels-photo-2219024.jpeg?auto=compress&cs=tinysrgb&w=1000",
     tagline:
-      "The buyer or seller who messages after hours tours with the first agent who replies.",
+      "Cracks in the wall get worse every month. The homeowner calls whoever picks up first.",
     questions: [
-      "Are you looking to buy, sell, or schedule a property walkthrough?",
-      "What is your target price range and neighborhood?",
-      "Have you been pre-approved for a mortgage, or are you paying cash?",
+      "Are you noticing cracks in your walls, floors, or exterior foundation?",
+      "Are any doors or windows sticking or not closing properly?",
+      "Is this a residential property, and do you own it?",
     ],
     outcome:
-      "Books showings and listing consultations while logging buyer budget and pre-approval status into your CRM.",
+      "Collects crack locations, symptom severity, and property type, then books a structural inspection on your calendar.",
     headlinePrefix:
-      "A buyer who messages at 9 PM tours with whoever replies first.",
-    headlineHighlight: "Never let an inquiry sit in your inbox overnight.",
-    subtitle: "Buyers, sellers & showings",
+      "A homeowner who spots a new crack in their basement wall calls three contractors that afternoon.",
+    headlineHighlight: "The one who answers first books the inspection.",
+    subtitle: "Cracks, settling & structural leveling",
     problem:
-      "Buyers texting after open houses and sellers submitting inquiries at night go unanswered until the next morning. By then, they've already scheduled showings with another agent.",
+      "Homeowners noticing foundation cracks, sticking doors, or uneven floors call multiple contractors within the same afternoon. Crews are out on job sites and calls go to voicemail. By the time someone calls back, the homeowner has already scheduled an inspection with a competitor.",
     solution:
-      "We deploy the AI front desk to respond to inbound calls, SMS, lead forms, and website chat. The AI front desk qualifies buyer intent, timeline, and financing status, then books appointments into the calendar and syncs with the CRM.",
+      "We deploy an AI front desk that answers every inbound call instantly, collects crack locations, symptom descriptions, and property ownership, then books a structural inspection directly on the crew calendar. The lead is locked in before the homeowner dials the next contractor.",
   },
   {
-    id: "auto-repair",
-    name: "Auto Repair",
+    id: "basement-waterproofing",
+    name: "Basement Waterproofing",
     image:
-      "https://images.pexels.com/photos/4489749/pexels-photo-4489749.jpeg?auto=compress&cs=tinysrgb&w=1000",
-    tagline: "Fill your service bays while your technicians focus on the cars.",
+      "https://images.pexels.com/photos/32497163/pexels-photo-32497163.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    tagline:
+      "Water in the basement after a rainstorm is an emergency. The first company to answer gets the job.",
     questions: [
-      "What is the year, make, and model of your vehicle?",
-      "What symptoms are you experiencing: warning lights, strange noises, or brake issues?",
-      "Do you need towing assistance, or can you drive the car in for drop-off?",
+      "Is there standing water or active seepage in your basement right now?",
+      "Have you noticed mold, mildew, or a musty smell in the lower level?",
+      "Does your home currently have a sump pump or interior drainage system?",
     ],
     outcome:
-      "Collects vehicle details and symptoms, then reserves drop-off slots on your shop schedule.",
+      "Flags active flooding for priority dispatch and books basement assessments for moisture, mold, and drainage issues.",
     headlinePrefix:
-      "Customers calling with car troubles call the next garage if put on hold.",
+      "A flooded basement at 2 AM causes damage every hour it sits.",
     headlineHighlight:
-      "Answer every driver instantly and reserve the service bay.",
-    subtitle: "Brakes, engines & diagnostics",
+      "Our AI answers immediately and books your waterproofing crew.",
+    subtitle: "Drainage, sump pumps & moisture barriers",
     problem:
-      "Service advisors spend their day answering phone calls about basic estimate questions instead of working on the vehicles in front of them. Callers put on hold for 60 seconds hang up and dial the next shop.",
+      "Heavy rain triggers calls from panicked homeowners with flooded basements and water seeping through walls. Dispatchers are overwhelmed during storms and miss half the calls. Those homeowners call the next waterproofing company until someone answers.",
     solution:
-      "We configure the AI front desk to answer every inbound call, gather vehicle make, model, and symptoms, and reserve drop-off slots directly on the bay schedule. Advisors stay on the shop floor.",
+      "We configure the AI front desk to handle concurrent storm-surge call volume, triage active flooding versus preventive assessments, and book inspection windows on the crew calendar. Homeowners get immediate guidance while the dispatch team stays focused on active jobs.",
   },
   {
-    id: "commercial-cleaning",
-    name: "Commercial Cleaning",
+    id: "packers-movers",
+    name: "Packers & Movers",
     image:
-      "https://images.pexels.com/photos/6196238/pexels-photo-6196238.jpeg?auto=compress&cs=tinysrgb&w=1000",
+      "https://images.pexels.com/photos/5025669/pexels-photo-5025669.jpeg?auto=compress&cs=tinysrgb&w=1000",
     tagline:
-      "Book commercial walkthroughs and recurring office cleaning contracts.",
+      "A family planning a move calls the first company that picks up and gives them a date.",
     questions: [
-      "What type of facility is this: office, medical clinic, school, or retail space?",
-      "What is the approximate square footage of the space?",
-      "How many days per week do you require cleaning services?",
+      "Are you moving locally or long distance?",
+      "How many bedrooms is your current home, and do you have any large or specialty items like a piano or safe?",
+      "When is your preferred move date?",
     ],
     outcome:
-      "Gathers facility specs, square footage, and cleaning frequency, then books a walkthrough inspection on your calendar.",
-    headlinePrefix: "Facility managers need reliable cleaning quotes fast.",
-    headlineHighlight:
-      "Schedule the on-site walkthrough before they look elsewhere.",
-    subtitle: "Offices, janitorial & floor care",
-    problem:
-      "Property managers requesting facility cleaning walkthroughs after business hours book with whichever janitorial company responds first. By morning, the RFP is already closed.",
-    solution:
-      "We set up an automated intake agent that captures square footage, cleaning frequency, and facility type via phone, SMS, or web form. The agent books on-site walkthroughs into the calendar before the next bid arrives.",
-  },
-  {
-    id: "electrical",
-    name: "Electrical",
-    image:
-      "https://images.pexels.com/photos/8486936/pexels-photo-8486936.jpeg?auto=compress&cs=tinysrgb&w=1000",
-    tagline:
-      "From emergency panel trips to full rewiring quotes, booked before you hang up.",
-    questions: [
-      "Is this a residential or commercial property?",
-      "Is this an outage, a panel upgrade, or a scheduled installation?",
-      "Do you know the current amp service on your electrical panel?",
-    ],
-    outcome:
-      "Routes power outages and hazard calls to emergency dispatch, and schedules site visits for panel upgrades and installations.",
-    headlinePrefix: "A tripped breaker panel at midnight. A quote by morning.",
-    headlineHighlight: "Both booked before your competitor answers.",
-    subtitle: "Wiring, panels & repairs",
-    problem:
-      "Technicians get dispatched to low-value residential calls while urgent commercial electrical contracts go unanswered. The commercial client calls the next contractor on their list.",
-    solution:
-      "We configure inbound routing to distinguish between emergency panel outages and scheduled rewiring estimates. The agent logs panel specs and property type into the CRM, and dispatches the right crew.",
-  },
-  {
-    id: "plumbing",
-    name: "Plumbing",
-    image:
-      "https://images.pexels.com/photos/34938441/pexels-photo-34938441.jpeg?auto=compress&cs=tinysrgb&w=1000",
-    tagline: "Stop the damage and book the dispatch on the first call.",
-    questions: [
-      "Is there an active leak or water backup right now?",
-      "Have you shut off the water at the main valve?",
-      "Is the problem affecting one fixture or the entire property?",
-    ],
-    outcome:
-      "Guides the caller to the main shut-off valve while booking the emergency dispatch.",
-    headlinePrefix: "An active burst pipe causes damage every minute.",
-    headlineHighlight:
-      "Our AI answers immediately and dispatches your on-call technician.",
-    subtitle: "Pipes, drains & water heaters",
-    problem:
-      "Callers dealing with burst pipes after hours get routed to a generic answering service that takes a message. They hang up and dial the next plumber who actually picks up.",
-    solution:
-      "We deploy AI voice triage to guide callers through shutting off the main water valve while simultaneously dispatching the on-call plumber. The homeowner prevents water damage, and the job is secured.",
-  },
-  {
-    id: "hvac",
-    name: "HVAC",
-    image:
-      "https://images.pexels.com/photos/5463587/pexels-photo-5463587.jpeg?auto=compress&cs=tinysrgb&w=1000",
-    tagline:
-      "No heat in winter or AC failure in summer. Booked in seconds, day or night.",
-    questions: [
-      "Are you without heating or cooling right now?",
-      "Do you own the property or are you renting?",
-      "How old is your current heating or cooling system?",
-    ],
-    outcome:
-      "Routes urgent system failures to your on-call technicians and books diagnostic visits into open calendar slots.",
-    headlinePrefix: "No heat in January or no AC in July.",
-    headlineHighlight: "Your phone lines stay open and answered 24/7.",
-    subtitle: "Heating, ventilation & AC",
-    problem:
-      "Extreme weather events flood the dispatch line with emergency repair calls. More than 20% of those calls drop because the line is busy. Each dropped call is a lost job.",
-    solution:
-      "We integrate concurrent voice handling so the AI answers every call simultaneously. It verifies property ownership, assesses system age, and logs emergency jobs directly on the dispatch board.",
-  },
-  {
-    id: "home-renovation",
-    name: "Home Renovation",
-    image:
-      "https://images.pexels.com/photos/4981799/pexels-photo-4981799.jpeg?auto=compress&cs=tinysrgb&w=1000",
-    tagline:
-      "Qualify project scope, budget, and timeline before scheduling consultations.",
-    questions: [
-      "What type of renovation project is this: kitchen, bathroom, basement, or full addition?",
-      "Do you own the home, and do you have an estimated budget range in mind?",
-      "What is your ideal start date for construction?",
-    ],
-    outcome:
-      "Confirms property ownership, renovation scope, and budget expectations before booking on-site estimates.",
+      "Captures move size, distance, specialty items, and preferred date, then books an on-site estimate on your calendar.",
     headlinePrefix:
-      "High-ticket renovation projects start with a timely conversation.",
+      "When a family needs to move by the end of the month, they call three movers in an hour.",
     headlineHighlight:
-      "Qualify renovation scope and schedule the design consultation.",
-    subtitle: "Kitchens, baths & additions",
+      "The company that answers first and confirms dates books the job.",
+    subtitle: "Local, long-distance & specialty moves",
     problem:
-      "High-budget kitchen and bathroom renovation inquiries stall because project managers are on job sites all day. The homeowner moves on to a contractor who responds the same afternoon.",
+      "People planning a move call multiple moving companies during lunch or after work. Crews are out loading trucks and cannot answer the phone. If a caller reaches voicemail, they immediately move down the list to the next company and book whoever answers first.",
     solution:
-      "We deploy automated qualification to confirm homeownership, scope of renovation, and budget range. The agent schedules design consultations only with serious homeowners, so project managers stop chasing cold leads.",
+      "We deploy the AI front desk to answer every inbound call instantly, gather origin and destination details, bedroom count, specialty items, and target dates, then book an on-site or video estimate directly on your dispatch calendar.",
   },
   {
-    id: "roofers",
-    name: "Roofers",
+    id: "tree-services",
+    name: "Tree Services & Arborists",
     image:
-      "https://images.pexels.com/photos/37704251/pexels-photo-37704251.jpeg?auto=compress&cs=tinysrgb&w=1000",
+      "https://images.pexels.com/photos/7812853/pexels-photo-7812853.jpeg?auto=compress&cs=tinysrgb&w=1000",
     tagline:
-      "Beat competing roofers to the storm inspection and the insurance claim.",
+      "After a storm, a homeowner with a downed tree calls until someone answers.",
     questions: [
-      "What is your roof material: asphalt shingle, metal, or tile?",
-      "Do you have active interior leaks or visible storm damage?",
-      "Have you already filed an insurance claim for this repair?",
+      "Is a tree or large limb currently blocking a driveway, road, or resting on a structure?",
+      "Is this for tree removal, trimming and pruning, or stump grinding?",
+      "Roughly how tall is the tree, and is it near power lines or a building?",
     ],
     outcome:
-      "Flags active roof leaks for priority inspection and books the assessment before adjusters arrive.",
+      "Prioritizes storm emergencies for same-day dispatch and books routine trimming and removal estimates on the crew calendar.",
     headlinePrefix:
-      "After a storm, homeowners call several roofers in an hour.",
-    headlineHighlight: "The contractor who inspects first secures the job.",
-    subtitle: "Storm damage, leaks & replacements",
-    problem:
-      "Homeowners call three or four roofers within the same hour after a storm. Calls go to voicemail because every crew is already on a roof. The first roofer who answers books the insurance inspection.",
-    solution:
-      "We enable 24/7 voice response to verify active leaks, record insurance claim status, and schedule inspections directly into the CRM. The inspection is locked on the calendar before the homeowner dials the next contractor.",
-  },
-  {
-    id: "pest-control",
-    name: "Pest Control",
-    image:
-      "https://images.pexels.com/photos/4176305/pexels-photo-4176305.jpeg?auto=compress&cs=tinysrgb&w=1000",
-    tagline:
-      "Same-day dispatch for active infestations. Recurring service plans on schedule.",
-    questions: [
-      "What pest activity are you seeing: termites, rodents, ants, or bed bugs?",
-      "Is this for a single-family home, apartment, or commercial building?",
-      "Are you looking for a one-time treatment or an ongoing prevention plan?",
-    ],
-    outcome:
-      "Schedules same-day inspections for active pests and introduces your recurring maintenance plans.",
-    headlinePrefix: "Homeowners do not wait when they find termites.",
-    headlineHighlight: "They book with the first company that answers.",
-    subtitle: "Termites, rodents & treatments",
-    problem:
-      "Customers seeing active termite swarms or rodent activity abandon the call if put on hold for more than 90 seconds. They dial the next pest company on the list and book with whoever picks up.",
-    solution:
-      "We implement instant voice and SMS follow-up to identify infestation type and schedule same-day inspection visits. The agent also introduces your recurring protection plan before the call ends.",
-  },
-  {
-    id: "junk-removal",
-    name: "Junk Removal",
-    image:
-      "https://images.pexels.com/photos/15432186/pexels-photo-15432186.jpeg?auto=compress&cs=tinysrgb&w=1000",
-    tagline: "Turn photo DMs and haul inquiries into booked truck slots.",
-    questions: [
-      "What items do you need hauled away, and roughly how many truckloads?",
-      "Are the items located inside the property, on the curb, or in a garage?",
-      "What date do you need the removal completed by?",
-    ],
-    outcome:
-      "Collects job details and photos via SMS or DM, provides baseline estimate ranges, and books pickup windows.",
-    headlinePrefix: "Estate cleanouts and remodel debris move quickly.",
+      "A tree on the roof or across the driveway cannot wait until morning.",
     headlineHighlight:
-      "Capture the haul before the homeowner calls another truck.",
-    subtitle: "Cleanouts, hauling & disposal",
+      "Our AI books the emergency crew while the homeowner is still on the line.",
+    subtitle: "Removal, trimming & stump grinding",
     problem:
-      "Photo quote requests submitted on Instagram and web forms sit unaddressed for hours while trucks are on routes. The homeowner books with whichever hauler responds with a ballpark number first.",
+      "Storm events flood tree service companies with emergency calls. Crews are already deployed on active removals and cannot answer the phone. Homeowners call four or five companies and book with whichever one picks up and gives them a time window.",
     solution:
-      "We set up automated SMS and DM intake that receives job photos, estimates truck space requirements, and books pickup windows. The response goes out in seconds while the crew finishes the current route.",
-  },
-  {
-    id: "solar",
-    name: "Solar Installation",
-    image:
-      "https://images.pexels.com/photos/4254162/pexels-photo-4254162.jpeg?auto=compress&cs=tinysrgb&w=1000",
-    tagline:
-      "Qualify homeowners and roof conditions before your reps drive out.",
-    questions: [
-      "What is your average monthly electric bill?",
-      "Do you own your home, and is your roof shaded by trees?",
-      "Roughly how old is your current roof?",
-    ],
-    outcome:
-      "Filters out renters and unsuitable roofs before booking site consultations on your reps' calendars.",
-    headlinePrefix: "Unqualified solar leads waste hours of drive time.",
-    headlineHighlight:
-      "Qualify roof suitability and utility bills before scheduling.",
-    subtitle: "Panels, batteries & consultations",
-    problem:
-      "Sales reps drive 45 minutes to a property only to find it is rented or has a heavily shaded roof that does not qualify. Half the day is gone on a lead that was never viable.",
-    solution:
-      "We deploy automated qualification via web chat and SMS to verify homeownership, roof shade, and utility bill range. Only viable leads get booked on the rep's calendar, so drive time produces actual contracts.",
+      "We set up concurrent call handling so every storm call gets answered immediately. The AI confirms the hazard type, logs whether the tree is on a structure or near power lines, and books emergency dispatch or routine estimates directly onto the crew schedule.",
   },
   {
     id: "garage-door-repair",
@@ -282,5 +128,28 @@ export const industries: IndustryItem[] = [
       "Homeowners with cars trapped behind a broken torsion spring call multiple repair services until someone picks up. The first company that answers and confirms availability gets the job.",
     solution:
       "We deploy 24/7 inbound voice response to identify spring breaks, confirm door dimensions, and dispatch an emergency repair tech. The service slot is booked before the homeowner finishes calling around.",
+  },
+  {
+    id: "pool-services",
+    name: "Pool Services",
+    image:
+      "https://images.pexels.com/photos/12932359/pexels-photo-12932359.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    tagline:
+      "A green pool or broken pump gets booked by the first service that answers.",
+    questions: [
+      "Is your pool turning green or cloudy, or is the pump/filter not working?",
+      "Is this for weekly maintenance or a one-time repair/opening?",
+      "Is it a chlorine or saltwater pool, and roughly what size is it?",
+    ],
+    outcome:
+      "Gathers pool type, issue severity, and location, then books a diagnostic visit or maintenance estimate on your route schedule.",
+    headlinePrefix:
+      "A homeowner with a green pool right before a holiday weekend calls every service in town.",
+    headlineHighlight: "The company that answers first books the service slot.",
+    subtitle: "Maintenance, repairs & chemical balancing",
+    problem:
+      "Homeowners dealing with cloudy water, malfunctioning pool heaters, or algae blooms call several pool companies in one afternoon. Techs are in the field vacuuming pools or fixing equipment, so calls go unanswered. Homeowners book whoever picks up and can get a tech out quickly.",
+    solution:
+      "We configure the AI front desk to answer every call immediately, collect details on pool type, equipment symptoms, and service address, then schedule a technician visit or ongoing maintenance estimate directly into your route software.",
   },
 ];

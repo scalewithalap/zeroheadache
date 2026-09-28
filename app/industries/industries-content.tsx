@@ -16,36 +16,24 @@ import { industries } from "@/lib/industries";
 import { TrustLine } from "@/components/shared/trust-line";
 import { LogoMarquee } from "@/components/shared/logo-marquee";
 import {
-  Sparkles,
-  Wind,
-  Zap,
-  Bug,
-  Sun,
-  ShieldCheck,
+  Waves,
   Droplets,
-  Building2,
   Warehouse,
-  Trash2,
-  Wrench,
-  Hammer,
+  HardHat,
+  Truck,
+  TreePine,
 } from "lucide-react";
 import TestimonialsSection from "@/components/testimonials";
 import { homeFaqs } from "@/lib/faqs";
 import Faq from "@/components/faq";
 
 const industryIcons: Record<string, React.ReactNode> = {
-  realtors: <Building2 className="w-5 h-5 shrink-0" />,
-  "auto-repair": <Wrench className="w-5 h-5 shrink-0" />,
-  "commercial-cleaning": <Sparkles className="w-5 h-5 shrink-0" />,
-  electrical: <Zap className="w-5 h-5 shrink-0" />,
-  plumbing: <Droplets className="w-5 h-5 shrink-0" />,
-  hvac: <Wind className="w-5 h-5 shrink-0" />,
-  "home-renovation": <Hammer className="w-5 h-5 shrink-0" />,
-  roofers: <ShieldCheck className="w-5 h-5 shrink-0" />,
-  "pest-control": <Bug className="w-5 h-5 shrink-0" />,
-  "junk-removal": <Trash2 className="w-5 h-5 shrink-0" />,
-  solar: <Sun className="w-5 h-5 shrink-0" />,
+  "foundation-repair": <HardHat className="w-5 h-5 shrink-0" />,
+  "basement-waterproofing": <Droplets className="w-5 h-5 shrink-0" />,
+  "packers-movers": <Truck className="w-5 h-5 shrink-0" />,
+  "tree-services": <TreePine className="w-5 h-5 shrink-0" />,
   "garage-door-repair": <Warehouse className="w-5 h-5 shrink-0" />,
+  "pool-services": <Waves className="w-5 h-5 shrink-0" />,
 };
 
 function AnimatedSection({

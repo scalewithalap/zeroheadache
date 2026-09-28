@@ -52,9 +52,9 @@ export function SpeedToLeadSystem() {
             transition={{ duration: 0.25, delay: 0.2 }}
             className="text-md md:text-lg leading-tight text-muted md:leading-snug font-medium mx-auto max-w-6xl md:px-4"
           >
-            AI front desk that responds to your chats, SMS, and DMs in seconds.
-            It asks the right questions, books jobs straight onto your calendar
-            and pushes the details to your CRM, 24/7.
+            Texts, web forms, WhatsApp messages, and Facebook leads get an
+            instant AI response. The AI qualifies the lead, books the job on
+            your calendar, and syncs everything to your CRM.
           </motion.p>
         </div>
         <div className="relative z-10">
@@ -69,29 +69,28 @@ export function SpeedToLeadSystem() {
             >
               <div className="absolute inset-0 bg-linear-to-b to-brand/5 from-transparent pointer-events-none" />
 
-              <div className="relative z-10 flex flex-col justify-between h-full">
+              <div className="relative z-10 flex flex-col justify-start h-full">
                 {/* Top: Narrative Copy */}
                 <div className="space-y-2.5 md:space-y-4 text-left">
                   <h3 className="text-3xl md:text-5xl font-bold tracking-[-0.5] italic leading-tight sm:leading-[1.1] text-brand">
-                    Every text, chat, & DM answered right away, even while you
-                    sleep.
+                    Every text, form, and message answered in seconds, 24/7.
                   </h3>
                   <p className="text-main text-base md:text-lg font-medium leading-tight md:leading-relaxed">
-                    When a customer messages you after hours, they expect a
-                    reply. If they don't get one, they quickly move to the next
-                    business on their list. This system handles the entire
-                    conversation automatically, so your team wakes up to new
-                    meetings on their calendar instead of chasing cold leads.
+                    When a customer fills out a form or sends a text after
+                    hours, they expect a reply. If they don't get one, they move
+                    to the next business. The AI handles the full conversation
+                    and books the job, so your team wakes up to new appointments
+                    instead of cold leads.
                   </p>
                 </div>
 
                 {/* Bottom: Simple list */}
-                <div className="flex flex-col gap-2.5 sm:gap-3.5 md:gap-4 text-left mt-4 md:mt-auto">
+                <div className="flex flex-col gap-2.5 sm:gap-3.5 md:gap-4 text-left mt-4 md:mt-6">
                   {[
-                    "Responds to text messages, web chats, and DMs in seconds.",
-                    "Instantly texts new website form-fills while they still have their phone in hand.",
-                    "Asks your exact qualifying questions before allowing them to book a meeting.",
-                    "Automatically handles after-hours inquiries without requiring staff overtime.",
+                    "Responds to SMS and WhatsApp messages in seconds, 24/7.",
+                    "Calls new web form or Facebook Leads Form submissions instantly.",
+                    "Asks your qualifying questions before booking the job on your calendar.",
+                    "Covers after-hours, weekends, and holidays without staff overtime or headaches.",
                   ].map((item, idx) => (
                     <div
                       key={idx}
@@ -151,27 +150,23 @@ export function SpeedToLeadSystem() {
                     </p>
                   </div>
                   <ul className="mt-4 space-y-2 text-sm text-main leading-tight">
-                    <li className="flex items-start gap-1">
-                      <span className="font-bold text-accent shrink-0">
-                        21×
-                      </span>
-                      <span>
-                        more likely to qualify a lead within 5 minutes.
-                      </span>
+                    <li>
+                      <p>
+                        <span className="font-bold text-accent">21×</span> more
+                        likely to qualify a lead within 5 minutes.
+                      </p>
                     </li>
-                    <li className="flex items-start gap-1">
-                      <span className="font-bold text-accent shrink-0">
-                        391%
-                      </span>
-                      <span>higher conversion with sub-minute response.</span>
+                    <li>
+                      <p>
+                        <span className="font-bold text-accent">391%</span>{" "}
+                        higher conversion with sub-minute response.
+                      </p>
                     </li>
-                    <li className="flex items-start gap-1">
-                      <span className="font-bold text-accent shrink-0">
-                        42 hrs
-                      </span>
-                      <span>
-                        is the average business response time. Yours is instant.
-                      </span>
+                    <li>
+                      <p>
+                        <span className="font-bold text-accent">42 hrs</span> is
+                        the average business response time. Yours is instant.
+                      </p>
                     </li>
                   </ul>
                 </div>
@@ -237,8 +232,8 @@ export function SpeedToLeadSystem() {
                 className="flex absolute top-[59%] -translate-y-1/2 left-1 md:left-10 p-2 md:p-3.5 bg-surface border border-border/60 shadow-xs rounded-full items-center justify-center group-hover:opacity-100 hover:scale-110 hover:border-brand/40 transition-all duration-300 pointer-events-auto cursor-pointer"
               >
                 <Image
-                  src="/logos/instagram.svg"
-                  alt="Instagram"
+                  src="/logos/facebook.svg"
+                  alt="Facebook"
                   width={22}
                   height={22}
                   className="w-3.5 h-3.5 md:w-5.5 md:h-5.5"
@@ -345,10 +340,10 @@ export function SpeedToLeadSystem() {
                   No new software to learn.
                 </h3>
                 <p className="text-xs sm:text-base md:text-lg text-muted font-medium leading-tight md:leading-relaxed">
-                  The AI front desk connects to multiple channels to answer your
-                  SMS, web chats, and DMs. It reads your live calendar for
-                  availability and pushes full conversation transcripts straight
-                  into your CRM. Everything runs 24/7.
+                  The AI connects to SMS, WhatsApp, web forms, and Facebook
+                  leads. It reads your live calendar for availability and pushes
+                  the full conversation transcript into your CRM. Works with
+                  JobNimbus, ServiceTitan, HubSpot, and 35+ others.
                 </p>
               </div>
             </motion.div>

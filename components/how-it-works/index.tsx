@@ -2,17 +2,10 @@
 
 import React from "react";
 import { motion } from "motion/react";
-import {
-  Link,
-  Zap,
-  CalendarCheck,
-  ShieldCheck,
-  CircleCheckBig,
-} from "lucide-react";
+import { Link, Zap, ShieldCheck, CircleCheckBig } from "lucide-react";
 import {
   ConnectAndGoLiveVisual,
   AnswerAndQualifyVisual,
-  BookAndSyncVisual,
   ProveAndProtectVisual,
 } from "./steps-visuals";
 import CurvedLoop from "../shared/curved-text-marquee";
@@ -39,12 +32,12 @@ export default function HowItWorks({
   const steps: StepItem[] = [
     {
       num: "01",
-      title: "Connect Your Stack & Go Live in Days",
-      desc: "We assign your AI front desk a dedicated local phone number, connect your digital channels (SMS, Web Chat, Lead forms, WhatsApp, Messenger, Instagram, etc.), and sync directly with your CRM. There is nothing to rip out or migrate. Your AI front desk's qualification rules are custom-built around your actual business operations and service areas, not a generic template.",
+      title: "We Build It, You Go Live",
+      desc: "We assign a dedicated local number, connect your lead sources (calls, SMS, web forms, Facebook, WhatsApp), and sync your CRM. Your AI front desk is trained on your services, pricing, service areas, and call handling rules.",
       bullets: [
-        "Keep your existing phone numbers & software",
-        "Integrates natively with JobNimbus, HubSpot & more",
-        "Custom qualification rules built for your business specifically",
+        "Works with JobNimbus, ServiceTitan, HubSpot, and 35+ CRMs",
+        "Custom qualification rules based on your actual operations",
+        "Get a new dedicated local number and go live within 7 days",
       ],
       icon: <Link className="w-5 h-5" />,
       visual: <ConnectAndGoLiveVisual />,
@@ -54,12 +47,12 @@ export default function HowItWorks({
     },
     {
       num: "02",
-      title: "Answer Every Lead & Qualify It",
-      desc: "Every inbound call is answered in under 10 seconds, 24/7. Texts, DMs, and form submissions get a response right away. Our AI front desk speaks in a natural, conversational voice trained on your playbook to triage emergencies, qualify job types, and capture the lead. Anything outside its scope is escalated to your team.",
+      title: "Every Lead Answered, Qualified & Booked",
+      desc: "Calls are picked up in under 10 seconds, 24/7. Texts, form fills, and WhatsApp messages get an instant response. Qualified leads are booked straight into your live calendar and synced to your CRM with all the required information.",
       bullets: [
-        "Zero missed calls while you are on the job",
         "Natural voice AI trained on your specific services",
-        "Escalates complex issues to a real human instantly",
+        "Handles scheduling directly from your live calendar",
+        "Escalates anything outside its scope to your team",
       ],
       icon: <Zap className="w-5 h-5" />,
       visual: <AnswerAndQualifyVisual />,
@@ -69,33 +62,18 @@ export default function HowItWorks({
     },
     {
       num: "03",
-      title: "Book Jobs & Sync Instantly",
-      desc: "Once a lead is qualified, the AI front desk instantly offers open slots straight from your live calendar. No more back-and-forth scheduling or double-booking. The confirmed appointment, full chat transcript, and customer details sync directly into your CRM so your dispatch team is ready.",
+      title: "Follow-ups, Reviews & Weekly Reports",
+      desc: "Our AI front desk follows up with leads who went quiet, recovers customers who no-showed, sends appointment reminders, runs nurture sequences for qualified-but-unbooked leads, and requests reviews after a job is completed. Every outbound touch is consent-based and respects quiet hours. You get a weekly report with all results.",
       bullets: [
-        "Direct integration with your live calendar",
-        "Eliminates back-and-forth scheduling friction",
-        "Zero manual data entry required from your team",
-      ],
-      icon: <CalendarCheck className="w-5 h-5" />,
-      visual: <BookAndSyncVisual />,
-      accent: "var(--brand)",
-      accentSoft: "color-mix(in srgb, var(--brand) 5%, transparent)",
-      glow: "shadow-[0_20px_60px_-20px_color-mix(in_srgb,var(--brand)_35%,transparent)]",
-    },
-    {
-      num: "04",
-      title: "Prove ROI & Protect Revenue",
-      desc: "Stop guessing your ROI. You get weekly reports showing every call answered, lead qualified, and job booked. Backed by our Zero Risk Commitment: 99% uptime, dedicated support, and the freedom to cancel anytime.",
-      bullets: [
-        "Weekly reports showing every job booked",
-        "Track exact ROI and revenue recovered",
-        "Full visibility into AI conversation logs",
+        "Follows up with quiet leads, no-shows, and sends reminders",
+        "Nurtures unbooked leads and requests post-job Google reviews",
+        "Get weekly reports with calls, bookings & performance metrics",
       ],
       icon: <ShieldCheck className="w-5 h-5" />,
       visual: <ProveAndProtectVisual />,
-      accent: "var(--accent)",
-      accentSoft: "color-mix(in srgb, var(--accent) 5%, transparent)",
-      glow: "shadow-[0_20px_60px_-20px_color-mix(in_srgb,var(--accent)_35%,transparent)]",
+      accent: "var(--brand)",
+      accentSoft: "color-mix(in srgb, var(--brand) 5%, transparent)",
+      glow: "shadow-[0_20px_60px_-20px_color-mix(in_srgb,var(--brand)_35%,transparent)]",
     },
   ];
 
@@ -163,9 +141,9 @@ export default function HowItWorks({
             className="text-base md:text-lg leading-tight text-muted md:leading-snug font-medium mx-auto max-w-5xl"
           >
             We do the whole build for you. Your AI front desk gets a dedicated
-            local phone number, connection with your lead sources, and seamless
-            calendar & CRM sync. Nothing to learn, nothing for you to setup.
-            Most businesses go live within 7 days.
+            local number, connection with your lead sources, and seamless
+            calendar & CRM sync. After launch, we handle outbound follow-ups,
+            review collection, and weekly reporting.
           </motion.p>
         </div>
 

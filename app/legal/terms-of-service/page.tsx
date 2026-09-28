@@ -93,13 +93,11 @@ export default function TermsOfServicePage() {
           </p>
           <ul className="list-disc pl-5 space-y-1 mt-2 text-sm">
             <li>
-              <strong>Conversation</strong> means one unique customer contact on
-              any channel (phone call, text thread, chat, or DM). If the same
-              person contacts again on a different calendar day, that is a
-              separate conversation. Outbound follow-ups (such as no-show
-              recovery or lead reactivation) also count.{" "}
-              <strong>Booked job</strong> means a lead booking an appointment or
-              meeting.
+              <strong>Conversation</strong> means one complete interaction
+              between the AI and an actual customer, whether inbound or
+              outbound. Outbound follow-ups (such as no-show recovery or cold
+              lead follow-up) also count. <strong>Booking</strong> means a lead
+              booking a confirmed appointment or meeting on your calendar.
             </li>
             <li>
               <strong>Setup</strong> is a one-time fee;{" "}
@@ -108,8 +106,10 @@ export default function TermsOfServicePage() {
             </li>
             <li>
               <strong>Overages</strong> (billed in arrears, only if you exceed
-              your plan): <strong>$10 per extra booked appointment</strong> and{" "}
-              <strong>$2.50 per extra conversation.</strong>
+              your plan): Launch ($15 per extra booking, $3 per extra
+              conversation); Scale ($12.50 per extra booking, $2.50 per extra
+              conversation); Growth ($10 per extra booking, $2 per extra
+              conversation).
             </li>
             <li>
               <strong>Add-ons:</strong> extra supported CRM integration{" "}
@@ -558,12 +558,12 @@ export default function TermsOfServicePage() {
           </h2>
           <p>
             These Terms are governed by the laws of the State of Delaware,
-            United States (or, for clients established in the United Kingdom or
-            European Union, the laws of England and Wales), without regard to
-            conflict of laws principles. Any dispute arising out of or in
-            connection with these Terms shall be resolved by mutual confidential
-            commercial arbitration or within the competent courts of the
-            applicable jurisdiction.
+            United States (or, for clients established in the United Kingdom,
+            Ireland, or South Africa, the laws of England and Wales), without
+            regard to conflict of laws principles. Any dispute arising out of or
+            in connection with these Terms shall be resolved by mutual
+            confidential commercial arbitration or within the competent courts of
+            the applicable jurisdiction.
           </p>
         </div>
 

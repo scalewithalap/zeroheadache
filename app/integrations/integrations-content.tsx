@@ -171,9 +171,9 @@ export default function IntegrationsContent() {
                     Communication Channels
                   </h2>
                   <p className="text-base md:text-lg text-white/90 mb-4 sm:mb-6 max-w-md leading-snug sm:leading-relaxed">
-                    We connect to multiple channels like voice calls, SMS,
-                    website chatbots & forms, Facebook & Instagram lead forms &
-                    DMs, WhatsApp etc.
+                    We connect to 6 channels: voice calls, SMS, website contact
+                    forms, Facebook lead forms, WhatsApp, and Google Local
+                    Services Ads.
                   </p>
                 </div>
                 <Link
@@ -181,7 +181,7 @@ export default function IntegrationsContent() {
                   onClick={(e) => scrollToSection(e, "channels")}
                   className="inline-block px-5 sm:px-6 py-2.5 sm:py-3 rounded-xl border border-accent-2/50 bg-transparent text-accent-2 hover:text-main font-sans text-sm sm:text-base font-semibold hover:bg-accent-2 transition-colors relative z-10 cursor-pointer"
                 >
-                  Connects with 10 Channels
+                  Connects with 6 Channels
                 </Link>
               </motion.div>
             </div>
@@ -194,7 +194,7 @@ export default function IntegrationsContent() {
         <CrmPartnersSection />
       </div>
 
-      {/* 10 Channels Coverage and Integrations Grid */}
+      {/* 6 Channels Coverage and Integrations Grid */}
       <div id="channels" className="w-full">
         <ChannelsGrid />
       </div>

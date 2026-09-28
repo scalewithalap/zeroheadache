@@ -6,10 +6,16 @@ import { TrendingUp, Zap, ExternalLink } from "lucide-react";
 import Link from "next/link";
 import { motion } from "motion/react";
 
-export default function FounderNote() {
+interface FounderNoteProps {
+  className?: string;
+}
+
+export default function FounderNote({
+  className = "bg-bg",
+}: FounderNoteProps = {}) {
   return (
     <section
-      className="py-12 md:py-18 bg-bg relative overflow-hidden w-full px-2 md:px-0"
+      className={`py-12 md:py-18 relative overflow-hidden w-full px-2 md:px-0 ${className}`}
       id="founder-note"
     >
       <section className="mx-auto max-w-7xl">
@@ -74,10 +80,10 @@ export default function FounderNote() {
                 </span>
                 <blockquote className="relative z-10 text-xl md:text-4xl font-serif text-main leading-tight md:leading-snug italic font-medium">
                   I kept watching local businesses lose booked jobs for one
-                  reason. The phone rang while they were on a roof, under a
-                  sink, or with a client. When a customer calls, they need an
-                  answer in that moment, not a callback in an hour. We built
-                  Zero Headache to be that answer.
+                  reason. The phone rang while they were down in a crawl space,
+                  up in a bucket truck, or in an exam room. When a customer
+                  calls, they need an answer in that moment, not a callback in
+                  an hour. We built Zero Headache to be that answer.
                 </blockquote>
               </motion.div>
 
@@ -93,8 +99,8 @@ export default function FounderNote() {
                   your business.
                 </li>
                 <li>
-                  After learning your business, it books jobs into your calendar
-                  & CRM, 24/7.
+                  After learning your business, it bookings into your calendar &
+                  CRM, 24/7.
                 </li>
                 <li>
                   You handle the jobs & your business. We handle the incoming

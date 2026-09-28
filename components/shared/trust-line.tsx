@@ -35,7 +35,7 @@ export function TrustLine({
     },
     {
       src: "/testimonials/lucia.webp",
-      label: "Lucía Vargas, commercial cleaning, Madrid",
+      label: "Lucía Vargas, pool services, Madrid",
     },
   ];
 

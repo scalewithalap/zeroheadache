@@ -237,7 +237,7 @@ export default function FoundingOffer({ className }: FoundingOfferProps) {
           <span className="hidden sm:inline text-muted/80">•</span>
           <span className="inline-flex items-center gap-2 text-sm md:text-base text-muted font-medium">
             <XCircle className="w-4.5 h-4.5 text-success-dark shrink-0" />
-            No long-term contract required.
+            No long-term contract.
           </span>
         </motion.div>
       </div>

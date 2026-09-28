@@ -5,7 +5,6 @@ import Image from "next/image";
 import { motion, AnimatePresence } from "motion/react";
 import {
   BotMessageSquare,
-  Globe,
   CheckCircle,
   PhoneIncoming,
   Headphones,
@@ -60,55 +59,59 @@ export function SpeedToLeadMock() {
               {/* Notification stack */}
               {[
                 {
-                  icon: <MessageSquare className="w-3.5 h-3.5" />,
-                  channel: "SMS",
-                  message: '"Hi, I need a plumber ASAP for a leak..."',
+                  icon: <PhoneIncoming className="w-3.5 h-3.5" />,
+                  channel: "Phone Call",
+                  message: '"Inbound call: Downed oak tree blocking driveway"',
                   time: "Just now",
                   color: "bg-brand",
                 },
                 {
+                  icon: <MessageSquare className="w-3.5 h-3.5" />,
+                  channel: "SMS",
+                  message:
+                    '"Hi, water is seeping into our basement after rain..."',
+                  time: "15s ago",
+                  color: "bg-indigo-600",
+                },
+                {
                   icon: (
                     <Image
-                      src="/logos/instagram.svg"
-                      alt="Instagram"
+                      src="/logos/whatsapp.svg"
+                      alt="WhatsApp"
                       width={14}
                       height={14}
                       className="w-3.5 h-3.5 object-contain brightness-0 invert"
                     />
                   ),
-                  channel: "Instagram DM",
-                  message: '"Do you do emergency water heater repair?"',
-                  time: "12s ago",
-                  color: "bg-[#E1306C]",
-                },
-                {
-                  icon: <Globe className="w-3.5 h-3.5" />,
-                  channel: "Web Chat",
-                  message: '"Looking for a quote on bathroom remodel"',
-                  time: "26s ago",
-                  color: "bg-accent",
-                },
-                {
-                  icon: (
-                    <Image
-                      src="/logos/messenger.svg"
-                      alt="Messenger"
-                      width={14}
-                      height={14}
-                      className="w-3.5 h-3.5 object-contain brightness-0 invert"
-                    />
-                  ),
-                  channel: "Messenger DM",
-                  message: '"Need a quote for a kitchen sink replacement?"',
-                  time: "19s ago",
-                  color: "bg-[#0084FF]",
+                  channel: "WhatsApp",
+                  message:
+                    '"Need emergency repair for a broken garage door spring"',
+                  time: "24s ago",
+                  color: "bg-emerald-600",
                 },
                 {
                   icon: <Form className="w-3.5 h-3.5" />,
-                  channel: "Lead Form",
-                  message: '"Contact request: Commercial AC installation"',
-                  time: "34s ago",
-                  color: "bg-success-dark",
+                  channel: "Contact Form",
+                  message:
+                    '"Quote request: Pool pump diagnostic & chemical balance"',
+                  time: "32s ago",
+                  color: "bg-purple-600",
+                },
+                {
+                  icon: (
+                    <Image
+                      src="/logos/facebook.svg"
+                      alt="Facebook"
+                      width={14}
+                      height={14}
+                      className="w-3.5 h-3.5 object-contain brightness-0 invert"
+                    />
+                  ),
+                  channel: "Facebook Lead",
+                  message:
+                    '"New lead: Foundation wall crack inspection needed"',
+                  time: "41s ago",
+                  color: "bg-blue-600",
                 },
                 {
                   icon: (
@@ -121,9 +124,10 @@ export function SpeedToLeadMock() {
                     />
                   ),
                   channel: "Google LSA",
-                  message: '"New lead: Emergency roof leak repair request"',
-                  time: "42s ago",
-                  color: "bg-[#4285F4]",
+                  message:
+                    '"Estimate request: 3-bedroom local move on the 15th"',
+                  time: "48s ago",
+                  color: "bg-amber-600",
                 },
               ].map((notif, idx) => (
                 <motion.div
@@ -175,7 +179,7 @@ export function SpeedToLeadMock() {
                       Qualifying a Lead (SMS)
                     </div>
                     <div className="text-[10px] sm:text-xs text-muted font-medium truncate">
-                      Emergency Plumber Request
+                      Basement Waterproofing Lead
                     </div>
                   </div>
                   <div className="ml-auto shrink-0">
@@ -199,7 +203,8 @@ export function SpeedToLeadMock() {
                   <div className="flex justify-start">
                     <div className="bg-bg rounded-xl rounded-bl-sm px-3 py-2 max-w-[80%]">
                       <p className="text-xs text-main font-medium">
-                        Emergency leak — water is coming through the ceiling
+                        Water is seeping through our basement walls after heavy
+                        rain
                       </p>
                     </div>
                   </div>
@@ -284,7 +289,7 @@ export function SpeedToLeadMock() {
                   {[
                     { label: "Customer", value: "John Doe" },
                     { label: "Location", value: "Beverly Hills (90210)" },
-                    { label: "Service", value: "Emergency Leak Repair" },
+                    { label: "Service", value: "Basement Inspection" },
                     { label: "Appointment", value: "Today, 2:30 PM" },
                     { label: "Est. Value", value: "$950" },
                     { label: "CRM Status", value: "Synced to HubSpot" },
@@ -681,7 +686,7 @@ export function OutboundMock() {
                     Service & Value
                   </span>
                   <span className="text-[11px] md:text-xs font-semibold text-main text-right">
-                    HVAC Maintenance ($245)
+                    Garage Door Repair ($280)
                   </span>
                 </div>
                 <div className="flex justify-between items-center gap-2">
@@ -829,10 +834,10 @@ export function OutboundMock() {
               <div className="bg-surface-2/30 rounded-xl p-3 border border-border space-y-2 mt-auto mb-4 w-full text-left">
                 {[
                   { label: "Customer", value: "Michael Ross" },
-                  { label: "Service", value: "HVAC Maintenance" },
+                  { label: "Service", value: "Garage Door Spring Repair" },
                   { label: "New Date", value: "Tomorrow, 10:00 AM" },
                   { label: "Assigned Tech", value: "Sarah Jenkins" },
-                  { label: "Value", value: "$245.00" },
+                  { label: "Value", value: "$280.00" },
                 ].map((item, idx) => (
                   <motion.div
                     key={idx}
