@@ -407,9 +407,10 @@ export default function DpaPage() {
                 4. Sub-processor security compliance
               </h3>
               <p className="text-muted text-sm mt-1">
-                Every sub-processor undergo security and compliance verification
-                prior to onboarding and is contractually held to strict
-                security, confidentiality, and breach notification standards.
+                Every sub-processor undergoes security and compliance
+                verification prior to onboarding and is contractually held to
+                strict security, confidentiality, and breach notification
+                standards.
               </p>
             </div>
 

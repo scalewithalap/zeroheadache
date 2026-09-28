@@ -99,8 +99,8 @@ export default function FounderNote({
                   your business.
                 </li>
                 <li>
-                  After learning your business, it bookings into your calendar &
-                  CRM, 24/7.
+                  After learning your business, it books appointments into your
+                  calendar & CRM, 24/7.
                 </li>
                 <li>
                   You handle the jobs & your business. We handle the incoming

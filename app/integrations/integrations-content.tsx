@@ -149,7 +149,7 @@ export default function IntegrationsContent() {
                 className="absolute -top-21 -right-21 z-10 scale-80 hidden md:block pointer-events-none"
               >
                 <CircularText
-                  text="CONNECT 10 CHANNELS • INSTANT CRM SYNC • "
+                  text="CONNECT LEAD SOURCES • INSTANT CRM SYNC • "
                   onHover="speedUp"
                   spinDuration={20}
                   className="text-accent"

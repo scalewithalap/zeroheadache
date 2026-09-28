@@ -14,8 +14,7 @@ import {
 import { LogoMarquee } from "../shared/logo-marquee";
 import Link from "next/link";
 import Image from "next/image";
-
-const SHOW_CASE_STUDIES_LINK = false;
+import { SHOW_CASE_STUDIES } from "@/lib/feature-flags";
 
 export default function Footer() {
   return (
@@ -342,18 +341,14 @@ export default function Footer() {
                       Pricing
                     </Link>
                   </li>
-                  {(() => {
-                    return (
-                      <li>
-                        <Link
-                          href={!SHOW_CASE_STUDIES_LINK ? "/solutions" : "#"}
-                          className="hover:text-accent transition-colors"
-                        >
-                          {!SHOW_CASE_STUDIES_LINK ? "Solutions" : null}
-                        </Link>
-                      </li>
-                    );
-                  })()}
+                  <li>
+                    <Link
+                      href="/solutions"
+                      className="hover:text-accent transition-colors"
+                    >
+                      Solutions
+                    </Link>
+                  </li>
                   <li>
                     <Link
                       href="/industries"
@@ -370,18 +365,16 @@ export default function Footer() {
                       Integrations
                     </Link>
                   </li>
-                  {(() => {
-                    return (
-                      <li>
-                        <Link
-                          href={SHOW_CASE_STUDIES_LINK ? "/case-studies" : "#"}
-                          className="hover:text-accent transition-colors"
-                        >
-                          {SHOW_CASE_STUDIES_LINK ? "Case Studies" : null}
-                        </Link>
-                      </li>
-                    );
-                  })()}
+                  {SHOW_CASE_STUDIES && (
+                    <li>
+                      <Link
+                        href="/case-studies"
+                        className="hover:text-accent transition-colors"
+                      >
+                        Case Studies
+                      </Link>
+                    </li>
+                  )}
                 </ul>
               </div>
 
@@ -442,10 +435,10 @@ export default function Footer() {
                   </li>
                   <li>
                     <Link
-                      href="/industries/basement-waterproofing"
+                      href="/industries/pool-services"
                       className="hover:text-accent transition-colors"
                     >
-                      Waterproofing
+                      Pool Services
                     </Link>
                   </li>
                   <li>
@@ -462,22 +455,6 @@ export default function Footer() {
                       className="hover:text-accent transition-colors"
                     >
                       Tree Services
-                    </Link>
-                  </li>
-                  <li>
-                    <Link
-                      href="/industries/garage-door-repair"
-                      className="hover:text-accent transition-colors"
-                    >
-                      Garage Door Repair
-                    </Link>
-                  </li>
-                  <li>
-                    <Link
-                      href="/industries/pool-services"
-                      className="hover:text-accent transition-colors"
-                    >
-                      Pool Services
                     </Link>
                   </li>
                 </ul>

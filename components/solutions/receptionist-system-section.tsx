@@ -90,8 +90,7 @@ export function ReceptionistSystem() {
                     they hit a voicemail or an answering service hold queue. The
                     AI front desk picks up instantly, sounds completely natural,
                     and handles the call exactly how you would. It books the job
-                    and routes emergencies directly to the specialized
-                    department or person who can help.
+                    and routes emergencies directly to you or your on-call team.
                   </p>
                 </div>
 

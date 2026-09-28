@@ -26,12 +26,12 @@ const serviceSchema = {
         logo: "https://zeroheadache.co/logo.webp",
       },
       description:
-        "AI-native managed service that answers, qualifies, and books every inbound lead across 10 channels 24/7, then syncs each booking to your CRM.",
+        "AI-native managed service that answers, qualifies, and books every inbound lead across 6 channels 24/7, then syncs each booking to your CRM.",
       offers: {
         "@type": "AggregateOffer",
         priceCurrency: "USD",
-        lowPrice: "497",
-        highPrice: "997",
+        lowPrice: "597",
+        highPrice: "1197",
       },
       areaServed: ["US", "CA", "GB", "AU", "IE", "ZA"],
       hasOfferCatalog: {
@@ -44,7 +44,7 @@ const serviceSchema = {
               "@type": "Service",
               name: "Launch Plan",
             },
-            price: "497.00",
+            price: "597.00",
             priceCurrency: "USD",
           },
           {
@@ -53,7 +53,7 @@ const serviceSchema = {
               "@type": "Service",
               name: "Scale Plan",
             },
-            price: "797.00",
+            price: "897.00",
             priceCurrency: "USD",
           },
           {
@@ -62,7 +62,7 @@ const serviceSchema = {
               "@type": "Service",
               name: "Growth Plan",
             },
-            price: "997.00",
+            price: "1197.00",
             priceCurrency: "USD",
           },
         ],
@@ -102,7 +102,7 @@ export default function Home() {
 
       <div className="w-full border-t border-border" />
 
-      {/* 10 Channels Coverage and Integrations Grid */}
+      {/* 6 Channels Coverage and Integrations Grid */}
       <ChannelsGrid />
 
       {/* CRM Partners Section */}

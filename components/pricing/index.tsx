@@ -5,18 +5,16 @@ import {
   ShieldCheck,
   LayersPlus,
   HelpCircle,
-  PhoneCall,
   Calendar,
   Database,
   MapPin,
   ExternalLink,
-  BookOpen,
   Star,
   PhoneForwarded,
-  Wrench,
   BarChart3,
-  Headphones,
-  Sparkles,
+  Zap,
+  PhoneOutgoing,
+  BrainCircuit,
 } from "lucide-react";
 import Link from "next/link";
 import { motion } from "motion/react";
@@ -24,50 +22,44 @@ import { FOUNDING_MODE_DEACTIVE } from "@/lib/feature-flags";
 
 const includedFeatures = [
   {
-    name: "24/7 answering on all lead sources",
-    description: "Calls, texts, WhatsApp, web forms, and lead forms.",
-    icon: PhoneCall,
+    name: "24/7 Answering on Every Channel",
+    description: "Phone calls, texts, WhatsApp, website forms, and ads.",
+    icon: Zap,
   },
   {
-    name: "1 CRM connection + free Google Sheets",
-    description: "Jobber, ServiceTitan, HubSpot, and 35+ others.",
+    name: "Instant Callbacks on New Leads",
+    description: "Calls back website and ad form submissions instantly.",
+    icon: PhoneOutgoing,
+  },
+  {
+    name: "Your CRM + Google Sheets (Free) Sync",
+    description: "Connects with Jobber, ServiceTitan, and 35+ others.",
     icon: Database,
   },
   {
-    name: "Knowledge Base Setup",
-    description: "Trained on your pricing, services, and FAQs.",
-    icon: BookOpen,
+    name: "Trained on Your Business",
+    description: "Your pricing, services, service areas, and questions.",
+    icon: BrainCircuit,
   },
   {
-    name: "Post-job Review Requests",
-    description: "Automated SMS to collect Google reviews.",
-    icon: Star,
-  },
-  {
-    name: "Outbound Follow-ups",
-    description: "Calls and texts for missed leads & no-shows.",
+    name: "Follow-ups, Reminders, and Check-ins",
+    description: "Re-engages quiet leads, no-shows & unbooked quotes.",
     icon: PhoneForwarded,
   },
   {
-    name: "Weekly Automated Reports",
-    description: "Booked revenue, answer rates, and call stats.",
+    name: "Post-job Review Requests",
+    description: "Calls and texts customers to collect reviews after jobs.",
+    icon: Star,
+  },
+  {
+    name: "Emergency Call Transfer",
+    description: "Transfers urgent calls directly to you or your team.",
+    icon: ShieldCheck,
+  },
+  {
+    name: "Automated Weekly Reports",
+    description: "Summary of answered calls, booked jobs, and revenue.",
     icon: BarChart3,
-  },
-  {
-    name: "Onboarding & Setup",
-    description: "New local number, call flows, and CRM sync.",
-    icon: Wrench,
-  },
-  {
-    name: "Fully Managed Service",
-    description: "Done-for-you ongoing updates & monitoring.",
-    icon: Sparkles,
-  },
-
-  {
-    name: "Priority Support",
-    description: "Dedicated email & WhatsApp support.",
-    icon: Headphones,
   },
 ];
 
@@ -169,12 +161,14 @@ export default function Pricing() {
                     <h3 className="text-2xl sm:text-3xl font-serif font-bold text-main">
                       {plan.name}
                     </h3>
-                    <Link
-                      href="#founding-offer"
-                      className="text-xs font-semibold px-2.5 py-1 rounded-full bg-success/10 border border-success/30 text-success-dark"
-                    >
-                      Founding Offer
-                    </Link>
+                    {!FOUNDING_MODE_DEACTIVE && (
+                      <Link
+                        href="#founding-offer"
+                        className="text-xs font-semibold px-2.5 py-1 rounded-full bg-success/10 border border-success/30 text-success-dark"
+                      >
+                        Founding Offer
+                      </Link>
+                    )}
                   </div>
                   <p className="text-xs sm:text-sm text-muted mt-1">
                     {plan.tagline}
@@ -184,18 +178,24 @@ export default function Pricing() {
                   <div className="mt-4 pt-4 border-t border-border">
                     <div className="flex items-baseline gap-2">
                       <span className="text-4xl sm:text-5xl font-serif font-bold text-main">
-                        {plan.foundingPrice}
+                        {FOUNDING_MODE_DEACTIVE
+                          ? plan.regularPrice
+                          : plan.foundingPrice}
                       </span>
-                      <span className="text-md md:text-lg text-muted line-through">
-                        {plan.regularPrice}
-                      </span>
+                      {!FOUNDING_MODE_DEACTIVE && (
+                        <span className="text-md md:text-lg text-muted line-through">
+                          {plan.regularPrice}
+                        </span>
+                      )}
                       <span className="text-md md:text-lg text-muted">
                         / month
                       </span>
                     </div>
-                    <p className="text-xs md:text-sm text-brand font-medium mt-1">
-                      Founding monthly rate locked-in for 12 months.
-                    </p>
+                    {!FOUNDING_MODE_DEACTIVE && (
+                      <p className="text-xs md:text-sm text-brand font-medium mt-1">
+                        Founding monthly rate locked-in for 12 months.
+                      </p>
+                    )}
                   </div>
 
                   {/* Setup Fee */}
@@ -203,12 +203,20 @@ export default function Pricing() {
                     <span className="text-main font-semibold">
                       One-time setup fee:{" "}
                     </span>
-                    <span className="line-through text-muted mr-1 font-semibold">
-                      {plan.regularSetup}
-                    </span>
-                    <b className="text-red-500 font-bold">
-                      {plan.foundingSetup}
-                    </b>
+                    {!FOUNDING_MODE_DEACTIVE ? (
+                      <>
+                        <span className="line-through text-muted mr-1 font-semibold">
+                          {plan.regularSetup}
+                        </span>
+                        <b className="text-red-500 font-bold">
+                          {plan.foundingSetup}
+                        </b>
+                      </>
+                    ) : (
+                      <b className="text-main font-bold">
+                        {plan.regularSetup}
+                      </b>
+                    )}
                     <span className="text-main/85 text-xs md:text-sm block mt-0.5 leading-snug">
                       Covers a new dedicated local number, business knowledge
                       setup, integration with all your lead sources & CRM, AI
@@ -348,7 +356,7 @@ export default function Pricing() {
               Simple overages and extras
             </h3>
             <p className="text-sm sm:text-base text-muted font-medium mb-6">
-              Only two extra fees exist. No per-minute phone charges and no
+              Only two overage fees exist. No per-minute phone charges and no
               hidden fees.
             </p>
 

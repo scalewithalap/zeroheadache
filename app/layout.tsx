@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   title:
     "Zero Headache - The fully-managed AI front desk that responds to every lead for local service businesses.",
   description:
-    "Zero Headache answers, qualifies, and books every lead across 10 channels, 24/7, and syncs each booking to your CRM.",
+    "Zero Headache answers, qualifies, and books every lead across 6 channels, 24/7, and syncs each booking to your CRM.",
   metadataBase: new URL("https://zeroheadache.co"),
   alternates: {
     canonical: "/",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     title:
       "Zero Headache - The fully-managed AI front desk that responds to every lead for local service businesses.",
     description:
-      "Zero Headache answers every lead across 10 channels, 24/7, and books the appointment straight into your calendar & CRM.",
+      "Zero Headache answers every lead across 6 channels, 24/7, and books the appointment straight into your calendar & CRM.",
     url: "https://zeroheadache.co",
     siteName: "Zero Headache",
     images: [
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
     title:
       "Zero Headache - The fully-managed AI front desk that responds to every lead for local service businesses.",
     description:
-      "Zero Headache answers every lead across 10 channels, 24/7, and books the appointment straight into your calendar & CRM.",
+      "Zero Headache answers every lead across 6 channels, 24/7, and books the appointment straight into your calendar & CRM.",
     images: ["/opengraph.webp"],
   },
 };
@@ -71,7 +71,7 @@ const organizationSchema = {
       url: "https://zeroheadache.co",
       logo: "https://zeroheadache.co/logo.webp",
       description:
-        "The fully-managed AI front desk that responds to every lead for local service businesses, qualifies each one, and books the appointment into your calendar & CRM. 24/7 across 10 channels.",
+        "The fully-managed AI front desk that responds to every lead for local service businesses, qualifies each one, and books the appointment into your calendar & CRM. 24/7 across 6 channels.",
       founder: {
         "@type": "Person",
         name: "Alap Putatunda",

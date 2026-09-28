@@ -1,6 +1,6 @@
 # Zero Headache — Marketing & Conversion Platform
 
-A modern, high-conversion web platform for **Zero Headache** — the fully-managed AI front desk that answers, qualifies, and books every inbound lead for local service businesses 24/7 across 10 channels and integrates natively with 35+ CRMs.
+A modern, high-conversion web platform for **Zero Headache** — the fully-managed AI front desk that answers, qualifies, and books every inbound lead for local service businesses 24/7 across 6 channels and integrates natively with 35+ CRMs.
 
 ---
 
@@ -32,7 +32,7 @@ The application is engineered to achieve **perfect 100/100 scores** across all L
 
 ## 🚀 Key Architectural Features
 
-- **10 Inbound Channels Bento Grid**: Real-time coverage across Phone Voice, SMS, AI Web Chat, Contact Form, WhatsApp, Google Local Services Ads, Facebook Lead Forms, Instagram Lead Forms, Messenger DMs, and Instagram DMs.
+- **6 Inbound Channels Bento Grid**: Real-time coverage across Phone / Voice, SMS / Text, WhatsApp DMs, Website Contact Forms, Facebook Lead Forms, and Google Local Services Ads.
 - **35+ CRM Integration Engine**: Native lead dispatch with HubSpot, JobNimbus, GoHighLevel, ServiceTitan, Housecall Pro, Salesforce, Pipedrive, and Google Sheets fallback.
 - **Interactive ROI Calculator**: Real-time projection model with connected ARIA accessibility controls and dynamic plan recommendations.
 - **Sequential Semantic Hierarchy**: Strict `<h1>` → `<h2>` → `<h3>` descending heading order across all landing page sections.

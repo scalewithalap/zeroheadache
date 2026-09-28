@@ -22,6 +22,7 @@ import { IndustryItem, industries } from "@/lib/industries";
 import { caseStudies } from "@/lib/case-studies";
 import { bookACallFaqs } from "@/lib/faqs";
 import { LogoMarquee } from "@/components/shared/logo-marquee";
+import { SHOW_CASE_STUDIES } from "@/lib/feature-flags";
 import TestimonialsSection from "../testimonials";
 import Faq from "../faq";
 
@@ -175,7 +176,6 @@ export default function IndustryPageContent({
             <div className="md:col-span-8 space-y-6 sm:space-y-8">
               {/* Real-world impact with numbers (toggleable) */}
               {(() => {
-                const SHOW_CASE_STUDIES = false;
                 if (!SHOW_CASE_STUDIES || !caseStudy) return null;
                 return (
                   <>
