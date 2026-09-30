@@ -1,12 +1,14 @@
 "use client";
 
-import React, { useRef } from "react";
+import React, { useRef, useState } from "react";
 import { motion, useInView } from "motion/react";
 import Image from "next/image";
 import Link from "next/link";
+import DemoCallsModal from "@/components/demo-calls/demo-calls-modal";
 import {
   XCircle,
   CalendarClock,
+  Headphones,
   ChevronRight,
   CircleCheckBig,
   Waves,
@@ -76,6 +78,7 @@ export default function IndustryPageContent({
 }: {
   industry: IndustryItem;
 }) {
+  const [isDemoModalOpen, setIsDemoModalOpen] = useState(false);
   const caseStudy = caseStudyFor(industry);
   const otherIndustries = industries.filter((ind) => ind.id !== industry.id);
 
@@ -127,14 +130,30 @@ export default function IndustryPageContent({
                   industry.outcome.slice(1)}
               </span>
             </p>
-            <div className="flex justify-center md:justify-start">
+            <div className="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-2.5 md:gap-3.5">
               <Link
                 href="/book-a-call"
-                className="w-fit inline-flex items-center justify-center gap-2 bg-brand text-white hover:text-brand font-semibold px-5 py-2.5 rounded-xl hover:bg-transparent border-2 border-brand transition-all duration-200 shadow-md hover:shadow-lg group text-base md:text-lg text-center cursor-pointer"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brand text-white font-semibold text-sm sm:text-base md:text-lg px-5 py-2.25 sm:px-6 sm:py-2.75 rounded-xl border-2 border-brand transition-all duration-300 shadow-md hover:shadow-lg hover:border-accent hover:bg-accent hover:-translate-y-0.5 group cursor-pointer text-center"
               >
-                Book a Discovery Call
-                <CalendarClock className="w-4 h-4" strokeWidth={2.25} />
+                <span className="mt-px">Book a Free Audit</span>
+                <CalendarClock
+                  size={18}
+                  className="sm:w-5 sm:h-5"
+                  strokeWidth={2.5}
+                />
               </Link>
+
+              <button
+                onClick={() => setIsDemoModalOpen(true)}
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-transparent border-2 border-brand hover:border-accent hover:text-accent text-brand font-semibold text-sm sm:text-base md:text-lg px-5 py-2.25 sm:px-6 sm:py-2.75 rounded-xl transition-all duration-300 shadow-md hover:shadow-lg hover:-translate-y-0.5 group cursor-pointer text-center"
+              >
+                <Headphones
+                  size={18}
+                  className="sm:w-5 sm:h-5"
+                  strokeWidth={2.5}
+                />
+                <span className="mt-px">Hear the AI in Action</span>
+              </button>
             </div>
 
             {/* Mobile Only Partner Logo Marquee */}
@@ -364,6 +383,13 @@ export default function IndustryPageContent({
 
       {/* ─── FAQ Section ─── */}
       <Faq className="bg-surface" faqs={bookACallFaqs} />
+
+      {/* Demo Calls Modal */}
+      <DemoCallsModal
+        isOpen={isDemoModalOpen}
+        onClose={() => setIsDemoModalOpen(false)}
+        initialIndustryId={industry.id}
+      />
     </main>
   );
 }

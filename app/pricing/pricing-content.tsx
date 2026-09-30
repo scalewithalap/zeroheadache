@@ -1,6 +1,8 @@
 "use client";
 
-import { CalendarClock } from "lucide-react";
+import React, { useState } from "react";
+import { CalendarClock, Headphones } from "lucide-react";
+import DemoCallsModal from "@/components/demo-calls/demo-calls-modal";
 import Pricing from "@/components/pricing";
 import { motion } from "motion/react";
 import Link from "next/link";
@@ -16,6 +18,7 @@ import CurvedLoop from "@/components/shared/curved-text-marquee";
 import FoundingOffer from "@/components/founding-offer";
 
 export default function PricingContent() {
+  const [isDemoModalOpen, setIsDemoModalOpen] = useState(false);
   return (
     <main className="min-h-screen bg-bg relative overflow-hidden">
       {/* Hero Section */}
@@ -90,15 +93,30 @@ export default function PricingContent() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.25, delay: 0.3 }}
-              className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4 w-full sm:w-auto mx-auto"
+              className="flex flex-col sm:flex-row items-center justify-center gap-2.5 md:gap-3.5 px-4"
             >
               <Link
                 href="/book-a-call"
-                className="w-fit mx-auto inline-flex items-center justify-center gap-2 bg-brand text-white hover:text-brand font-semibold px-5 py-2.5 rounded-xl hover:bg-transparent border-2 border-brand transition-all duration-200 shadow-md hover:shadow-lg group text-base md:text-lg text-center cursor-pointer"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brand text-white font-semibold text-base sm:text-lg md:text-xl px-5 py-2.25 sm:px-6 sm:py-2.75 rounded-xl border-2 border-brand transition-all duration-300 shadow-md hover:shadow-lg hover:border-accent hover:bg-accent hover:-translate-y-0.5 group cursor-pointer text-center"
               >
-                Talk to an Expert
-                <CalendarClock className="w-4 h-4" />
+                <span className="mt-px">Book a Free Audit</span>
+                <CalendarClock
+                  size={18}
+                  className="sm:w-5 sm:h-5"
+                  strokeWidth={2.5}
+                />
               </Link>
+              <button
+                onClick={() => setIsDemoModalOpen(true)}
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-transparent border-2 border-brand hover:border-accent hover:text-accent text-brand font-semibold text-base sm:text-lg md:text-xl px-5 py-2.25 sm:px-6 sm:py-2.75 rounded-xl transition-all duration-300 shadow-md hover:shadow-lg hover:-translate-y-0.5 group cursor-pointer text-center"
+              >
+                <Headphones
+                  size={18}
+                  className="sm:w-5 sm:h-5"
+                  strokeWidth={2.5}
+                />
+                <span className="mt-px">Hear the AI in Action</span>
+              </button>
             </motion.div>
           </div>
           <motion.div
@@ -145,6 +163,12 @@ export default function PricingContent() {
 
       {/* FAQs Section */}
       <Faq className="bg-surface" faqs={pricingFaqs} />
+
+      {/* Demo Calls Modal */}
+      <DemoCallsModal
+        isOpen={isDemoModalOpen}
+        onClose={() => setIsDemoModalOpen(false)}
+      />
     </main>
   );
 }

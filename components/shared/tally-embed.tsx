@@ -10,7 +10,7 @@ interface TallyEmbedProps {
 
 export default function TallyEmbed({
   formId = "Meq9M8",
-  title = "Book a Call",
+  title = "Book a Free Audit",
   height,
 }: TallyEmbedProps) {
   useEffect(() => {

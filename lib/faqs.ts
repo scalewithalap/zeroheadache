@@ -201,9 +201,10 @@ export const faqSections: FaqSection[] = [
     icon: "AudioLines",
     faqs: [
       {
-        question: "Does the AI sound robotic or artificial on phone calls?",
+        question:
+          "Does the AI assistant sound robotic or artificial on phone calls?",
         answer:
-          "No. We use voice synthesis to provide the natural cadence of a trained receptionist. Most callers do not distinguish the AI from a human.",
+          "No. We use voice synthesis to provide the natural cadence of a trained receptionist. Most callers do not distinguish the AI from a human. You can hear the demo call recordings by clicking the 'Hear the AI in Action' button.",
       },
       {
         question: "How many languages does the AI support?",
@@ -274,7 +275,7 @@ export const faqSections: FaqSection[] = [
       {
         question: "What is your SLA commitment?",
         answer:
-          "Every call is answered within seconds when a contracted line is available. We back our service with a Zero Risk Commitment: 99% uptime, dedicated support, weekly performance reports, and month-to-month billing with no contracts. If you are ever unsatisfied, you can cancel anytime with zero penalties.",
+          "Every call is answered within seconds when a contracted line is available. We back our service with a Zero Risk guarantee: no contracts, cancel anytime, 99% uptime backed by weekly proof, and month-to-month billing.",
       },
       {
         question: "Who owns the data captured during conversations?",

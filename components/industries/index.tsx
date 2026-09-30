@@ -9,14 +9,17 @@ import {
   CircleCheckBig,
   ExternalLink,
   ArrowRight,
+  Headphones,
 } from "lucide-react";
 import { motion, AnimatePresence } from "motion/react";
+import DemoCallsModal from "@/components/demo-calls/demo-calls-modal";
 
 import { industries } from "@/lib/industries";
 import { caseStudies } from "@/lib/case-studies";
 
 export default function IndustryCarousel() {
   const [activeIdx, setActiveIdx] = useState(0);
+  const [isDemoModalOpen, setIsDemoModalOpen] = useState(false);
   const currentIndustry = industries[activeIdx];
   const caseStudy = caseStudies.find(
     (c) => c.vertical.toLowerCase().replaceAll(" ", "-") === currentIndustry.id,
@@ -233,19 +236,26 @@ export default function IndustryCarousel() {
           </AnimatePresence>
         </motion.div>
 
-        {/* Link to /industries */}
+        {/* Listen to Demo Calls CTA */}
         <motion.div
           initial={{ opacity: 0, y: 15 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          transition={{ duration: 0.4, delay: 0.35 }}
-          className="mt-3 md:mt-6 text-center"
+          transition={{ duration: 0.4, delay: 0.25 }}
+          className="mt-4 md:mt-6 flex flex-col sm:flex-row items-center justify-center gap-2.5 md:gap-3.5"
         >
+          <button
+            onClick={() => setIsDemoModalOpen(true)}
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brand text-white font-semibold text-base sm:text-lg md:text-xl px-5 py-2.25 sm:px-6 sm:py-2.75 rounded-xl border-2 border-brand transition-all duration-300 shadow-md hover:shadow-lg hover:border-accent hover:bg-accent hover:-translate-y-0.5 group cursor-pointer text-center"
+          >
+            <Headphones className="w-4 h-4 md:w-5 md:h-5" />
+            <span>Hear the AI in Action</span>
+          </button>
           <Link
             href="/industries"
-            className="inline-flex items-center gap-1.25 md:gap-2 text-sm md:text-lg font-sans font-semibold text-brand hover:text-accent transition-colors group cursor-pointer"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-surface border-2 border-brand hover:border-accent hover:text-accent text-brand font-semibold text-base sm:text-lg md:text-xl px-5 py-2.25 sm:px-6 sm:py-2.75 rounded-xl transition-all duration-300 shadow-md hover:shadow-lg hover:-translate-y-0.5 group cursor-pointer text-center"
           >
-            Explore all the Industries We Serve
+            Explore Industries that We Serve
             <ArrowRight
               className="w-4 h-4 md:w-5 md:h-5 transition-transform group-hover:translate-x-1"
               strokeWidth={2.25}
@@ -253,6 +263,13 @@ export default function IndustryCarousel() {
           </Link>
         </motion.div>
       </div>
+
+      {/* Demo Calls Modal */}
+      <DemoCallsModal
+        isOpen={isDemoModalOpen}
+        onClose={() => setIsDemoModalOpen(false)}
+        initialIndustryId={currentIndustry.id}
+      />
     </section>
   );
 }

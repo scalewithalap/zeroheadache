@@ -342,3 +342,120 @@ h6 {
   -ms-overflow-style: none; /* IE and Edge */
   scrollbar-width: none; /* Firefox */
 }
+
+/* === Demo Calls Orb Animations === */
+@keyframes orb-rotate-1 {
+  0% {
+    transform: translate(-10%, -10%) rotate(0deg) scale(1.06);
+  }
+  33% {
+    transform: translate(8%, -6%) rotate(120deg) scale(1.15);
+  }
+  66% {
+    transform: translate(-6%, 10%) rotate(240deg) scale(0.96);
+  }
+  100% {
+    transform: translate(-10%, -10%) rotate(360deg) scale(1.06);
+  }
+}
+
+@keyframes orb-rotate-2 {
+  0% {
+    transform: translate(10%, 8%) rotate(0deg) scale(1.1);
+  }
+  33% {
+    transform: translate(-8%, 10%) rotate(-120deg) scale(0.94);
+  }
+  66% {
+    transform: translate(8%, -10%) rotate(-240deg) scale(1.14);
+  }
+  100% {
+    transform: translate(10%, 8%) rotate(-360deg) scale(1.1);
+  }
+}
+
+@keyframes orb-rotate-3 {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+  50% {
+    transform: rotate(180deg) scale(1.08);
+  }
+  100% {
+    transform: rotate(360deg) scale(1);
+  }
+}
+
+@keyframes orb-pulse-glow {
+  0%,
+  100% {
+    opacity: 0.4;
+    transform: scale(0.98);
+  }
+  50% {
+    opacity: 0.75;
+    transform: scale(1.05);
+  }
+}
+
+@keyframes waveform-bounce {
+  0%,
+  100% {
+    height: 4px;
+  }
+  50% {
+    height: 14px;
+  }
+}
+
+.waveform-bar-1 {
+  animation: waveform-bounce 0.8s ease-in-out infinite;
+}
+.waveform-bar-2 {
+  animation: waveform-bounce 0.8s ease-in-out 0.2s infinite;
+}
+.waveform-bar-3 {
+  animation: waveform-bounce 0.8s ease-in-out 0.4s infinite;
+}
+
+.orb-layer-1 {
+  animation: orb-rotate-1 18s ease-in-out infinite;
+  will-change: transform;
+}
+
+.orb-layer-2 {
+  animation: orb-rotate-2 22s ease-in-out infinite;
+  will-change: transform;
+}
+
+.orb-layer-3 {
+  animation: orb-rotate-3 26s linear infinite;
+  will-change: transform;
+}
+
+/* Playing state accelerates and intensifies saturation */
+[data-playing="true"] .orb-layer-1 {
+  animation-duration: 5s;
+}
+[data-playing="true"] .orb-layer-2 {
+  animation-duration: 6s;
+}
+[data-playing="true"] .orb-layer-3 {
+  animation-duration: 7s;
+}
+[data-playing="true"] .orb-glow-container {
+  animation: orb-pulse-glow 2s ease-in-out infinite;
+}
+[data-playing="true"] .orb-canvas-wrapper {
+  filter: saturate(1.4) brightness(1.1);
+  transform: scale(1.03);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .orb-layer-1,
+  .orb-layer-2,
+  .orb-layer-3,
+  .orb-glow-container {
+    animation: none !important;
+  }
+}

@@ -196,14 +196,13 @@ export default function Hero() {
                 href="/book-a-call"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brand text-white font-semibold text-base sm:text-lg md:text-xl px-5 py-2.25 sm:px-6 sm:py-2.75 rounded-xl border-2 border-brand transition-all duration-300 shadow-md hover:shadow-lg hover:border-accent hover:bg-accent hover:-translate-y-0.5 group cursor-pointer text-center"
               >
-                <span className="mt-px">Book a Discovery Call</span>
+                <span className="mt-px">Book a Free Audit</span>
                 <CalendarClock
                   size={18}
                   className="sm:w-5 sm:h-5"
                   strokeWidth={2.5}
                 />
               </Link>
-
               <Link
                 href="/try-our-ai"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-surface border-2 border-brand hover:border-accent hover:text-accent text-brand font-semibold text-base sm:text-lg md:text-xl px-5 py-2.25 sm:px-6 sm:py-2.75 rounded-xl transition-all duration-300 shadow-md hover:shadow-lg hover:-translate-y-0.5 group cursor-pointer text-center"

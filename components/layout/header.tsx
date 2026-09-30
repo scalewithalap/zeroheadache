@@ -327,21 +327,13 @@ export default function Navbar() {
             })}
           </nav>
 
-          {/* Desktop Actions */}
+          {/* Desktop CTA */}
           <div className="hidden md:flex items-center gap-3">
-            <Link
-              href="/try-our-ai"
-              className="items-center inline-flex justify-center gap-1.5 bg-transparent text-brand hover:bg-brand hover:text-white font-semibold text-base px-4 py-1.5 rounded-xl border-2 border-brand transition-all duration-200 shadow-sm cursor-pointer"
-            >
-              <PhoneIncoming className="w-4 h-4 mt-0.5" />
-              Try Our AI
-            </Link>
-            {/* CTA */}
             <Link
               href="/book-a-call"
               className="inline-flex items-center justify-center gap-1.5 bg-brand text-white font-semibold text-base px-4 py-1.5 rounded-xl hover:bg-transparent hover:text-brand border-2 border-brand transition-all duration-200 shadow-md group cursor-pointer"
             >
-              Book a Call
+              Book a Free Audit
               <ArrowRight className="w-5 h-5 transition-transform duration-200 group-hover:translate-x-1" />
             </Link>
           </div>
@@ -377,7 +369,7 @@ export default function Navbar() {
                 onClick={() => setIsMobileMenuOpen(false)}
                 className="flex-1 flex items-center justify-center gap-1.5 bg-brand text-white border-2 border-brand py-2.25 px-2.75 rounded-xl font-semibold text-md sm:text-lg whitespace-nowrap"
               >
-                Book a Call
+                Book a Free Audit
                 <ArrowRight className="w-4.5 h-4.5" strokeWidth={2.5} />
               </Link>
               <Link

@@ -4,26 +4,30 @@ import { useState, useEffect } from "react";
 import Image from "next/image";
 import { motion, AnimatePresence } from "motion/react";
 import {
-  PhoneIncoming,
   Ear,
   CircleCheckBig,
   BotMessageSquare,
+  Headphones,
+  PhoneOutgoing,
 } from "lucide-react";
+import DemoCallsModal from "@/components/demo-calls/demo-calls-modal";
 import { TrustLine } from "@/components/shared/trust-line";
 import TestimonialsSection from "@/components/testimonials";
 import Faq from "@/components/faq";
 import { tryOurAiFaqs } from "@/lib/faqs";
 import ComparisonTable from "@/components/comparison";
+import Link from "next/link";
 
 const DEMO_IMAGES = [
-  "https://images.pexels.com/photos/4254162/pexels-photo-4254162.jpeg?auto=compress&cs=tinysrgb&w=800",
-  "https://images.pexels.com/photos/5463575/pexels-photo-5463575.jpeg?auto=compress&cs=tinysrgb&w=800",
-  "https://images.pexels.com/photos/37704251/pexels-photo-37704251.jpeg?auto=compress&cs=tinysrgb&w=800",
-  "https://images.pexels.com/photos/32055757/pexels-photo-32055757.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "https://images.pexels.com/photos/12932359/pexels-photo-12932359.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "https://images.pexels.com/photos/7812853/pexels-photo-7812853.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "https://images.pexels.com/photos/5025669/pexels-photo-5025669.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "https://images.pexels.com/photos/8986038/pexels-photo-8986038.jpeg?auto=compress&cs=tinysrgb&w=800",
 ];
 
 export default function TryOurAiContent() {
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
+  const [isDemoModalOpen, setIsDemoModalOpen] = useState(false);
 
   useEffect(() => {
     const interval = setInterval(() => {
@@ -33,7 +37,7 @@ export default function TryOurAiContent() {
   }, []);
 
   return (
-    <main className="min-h-screen bg-bg relative flex flex-col items-center w-full z-10">
+    <main className="min-h-screen bg-bg relative flex flex-col items-center w-full">
       {/* Background Gradients */}
       <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
         <div className="absolute top-[-20%] left-[-10%] w-[60%] h-[60%] rounded-full bg-accent-3/30 filter blur-[150px] animate-glow-1" />
@@ -103,24 +107,27 @@ export default function TryOurAiContent() {
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.25, delay: 0.4 }}
-        className="w-full max-w-2xl mx-auto text-center px-2 md:px-0"
+        className="w-full max-w-4xl mx-auto text-center px-2 md:px-0 z-50"
       >
-        <a
-          href="tel:+14244607084"
-          className="inline-flex items-center justify-center gap-2.5 md:gap-3.5 bg-brand text-white font-semibold text-lg md:text-2xl py-2.5 px-5 md:px-8 md:py-4 rounded-xl border-2 border-brand transition-all duration-300 shadow-md hover:shadow-lg hover:border-accent hover:bg-accent hover:-translate-y-0.5 group cursor-pointer"
-        >
-          <PhoneIncoming className="md:w-6 md:h-6 w-4.5 h-4.5 text-white/90 shrink-0 group-hover:scale-110 transition-transform duration-200" />
-          <span>+1 (424) 460 7084</span>
-          <span className="text-[10px] md:text-xs font-sans font-bold bg-white/20 text-white px-2.5 py-0.5 md:py-1 rounded-full uppercase tracking-wider border border-white/20 shadow-xs shrink-0 flex items-center gap-1.5">
-            <span className="relative flex h-2 w-2">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
-              <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-400" />
-            </span>
-            Live 24/7
-          </span>
-        </a>
-        <p className="text-muted font-medium mt-4 text-xs md:text-sm mx-auto max-w-md leading-tight md:leading-snug">
-          Call from your mobile. It picks up in &lt;10 seconds. Available 24/7.
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-3 md:gap-3.5 w-full sm:w-auto">
+          <Link
+            href="tel:+14244607084"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brand text-white font-semibold text-base sm:text-lg md:text-xl px-5 py-2.25 sm:px-6 sm:py-2.75 rounded-xl border-2 border-brand transition-all duration-300 shadow-md hover:shadow-lg hover:border-accent hover:bg-accent hover:-translate-y-0.5 group cursor-pointer text-center"
+          >
+            <PhoneOutgoing className="sm:w-5 sm:h-5 w-4.5 h-4.5 text-white/90 shrink-0 group-hover:scale-110 transition-transform duration-200" />
+            <span className="mt-px">+1 (424) 460 7084</span>
+          </Link>
+          <button
+            onClick={() => setIsDemoModalOpen(true)}
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-transparent border-2 border-brand hover:border-accent hover:text-accent text-brand font-semibold text-base sm:text-lg md:text-xl px-5 py-2.25 sm:px-6 sm:py-2.75 rounded-xl transition-all duration-300 shadow-md hover:shadow-lg hover:-translate-y-0.5 group cursor-pointer text-center"
+          >
+            <Headphones size={18} className="sm:w-5 sm:h-5" strokeWidth={2.5} />
+            <span className="mt-px">Hear the AI in Action</span>
+          </button>
+        </div>
+        <p className="text-muted font-medium mt-4 text-xs md:text-sm mx-auto max-w-lg leading-tight md:leading-snug">
+          Call from your mobile. It picks up in &lt;10 seconds. It's live &
+          available 24/7.
           <br className="hidden md:inline" /> If you would not let it answer
           your phones, neither would we.
         </p>
@@ -330,6 +337,12 @@ export default function TryOurAiContent() {
 
       {/* Interactive FAQs Accordion */}
       <Faq faqs={tryOurAiFaqs} className="bg-surface -mt-54" />
+
+      {/* Demo Calls Modal */}
+      <DemoCallsModal
+        isOpen={isDemoModalOpen}
+        onClose={() => setIsDemoModalOpen(false)}
+      />
     </main>
   );
 }

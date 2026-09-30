@@ -247,10 +247,10 @@ export default function UseCases({ className }: UseCasesProps) {
                     <div className="pt-6 md:pt-8 hidden md:flex items-center gap-4 w-full mx-auto justify-center md:justify-start">
                       <Link
                         href="/book-a-call"
-                        aria-label="Book a call to discuss our AI systems"
+                        aria-label="Book a free audit to discuss our AI systems"
                         className="inline-flex items-center justify-center gap-1.5 bg-brand text-white font-semibold text-base md:text-lg px-4 py-1.5 md:px-6 md:py-1.75 rounded-xl hover:bg-transparent hover:text-brand border-2 border-brand transition-color duration-200 shadow-md cursor-pointer"
                       >
-                        Book a Discovery Call
+                        Book a Free Audit
                         <CalendarPlus className="w-3.5 h-3.5 md:w-4 md:h-4" />
                       </Link>
                       <Link
@@ -268,7 +268,7 @@ export default function UseCases({ className }: UseCasesProps) {
                     <div className="pt-6 md:pt-8 flex md:hidden items-center gap-4 w-full mx-auto justify-center md:justify-start">
                       <Link
                         href="/solutions"
-                        aria-label="Book a call to discuss our AI systems"
+                        aria-label="Book a free audit to discuss our AI systems"
                         className="inline-flex items-center justify-center gap-1.5 bg-brand text-white font-semibold text-base md:text-lg px-4 py-1.5 md:px-6 md:py-1.75 rounded-xl hover:bg-transparent hover:text-brand border-2 border-brand transition-color duration-200 shadow-md cursor-pointer"
                       >
                         Explore Solutions
@@ -338,7 +338,7 @@ export default function UseCases({ className }: UseCasesProps) {
           </div>
         </div>
 
-        {/* Zero Risk Commitment Callout */}
+        {/* Zero Risk Callout */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -351,14 +351,12 @@ export default function UseCases({ className }: UseCasesProps) {
               <ShieldCheck className="w-5.5 h-5.5 md:w-6 md:h-6" />
             </div>
             <p className="text-base md:text-lg text-main font-medium leading-tight md:leading-snug">
-              <span className="font-bold text-accent">
-                Zero Risk Commitment
-              </span>{" "}
-              — 99% uptime, weekly performance reports, dedicated support, and
-              month-to-month billing with the freedom to cancel anytime.{" "}
+              <span className="font-bold text-accent">Zero Risk</span> — No
+              contracts. Cancel anytime. 99% uptime backed by weekly proof, and
+              month-to-month billing.{" "}
               <Link
                 href="/legal/terms-of-service#service-levels"
-                aria-label="View Zero Risk Commitment terms"
+                aria-label="View Zero Risk terms"
                 className="inline-flex items-center text-brand font-medium underline gap-1.25 cursor-pointer"
               >
                 View Terms
@@ -383,7 +381,7 @@ export default function UseCases({ className }: UseCasesProps) {
             href="/solutions"
             className="inline-flex items-center gap-1.25 md:gap-2 text-sm md:text-lg font-sans font-semibold text-brand hover:text-accent transition-colors group cursor-pointer"
           >
-            Explore the AI Solutions & Systems We Offer
+            Explore the Solutions We Offer
             <ArrowRight
               className="w-4 h-4 md:w-5 md:h-5 transition-transform group-hover:translate-x-1"
               strokeWidth={2.25}

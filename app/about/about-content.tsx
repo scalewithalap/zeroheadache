@@ -10,6 +10,13 @@ import TestimonialsSection from "@/components/testimonials";
 import Link from "next/link";
 import CircularText from "@/components/shared/circular-text";
 import FounderNote from "@/components/founder";
+import {
+  DollarSign,
+  Headphones,
+  CalendarClock,
+  PhoneIncoming,
+} from "lucide-react";
+import DemoCallsModal from "@/components/demo-calls/demo-calls-modal";
 
 const ABOUT_IMAGES = [
   "https://images.pexels.com/photos/12932359/pexels-photo-12932359.jpeg?auto=compress&cs=tinysrgb&w=800",
@@ -20,6 +27,7 @@ const ABOUT_IMAGES = [
 
 export default function AboutContent() {
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
+  const [isDemoModalOpen, setIsDemoModalOpen] = useState(false);
 
   useEffect(() => {
     const interval = setInterval(() => {
@@ -115,12 +123,30 @@ export default function AboutContent() {
                 CRM. So business owners can focus on the actual work instead of
                 the phone.
               </p>
-              <Link
-                href="/pricing"
-                className="inline-block px-5 sm:px-6 py-2.5 sm:py-3 rounded-xl bg-brand text-white hover:text-brand border border-brand/50 font-sans text-sm sm:text-base tracking-wide font-semibold hover:bg-transparent transition-colors"
-              >
-                Explore Pricing
-              </Link>
+              <div className="flex flex-col sm:flex-row items-center justify-center gap-3 w-full sm:w-auto mt-2">
+                <Link
+                  href="/pricing"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brand text-white font-semibold text-sm sm:text-base md:text-lg px-5 py-2.25 sm:px-6 sm:py-2.75 rounded-xl border-2 border-brand transition-all duration-300 shadow-md hover:shadow-lg hover:border-accent hover:bg-accent hover:-translate-y-0.5 group cursor-pointer text-center"
+                >
+                  <span className="mt-px">Explore Pricing</span>
+                  <DollarSign
+                    size={18}
+                    className="sm:w-5 sm:h-5"
+                    strokeWidth={2.5}
+                  />
+                </Link>
+                <button
+                  onClick={() => setIsDemoModalOpen(true)}
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-transparent border-2 border-brand hover:border-accent hover:text-accent text-brand font-semibold text-sm sm:text-base md:text-lg px-5 py-2.25 sm:px-6 sm:py-2.75 rounded-xl transition-all duration-300 shadow-md hover:shadow-lg hover:-translate-y-0.5 group cursor-pointer text-center"
+                >
+                  <Headphones
+                    size={18}
+                    className="sm:w-5 sm:h-5"
+                    strokeWidth={2.5}
+                  />
+                  <span className="mt-px">Hear the AI in Action</span>
+                </button>
+              </div>
             </motion.div>
 
             {/* Sales Card Wrapper */}
@@ -159,12 +185,30 @@ export default function AboutContent() {
                   every job 24 hours a day. This eliminates the need for human
                   dispatchers and ensures no lead is lost to voicemail.
                 </p>
-                <Link
-                  href="/book-a-call"
-                  className="inline-block px-5 sm:px-6 py-2.5 sm:py-3 rounded-xl border border-success/50 hover:bg-transparent hover:text-success text-main font-sans text-sm sm:text-base font-semibold bg-success transition-colors"
-                >
-                  Book a Call
-                </Link>
+                <div className="flex flex-col sm:flex-row items-center justify-center gap-3 w-full sm:w-auto mt-2">
+                  <Link
+                    href="/book-a-call"
+                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-success text-main font-semibold text-sm sm:text-base md:text-lg px-5 py-2.25 sm:px-6 sm:py-2.75 rounded-xl border-2 border-success transition-all duration-300 shadow-md hover:shadow-lg hover:bg-transparent hover:text-success hover:-translate-y-0.5 group cursor-pointer text-center"
+                  >
+                    <span className="mt-px">Book a Free Audit</span>
+                    <CalendarClock
+                      size={18}
+                      className="sm:w-5 sm:h-5"
+                      strokeWidth={2.5}
+                    />
+                  </Link>
+                  <Link
+                    href="/try-our-ai"
+                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-accent-3 text-main font-semibold text-sm sm:text-base md:text-lg px-5 py-2.25 sm:px-6 sm:py-2.75 rounded-xl border-2 border-accent-3/50 hover:border-accent-3 hover:bg-transparent hover:text-accent-3 transition-all duration-300 shadow-md hover:shadow-lg hover:-translate-y-0.5 group cursor-pointer text-center"
+                  >
+                    <span className="mt-px">Talk to Our AI</span>
+                    <PhoneIncoming
+                      size={18}
+                      className="sm:w-5 sm:h-5"
+                      strokeWidth={2.5}
+                    />
+                  </Link>
+                </div>
               </motion.div>
             </div>
           </div>
@@ -256,6 +300,12 @@ export default function AboutContent() {
       <Faq
         faqs={aboutFaqs}
         className="bg-surface mt-0 border-t border-border"
+      />
+
+      {/* Demo Calls Modal */}
+      <DemoCallsModal
+        isOpen={isDemoModalOpen}
+        onClose={() => setIsDemoModalOpen(false)}
       />
     </main>
   );

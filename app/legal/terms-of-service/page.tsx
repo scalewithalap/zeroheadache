@@ -146,11 +146,10 @@ export default function TermsOfServicePage() {
             </h3>
             <p className="text-sm">
               Every call is answered within seconds while a contracted call line
-              is available. We back our service with a Zero Risk Commitment: 99%
-              uptime, dedicated support, weekly performance reports, and
-              month-to-month billing with no long-term contracts. If you are
-              ever unsatisfied, you can cancel at any time with no penalties or
-              exit fees.
+              is available. We back our service with a Zero Risk guarantee: no
+              contracts, cancel anytime, 99% uptime backed by weekly proof, and
+              month-to-month billing. The operational standards below spell out
+              exactly what each of those points means.
             </p>
           </div>
 
@@ -562,8 +561,8 @@ export default function TermsOfServicePage() {
             Ireland, or South Africa, the laws of England and Wales), without
             regard to conflict of laws principles. Any dispute arising out of or
             in connection with these Terms shall be resolved by mutual
-            confidential commercial arbitration or within the competent courts of
-            the applicable jurisdiction.
+            confidential commercial arbitration or within the competent courts
+            of the applicable jurisdiction.
           </p>
         </div>
 

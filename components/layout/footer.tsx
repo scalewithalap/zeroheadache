@@ -111,7 +111,7 @@ export default function Footer() {
               href="/book-a-call"
               className="flex-1 sm:flex-initial inline-flex items-center hover:scale-105 justify-center gap-1.5 bg-brand text-white font-semibold px-3.5 sm:px-6 py-2.5 rounded-xl transition-all duration-200 shadow-md group cursor-pointer text-base md:text-lg whitespace-nowrap"
             >
-              Book a Call
+              Book a Free Audit
               <CalendarClock className="w-4 h-4 transition-transform duration-300 group-hover:rotate-12 group-hover:scale-110" />
             </Link>
             <Link

@@ -618,7 +618,7 @@ export default function RoiCalculator({ className }: { className?: string }) {
                       href="/book-a-call"
                       className="w-full sm:w-fit whitespace-nowrap text-sm sm:text-md inline-flex items-center justify-center bg-white text-zinc-950 hover:bg-zinc-100 transition-all duration-300 font-bold px-4 sm:px-5 py-2.5 rounded-xl cursor-pointer hover:-translate-y-0.5 shadow-[0_0_20px_rgba(255,255,255,0.15)] hover:shadow-[0_0_25px_rgba(255,255,255,0.25)] text-center"
                     >
-                      Book a Call
+                      Book a Free Audit
                     </Link>
                   )}
                 </div>

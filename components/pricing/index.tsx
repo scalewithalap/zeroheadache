@@ -213,9 +213,7 @@ export default function Pricing() {
                         </b>
                       </>
                     ) : (
-                      <b className="text-main font-bold">
-                        {plan.regularSetup}
-                      </b>
+                      <b className="text-main font-bold">{plan.regularSetup}</b>
                     )}
                     <span className="text-main/85 text-xs md:text-sm block mt-0.5 leading-snug">
                       Covers a new dedicated local number, business knowledge
@@ -312,7 +310,7 @@ export default function Pricing() {
           ))}
         </div>
 
-        {/* Zero Risk Commitment */}
+        {/* Zero Risk */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -324,12 +322,11 @@ export default function Pricing() {
             <ShieldCheck className="w-6 h-6 text-brand shrink-0 mt-1" />
             <div>
               <p className="text-lg sm:text-2xl font-serif font-bold text-brand mb-2">
-                Zero Risk Commitment
+                Zero Risk
               </p>
               <p className="text-base sm:text-lg text-main font-medium leading-tight mt-1">
-                Every plan includes 99% uptime, weekly performance reports,
-                dedicated support, and month-to-month billing. If you're ever
-                unsatisfied, you can cancel anytime with zero penalties.{" "}
+                No contracts. Cancel anytime with zero penalties. Month-to-month
+                billing. 99% uptime backed by weekly proof.{" "}
                 <Link
                   href="/legal/terms-of-service#service-levels"
                   target="_blank"
@@ -463,9 +460,11 @@ export default function Pricing() {
                 Built for local service businesses.
               </p>
               <p className="text-xs sm:text-sm text-muted mt-1">
-                Zero Headache is built for local service businesses with{" "}
+                Zero Headache is built for local service businesses in these 6
+                industries:{" "}
                 <b className="text-main">
-                  25 or fewer employees or technicians
+                  Foundation Repair, Basement Waterproofing, Packers & Movers,
+                  Tree Services, Garage Door Repair, and Pool Services
                 </b>
                 . We exclusively service businesses located in the{" "}
                 <b className="text-main">
@@ -476,9 +475,9 @@ export default function Pricing() {
                 <Link
                   href="/book-a-call"
                   target="_blank"
-                  className="underline font-semibold hover:text-brand inline-flex items-center gap-1"
+                  className="underline font-semibold text-main hover:text-brand inline-flex items-center gap-1"
                 >
-                  book a discovery call
+                  book an audit
                 </Link>
                 .
               </p>

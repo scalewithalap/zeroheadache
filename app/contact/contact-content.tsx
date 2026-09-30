@@ -1,6 +1,6 @@
 "use client";
 
-import React from "react";
+import React, { useState } from "react";
 import { motion } from "motion/react";
 import TestimonialsSection from "@/components/testimonials";
 import CircularText from "@/components/shared/circular-text";
@@ -9,9 +9,11 @@ import FounderNote from "@/components/founder";
 import Link from "next/link";
 import { contactFaqs } from "@/lib/faqs";
 import { TrustLine } from "@/components/shared/trust-line";
-import { CalendarClock } from "lucide-react";
+import { CalendarClock, Headphones, PhoneIncoming } from "lucide-react";
+import DemoCallsModal from "@/components/demo-calls/demo-calls-modal";
 
 export default function ContactContent() {
+  const [isDemoModalOpen, setIsDemoModalOpen] = useState(false);
   return (
     <main className="min-h-screen bg-bg relative overflow-hidden">
       <section className="relative z-10 pt-22 pb-10 md:pb-20 md:pt-32">
@@ -68,8 +70,8 @@ export default function ContactContent() {
               </span>
               <span className="hidden sm:inline">
                 Speak with our AI receptionist to test the voice and the latency
-                yourself. Want a human instead? Email or book a call and we will
-                get back to you as soon as possible.
+                yourself. Want a human instead? Email or book a free audit and
+                we will get back to you as soon as possible.
               </span>
             </motion.p>
 
@@ -92,12 +94,30 @@ export default function ContactContent() {
                 Ask for a callback or call our AI receptionist directly from
                 your mobile. It picks up in &lt;10 seconds.
               </p>
-              <Link
-                href="/try-our-ai"
-                className="inline-block px-5 sm:px-6 py-2.5 sm:py-3 rounded-xl bg-brand text-white hover:text-brand border border-brand/50 font-sans text-base md:text-lg font-semibold hover:bg-transparent transition-colors"
-              >
-                Talk to Our AI
-              </Link>
+              <div className="flex flex-col sm:flex-row items-center justify-center gap-3 w-full sm:w-auto">
+                <Link
+                  href="/try-our-ai"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brand text-white font-semibold text-sm sm:text-base md:text-lg px-5 py-2.25 sm:px-6 sm:py-2.75 rounded-xl border-2 border-brand transition-all duration-300 shadow-md hover:shadow-lg hover:border-accent hover:bg-accent hover:-translate-y-0.5 group cursor-pointer text-center"
+                >
+                  <span className="mt-px">Talk to Our AI</span>
+                  <PhoneIncoming
+                    size={18}
+                    className="sm:w-5 sm:h-5"
+                    strokeWidth={2.5}
+                  />
+                </Link>
+                <button
+                  onClick={() => setIsDemoModalOpen(true)}
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-transparent border-2 border-brand hover:border-accent hover:text-accent text-brand font-semibold text-sm sm:text-base md:text-lg px-5 py-2.25 sm:px-6 sm:py-2.75 rounded-xl transition-all duration-300 shadow-md hover:shadow-lg hover:-translate-y-0.5 group cursor-pointer text-center"
+                >
+                  <Headphones
+                    size={18}
+                    className="sm:w-5 sm:h-5"
+                    strokeWidth={2.5}
+                  />
+                  <span className="mt-px">Hear the AI in Action</span>
+                </button>
+              </div>
             </motion.div>
 
             {/* Sales Card Wrapper */}
@@ -138,16 +158,16 @@ export default function ContactContent() {
                   <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-2.5 sm:gap-4 w-full">
                     <Link
                       href="mailto:hello@zeroheadache.co"
-                      className="inline-block px-5 sm:px-6 py-2.5 sm:py-3 rounded-xl border border-success/50 hover:bg-transparent hover:text-success text-main font-sans text-base md:text-lg font-semibold bg-success transition-colors text-center"
+                      target="_blank"
+                      className="inline-block px-5 sm:px-6 py-2.5 sm:py-3 rounded-xl border-2 border-success/50 hover:bg-transparent hover:text-success text-main font-sans text-sm sm:text-base md:text-lg font-semibold bg-success transition-colors text-center"
                     >
                       hello@zeroheadache.co
                     </Link>
                     <Link
                       href="/book-a-call"
-                      target="_blank"
-                      className="inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-2.5 sm:py-3 rounded-xl border border-accent-3/50 hover:bg-transparent hover:text-accent-3 text-main font-sans text-base md:text-lg font-semibold bg-accent-3 transition-colors text-center"
+                      className="inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-2.5 sm:py-3 rounded-xl border-2 border-accent-3/50 hover:bg-transparent hover:text-accent-3 text-main font-sans text-sm sm:text-base md:text-lg font-semibold bg-accent-3 transition-colors text-center"
                     >
-                      Book a Call
+                      Book an Audit
                       <CalendarClock className="w-4 h-4" />
                     </Link>
                   </div>
@@ -206,6 +226,12 @@ export default function ContactContent() {
 
       {/* Interactive FAQs Accordion */}
       <Faq faqs={contactFaqs} className="bg-surface mt-0" />
+
+      {/* Demo Calls Modal */}
+      <DemoCallsModal
+        isOpen={isDemoModalOpen}
+        onClose={() => setIsDemoModalOpen(false)}
+      />
     </main>
   );
 }

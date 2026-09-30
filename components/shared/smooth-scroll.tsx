@@ -32,6 +32,9 @@ export default function SmoothScroll({
         wheelMultiplier: 1.0,
       });
 
+      // Expose to window so modals/overlays can freeze background scrolling
+      (window as unknown as { __lenis?: Lenis }).__lenis = lenis;
+
       function raf(time: number) {
         if (lenis) {
           lenis.raf(time);
@@ -99,6 +102,7 @@ export default function SmoothScroll({
       cancelAnimationFrame(animationFrameId);
       if (lenis) {
         lenis.destroy();
+        delete (window as unknown as { __lenis?: Lenis }).__lenis;
       }
     };
   }, []);

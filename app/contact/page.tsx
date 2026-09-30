@@ -4,14 +4,14 @@ import ContactContent from "./contact-content";
 export const metadata: Metadata = {
   title: "Contact — Zero Headache",
   description:
-    "Get in touch with Zero Headache. Reach us at hello@zeroheadache.co or book a discovery call to see how we can answer, qualify, and book every inbound lead for your business.",
+    "Get in touch with Zero Headache. Reach us at hello@zeroheadache.co or book a free audit to see how we can answer, qualify, and book every inbound lead for your business.",
   alternates: {
     canonical: "/contact",
   },
   openGraph: {
     title: "Contact — Zero Headache",
     description:
-      "Get in touch with Zero Headache. Reach us at hello@zeroheadache.co or book a discovery call.",
+      "Get in touch with Zero Headache. Reach us at hello@zeroheadache.co or book a free audit.",
     url: "https://zeroheadache.co/contact",
     siteName: "Zero Headache",
     locale: "en_US",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Contact — Zero Headache",
     description:
-      "Get in touch with Zero Headache. Reach us at hello@zeroheadache.co or book a discovery call.",
+      "Get in touch with Zero Headache. Reach us at hello@zeroheadache.co or book a free audit.",
   },
 };
 

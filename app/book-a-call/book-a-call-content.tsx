@@ -43,10 +43,10 @@ export default function BookACallContent() {
               type: "spring",
               bounce: 0.3,
             }}
-            className="text-5xl ml-2 sm:text-6xl md:text-8xl font-serif text-main leading-12.5 sm:leading-tight md:leading-25 tracking-tight md:tracking-[-3.5px] mb-3 md:mb-6 italic mx-auto"
+            className="text-5xl ml-2 sm:text-6xl md:text-8xl font-serif text-main leading-12.5 sm:leading-tight md:leading-20.5 tracking-tight md:tracking-[-3.5px] mb-3 md:mb-6 italic mx-auto"
           >
-            Find Where You're{" "}
-            <span className="text-gradient-underline">Losing Leads.</span>
+            Every Missed Call{" "}
+            <span className="text-gradient-underline">Is a Lost Job.</span>
           </motion.h1>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -57,19 +57,17 @@ export default function BookACallContent() {
               type: "spring",
               bounce: 0.3,
             }}
-            className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-6xl leading-tight md:leading-snug"
+            className="text-base sm:text-lg md:text-xl text-main font-medium mx-auto max-w-5xl leading-tight md:leading-snug"
           >
             <span className="block sm:hidden">
-              We map your lead flow end to end & show you exactly where leads
-              are slipping through. Then we show you what a personalised AI
-              front desk would capture instead. No pressure & no obligations.
+              We'll show you how many calls you're losing each month, what it
+              costs you, and how to stop it. Free call, no obligations.
             </span>
             <span className="hidden sm:inline">
-              We map your current lead flow end to end, from your ads and
-              website to your phone, your inbox, and your CRM, and show you
-              exactly where leads are slipping through. Then we show you what a
-              personalised AI front desk would capture instead. No pressure & no
-              obligations.
+              Most service businesses lose 30–40% of inbound calls to voicemail.
+              We'll show you how many you're losing each month, what that costs
+              you in real revenue, and how to capture every one of them
+              automatically. Free call, no obligations.
             </span>
           </motion.p>
 
@@ -78,7 +76,7 @@ export default function BookACallContent() {
 
         {/* Tally Form Section (Full Width, centered) */}
         <div className="w-full max-w-6xl mx-auto relative z-10">
-          <TallyEmbed formId="Meq9M8" title="Book a Call" height={520} />
+          <TallyEmbed formId="Meq9M8" title="Book a Free Audit" height={520} />
         </div>
       </div>
 
@@ -104,23 +102,21 @@ export default function BookACallContent() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-50px" }}
               transition={{ duration: 0.25, delay: 0.15 }}
-              className="italic text-4xl sm:text-5xl md:text-6xl text-main mb-2.5 md:mb-3.5 leading-9.5 md:leading-none ml-2 tracking-[-0.5]"
+              className="italic text-4xl sm:text-5xl md:text-6xl text-main mb-2.5 md:mb-3.5 leading-9.5 md:leading-none ml-5 tracking-[-0.5]"
             >
-              What We Map Out{" "}
-              <span className="text-gradient-underline">
-                On the Infra Review?
-              </span>
+              Here's What We Cover{" "}
+              <span className="text-gradient-underline">in the Call.</span>
             </motion.h3>
             <motion.p
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-50px" }}
               transition={{ duration: 0.25, delay: 0.2 }}
-              className="text-base md:text-lg leading-tight text-muted md:leading-snug font-medium mx-auto max-w-4xl"
+              className="text-base md:text-lg leading-tight text-muted md:leading-snug font-medium mx-auto max-w-3xl"
             >
-              We map your intake channels & CRM, then build a custom AI that
-              uses your existing tools to answer inquiries and book
-              appointments.
+              In the discovery call, we'll show you exactly how much revenue
+              your missed calls cost you, and what it looks like to stop losing
+              it.
             </motion.p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6 w-full mb-8">
@@ -133,11 +129,12 @@ export default function BookACallContent() {
               </div>
               <div className="transform group-hover:translate-x-1 transition-transform duration-500">
                 <h4 className="italic text-2xl md:text-3xl font-serif font-bold text-brand mb-1.5 md:mb-2 group-hover:text-brand transition-colors duration-300">
-                  Identify the drop-off.
+                  Count the lost revenue.
                 </h4>
                 <p className="text-sm sm:text-base text-muted font-medium leading-tight md:leading-snug">
-                  Calculate exactly how much revenue you lose to voicemails and
-                  missed calls each month.
+                  We pull your call volume, missed-call rate, and average job
+                  value to calculate what missed or unanswered calls cost you
+                  each month.
                 </p>
               </div>
             </div>
@@ -151,11 +148,12 @@ export default function BookACallContent() {
               </div>
               <div className="transform group-hover:translate-x-1 transition-transform duration-500">
                 <h4 className="italic text-2xl md:text-3xl font-serif font-bold text-accent mb-1.5 md:mb-2 group-hover:text-accent transition-colors duration-300">
-                  Map the infrastructure.
+                  Design the capture system.
                 </h4>
                 <p className="text-sm sm:text-base text-muted font-medium leading-tight md:leading-snug">
-                  Build the exact inbound routing, automated follow-ups & CRM
-                  syncs required for your business.
+                  We map your phone routing, CRM, and follow-up flow, then show
+                  you where an AI front desk plugs in without changing your
+                  existing tools.
                 </p>
               </div>
             </div>
@@ -169,11 +167,11 @@ export default function BookACallContent() {
               </div>
               <div className="transform group-hover:translate-x-1 transition-transform duration-500">
                 <h4 className="italic text-2xl md:text-3xl font-serif font-bold text-success-dark mb-1.5 md:mb-2 group-hover:text-success-dark transition-colors duration-300">
-                  Compare the margins.
+                  See the payback.
                 </h4>
                 <p className="text-sm sm:text-base text-muted font-medium leading-tight md:leading-snug">
-                  Review the cost difference between human dispatchers and
-                  automated intake.
+                  Side-by-side comparison: what you spend now on missed calls
+                  vs. what it costs to answer every one of them with AI.
                 </p>
               </div>
             </div>
@@ -183,12 +181,12 @@ export default function BookACallContent() {
           <div className="flex md:items-center justify-center gap-2 text-left text-base md:text-lg leading-tight md:leading-snug text-muted font-medium px-4 md:text-center">
             <CircleQuestionMark className="w-4 h-4 text-brand shrink-0" />
             <span>
-              Want other ways to contact us? Then check out{" "}
+              Prefer email or chat?{" "}
               <Link
                 href="/contact"
                 className="text-main hover:text-brand transition-colors underline decoration-brand/70 underline-offset-4"
               >
-                this page
+                Reach us here
               </Link>
               .
             </span>

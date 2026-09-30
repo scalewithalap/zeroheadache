@@ -1,9 +1,11 @@
 "use client";
 
+import React, { useState } from "react";
 import { TrustLine } from "@/components/shared/trust-line";
 import Link from "next/link";
 import { motion } from "motion/react";
-import { CalendarClock } from "lucide-react";
+import { CalendarClock, Headphones } from "lucide-react";
+import DemoCallsModal from "@/components/demo-calls/demo-calls-modal";
 
 import TestimonialsSection from "@/components/testimonials";
 import ChannelsGrid from "@/components/channels";
@@ -13,6 +15,7 @@ import { integrationsFaqs } from "@/lib/faqs";
 import CircularText from "@/components/shared/circular-text";
 
 export default function IntegrationsContent() {
+  const [isDemoModalOpen, setIsDemoModalOpen] = useState(false);
   const scrollToSection = (
     e: React.MouseEvent<HTMLAnchorElement>,
     id: string,
@@ -25,7 +28,7 @@ export default function IntegrationsContent() {
   };
 
   return (
-    <main className="min-h-screen flex flex-col w-full relative bg-bg overflow-hidden items-center z-10">
+    <main className="min-h-screen flex flex-col w-full relative bg-bg overflow-hidden items-center">
       <section className="relative z-10 pt-22 pb-14 md:pb-20 md:pt-32 w-full">
         {/* Background Gradients */}
         <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
@@ -99,15 +102,31 @@ export default function IntegrationsContent() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.25, delay: 0.3 }}
-              className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4 w-full sm:w-auto mx-auto pt-0.5 md:pt-1"
+              className="flex flex-col sm:flex-row items-center justify-center gap-2.5 md:gap-3.5 px-4"
             >
               <Link
                 href="/book-a-call"
-                className="w-fit mx-auto inline-flex items-center justify-center gap-2 bg-brand text-white hover:text-brand font-semibold px-5 py-2.5 rounded-xl hover:bg-transparent border-2 border-brand transition-all duration-200 shadow-md hover:shadow-lg group text-base md:text-lg text-center cursor-pointer"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brand text-white font-semibold text-base sm:text-lg md:text-xl px-5 py-2.25 sm:px-6 sm:py-2.75 rounded-xl border-2 border-brand transition-all duration-300 shadow-md hover:shadow-lg hover:border-accent hover:bg-accent hover:-translate-y-0.5 group cursor-pointer text-center"
               >
-                Book a Call
-                <CalendarClock className="w-4 h-4" />
+                <span className="mt-px">Book a Free Audit</span>
+                <CalendarClock
+                  size={18}
+                  className="sm:w-5 sm:h-5"
+                  strokeWidth={2.5}
+                />
               </Link>
+
+              <button
+                onClick={() => setIsDemoModalOpen(true)}
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-transparent border-2 border-brand hover:border-accent hover:text-accent text-brand font-semibold text-base sm:text-lg md:text-xl px-5 py-2.25 sm:px-6 sm:py-2.75 rounded-xl transition-all duration-300 shadow-md hover:shadow-lg hover:-translate-y-0.5 group cursor-pointer text-center"
+              >
+                <Headphones
+                  size={18}
+                  className="sm:w-5 sm:h-5"
+                  strokeWidth={2.5}
+                />
+                <span className="mt-px">Hear the AI in Action</span>
+              </button>
             </motion.div>
           </div>
 
@@ -204,6 +223,12 @@ export default function IntegrationsContent() {
 
       {/* ─── FAQ Section ─── */}
       <Faq faqs={integrationsFaqs} className="bg-surface mt-0" />
+
+      {/* Demo Calls Modal */}
+      <DemoCallsModal
+        isOpen={isDemoModalOpen}
+        onClose={() => setIsDemoModalOpen(false)}
+      />
     </main>
   );
 }
