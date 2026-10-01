@@ -214,7 +214,7 @@ const CurvedLoop: FC<CurvedLoopProps> = ({
   return (
     <div
       ref={containerRef}
-      className={`flex items-center justify-center w-full ${containerClassName}`}
+      className={`flex items-center justify-center w-full overflow-hidden ${containerClassName}`}
       style={{ visibility: ready ? "visible" : "hidden", cursor: cursorStyle }}
       onPointerDown={onPointerDown}
       onPointerMove={onPointerMove}
@@ -222,7 +222,7 @@ const CurvedLoop: FC<CurvedLoopProps> = ({
       onPointerLeave={endDrag}
     >
       <svg
-        className="w-full overflow-visible block text-[6.5rem] md:text-[4.5rem] font-bold uppercase leading-none"
+        className="w-full overflow-hidden block text-[6.5rem] md:text-[4.5rem] font-bold uppercase leading-none"
         style={{ aspectRatio: `1440 / ${viewBoxHeight}` }}
         viewBox={`0 0 1440 ${viewBoxHeight}`}
       >

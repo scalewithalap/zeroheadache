@@ -11,6 +11,8 @@ import {
   LockKeyhole,
   CalendarClock,
   CircleCheckBigIcon,
+  RotateCcw,
+  FileCheck,
 } from "lucide-react";
 
 interface FoundingOfferProps {
@@ -51,6 +53,14 @@ export default function FoundingOffer({ className }: FoundingOfferProps) {
     },
   ];
 
+  const trustBadges = [
+    { icon: LockKeyhole, text: "12-month rate lock" },
+    { icon: CircleCheckBigIcon, text: "Month-to-month billing" },
+    { icon: FileCheck, text: "No long-term contract" },
+    { icon: RotateCcw, text: "Cancel anytime" },
+    { icon: ShieldCheck, text: "99% uptime guaranteed" },
+  ];
+
   return (
     <section
       id="founding-offer"
@@ -85,10 +95,13 @@ export default function FoundingOffer({ className }: FoundingOfferProps) {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl sm:text-5xl md:text-6xl text-main mb-2.5 md:mb-3.5 leading-9.5 md:leading-none ml-2 tracking-[-0.5]"
+            className="italic text-4xl sm:text-5xl md:text-6xl text-main mb-2.5 md:mb-3.5 leading-9.5 md:leading-none tracking-[-0.5]"
           >
             Half Price for Our{" "}
-            <span className="text-gradient-underline">First 10.</span>
+            <span className="text-gradient-underline">
+              <br className="inline md:hidden" />
+              First 10 Customers.
+            </span>
           </motion.h2>
 
           <motion.p
@@ -96,7 +109,7 @@ export default function FoundingOffer({ className }: FoundingOfferProps) {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.25, delay: 0.2 }}
-            className="text-base md:text-lg leading-tight text-muted md:leading-snug font-medium mx-auto max-w-2xl"
+            className="text-base md:text-lg leading-tight text-muted md:leading-snug font-medium mx-auto max-w-4xl"
           >
             We need 10 businesses to help us build case studies. You get half
             off setup fees and half off your monthly rate, locked in for a full
@@ -223,22 +236,34 @@ export default function FoundingOffer({ className }: FoundingOfferProps) {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.4, delay: 0.2 }}
-          className="flex flex-wrap items-center justify-center gap-3 sm:gap-6 mt-6 md:mt-8"
+          className="w-full max-w-7xl mx-auto flex justify-center mt-3 md:mt-6"
         >
-          <span className="inline-flex items-center gap-2 text-sm md:text-base text-muted font-medium">
-            <ShieldCheck className="w-4.5 h-4.5 text-success-dark shrink-0" />
-            Limited to 10 spots only.
-          </span>
-          <span className="hidden sm:inline text-muted/80">•</span>
-          <span className="inline-flex items-center gap-2 text-sm md:text-base text-muted font-medium">
-            <LockKeyhole className="w-4.5 h-4.5 text-success-dark shrink-0" />
-            Rate locked for 12 months.
-          </span>
-          <span className="hidden sm:inline text-muted/80">•</span>
-          <span className="inline-flex items-center gap-2 text-sm md:text-base text-muted font-medium">
-            <CircleCheckBigIcon className="w-4.5 h-4.5 text-success-dark shrink-0" />
-            Month-to-month billing.
-          </span>
+          <div className="w-full inline-flex flex-col sm:flex-row items-start justify-between gap-3.5 sm:gap-x-5 sm:gap-y-2.5 bg-surface/90 border border-border/80 rounded-2xl lg:rounded-full p-5 sm:px-6 sm:py-3 shadow-xs backdrop-blur-xs">
+            {trustBadges.map((badge, idx) => {
+              const Icon = badge.icon;
+              return (
+                <div
+                  key={badge.text}
+                  className="w-full sm:w-auto inline-flex items-center gap-2.5 sm:gap-x-4"
+                >
+                  <span className="inline-flex items-center gap-2.25 text-sm sm:text-sm md:text-base text-main font-semibold sm:font-medium whitespace-nowrap">
+                    <span className="size-7 sm:size-7 md:size-7 rounded-full bg-emerald-500/5 border border-emerald-500/15 flex items-center justify-center shrink-0">
+                      <Icon
+                        className="w-4 h-4 text-emerald-600 shrink-0"
+                        strokeWidth={2.25}
+                      />
+                    </span>
+                    <span>{badge.text}</span>
+                  </span>
+                  {idx < trustBadges.length - 1 && (
+                    <span className="hidden md:inline text-brand select-none pl-1">
+                      •
+                    </span>
+                  )}
+                </div>
+              );
+            })}
+          </div>
         </motion.div>
       </div>
     </section>

@@ -63,7 +63,7 @@ export default function GradientOrb({
 
   return (
     <div
-      className="bg-surface border border-border rounded-2xl p-5 sm:p-6 flex flex-col items-center text-center transition-all duration-300 hover:border-brand/30 hover:shadow-md relative overflow-hidden group w-full"
+      className="bg-surface border border-border rounded-2xl p-3.5 sm:p-6 flex flex-col items-center text-center transition-all duration-300 hover:border-brand/30 hover:shadow-md relative overflow-hidden group w-full"
       data-playing={isPlaying}
       data-loading={isLoading}
       style={
@@ -91,7 +91,7 @@ export default function GradientOrb({
       </div>
 
       {/* Orb container */}
-      <div className="relative my-4 sm:my-5 flex items-center justify-center">
+      <div className="relative my-2.5 sm:my-5 flex items-center justify-center">
         {/* Ambient Soft Glow (Dual-tone) */}
         <div
           className="orb-glow-container absolute inset-2 rounded-full blur-2xl opacity-40 transition-opacity duration-500 pointer-events-none group-hover:opacity-70"
@@ -101,7 +101,7 @@ export default function GradientOrb({
         />
 
         {/* Outer Circular Boundary */}
-        <div className="orb-canvas-wrapper relative w-36 h-36 sm:w-44 sm:h-44 md:w-48 md:h-48 rounded-full overflow-hidden shadow-[0_16px_36px_-10px_rgba(0,0,0,0.22),0_2px_8px_rgba(0,0,0,0.06)] transition-transform duration-500 will-change-transform border border-black/5">
+        <div className="orb-canvas-wrapper relative w-32 h-32 sm:w-44 sm:h-44 md:w-48 md:h-48 rounded-full overflow-hidden shadow-[0_16px_36px_-10px_rgba(0,0,0,0.22),0_2px_8px_rgba(0,0,0,0.06)] transition-transform duration-500 will-change-transform border border-black/5">
           {/* Base Dual-Color Split Gradient */}
           <div
             className="absolute inset-0"
@@ -172,11 +172,11 @@ export default function GradientOrb({
                   ? `Pause ${label}`
                   : `Play ${label}`
             }
-            className="absolute inset-0 m-auto w-12 h-12 sm:w-13 sm:h-13 rounded-full bg-white text-main shadow-[0_4px_16px_rgba(0,0,0,0.18)] flex items-center justify-center cursor-pointer transition-transform duration-200 hover:scale-110 active:scale-95 z-20 group/btn focus:outline-none focus-visible:ring-2 focus-visible:ring-brand border border-black/5"
+            className="absolute inset-0 m-auto w-11 h-11 sm:w-13 sm:h-13 rounded-full bg-white text-main shadow-[0_4px_16px_rgba(0,0,0,0.18)] flex items-center justify-center cursor-pointer transition-transform duration-200 hover:scale-110 active:scale-95 z-20 group/btn focus:outline-none focus-visible:ring-2 focus-visible:ring-brand border border-black/5"
           >
             {/* Circular Progress Ring */}
             <svg
-              className="absolute -inset-1 w-14 h-14 sm:w-15 sm:h-15 pointer-events-none -rotate-90"
+              className="absolute -inset-1 w-13 h-13 sm:w-15 sm:h-15 pointer-events-none -rotate-90"
               viewBox="0 0 64 64"
             >
               {/* Background ring track */}
@@ -215,7 +215,7 @@ export default function GradientOrb({
       </div>
 
       {/* Description / Live Transcript */}
-      <div className="w-full max-w-lg min-h-12 flex items-center justify-center">
+      <div className="w-full max-w-lg min-h-10 sm:min-h-12 flex items-center justify-center">
         {isLoading && currentTime === 0 ? (
           <div className="flex items-center justify-center gap-1.5 text-xs sm:text-sm text-muted font-medium animate-pulse">
             <Loader2 className="w-3.5 h-3.5 animate-spin text-brand" />

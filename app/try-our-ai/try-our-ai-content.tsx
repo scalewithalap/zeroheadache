@@ -37,7 +37,7 @@ export default function TryOurAiContent() {
   }, []);
 
   return (
-    <main className="min-h-screen bg-bg relative flex flex-col items-center w-full">
+    <main className="min-h-screen bg-bg relative flex flex-col items-center w-full overflow-hidden">
       {/* Background Gradients */}
       <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
         <div className="absolute top-[-20%] left-[-10%] w-[60%] h-[60%] rounded-full bg-accent-3/30 filter blur-[150px] animate-glow-1" />
@@ -70,7 +70,7 @@ export default function TryOurAiContent() {
               type: "spring",
               bounce: 0.3,
             }}
-            className="text-5xl ml-2 sm:text-6xl md:text-8xl font-serif text-main leading-12.5 sm:leading-tight md:leading-25 tracking-tight md:tracking-[-3.5px] mb-3 md:mb-6 italic mx-auto"
+            className="text-5xl sm:text-6xl md:text-8xl font-serif text-main leading-12.5 sm:leading-tight md:leading-25 tracking-tight md:tracking-[-3.5px] mb-3 md:mb-6 italic mx-auto"
           >
             Hear It Before{" "}
             <span className="text-gradient-underline">You Hire It.</span>
@@ -107,7 +107,7 @@ export default function TryOurAiContent() {
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.25, delay: 0.4 }}
-        className="w-full max-w-4xl mx-auto text-center px-2 md:px-0 z-50"
+        className="w-full max-w-4xl mx-auto text-center px-2 md:px-0 z-10"
       >
         <div className="flex flex-col sm:flex-row items-center justify-center gap-3 md:gap-3.5 w-full sm:w-auto">
           <Link
@@ -242,7 +242,7 @@ export default function TryOurAiContent() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 0.25, delay: 0.15 }}
-            className="italic text-4xl sm:text-5xl md:text-6xl text-main mb-2.5 md:mb-3.5 leading-9.5 md:leading-none ml-2 tracking-[-0.5] text-center"
+            className="italic text-4xl sm:text-5xl md:text-6xl text-main mb-2.5 md:mb-3.5 leading-9.5 md:leading-none tracking-[-0.5] text-center"
           >
             Here's What the Call{" "}
             <span className="text-gradient-underline">Sounds Like.</span>

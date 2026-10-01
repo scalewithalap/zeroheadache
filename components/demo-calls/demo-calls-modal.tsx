@@ -106,20 +106,42 @@ export default function DemoCallsModal({
     onClose();
   };
 
+  const scrollToActiveTab = (idx: number, smooth: boolean = true) => {
+    const container = scrollRef.current;
+    if (!container) return;
+    const activeBtn = container.children[idx] as HTMLElement | undefined;
+    if (!activeBtn) return;
+
+    const containerWidth = container.clientWidth;
+    const btnLeft = activeBtn.offsetLeft;
+    const btnWidth = activeBtn.offsetWidth;
+    const targetScrollLeft = btnLeft - containerWidth / 2 + btnWidth / 2;
+
+    container.scrollTo({
+      left: Math.max(0, targetScrollLeft),
+      behavior: smooth ? "smooth" : "auto",
+    });
+  };
+
   const handleTabChange = (idx: number) => {
     if (idx === activeTab) return;
     stopAllDemoAudio();
     setActiveTab(idx);
-    scrollRef.current?.children[idx]?.scrollIntoView({
-      behavior: "smooth",
-      block: "nearest",
-      inline: "center",
-    });
+    scrollToActiveTab(idx, true);
   };
+
+  // Scroll active tab into view when modal opens or active tab updates
+  useEffect(() => {
+    if (!isOpen) return;
+    const timer = setTimeout(() => {
+      scrollToActiveTab(activeTab, false);
+    }, 60);
+    return () => clearTimeout(timer);
+  }, [isOpen, activeTab]);
 
   const scrollTabs = (direction: "left" | "right") => {
     if (scrollRef.current) {
-      const scrollAmount = scrollRef.current.clientWidth * 0.6;
+      const scrollAmount = scrollRef.current.clientWidth * 0.7;
       scrollRef.current.scrollBy({
         left: direction === "left" ? -scrollAmount : scrollAmount,
         behavior: "smooth",
@@ -139,7 +161,7 @@ export default function DemoCallsModal({
     <AnimatePresence>
       {isOpen && (
         <div
-          className="fixed inset-0 z-100 flex items-center justify-center p-2 sm:p-4 md:p-6"
+          className="fixed inset-0 z-100 flex items-center justify-center p-2 sm:p-4 md:p-6 overflow-y-auto"
           role="dialog"
           aria-modal="true"
           aria-labelledby="demo-calls-title"
@@ -155,25 +177,25 @@ export default function DemoCallsModal({
             className="fixed inset-0 bg-black/55 backdrop-blur-sm"
           />
 
-          {/* Modal Container — Covers almost the full screen, centered horizontally and vertically */}
+          {/* Modal Container — Fitted to dynamic viewport height so it is never cut off on mobile */}
           <motion.div
             initial={{ opacity: 0, scale: 0.96, y: 15 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.96, y: 15 }}
             transition={{ duration: 0.25, ease: "easeOut" }}
-            className="relative w-full max-w-[96vw] md:max-w-7xl max-h-[95vh] bg-surface text-main rounded-2xl sm:rounded-3xl border border-border shadow-2xl overflow-hidden z-10 flex flex-col my-auto"
+            className="relative w-full max-w-[96vw] md:max-w-7xl max-h-[calc(100dvh-1rem)] sm:max-h-[92dvh] md:max-h-[90vh] bg-surface text-main rounded-2xl sm:rounded-3xl border border-border shadow-2xl overflow-hidden z-10 flex flex-col my-auto"
             onClick={(e) => e.stopPropagation()}
           >
             {/* Header */}
-            <div className="relative px-5 pt-6 pb-4 sm:px-8 sm:pt-7 flex items-start justify-between border-b border-border bg-surface shrink-0">
-              <div>
+            <div className="relative px-4 pt-4 pb-3 sm:px-8 sm:pt-7 sm:pb-4 flex items-start justify-between border-b border-border bg-surface shrink-0">
+              <div className="pr-3">
                 <h3
                   id="demo-calls-title"
-                  className="text-2xl sm:text-3xl md:text-5xl font-serif italic text-main tracking-tight"
+                  className="text-xl sm:text-3xl md:text-5xl font-serif italic text-main tracking-tight leading-tight"
                 >
                   Listen to <span className="text-gradient">Demo Calls</span>
                 </h3>
-                <p className="text-sm sm:text-base text-muted mt-1 font-normal">
+                <p className="text-xs sm:text-base text-muted mt-0.5 sm:mt-1 font-normal line-clamp-2 sm:line-clamp-none">
                   Hear how our AI front desk talks to customers, collects job
                   details, and books appointments directly on your calendar.
                 </p>
@@ -183,27 +205,27 @@ export default function DemoCallsModal({
               <button
                 onClick={handleClose}
                 aria-label="Close dialog"
-                className="p-2 sm:p-2.5 rounded-full border border-border bg-surface hover:bg-surface-2 text-muted hover:text-main shadow-2xs transition-colors cursor-pointer shrink-0"
+                className="p-1.5 sm:p-2.5 rounded-full border border-border bg-surface hover:bg-surface-2 text-muted hover:text-main shadow-2xs transition-colors cursor-pointer shrink-0"
               >
                 <X className="w-4 h-4 sm:w-5 sm:h-5" />
               </button>
             </div>
 
-            {/* Horizontal Tabs Bar — Centered on desktop so all 6 industries show at once */}
-            <div className="relative px-3 sm:px-6 md:px-8 py-3 border-b border-border bg-surface-2/40 shrink-0">
+            {/* Horizontal Tabs Bar — Flex layout ensures arrow buttons NEVER overlap tab buttons */}
+            <div className="relative flex items-center px-2 sm:px-6 md:px-8 py-2 sm:py-3 border-b border-border bg-surface-2/40 shrink-0 gap-1 sm:gap-2">
               {/* Left Arrow Button (visible on smaller screens when tabs scroll) */}
               <button
                 onClick={() => scrollTabs("left")}
-                className="flex xl:hidden absolute left-1 sm:left-3 top-1/2 -translate-y-1/2 z-10 size-7 md:size-8 rounded-full bg-surface border border-border text-muted hover:text-main shadow-xs items-center justify-center cursor-pointer transition-colors"
+                className="flex xl:hidden shrink-0 size-7 sm:size-8 rounded-full bg-surface border border-border text-muted hover:text-main shadow-xs items-center justify-center cursor-pointer transition-colors z-10"
                 aria-label="Scroll tabs left"
               >
                 <ChevronLeft className="w-4 h-4" />
               </button>
 
-              {/* Tabs Scroll Area — Centered on wider screens so all 6 industries are immediately visible */}
+              {/* Tabs Scroll Area — Centered on wider screens, scrollable on mobile */}
               <div
                 ref={scrollRef}
-                className="flex items-center justify-start xl:justify-center gap-2 sm:gap-2.5 overflow-x-auto scrollbar-none py-1 px-8 xl:px-0 scroll-smooth snap-x snap-mandatory"
+                className="flex-1 flex items-center justify-start xl:justify-center gap-1.5 sm:gap-2.5 overflow-x-auto scrollbar-none py-1 scroll-smooth"
               >
                 {demoCallsData.map((item, idx) => {
                   const isActive = activeTab === idx;
@@ -211,7 +233,7 @@ export default function DemoCallsModal({
                     <button
                       key={item.industryId}
                       onClick={() => handleTabChange(idx)}
-                      className={`shrink-0 px-3.5 py-1.5 md:px-4 md:py-2 rounded-full text-xs sm:text-sm font-semibold transition-all duration-200 border cursor-pointer snap-start ${
+                      className={`shrink-0 px-3 py-1.5 sm:px-3.5 sm:py-1.5 md:px-4 md:py-2 rounded-full text-xs sm:text-sm font-semibold transition-all duration-200 border cursor-pointer ${
                         isActive
                           ? "bg-brand text-white border-brand shadow-xs"
                           : "bg-surface border-border text-muted hover:text-main hover:bg-surface-2/60"
@@ -226,15 +248,15 @@ export default function DemoCallsModal({
               {/* Right Arrow Button (visible on smaller screens) */}
               <button
                 onClick={() => scrollTabs("right")}
-                className="flex xl:hidden absolute right-1 sm:right-3 top-1/2 -translate-y-1/2 z-10 size-7 md:size-8 rounded-full bg-surface border border-border text-muted hover:text-main shadow-xs items-center justify-center cursor-pointer transition-colors"
+                className="flex xl:hidden shrink-0 size-7 sm:size-8 rounded-full bg-surface border border-border text-muted hover:text-main shadow-xs items-center justify-center cursor-pointer transition-colors z-10"
                 aria-label="Scroll tabs right"
               >
                 <ChevronRight className="w-4 h-4" />
               </button>
             </div>
 
-            {/* Tab Content: Orbs Area — Flex-1 and centered vertically & horizontally */}
-            <div className="bg-bg/50 px-4 py-4 sm:px-6 sm:py-6 overflow-y-auto flex-1 flex items-center justify-center">
+            {/* Tab Content: Orbs Area — Flex-col with my-auto scrolls smoothly without vertical clipping */}
+            <div className="bg-bg/50 px-3 py-3 sm:px-6 sm:py-6 overflow-y-auto flex-1 flex flex-col">
               <AnimatePresence mode="wait">
                 <motion.div
                   key={activeData.industryId}
@@ -242,7 +264,7 @@ export default function DemoCallsModal({
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: -10 }}
                   transition={{ duration: 0.2 }}
-                  className="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6 md:gap-8 max-w-3xl md:max-w-5xl w-full mx-auto items-stretch"
+                  className="grid grid-cols-1 md:grid-cols-2 gap-3.5 sm:gap-6 md:gap-8 max-w-3xl md:max-w-5xl w-full mx-auto items-stretch my-auto"
                 >
                   {/* Inbound Call Orb */}
                   <GradientOrb
@@ -268,15 +290,15 @@ export default function DemoCallsModal({
             </div>
 
             {/* Footer Notice */}
-            <div className="px-5 py-3.5 sm:px-8 sm:py-4 bg-surface border-t border-border flex flex-col sm:flex-row items-center justify-between text-sm text-muted gap-2 shrink-0">
-              <span className="text-center sm:text-left font-normal text-main">
+            <div className="px-4 py-2.5 sm:px-8 sm:py-4 bg-surface border-t border-border flex flex-col sm:flex-row items-center justify-between text-xs sm:text-sm text-muted gap-1.5 sm:gap-2 shrink-0">
+              <span className="text-center sm:text-left font-normal text-main leading-tight sm:leading-normal">
                 If your average job is over $500, converting two missed calls
                 into bookings covers the entire month.
               </span>
               <Link
                 href="/book-a-call"
                 onClick={handleClose}
-                className="inline-flex items-center gap-1.5 font-semibold text-brand hover:text-accent transition-colors cursor-pointer group"
+                className="inline-flex items-center gap-1.5 font-semibold text-brand hover:text-accent transition-colors cursor-pointer group shrink-0 py-0.5"
               >
                 <span>Deploy for Your Business</span>
                 <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" />
