@@ -161,7 +161,7 @@ export default function DemoCallsModal({
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.96, y: 15 }}
             transition={{ duration: 0.25, ease: "easeOut" }}
-            className="relative w-full max-w-[96vw] lg:max-w-6xl xl:max-w-7xl max-h-[92vh] md:max-h-[90vh] bg-surface text-main rounded-2xl sm:rounded-3xl border border-border shadow-2xl overflow-hidden z-10 flex flex-col my-auto"
+            className="relative w-full max-w-[96vw] md:max-w-7xl max-h-[95vh] bg-surface text-main rounded-2xl sm:rounded-3xl border border-border shadow-2xl overflow-hidden z-10 flex flex-col my-auto"
             onClick={(e) => e.stopPropagation()}
           >
             {/* Header */}
@@ -242,7 +242,7 @@ export default function DemoCallsModal({
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: -10 }}
                   transition={{ duration: 0.2 }}
-                  className="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6 md:gap-8 max-w-3xl lg:max-w-4xl w-full mx-auto items-stretch"
+                  className="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6 md:gap-8 max-w-3xl md:max-w-5xl w-full mx-auto items-stretch"
                 >
                   {/* Inbound Call Orb */}
                   <GradientOrb

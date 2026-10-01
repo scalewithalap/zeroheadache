@@ -20,11 +20,14 @@ export function stopAllDemoAudio() {
 export function useAudioPlayer(src: string) {
   const [isPlaying, setIsPlaying] = useState(false);
   const [isLoading, setIsLoading] = useState(false);
+  const [currentTime, setCurrentTime] = useState(0);
 
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const ringRef = useRef<SVGCircleElement | null>(null);
   const rafIdRef = useRef<number | null>(null);
   const startTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  const lastTimeUpdateRef = useRef<number>(0);
 
   const updateProgress = useCallback(() => {
     const audio = audioRef.current;
@@ -38,6 +41,16 @@ export function useAudioPlayer(src: string) {
         Math.max(0, audio.currentTime / audio.duration),
       );
       ring.style.strokeDashoffset = `${circumference * (1 - progress)}`;
+    }
+
+    // Throttled currentTime update (~10Hz) for transcript sync — 
+    // much faster than ontimeupdate (~4Hz) but avoids 60fps re-renders
+    if (audio) {
+      const now = performance.now();
+      if (now - lastTimeUpdateRef.current >= 100) {
+        lastTimeUpdateRef.current = now;
+        setCurrentTime(audio.currentTime);
+      }
     }
 
     if (audio && !audio.paused && !audio.ended) {
@@ -74,6 +87,7 @@ export function useAudioPlayer(src: string) {
       ringRef.current.style.strokeDashoffset = `${circumference}`;
     }
 
+    setCurrentTime(0);
     setIsPlaying(false);
     setIsLoading(false);
 
@@ -90,6 +104,7 @@ export function useAudioPlayer(src: string) {
         const audio = audioRef.current;
         audio.pause();
         // Remove listeners before clearing src to prevent synthetic error event
+
         audio.onwaiting = null;
         audio.oncanplay = null;
         audio.onplaying = null;
@@ -109,6 +124,7 @@ export function useAudioPlayer(src: string) {
       startTimeoutRef.current = null;
       setIsLoading(false);
       setIsPlaying(false);
+      setCurrentTime(0);
       if (activePlayer?.audio === audioRef.current) {
         activePlayer = null;
       }
@@ -120,6 +136,7 @@ export function useAudioPlayer(src: string) {
       const audio = new Audio();
       audio.preload = "auto";
 
+      // currentTime is updated via rAF in updateProgress for ~60fps granularity
       audio.onwaiting = () => setIsLoading(true);
       audio.oncanplay = () => {
         // Only clear loading if we're not currently waiting on the 1-second start timer
@@ -130,10 +147,15 @@ export function useAudioPlayer(src: string) {
       audio.onplaying = () => {
         setIsLoading(false);
         setIsPlaying(true);
+        // Start rAF loop when playback begins (handles resume and initial play)
+        if (!rafIdRef.current) {
+          rafIdRef.current = requestAnimationFrame(updateProgress);
+        }
       };
       audio.onpause = () => setIsPlaying(false);
       audio.onended = () => {
         setIsPlaying(false);
+        setCurrentTime(0);
         if (ringRef.current) {
           const circumference = ringRef.current.getTotalLength
             ? ringRef.current.getTotalLength()
@@ -156,6 +178,7 @@ export function useAudioPlayer(src: string) {
         );
         setIsLoading(false);
         setIsPlaying(false);
+        setCurrentTime(0);
         if (activePlayer?.audio === audio) {
           activePlayer = null;
         }
@@ -192,6 +215,7 @@ export function useAudioPlayer(src: string) {
             .then(() => {
               setIsLoading(false);
               setIsPlaying(true);
+              setCurrentTime(audio.currentTime);
               rafIdRef.current = requestAnimationFrame(updateProgress);
             })
             .catch((err) => {
@@ -205,7 +229,7 @@ export function useAudioPlayer(src: string) {
               }
             });
         }
-      }, 250);
+      }, 500);
     } else {
       audio.pause();
       setIsPlaying(false);
@@ -222,6 +246,7 @@ export function useAudioPlayer(src: string) {
   return {
     isPlaying,
     isLoading,
+    currentTime,
     ringRef,
     toggle,
     stop,

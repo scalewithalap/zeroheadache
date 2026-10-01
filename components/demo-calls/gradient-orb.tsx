@@ -9,6 +9,7 @@ import {
   PhoneOutgoing,
 } from "lucide-react";
 import { useAudioPlayer } from "@/lib/use-audio-player";
+import { demoTranscripts, TranscriptCue } from "@/lib/demo-transcripts";
 
 interface GradientOrbProps {
   src: string;
@@ -25,9 +26,40 @@ export default function GradientOrb({
   label,
   description,
 }: GradientOrbProps) {
-  const { isPlaying, isLoading, ringRef, toggle } = useAudioPlayer(src);
+  const { isPlaying, isLoading, currentTime, ringRef, toggle } =
+    useAudioPlayer(src);
 
   const [color1, color2, color3] = gradientColors;
+
+  // Retrieve transcript cues for this recording
+  const transcriptKey = src.replace(/^\/?calls\//, "").replace(/\.mp3$/, "");
+  const cues: TranscriptCue[] = demoTranscripts[transcriptKey] || [];
+
+  // Small offset (seconds) so text appears just after words are spoken, not before
+  const DISPLAY_OFFSET = 0.05;
+
+  const activeCue: TranscriptCue | null = React.useMemo(() => {
+    if (!isPlaying && !isLoading && currentTime === 0) return null;
+    if (cues.length === 0) return null;
+    if (isLoading && currentTime === 0) return cues[0];
+
+    // Apply offset: effectively delay text display relative to audio
+    const displayTime = Math.max(0, currentTime - DISPLAY_OFFSET);
+
+    // Find cue whose range covers displayTime
+    const found = cues.find(
+      (c) => displayTime >= c.start && displayTime <= c.end,
+    );
+    if (found) return found;
+
+    // If between cues, pick the most recent one played
+    for (let i = cues.length - 1; i >= 0; i--) {
+      if (displayTime >= cues[i].start) {
+        return cues[i];
+      }
+    }
+    return cues[0];
+  }, [isPlaying, isLoading, currentTime, cues]);
 
   return (
     <div
@@ -182,10 +214,34 @@ export default function GradientOrb({
         </div>
       </div>
 
-      {/* Description */}
-      <p className="text-xs sm:text-sm text-main font-medium leading-snug max-w-xs mb-2 min-h-9.5 flex items-center justify-center">
-        {description}
-      </p>
+      {/* Description / Live Transcript */}
+      <div className="w-full max-w-lg min-h-12 flex items-center justify-center">
+        {isLoading && currentTime === 0 ? (
+          <div className="flex items-center justify-center gap-1.5 text-xs sm:text-sm text-muted font-medium animate-pulse">
+            <Loader2 className="w-3.5 h-3.5 animate-spin text-brand" />
+            <span>Downloading audio...</span>
+          </div>
+        ) : activeCue && (isPlaying || currentTime > 0) ? (
+          <div className="flex flex-col items-center justify-center text-center gap-1 w-full px-1 animate-in fade-in duration-150">
+            <span
+              className={`mt-0.5 md:mt-1 inline-flex items-center px-2 py-px rounded-full text-[10px] sm:text-xs font-bold uppercase tracking-wider ${
+                activeCue.speaker === "ai"
+                  ? "bg-brand/10 text-brand border border-brand/20"
+                  : "bg-accent/10 text-accent border border-accent/20"
+              }`}
+            >
+              {activeCue.speaker === "ai" ? "AI Assistant" : "Caller"}
+            </span>
+            <p className="text-xs sm:text-sm text-main font-medium leading-snug mt-0.5 md:mt-1">
+              &ldquo;{activeCue.text}&rdquo;
+            </p>
+          </div>
+        ) : (
+          <p className="text-sm sm:text-base text-main font-medium leading-snug flex items-center justify-center">
+            {description}
+          </p>
+        )}
+      </div>
     </div>
   );
 }
