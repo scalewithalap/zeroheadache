@@ -90,10 +90,10 @@
     "semantic_hash": "5158027361aba7a4e7bb6038ed2a8aad"
   },
   "app/layout.tsx": {
-    "mtime": 1790635358.1941552,
-    "seen": 1790815976.9686384,
-    "ast_hash": "b7d6ebc330054724bafa46be25593a53",
-    "semantic_hash": "b7d6ebc330054724bafa46be25593a53"
+    "mtime": 1790977958.8667045,
+    "seen": 1790978133.8598895,
+    "ast_hash": "2354004a539e96d7882034b05babcf29",
+    "semantic_hash": "2354004a539e96d7882034b05babcf29"
   },
   "app/legal/ai-disclosure/page.tsx": {
     "mtime": 1789942060.920828,
@@ -264,10 +264,10 @@
     "semantic_hash": "51ce882c115b2dfd399e9a923f40b98a"
   },
   "components/founding-offer/index.tsx": {
-    "mtime": 1790869418.5942047,
-    "seen": 1790869423.0113213,
-    "ast_hash": "2453c8e0e45a459bdd03e6c0b6715016",
-    "semantic_hash": "2453c8e0e45a459bdd03e6c0b6715016"
+    "mtime": 1790869527.1669977,
+    "seen": 1790978133.8599799,
+    "ast_hash": "f7248d396f2856fa311d65764b9ef0bc",
+    "semantic_hash": "f7248d396f2856fa311d65764b9ef0bc"
   },
   "components/hero/index.tsx": {
     "mtime": 1790807297.9876795,
@@ -300,10 +300,10 @@
     "semantic_hash": "911223df709bf53558c6299c575e379f"
   },
   "components/layout/footer.tsx": {
-    "mtime": 1790807319.4769151,
-    "seen": 1790815976.968718,
-    "ast_hash": "5862c20ead1e12b27a80abd3b7893890",
-    "semantic_hash": "5862c20ead1e12b27a80abd3b7893890"
+    "mtime": 1790978063.7596064,
+    "seen": 1790978133.8599966,
+    "ast_hash": "d710b2d13348bf5af817ef9e56e38102",
+    "semantic_hash": "d710b2d13348bf5af817ef9e56e38102"
   },
   "components/layout/header.tsx": {
     "mtime": 1790807327.5985818,

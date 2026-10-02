@@ -85,10 +85,7 @@ const organizationSchema = {
       },
       sameAs: [
         "https://x.com/zeroheadacheAI",
-        "https://www.linkedin.com/company/zeroheadahceai",
-        "https://www.instagram.com/zeroheadacheai/",
-        "https://www.facebook.com/zeroheadacheAI/",
-        "https://www.threads.com/@zeroheadacheai",
+        "https://www.linkedin.com/company/zeroheadahceai"
       ],
       areaServed: ["US", "CA", "GB", "AU", "IE", "ZA"],
     },

@@ -210,27 +210,6 @@ export default function Footer() {
 
               <div className="flex flex-wrap items-center gap-2.5 sm:gap-3 mt-0.5 md:mt-1">
                 <Link
-                  href="https://x.com/zeroheadacheAI"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="w-9 h-9 sm:w-10 sm:h-10 rounded-full flex items-center justify-center bg-white/5 border border-zinc-700 hover:bg-white/10 transition-all duration-200 text-white/80 hover:text-accent"
-                  aria-label="X (formerly Twitter)"
-                >
-                  <span
-                    className="w-4 h-4 bg-current cursor-pointer"
-                    style={{
-                      maskImage: "url(https://cdn.simpleicons.org/x)",
-                      maskRepeat: "no-repeat",
-                      maskPosition: "center",
-                      maskSize: "contain",
-                      WebkitMaskImage: "url(https://cdn.simpleicons.org/x)",
-                      WebkitMaskRepeat: "no-repeat",
-                      WebkitMaskPosition: "center",
-                      WebkitMaskSize: "contain",
-                    }}
-                  />
-                </Link>
-                <Link
                   href="https://www.linkedin.com/company/zeroheadahceai"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -247,65 +226,20 @@ export default function Footer() {
                   </svg>
                 </Link>
                 <Link
-                  href="https://www.instagram.com/zeroheadacheai/"
+                  href="https://x.com/zeroheadacheAI"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-9 h-9 sm:w-10 sm:h-10 rounded-full flex items-center justify-center bg-white/5 border border-zinc-700 hover:bg-white/10 transition-all duration-200 text-white/80 hover:text-accent"
-                  aria-label="Instagram"
+                  aria-label="X (formerly Twitter)"
                 >
                   <span
                     className="w-4 h-4 bg-current cursor-pointer"
                     style={{
-                      maskImage: "url(https://cdn.simpleicons.org/instagram)",
+                      maskImage: "url(https://cdn.simpleicons.org/x)",
                       maskRepeat: "no-repeat",
                       maskPosition: "center",
                       maskSize: "contain",
-                      WebkitMaskImage:
-                        "url(https://cdn.simpleicons.org/instagram)",
-                      WebkitMaskRepeat: "no-repeat",
-                      WebkitMaskPosition: "center",
-                      WebkitMaskSize: "contain",
-                    }}
-                  />
-                </Link>
-                <Link
-                  href="https://www.facebook.com/zeroheadacheAI/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="w-9 h-9 sm:w-10 sm:h-10 rounded-full flex items-center justify-center bg-white/5 border border-zinc-700 hover:bg-white/10 transition-all duration-200 text-white/80 hover:text-accent"
-                  aria-label="Facebook"
-                >
-                  <span
-                    className="w-4 h-4 bg-current cursor-pointer"
-                    style={{
-                      maskImage: "url(https://cdn.simpleicons.org/facebook)",
-                      maskRepeat: "no-repeat",
-                      maskPosition: "center",
-                      maskSize: "contain",
-                      WebkitMaskImage:
-                        "url(https://cdn.simpleicons.org/facebook)",
-                      WebkitMaskRepeat: "no-repeat",
-                      WebkitMaskPosition: "center",
-                      WebkitMaskSize: "contain",
-                    }}
-                  />
-                </Link>
-                <Link
-                  href="https://www.threads.com/@zeroheadacheai"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="w-9 h-9 sm:w-10 sm:h-10 rounded-full flex items-center justify-center bg-white/5 border border-zinc-700 hover:bg-white/10 transition-all duration-200 text-white/80 hover:text-accent"
-                  aria-label="Threads"
-                >
-                  <span
-                    className="w-4 h-4 bg-current cursor-pointer"
-                    style={{
-                      maskImage: "url(https://cdn.simpleicons.org/threads)",
-                      maskRepeat: "no-repeat",
-                      maskPosition: "center",
-                      maskSize: "contain",
-                      WebkitMaskImage:
-                        "url(https://cdn.simpleicons.org/threads)",
+                      WebkitMaskImage: "url(https://cdn.simpleicons.org/x)",
                       WebkitMaskRepeat: "no-repeat",
                       WebkitMaskPosition: "center",
                       WebkitMaskSize: "contain",
